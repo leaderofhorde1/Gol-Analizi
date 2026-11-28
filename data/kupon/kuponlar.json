@@ -4025,11 +4025,14 @@
     "dep": "Lazio",
     "lig": "Italy - Serie A",
     "etiket": "1.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "1-2"
    }
   ],
-  "sonuc": "bekliyor",
-  "tg": 1568
+  "sonuc": "isabet",
+  "tg": 1568,
+  "oran_gercek": 2.05,
+  "kar": 105
  },
  {
   "tarih": "2026-11-28",
@@ -4196,7 +4199,8 @@
     "dep": "Chemal",
     "lig": "Mauritania - Premier League",
     "etiket": "2.5 Alt",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "1-1"
    },
    {
     "tur": "alt25",
@@ -4291,7 +4295,9 @@
     "dep": "Selongey",
     "lig": "France - Coupe de France",
     "etiket": "KG Var",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "3-0",
+    "neden": "Selongey gol atamadı (3-0). Şutlar 0-0, isabetli 0-0."
    },
    {
     "tur": "kg",
@@ -4324,7 +4330,8 @@
    }
   ],
   "sonuc": "bekliyor",
-  "tg": 1646
+  "tg": 1646,
+  "yatti": true
  },
  {
   "tarih": "2026-11-28",
