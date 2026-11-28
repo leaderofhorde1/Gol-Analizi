@@ -4229,11 +4229,14 @@
     "dep": "Montañesa",
     "lig": "Spain - Tercera División RFEF - Group 5",
     "etiket": "2.5 Alt",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "0-0"
    }
   ],
-  "sonuc": "bekliyor",
-  "tg": 1645
+  "sonuc": "isabet",
+  "tg": 1645,
+  "oran_gercek": 4.18,
+  "kar": 318
  },
  {
   "tarih": "2026-11-28",
