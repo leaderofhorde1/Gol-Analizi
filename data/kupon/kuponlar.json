@@ -4127,11 +4127,14 @@
     "dep": "Sparta Rotterdam",
     "lig": "Netherlands - Eredivisie",
     "etiket": "2.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "2-2"
    }
   ],
-  "sonuc": "bekliyor",
-  "tg": 1569
+  "sonuc": "isabet",
+  "tg": 1569,
+  "oran_gercek": 2.74,
+  "kar": 174
  },
  {
   "tarih": "2026-11-28",
@@ -4435,10 +4438,13 @@
     "dep": "Strasbourg",
     "lig": "France - Ligue 1",
     "etiket": "2.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "1-3"
    }
   ],
-  "sonuc": "bekliyor",
-  "tg": 1647
+  "sonuc": "isabet",
+  "tg": 1647,
+  "oran_gercek": 3.63,
+  "kar": 263
  }
 ]
