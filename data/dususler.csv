@@ -404,7 +404,7 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-11-28,1550211,22:45,Italy - Serie A,Inter - Genoa,1x2:dep,Deplasman,10.0,8.5,0.15,0.094,0.111,bekliyor,,
 2026-11-28,1553244,22:15,Poland - Ekstraklasa,Wisla Krakow - Motor Lublin,ou:alt,Alt 2.5,2.5,2.2,0.12,0.375,0.429,bekliyor,,
 2026-11-28,1623170,22:30,Andorra - 1a Divisió,Esperança d'Andorra - Ranger's,1x2:ev,Ev sahibi,3.6,2.38,0.339,0.249,0.376,bekliyor,,
-2026-11-28,1645552,22:00,Bolivia - Primera División,Gualberto Villarroel SJ - Real Potosí,ou:ust,Üst 2.5,2.0,1.6,0.2,0.474,0.59,bekliyor,,
-2026-11-28,1645552,22:00,Bolivia - Primera División,Gualberto Villarroel SJ - Real Potosí,1x2:dep,Deplasman,2.15,1.7,0.209,0.43,0.544,bekliyor,,
+2026-11-28,1645552,22:00,Bolivia - Primera División,Gualberto Villarroel SJ - Real Potosí,ou:ust,Üst 2.5,2.0,1.6,0.2,0.474,0.59,isabet,2-3,60
+2026-11-28,1645552,22:00,Bolivia - Primera División,Gualberto Villarroel SJ - Real Potosí,1x2:dep,Deplasman,2.15,1.7,0.209,0.43,0.544,isabet,2-3,70
 2026-11-28,1649501,22:30,USA - Major League Soccer,Houston Dynamo - San Jose Earthquakes,ou:alt,Alt 2.5,2.25,1.95,0.133,0.419,0.487,bekliyor,,
 2026-11-28,1552234,23:00,Netherlands - Eredivisie,Cambuur - Sparta Rotterdam,1x2:ev,Ev sahibi,2.15,1.85,0.14,0.441,0.508,bekliyor,,
