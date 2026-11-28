@@ -4329,12 +4329,15 @@
     "dep": "Southend",
     "lig": "England - National League",
     "etiket": "KG Var",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "1-2"
    }
   ],
-  "sonuc": "bekliyor",
+  "sonuc": "ıska",
   "tg": 1646,
-  "yatti": true
+  "yatti": true,
+  "oran_gercek": 4.84,
+  "kar": -100
  },
  {
   "tarih": "2026-11-28",
