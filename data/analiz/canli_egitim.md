@@ -1,6 +1,6 @@
-# Canlı model eğitimi – 2026-11-28T04:08+03:00
+# Canlı model eğitimi – 2026-11-29T04:02+03:00
 
-Toplam örnek: 38217
+Toplam örnek: 51147
 
 Log kayıp: düşük = daha iyi. Yeni model ancak testte piyasadan iyiyse kullanılır.
 
@@ -8,47 +8,47 @@ Log kayıp: düşük = daha iyi. Yeni model ancak testte piyasadan iyiyse kullan
 
 | | Değer |
 |---|---|
-| Örneklem / test | 22531 / 6760 |
-| Olay oranı | 0.259 |
-| Log kayıp: piyasa | 0.56833 |
-| Log kayıp: eski model | 0.60232 |
-| Log kayıp: piyasa + maç durumu (B) | 0.56801 |
-| Log kayıp: tam model (C) | 0.56679 |
-| Brier (piyasa / B / C) | 0.19055 / 0.19031 / 0.19004 |
-| Simüle sinyal (yeni − piyasa ≥ 5 puan) | 101 adet, isabet 0.307, piyasa ort. 0.27 |
+| Örneklem / test | 27846 / 8354 |
+| Olay oranı | 0.26 |
+| Log kayıp: piyasa | 0.57412 |
+| Log kayıp: eski model | 0.59938 |
+| Log kayıp: piyasa + maç durumu (B) | 0.57133 |
+| Log kayıp: tam model (C) | 0.56691 |
+| Brier (piyasa / B / C) | 0.19281 / 0.19157 / 0.19012 |
+| Simüle sinyal (yeni − piyasa ≥ 5 puan) | 103 adet, isabet 0.291, piyasa ort. 0.18 |
 | Kullanımda | evet |
 
-Ağırlıklar: sabit 0.8644, logit(piyasa) 1.3167, model-piyasa farkı 0.771, log toplam baskı -0.3329, log en yüksek baskı 0.1046, dakika -0.3233, skor eşit 0.2737, 1 gol fark 0.038, kırmızı kart farkı 0.0247
+Ağırlıklar: sabit 0.8895, logit(piyasa) 1.2943, model-piyasa farkı 0.8718, log toplam baskı -0.358, log en yüksek baskı 0.1019, dakika -0.288, skor eşit 0.2947, 1 gol fark 0.0797, kırmızı kart farkı -0.0126
 
 ## korner
 
 | | Değer |
 |---|---|
-| Örneklem / test | 4007 / 1203 |
-| Olay oranı | 0.172 |
-| Log kayıp: piyasa | 0.86966 |
-| Log kayıp: eski model | 0.42024 |
-| Log kayıp: piyasa + maç durumu (B) | 0.44582 |
-| Log kayıp: tam model (C) | 0.40938 |
-| Brier (piyasa / B / C) | 0.26804 / 0.14011 / 0.13173 |
-| Simüle sinyal (yeni − piyasa ≥ 5 puan) | 128 adet, isabet 0.227, piyasa ort. 0.284 |
-| Kullanımda | hayır (sinyal anlarında piyasayı geçmiyor) |
+| Örneklem / test | 6065 / 1820 |
+| Olay oranı | 0.236 |
+| Log kayıp: piyasa | 0.8363 |
+| Log kayıp: eski model | 0.50783 |
+| Log kayıp: piyasa + maç durumu (B) | 0.54169 |
+| Log kayıp: tam model (C) | 0.5036 |
+| Brier (piyasa / B / C) | 0.27082 / 0.18042 / 0.16869 |
+| Simüle sinyal (yeni − piyasa ≥ 5 puan) | 234 adet, isabet 0.278, piyasa ort. 0.243 |
+| Kullanımda | evet |
 
-Ağırlıklar: sabit -1.0529, logit(piyasa) 0.4791, model-piyasa farkı 0.4845, log toplam baskı 1.0209, log en yüksek baskı -0.1617, dakika -0.2658, skor eşit -0.1077, 1 gol fark -0.2415, kırmızı kart farkı 0.3795, log faul temposu -0.4165
+Ağırlıklar: sabit -1.0459, logit(piyasa) 0.5617, model-piyasa farkı 0.594, log toplam baskı 0.9276, log en yüksek baskı -0.1199, dakika 0.0621, skor eşit 0.0438, 1 gol fark -0.1279, kırmızı kart farkı 0.1915, log faul temposu -0.375
 
 ## kart
 
 | | Değer |
 |---|---|
-| Örneklem / test | 2409 / 723 |
-| Olay oranı | 0.378 |
-| Log kayıp: piyasa | 0.69413 |
-| Log kayıp: eski model | 0.6851 |
-| Log kayıp: piyasa + maç durumu (B) | 0.65851 |
-| Log kayıp: tam model (C) | 0.65802 |
-| Brier (piyasa / B / C) | 0.24674 / 0.23329 / 0.23302 |
-| Simüle sinyal (yeni − piyasa ≥ 5 puan) | 6 adet, isabet 0.333, piyasa ort. 0.292 |
-| Kullanımda | evet |
+| Örneklem / test | 2947 / 885 |
+| Olay oranı | 0.346 |
+| Log kayıp: piyasa | 0.68281 |
+| Log kayıp: eski model | 0.65967 |
+| Log kayıp: piyasa + maç durumu (B) | 0.6378 |
+| Log kayıp: tam model (C) | 0.63843 |
+| Brier (piyasa / B / C) | 0.24337 / 0.22282 / 0.22305 |
+| Simüle sinyal (yeni − piyasa ≥ 5 puan) | 10 adet, isabet 0.1, piyasa ort. 0.293 |
+| Kullanımda | hayır |
 
-Ağırlıklar: sabit -1.0495, logit(piyasa) 0.5958, model-piyasa farkı -0.0762, log toplam baskı 0.1107, log en yüksek baskı -0.0672, dakika 0.8106, skor eşit -0.251, 1 gol fark -0.3389, kırmızı kart farkı -0.8252, log faul temposu 0.181
+Ağırlıklar: sabit -1.024, logit(piyasa) 0.6087, model-piyasa farkı -0.0551, log toplam baskı 0.0833, log en yüksek baskı -0.1021, dakika 0.9029, skor eşit -0.1904, 1 gol fark -0.3129, kırmızı kart farkı -0.7818, log faul temposu 0.2006
 
