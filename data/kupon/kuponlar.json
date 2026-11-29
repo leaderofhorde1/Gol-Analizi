@@ -4483,7 +4483,9 @@
     "dep": "Iğdır FK",
     "lig": "Turkey - 1. Lig",
     "etiket": "Korner 8.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "3-0, 7 korner",
+    "neden": "En az 9 korner gerekiyordu, 7 korner oldu (Pendikspor 5, Iğdır FK 2)."
    },
    {
     "tur": "korner",
@@ -4516,7 +4518,8 @@
    }
   ],
   "sonuc": "bekliyor",
-  "tg": 1818
+  "tg": 1818,
+  "yatti": true
  },
  {
   "tarih": "2026-11-29",
@@ -4651,7 +4654,8 @@
     "dep": "Qabala",
     "lig": "Azerbaijan - Premyer Liqa",
     "etiket": "1.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "2-0"
    },
    {
     "tur": "ust15",
