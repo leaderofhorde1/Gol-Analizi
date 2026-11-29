@@ -1014,5 +1014,6 @@ tarih,fixture_id,lig,mac,dakika,skor,taraf,baski,baski_rakip,guven,ai_onay,ai_yo
 2026-11-29,1556170,Japan - J1 League,Yokohama F. Marinos - FC Tokyo,20,1-0,,FC Tokyo,,düşük,,,evet,ıska,,0.43,0.39,baski,0.03298,0.03396,2.44,-100,1814,uyarı,35,5/10,nötr,+0%,,,,,,0.03389,0.03502,0.03605,,,,,,,
 2026-11-29,1556170,Japan - J1 League,Yokohama F. Marinos - FC Tokyo,65,1-1,,,,orta,,,gölge,isabet,,0.419,0.352,alt,0.03707,0.03703,2.75,175,,,2.5,6/20,nötr,-5%,,,,2.75,0.152,0.03633,0.04049,0.04951,,,,,,,
 2026-11-29,1556167,Japan - J1 League,Nagoya Grampus - Avispa Fukuoka,55,1-0,,1-0,,orta,,değer filtresi: fark 0.076 < 0.09,gölge,bekliyor,,0.431,0.355,kg,0.02968,0.03162,,,,,,5/10,lehte,,,,,2.625,0.131,0.03001,0.03204,0.03352,,,,,,,
-2026-11-29,1556163,Japan - J1 League,Kawasaki Frontale - Gamba Osaka,61,1-1,,Gamba Osaka,,orta,,,evet,bekliyor,,0.486,0.409,baski,0.03507,0.03629,,,1824,,76,4/10,nötr,+4%,,,,,,0.03468,,,,,,,,,
-2026-11-29,1556165,Japan - J1 League,Machida Zelvia - Tokyo Verdy,22,2-0,,Machida Zelvia,,düşük,,,evet,bekliyor,,0.353,0.33,baski,0.02673,0.02755,,,1825,,37,4/10,nötr,+11%,,,,,,0.02637,,,,,,,,,
+2026-11-29,1556163,Japan - J1 League,Kawasaki Frontale - Gamba Osaka,61,1-1,,Gamba Osaka,,orta,,,evet,isabet,76,0.486,0.409,baski,0.03507,0.03629,2.32,132,1824,uyarı,76,4/10,nötr,+4%,,,,,,0.03468,0.03864,0.04273,,,,,,,
+2026-11-29,1556165,Japan - J1 League,Machida Zelvia - Tokyo Verdy,22,2-0,,Machida Zelvia,,düşük,,,evet,bekliyor,,0.353,0.33,baski,0.02673,0.02755,,,1825,,37,4/10,nötr,+11%,,,,,,0.02637,0.0284,0.02922,,,,,,,
+2026-11-29,1556165,Japan - J1 League,Machida Zelvia - Tokyo Verdy,37,2-0,,2-0,,orta,,değer filtresi: fark 0.075 < 0.09,gölge,bekliyor,,0.541,0.467,kg,0.02922,,,,,,,6/10,,+3%,,,,2.0,0.083,,,,,,,,,,
