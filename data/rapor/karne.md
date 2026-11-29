@@ -19,7 +19,7 @@ Sonuç şansa çok bağlıdır; piyasanın sinyalden sonraki hareketi çok daha 
 | Tür | Ölçülen | Lehte | Hız değişimi | Gösterge |
 |---|---|---|---|---|
 | ⚽ Üst (gol) | 52 | %88 | +8.9% | ✅ piyasadan önce |
-| 🧊 Alt (gölge) | 15 | %40 | -3.5% | ➖ belirsiz |
+| 🧊 Alt (gölge) | 16 | %44 | -3.2% | ➖ belirsiz |
 | 🚩 Korner | 18 | %100 | +26.7% | ✅ piyasadan önce |
 | 🟨 Kart | 5 | %60 | +0.8% | veri az |
 | ⏱ İlk yarı | 1 | %100 | +3.2% | veri az |
@@ -159,7 +159,7 @@ EV = model olasılığı × gerçek oran − 1. Negatif EV'li sinyal, model piya
 
 | Tür | Sonuç | İsabet | Piyasa | Fark | Sanal kâr | Durum |
 |---|---|---|---|---|---|---|
-| 🧊 Alt | 23 | %43 | %47 | -4 puan | -317 TL | ⏳ veri az (23/30) |
+| 🧊 Alt | 24 | %46 | %47 | -1 puan | -142 TL | ⏳ veri az (24/30) |
 
 ### 📶 Güven seviyesine göre
 
@@ -187,7 +187,7 @@ Sonuç şansa çok bağlıdır; piyasanın sinyalden sonraki hareketi çok daha 
 |---|---|---|---|---|
 | ⚽ Üst (gol) | 111 | %83 | +5.9% | ✅ piyasadan önce |
 | 🧊 Alt | 16 | %50 | +2.6% | ➖ belirsiz |
-| 🧊 Alt (gölge) | 21 | %33 | -4.2% | ➖ belirsiz |
+| 🧊 Alt (gölge) | 22 | %36 | -4.0% | ➖ belirsiz |
 | 🚩 Korner | 30 | %97 | +20.3% | ✅ piyasadan önce |
 | 🟨 Kart | 16 | %75 | +8.1% | ✅ piyasadan önce |
 | ⏱ İlk yarı | 5 | %80 | +7.1% | veri az |
@@ -358,7 +358,7 @@ EV = model olasılığı × gerçek oran − 1. Negatif EV'li sinyal, model piya
 | Tür | Sonuç | İsabet | Piyasa | Fark | Sanal kâr | Durum |
 |---|---|---|---|---|---|---|
 | 🚩 Korner | 1 | %100 | %55 | +45 puan | +67 TL | ⏳ veri az (1/30) |
-| 🧊 Alt | 30 | %43 | %49 | -5 puan | -548 TL | 🔴 zayıf |
+| 🧊 Alt | 31 | %45 | %48 | -3 puan | -373 TL | 🟡 piyasa kadar |
 
 ### 📶 Güven seviyesine göre
 
@@ -382,9 +382,9 @@ Düşen oran o sonucun gerçekleşmesi demek; piyasa = uyarı anındaki adil iht
 
 | Uyarı | Sonuç | İsabet | Piyasa | Sanal kâr |
 |---|---|---|---|---|
-| Hepsi | 220 | %36 | %34 | -408 TL |
+| Hepsi | 221 | %36 | %34 | -508 TL |
 | Deplasman | 63 | %32 | %29 | -1335 TL |
-| Ev sahibi | 60 | %32 | %32 | +712 TL |
+| Ev sahibi | 61 | %31 | %32 | +612 TL |
 | KG Yok | 12 | %50 | %45 | +156 TL |
 | Beraberlik | 23 | %26 | %18 | +658 TL |
 | Üst 2.5 | 14 | %64 | %60 | +84 TL |
@@ -397,10 +397,10 @@ Düşen oran o sonucun gerçekleşmesi demek; piyasa = uyarı anındaki adil iht
 
 | Uyarı | Sonuç | İsabet | Piyasa | Sanal kâr |
 |---|---|---|---|---|
-| Hepsi | 405 | %34 | %33 | -2425 TL |
+| Hepsi | 406 | %34 | %33 | -2525 TL |
 | Deplasman | 135 | %30 | %27 | -2241 TL |
 | Alt 2.5 | 65 | %38 | %43 | -1127 TL |
-| Ev sahibi | 124 | %35 | %32 | +1033 TL |
+| Ev sahibi | 125 | %34 | %32 | +933 TL |
 | Beraberlik | 39 | %21 | %19 | +18 TL |
 | KG Var | 5 | %40 | %45 | -25 TL |
 | Üst 2.5 | 20 | %55 | %58 | -149 TL |
