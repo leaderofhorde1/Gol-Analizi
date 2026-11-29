@@ -1028,3 +1028,4 @@ tarih,fixture_id,lig,mac,dakika,skor,taraf,baski,baski_rakip,guven,ai_onay,ai_yo
 2026-11-29,1576243,Germany - 2. Bundesliga,Eintracht Braunschweig - VfL Wolfsburg,29,0-0,,VfL Wolfsburg,,düşük,,,evet,ıska,,0.443,0.404,baski,0.03448,,2.35,-100,1843,uyarı,44,8/10,,-1%,,,,,,,,,,,,,,,
 2026-11-29,1576244,Germany - 2. Bundesliga,SpVgg Greuther Fürth - Arminia Bielefeld,36,0-0,,Arminia Bielefeld,,düşük,,,evet,ıska,,0.295,0.258,baski,0.02708,0.02884,3.68,-100,1845,uyarı,45,5/10,lehte,,,,,,,0.02805,,,,,,,,,
 2026-11-29,1560086,Czech-Republic - Czech Liga,Slavia Praha - Baník Ostrava,61,1-2,,Slavia Praha,,düşük,,,evet,isabet,62,0.498,0.501,baski,0.04632,,1.9,90,1846,uyarı,76,7/10,,+6%,,,,,,,,,,,,,,,
+2026-11-29,1563295,England - Championship,Swansea - Cardiff,64,2-0,,2-0,,orta,,değer filtresi: fark 0.068 < 0.09,gölge,bekliyor,,0.535,0.467,kg,0.04224,0.04265,,,,,,8/10,nötr,+17%,,,,2.0,0.069,0.04315,,,,,,,,,
