@@ -5229,12 +5229,16 @@
     "dep": "Universitario",
     "lig": "Peru - Primera División",
     "etiket": "2.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "0-0",
+    "neden": "3 gol gerekiyordu, maçta 0 gol oldu (0-0). Şutlar 9-10, isabetli 3-2, xG 0.5-0.4."
    }
   ],
-  "sonuc": "bekliyor",
+  "sonuc": "ıska",
   "tg": 1864,
-  "yatti": true
+  "yatti": true,
+  "oran_gercek": 3.84,
+  "kar": -100
  },
  {
   "tarih": "2026-11-29",
