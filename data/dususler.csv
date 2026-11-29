@@ -424,13 +424,13 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-11-29,1618504,16:00,Netherlands - Derde Divisie,EVV - Blauw Geel,ou:alt,Alt 2.5,3.25,2.62,0.194,0.29,0.355,isabet,0-1,162
 2026-11-29,1618505,16:00,Netherlands - Derde Divisie,Roosendaal - UNA,ou:alt,Alt 2.5,3.75,3.25,0.133,0.25,0.29,isabet,2-0,225
 2026-11-29,1630664,16:00,Zambia - Super League,Power Dynamos - Konkola Blades,1x2:dep,Deplasman,5.75,5.0,0.13,0.156,0.18,ıska,1-0,-100
-2026-11-29,1550213,17:00,Italy - Serie A,Sassuolo - Napoli,1x2:ev,Ev sahibi,5.0,4.2,0.16,0.191,0.225,bekliyor,,
-2026-11-29,1624125,17:00,Italy - Serie D - Girone A,Gozzano - Sestri Levante,1x2:dep,Deplasman,2.8,2.1,0.25,0.321,0.424,bekliyor,,
+2026-11-29,1550213,17:00,Italy - Serie A,Sassuolo - Napoli,1x2:ev,Ev sahibi,5.0,4.2,0.16,0.191,0.225,ıska,0-0,-100
+2026-11-29,1624125,17:00,Italy - Serie D - Girone A,Gozzano - Sestri Levante,1x2:dep,Deplasman,2.8,2.1,0.25,0.321,0.424,ıska,1-0,-100
 2026-11-29,1625029,16:30,Italy - Serie D - Girone I,Reggina - Siracusa,1x2:dep,Deplasman,5.25,4.0,0.238,0.171,0.224,ıska,0-0,-100
 2026-11-29,1625682,16:30,Italy - Serie D - Girone E,Scandicci - Tau Altopascio,1x2:dep,Deplasman,3.4,2.7,0.206,0.265,0.331,ıska,1-1,-100
 2026-11-29,1626598,16:30,Italy - Serie D - Girone G,Paganese - Aranova,1x2:dep,Deplasman,5.5,4.5,0.182,0.163,0.2,ıska,1-0,-100
 2026-11-29,1626599,16:30,Italy - Serie D - Girone G,Sarnese - Albalonga,1x2:dep,Deplasman,6.25,5.25,0.16,0.144,0.171,ıska,1-0,-100
-2026-11-29,1626600,17:00,Italy - Serie D - Girone G,Trastevere - Latte Dolce,1x2:dep,Deplasman,4.33,3.7,0.145,0.207,0.243,bekliyor,,
+2026-11-29,1626600,17:00,Italy - Serie D - Girone G,Trastevere - Latte Dolce,1x2:dep,Deplasman,4.33,3.7,0.145,0.207,0.243,isabet,2-3,270
 2026-11-29,1553922,17:30,Serbia - Super Liga,Novi Pazar - FK Crvena Zvezda,1x2:dep,Deplasman,1.48,1.3,0.122,0.628,0.713,bekliyor,,
 2026-11-29,1571229,18:00,Spain - Primera División RFEF - Group 2,Gimnastic - Teruel,1x2:dep,Deplasman,4.33,3.75,0.134,0.207,0.24,bekliyor,,
 2026-11-29,1597824,18:00,Portugal - Liga 3,Vianense - Fafe,1x2:dep,Deplasman,2.55,2.2,0.137,0.349,0.408,bekliyor,,
@@ -452,3 +452,5 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-11-29,1616483,19:00,Spain - Tercera División RFEF - Group 13,Águilas II - Cartagena LU II,1x2:ev,Ev sahibi,1.75,1.48,0.154,0.513,0.603,bekliyor,,
 2026-11-29,1616485,20:00,Spain - Tercera División RFEF - Group 13,Bala Azul - Bullas Deportivo,1x2:ev,Ev sahibi,1.53,1.33,0.131,0.587,0.671,bekliyor,,
 2026-11-29,1647719,19:00,World - CAF Confederation Cup,Al Ahly - 1º de Agosto,ou:alt,Alt 2.5,2.7,2.35,0.13,0.348,0.401,bekliyor,,
+2026-11-29,1623174,22:00,Andorra - 1a Divisió,Inter Club d'Escaldes - Casa de Portugal,ou:alt,Alt 2.5,3.25,2.75,0.154,0.29,0.337,bekliyor,,
+2026-11-29,1641234,21:00,Morocco - Botola 2,Yacoub El Mansour - Ittihad Khemisset,1x2:ev,Ev sahibi,2.15,1.73,0.195,0.419,0.525,bekliyor,,
