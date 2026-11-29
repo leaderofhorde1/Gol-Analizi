@@ -1019,3 +1019,6 @@ tarih,fixture_id,lig,mac,dakika,skor,taraf,baski,baski_rakip,guven,ai_onay,ai_yo
 2026-11-29,1556165,Japan - J1 League,Machida Zelvia - Tokyo Verdy,37,2-0,,2-0,,orta,,değer filtresi: fark 0.075 < 0.09,gölge,isabet,50,0.541,0.467,kg,0.02922,0.03021,2.0,100,,,,6/10,nötr,+3%,,,,2.0,0.083,0.02856,0.0295,,,,,,,,
 2026-11-29,1647386,South-Korea - K League 1,Incheon United - Gangwon FC,48,0-1,,Incheon United,,düşük,,,evet,isabet,49,0.35,0.342,baski,0.02794,,2.78,178,1827,uyarı,63,5/10,,+8%,,,,,,,,,,,,,,,
 2026-11-29,1584477,Turkey - Süper Lig,Çorum FK - Kocaelispor,23,0-1,,Kocaelispor,,düşük,,,evet,ıska,,0.374,0.362,baski,0.02995,0.03025,2.62,-100,1830,uyarı,38,5/10,nötr,+7%,,,,,,0.02894,0.03026,0.03144,,,,,,,
+2026-11-29,1598090,Thailand - Thai League 1,Sukhothai FC - Bangkok United,46,0-0,,5,,yüksek,,,evet,bekliyor,,0.664,0.537,korner,0.10148,,,,1833,,9.5,9/17,,,,,,1.775,0.178,0.1059,,,Güçlü,2.0,4350,acik,,,
+2026-11-29,1598090,Thailand - Thai League 1,Sukhothai FC - Bangkok United,46,0-0,,Sukhothai FC,,yüksek,,,evet,bekliyor,,0.495,0.38,baski,0.03184,0.03378,,,1834,,61,4/10,lehte,+0%,,,,,,0.03323,,,,,,,,,
+2026-11-29,1563295,England - Championship,Swansea - Cardiff,22,1-0,,Swansea,,düşük,,,evet,bekliyor,,0.429,0.386,baski,0.03255,,,,1835,,37,3/10,,+3%,,,,,,,,,,,,,,,
