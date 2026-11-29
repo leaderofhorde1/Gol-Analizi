@@ -4614,11 +4614,14 @@
     "dep": "Bournemouth",
     "lig": "England - Premier League",
     "etiket": "3.5 Alt",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "1-2"
    }
   ],
-  "sonuc": "bekliyor",
-  "tg": 1819
+  "sonuc": "isabet",
+  "tg": 1819,
+  "oran_gercek": 3.55,
+  "kar": 255
  },
  {
   "tarih": "2026-11-29",
