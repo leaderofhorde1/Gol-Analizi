@@ -5093,7 +5093,9 @@
     "dep": "Aris",
     "lig": "Cyprus - 1. Division",
     "etiket": "KG Var",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "0-1",
+    "neden": "Pafos gol atamadı (0-1). Şutlar 0-0, isabetli 0-0."
    },
    {
     "tur": "kg",
@@ -5119,11 +5121,15 @@
     "dep": "Monza",
     "lig": "Italy - Serie A",
     "etiket": "KG Var",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "4-0",
+    "neden": "Monza gol atamadı (4-0). Şutlar 19-15, isabetli 8-3, xG 3.4-0.9."
    }
   ],
-  "sonuc": "bekliyor",
-  "tg": 1863
+  "sonuc": "ıska",
+  "tg": 1863,
+  "oran_gercek": 3.69,
+  "kar": -100
  },
  {
   "tarih": "2026-11-29",
