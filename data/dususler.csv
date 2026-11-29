@@ -433,7 +433,7 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-11-29,1626600,17:00,Italy - Serie D - Girone G,Trastevere - Latte Dolce,1x2:dep,Deplasman,4.33,3.7,0.145,0.207,0.243,isabet,2-3,270
 2026-11-29,1553922,17:30,Serbia - Super Liga,Novi Pazar - FK Crvena Zvezda,1x2:dep,Deplasman,1.48,1.3,0.122,0.628,0.713,isabet,0-3,30
 2026-11-29,1571229,18:00,Spain - Primera División RFEF - Group 2,Gimnastic - Teruel,1x2:dep,Deplasman,4.33,3.75,0.134,0.207,0.24,ıska,0-0,-100
-2026-11-29,1597824,18:00,Portugal - Liga 3,Vianense - Fafe,1x2:dep,Deplasman,2.55,2.2,0.137,0.349,0.408,bekliyor,,
+2026-11-29,1597824,18:00,Portugal - Liga 3,Vianense - Fafe,1x2:dep,Deplasman,2.55,2.2,0.137,0.349,0.408,ıska,1-1,-100
 2026-11-29,1604073,17:50,Saudi-Arabia - Division 1,Al Saqer - Al Orubah,1x2:ev,Ev sahibi,2.25,1.95,0.133,0.398,0.456,ıska,0-1,-100
 2026-11-29,1617714,17:30,Spain - Tercera División RFEF - Group 17,Robres - Andorra CF,1x2:dep,Deplasman,3.1,2.25,0.274,0.287,0.399,ıska,1-0,-100
 2026-11-29,1621094,18:00,England - Premier League 2 Division One,Brighton U21 - Southampton U21,ou:alt,Alt 2.5,3.0,2.38,0.207,0.312,0.391,ıska,2-1,-100
@@ -442,7 +442,7 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-11-29,1632550,16:00,Rwanda - National Soccer League,Marines - Etoile de l'Est,1x2:dep,Deplasman,6.0,5.0,0.167,0.15,0.18,ıska,1-1,-100
 2026-11-29,1555434,18:30,Switzerland - Super League,FC Sion - BSC Young Boys,ou:alt,Alt 2.5,3.4,2.88,0.153,0.281,0.327,bekliyor,,
 2026-11-29,1593371,18:30,Greece - Super League 1,OFI - Levadiakos,1x2:dep,Deplasman,3.8,3.3,0.132,0.247,0.284,bekliyor,,
-2026-11-29,1613429,18:15,Spain - Tercera División RFEF - Group 3,Selaya - Bezana,1x2:dep,Deplasman,2.45,2.1,0.143,0.367,0.427,bekliyor,,
+2026-11-29,1613429,18:15,Spain - Tercera División RFEF - Group 3,Selaya - Bezana,1x2:dep,Deplasman,2.45,2.1,0.143,0.367,0.427,ıska,2-1,-100
 2026-11-29,1617710,18:30,Spain - Tercera División RFEF - Group 17,Caspe - CDJ Tamarite,ou:ust,Üst 2.5,2.25,1.85,0.178,0.419,0.513,bekliyor,,
 2026-11-29,1617710,18:30,Spain - Tercera División RFEF - Group 17,Caspe - CDJ Tamarite,1x2:ev,Ev sahibi,1.95,1.45,0.256,0.457,0.616,bekliyor,,
 2026-11-29,1550207,20:00,Italy - Serie A,AS Roma - Monza,1x2:x,Beraberlik,8.0,7.0,0.125,0.119,0.134,bekliyor,,
@@ -453,5 +453,5 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-11-29,1616485,20:00,Spain - Tercera División RFEF - Group 13,Bala Azul - Bullas Deportivo,1x2:ev,Ev sahibi,1.53,1.33,0.131,0.587,0.671,bekliyor,,
 2026-11-29,1647719,19:00,World - CAF Confederation Cup,Al Ahly - 1º de Agosto,ou:alt,Alt 2.5,2.7,2.35,0.13,0.348,0.401,bekliyor,,
 2026-11-29,1623174,22:00,Andorra - 1a Divisió,Inter Club d'Escaldes - Casa de Portugal,ou:alt,Alt 2.5,3.25,2.75,0.154,0.29,0.337,bekliyor,,
-2026-11-29,1641234,21:00,Morocco - Botola 2,Yacoub El Mansour - Ittihad Khemisset,1x2:ev,Ev sahibi,2.15,1.73,0.195,0.419,0.525,bekliyor,,
+2026-11-29,1641234,21:00,Morocco - Botola 2,Yacoub El Mansour - Ittihad Khemisset,1x2:ev,Ev sahibi,2.15,1.73,0.195,0.419,0.525,ıska,1-2,-100
 2026-11-29,1651628,23:00,Peru - Primera División,Sport Huancayo - Universitario,1x2:dep,Deplasman,4.2,3.4,0.19,0.218,0.269,bekliyor,,
