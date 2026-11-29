@@ -431,10 +431,10 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-11-29,1626598,16:30,Italy - Serie D - Girone G,Paganese - Aranova,1x2:dep,Deplasman,5.5,4.5,0.182,0.163,0.2,ıska,1-0,-100
 2026-11-29,1626599,16:30,Italy - Serie D - Girone G,Sarnese - Albalonga,1x2:dep,Deplasman,6.25,5.25,0.16,0.144,0.171,ıska,1-0,-100
 2026-11-29,1626600,17:00,Italy - Serie D - Girone G,Trastevere - Latte Dolce,1x2:dep,Deplasman,4.33,3.7,0.145,0.207,0.243,isabet,2-3,270
-2026-11-29,1553922,17:30,Serbia - Super Liga,Novi Pazar - FK Crvena Zvezda,1x2:dep,Deplasman,1.48,1.3,0.122,0.628,0.713,bekliyor,,
+2026-11-29,1553922,17:30,Serbia - Super Liga,Novi Pazar - FK Crvena Zvezda,1x2:dep,Deplasman,1.48,1.3,0.122,0.628,0.713,isabet,0-3,30
 2026-11-29,1571229,18:00,Spain - Primera División RFEF - Group 2,Gimnastic - Teruel,1x2:dep,Deplasman,4.33,3.75,0.134,0.207,0.24,bekliyor,,
 2026-11-29,1597824,18:00,Portugal - Liga 3,Vianense - Fafe,1x2:dep,Deplasman,2.55,2.2,0.137,0.349,0.408,bekliyor,,
-2026-11-29,1604073,17:50,Saudi-Arabia - Division 1,Al Saqer - Al Orubah,1x2:ev,Ev sahibi,2.25,1.95,0.133,0.398,0.456,bekliyor,,
+2026-11-29,1604073,17:50,Saudi-Arabia - Division 1,Al Saqer - Al Orubah,1x2:ev,Ev sahibi,2.25,1.95,0.133,0.398,0.456,ıska,0-1,-100
 2026-11-29,1617714,17:30,Spain - Tercera División RFEF - Group 17,Robres - Andorra CF,1x2:dep,Deplasman,3.1,2.25,0.274,0.287,0.399,ıska,1-0,-100
 2026-11-29,1621094,18:00,England - Premier League 2 Division One,Brighton U21 - Southampton U21,ou:alt,Alt 2.5,3.0,2.38,0.207,0.312,0.391,bekliyor,,
 2026-11-29,1628613,18:00,Nigeria - NPFL,Inter Lagos - Bendel Insurance,1x2:dep,Deplasman,4.5,2.35,0.478,0.201,0.381,bekliyor,,
