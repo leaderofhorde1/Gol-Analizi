@@ -1115,6 +1115,6 @@ tarih,fixture_id,lig,mac,dakika,skor,taraf,baski,baski_rakip,guven,ai_onay,ai_yo
 2026-11-29,1593366,Greece - Super League 1,AEK Athens FC - PAOK,80,2-2,,7,,yüksek,,,evet,isabet,8,0.648,0.463,korner,,,2.0,100,1932,evet,7.5,12/16,,,,,,2.0,0.295,,,,Güçlü,2.0,2870,kapandi,5740,,
 2026-11-29,1647725,World - CAF Confederation Cup,USM Alger - Réal Bamako,80,1-0,,1-0,,yüksek,,,evet,ıska,,0.282,0.158,kg,,,6.0,-100,1933,evet,,5/8,,,,,,6.0,0.691,,,,Güçlü,1.5,2150,kapandi,0,,
 2026-11-29,1492474,Brazil - Serie A,Coritiba - Flamengo,76,2-2,,3,,orta,,değer filtresi: fark 0.082 < 0.09,gölge,ıska,4,0.582,0.5,kart,0.09324,olay,1.83,-100,,,4.5,11/20,olay,,,,,1.833,0.066,0.09775,olay,,,,,,,,
-2026-11-29,1570037,Spain - Segunda División,Almeria - Sporting Gijon,49,1-0,,1-0,,orta,,değer filtresi: fark 0.071 < 0.09,gölge,bekliyor,,0.571,0.5,kg,0.03228,0.03287,,,,,,7/10,nötr,+3%,,,,1.833,0.047,0.03224,0.03173,0.03269,,,,,,,
+2026-11-29,1570037,Spain - Segunda División,Almeria - Sporting Gijon,49,1-0,,1-0,,orta,,değer filtresi: fark 0.071 < 0.09,gölge,ıska,,0.571,0.5,kg,0.03228,0.03287,1.83,-100,,,,7/10,nötr,+3%,,,,1.833,0.047,0.03224,0.03173,0.03269,,,,,,,
 2026-11-29,1570471,Spain - La Liga,Real Sociedad - Sevilla,57,1-2,,Real Sociedad,,düşük,,,evet,ıska,,0.419,0.411,baski,0.0353,0.03617,2.31,-100,1937,uyarı,72,7/10,nötr,+3%,,,,,,0.0362,0.03871,0.0405,,,,,,,
-2026-11-29,1552833,France - Ligue 1,Lyon - Monaco,78,1-2,,Monaco,,düşük,,,evet,bekliyor,,0.454,0.409,baski,0.03751,0.04109,,,1940,uyarı,90,6/10,nötr,,,,,,,0.03799,0.04532,,,,,,,,
+2026-11-29,1552833,France - Ligue 1,Lyon - Monaco,78,1-2,,Monaco,,düşük,,,evet,isabet,90,0.454,0.409,baski,0.03751,0.04109,2.32,132,1940,uyarı,90,6/10,nötr,,,,,,,0.03799,0.04532,,,,,,,,
