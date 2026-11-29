@@ -4584,7 +4584,8 @@
     "dep": "Fatih Karagümrük",
     "lig": "Turkey - 1. Lig",
     "etiket": "3.5 Alt",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "3-0"
    },
    {
     "tur": "alt35",
@@ -4914,5 +4915,390 @@
   ],
   "sonuc": "bekliyor",
   "tg": 1822
+ },
+ {
+  "tarih": "2026-11-29",
+  "id": "2026-11-29-alt-18",
+  "parti": 18,
+  "tur": "alt",
+  "baslik": "🧊 Alt kuponu (akşam)",
+  "oran": 2.71,
+  "p_piyasa": 0.305,
+  "bacaklar": [
+   {
+    "tur": "alt25",
+    "oran": 1.5,
+    "p": 0.625,
+    "cizgi": 2.5,
+    "form_ev": [
+     5,
+     6
+    ],
+    "form_dep": [
+     5,
+     6
+    ],
+    "oran_form": 0.8333333333333334,
+    "h2h": [
+     2,
+     2
+    ],
+    "sira_puan": 0.3958,
+    "fixture_id": "1651841",
+    "saat": "19:00",
+    "ts": 1795968000,
+    "mac": "Tevragh-Zeïne - SNIM",
+    "ev": "Tevragh-Zeïne",
+    "dep": "SNIM",
+    "lig": "Mauritania - Premier League",
+    "etiket": "2.5 Alt",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "alt35",
+    "oran": 1.36,
+    "p": 0.6880733944954128,
+    "cizgi": 3.5,
+    "form_ev": [
+     9,
+     10
+    ],
+    "form_dep": [
+     9,
+     10
+    ],
+    "oran_form": 0.9,
+    "h2h": null,
+    "sira_puan": 0.4183,
+    "fixture_id": "1608761",
+    "saat": "19:30",
+    "ts": 1795969800,
+    "mac": "Atalanta II - Forli",
+    "ev": "Atalanta II",
+    "dep": "Forli",
+    "lig": "Italy - Serie C - Girone B",
+    "etiket": "3.5 Alt",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "alt35",
+    "oran": 1.33,
+    "p": 0.7096069868995633,
+    "cizgi": 3.5,
+    "form_ev": [
+     8,
+     10
+    ],
+    "form_dep": [
+     9,
+     10
+    ],
+    "oran_form": 0.85,
+    "h2h": [
+     3,
+     3
+    ],
+    "sira_puan": 0.3533,
+    "fixture_id": "1622668",
+    "saat": "19:35",
+    "ts": 1795970100,
+    "mac": "Al Nasar - Al Jahra",
+    "ev": "Al Nasar",
+    "dep": "Al Jahra",
+    "lig": "Kuwait - Premier League",
+    "etiket": "3.5 Alt",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": 1862
+ },
+ {
+  "tarih": "2026-11-29",
+  "id": "2026-11-29-gol-18",
+  "parti": 18,
+  "tur": "gol",
+  "baslik": "🎯 Gol kuponu (akşam)",
+  "oran": 3.69,
+  "p_piyasa": 0.22,
+  "bacaklar": [
+   {
+    "tur": "ust15",
+    "oran": 1.3,
+    "p": 0.7234042553191489,
+    "cizgi": 1.5,
+    "form_ev": [
+     9,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.85,
+    "h2h": [
+     4,
+     4
+    ],
+    "sira_puan": 0.3436,
+    "fixture_id": "1558290",
+    "saat": "19:00",
+    "ts": 1795968000,
+    "mac": "Puszcza Niepołomice - Stal Mielec",
+    "ev": "Puszcza Niepołomice",
+    "dep": "Stal Mielec",
+    "lig": "Poland - I Liga",
+    "etiket": "1.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "kg",
+    "oran": 1.67,
+    "p": 0.557029177718833,
+    "cizgi": null,
+    "form_ev": [
+     7,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.75,
+    "h2h": [
+     3,
+     4
+    ],
+    "sira_puan": 0.3601,
+    "fixture_id": "1603619",
+    "saat": "20:00",
+    "ts": 1795971600,
+    "mac": "Pafos - Aris",
+    "ev": "Pafos",
+    "dep": "Aris",
+    "lig": "Cyprus - 1. Division",
+    "etiket": "KG Var",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "kg",
+    "oran": 1.7,
+    "p": 0.5466666666666666,
+    "cizgi": null,
+    "form_ev": [
+     7,
+     10
+    ],
+    "form_dep": [
+     7,
+     10
+    ],
+    "oran_form": 0.7,
+    "h2h": null,
+    "sira_puan": 0.3173,
+    "fixture_id": "1550207",
+    "saat": "20:00",
+    "ts": 1795971600,
+    "mac": "AS Roma - Monza",
+    "ev": "AS Roma",
+    "dep": "Monza",
+    "lig": "Italy - Serie A",
+    "etiket": "KG Var",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": null
+ },
+ {
+  "tarih": "2026-11-29",
+  "id": "2026-11-29-ust-18",
+  "parti": 18,
+  "tur": "ust",
+  "baslik": "⚽ Üst kuponu (akşam)",
+  "oran": 3.84,
+  "p_piyasa": 0.216,
+  "bacaklar": [
+   {
+    "tur": "ust25",
+    "oran": 1.44,
+    "p": 0.6521739130434782,
+    "cizgi": 2.5,
+    "form_ev": [
+     7,
+     10
+    ],
+    "form_dep": [
+     9,
+     10
+    ],
+    "oran_form": 0.8,
+    "h2h": [
+     5,
+     5
+    ],
+    "sira_puan": 0.3435,
+    "fixture_id": "1561976",
+    "saat": "19:00",
+    "ts": 1795968000,
+    "mac": "Red Bull Salzburg - Lask Linz",
+    "ev": "Red Bull Salzburg",
+    "dep": "Lask Linz",
+    "lig": "Austria - Bundesliga",
+    "etiket": "2.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust25",
+    "oran": 1.57,
+    "p": 0.5994897959183673,
+    "cizgi": 2.5,
+    "form_ev": [
+     8,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.8,
+    "h2h": null,
+    "sira_puan": 0.3804,
+    "fixture_id": "1651393",
+    "saat": "21:00",
+    "ts": 1795975200,
+    "mac": "Malta W - Kosovo W",
+    "ev": "Malta W",
+    "dep": "Kosovo W",
+    "lig": "World - Friendlies Women",
+    "etiket": "2.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust25",
+    "oran": 1.7,
+    "p": 0.5526315789473685,
+    "cizgi": 2.5,
+    "form_ev": [
+     6,
+     10
+    ],
+    "form_dep": [
+     10,
+     10
+    ],
+    "oran_form": 0.8,
+    "h2h": [
+     3,
+     4
+    ],
+    "sira_puan": 0.4132,
+    "fixture_id": "1651628",
+    "saat": "23:00",
+    "ts": 1795982400,
+    "mac": "Sport Huancayo - Universitario",
+    "ev": "Sport Huancayo",
+    "dep": "Universitario",
+    "lig": "Peru - Primera División",
+    "etiket": "2.5 Üst",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": null
+ },
+ {
+  "tarih": "2026-11-29",
+  "id": "2026-11-29-karisik-18",
+  "parti": 18,
+  "tur": "karisik",
+  "baslik": "🎲 Karışık kupon (akşam)",
+  "oran": 4.21,
+  "p_piyasa": 0.196,
+  "bacaklar": [
+   {
+    "tur": "alt25",
+    "oran": 1.7,
+    "p": 0.5526315789473685,
+    "cizgi": 2.5,
+    "form_ev": [
+     7,
+     10
+    ],
+    "form_dep": [
+     7,
+     9
+    ],
+    "oran_form": 0.7368421052631579,
+    "h2h": null,
+    "sira_puan": 0.35,
+    "fixture_id": "1647674",
+    "saat": "19:00",
+    "ts": 1795968000,
+    "mac": "Petro de Luanda - Nouadhibou",
+    "ev": "Petro de Luanda",
+    "dep": "Nouadhibou",
+    "lig": "World - CAF Champions League",
+    "etiket": "2.5 Alt",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "alt25",
+    "oran": 1.62,
+    "p": 0.5813953488372093,
+    "cizgi": 2.5,
+    "form_ev": [
+     9,
+     10
+    ],
+    "form_dep": [
+     6,
+     10
+    ],
+    "oran_form": 0.75,
+    "h2h": null,
+    "sira_puan": 0.343,
+    "fixture_id": "1647721",
+    "saat": "19:00",
+    "ts": 1795968000,
+    "mac": "CS Sfaxien - Black Bulls Maputo",
+    "ev": "CS Sfaxien",
+    "dep": "Black Bulls Maputo",
+    "lig": "World - CAF Confederation Cup",
+    "etiket": "2.5 Alt",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust25",
+    "oran": 1.53,
+    "p": 0.6106870229007634,
+    "cizgi": 2.5,
+    "form_ev": [
+     8,
+     10
+    ],
+    "form_dep": [
+     7,
+     10
+    ],
+    "oran_form": 0.75,
+    "h2h": [
+     1,
+     2
+    ],
+    "sira_puan": 0.3225,
+    "fixture_id": "1584086",
+    "saat": "21:30",
+    "ts": 1795977000,
+    "mac": "FC Ingolstadt 04 - SSV Jahn Regensburg",
+    "ev": "FC Ingolstadt 04",
+    "dep": "SSV Jahn Regensburg",
+    "lig": "Germany - 3. Liga",
+    "etiket": "2.5 Üst",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": null
  }
 ]

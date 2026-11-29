@@ -418,12 +418,12 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-11-29,1613426,14:00,Spain - Tercera División RFEF - Group 3,Escobedo - Vimenor,1x2:dep,Deplasman,2.4,2.05,0.146,0.371,0.438,ıska,2-1,-100
 2026-11-29,1602761,15:00,Thailand - Thai League 2,Esan Pattaya - Nong Bua Pitchaya,1x2:dep,Deplasman,2.3,1.9,0.174,0.391,0.475,ıska,3-1,-100
 2026-11-29,1615259,14:00,Spain - Tercera División RFEF - Group 9,Almería II - Arenas Armilla,1x2:dep,Deplasman,2.8,2.38,0.15,0.321,0.381,isabet,0-2,138
-2026-11-29,1570041,16:00,Spain - Segunda División,Granada CF - AD Ceuta FC,1x2:dep,Deplasman,5.5,4.75,0.136,0.171,0.196,bekliyor,,
-2026-11-29,1601941,16:00,Azerbaijan - Premyer Liqa,Qarabag - Sumqayıt,1x2:x,Beraberlik,5.0,4.33,0.134,0.181,0.208,bekliyor,,
-2026-11-29,1601941,16:00,Azerbaijan - Premyer Liqa,Qarabag - Sumqayıt,1x2:dep,Deplasman,8.5,7.0,0.176,0.106,0.129,bekliyor,,
+2026-11-29,1570041,16:00,Spain - Segunda División,Granada CF - AD Ceuta FC,1x2:dep,Deplasman,5.5,4.75,0.136,0.171,0.196,ıska,3-1,-100
+2026-11-29,1601941,16:00,Azerbaijan - Premyer Liqa,Qarabag - Sumqayıt,1x2:x,Beraberlik,5.0,4.33,0.134,0.181,0.208,ıska,4-2,-100
+2026-11-29,1601941,16:00,Azerbaijan - Premyer Liqa,Qarabag - Sumqayıt,1x2:dep,Deplasman,8.5,7.0,0.176,0.106,0.129,ıska,4-2,-100
 2026-11-29,1618504,16:00,Netherlands - Derde Divisie,EVV - Blauw Geel,ou:alt,Alt 2.5,3.25,2.62,0.194,0.29,0.355,bekliyor,,
 2026-11-29,1618505,16:00,Netherlands - Derde Divisie,Roosendaal - UNA,ou:alt,Alt 2.5,3.75,3.25,0.133,0.25,0.29,bekliyor,,
-2026-11-29,1630664,16:00,Zambia - Super League,Power Dynamos - Konkola Blades,1x2:dep,Deplasman,5.75,5.0,0.13,0.156,0.18,bekliyor,,
+2026-11-29,1630664,16:00,Zambia - Super League,Power Dynamos - Konkola Blades,1x2:dep,Deplasman,5.75,5.0,0.13,0.156,0.18,ıska,1-0,-100
 2026-11-29,1550213,17:00,Italy - Serie A,Sassuolo - Napoli,1x2:ev,Ev sahibi,5.0,4.2,0.16,0.191,0.225,bekliyor,,
 2026-11-29,1624125,17:00,Italy - Serie D - Girone A,Gozzano - Sestri Levante,1x2:dep,Deplasman,2.8,2.1,0.25,0.321,0.424,bekliyor,,
 2026-11-29,1625029,16:30,Italy - Serie D - Girone I,Reggina - Siracusa,1x2:dep,Deplasman,5.25,4.0,0.238,0.171,0.224,bekliyor,,
@@ -439,7 +439,7 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-11-29,1621094,18:00,England - Premier League 2 Division One,Brighton U21 - Southampton U21,ou:alt,Alt 2.5,3.0,2.38,0.207,0.312,0.391,bekliyor,,
 2026-11-29,1628613,18:00,Nigeria - NPFL,Inter Lagos - Bendel Insurance,1x2:dep,Deplasman,4.5,2.35,0.478,0.201,0.381,bekliyor,,
 2026-11-29,1641362,18:00,Ethiopia - Premier League,Negelle Arsi - Sidama Bunna,1x2:ev,Ev sahibi,2.62,2.1,0.198,0.339,0.424,bekliyor,,
-2026-11-29,1632550,16:00,Rwanda - National Soccer League,Marines - Etoile de l'Est,1x2:dep,Deplasman,6.0,5.0,0.167,0.15,0.18,bekliyor,,
+2026-11-29,1632550,16:00,Rwanda - National Soccer League,Marines - Etoile de l'Est,1x2:dep,Deplasman,6.0,5.0,0.167,0.15,0.18,ıska,1-1,-100
 2026-11-29,1555434,18:30,Switzerland - Super League,FC Sion - BSC Young Boys,ou:alt,Alt 2.5,3.4,2.88,0.153,0.281,0.327,bekliyor,,
 2026-11-29,1593371,18:30,Greece - Super League 1,OFI - Levadiakos,1x2:dep,Deplasman,3.8,3.3,0.132,0.247,0.284,bekliyor,,
 2026-11-29,1613429,18:15,Spain - Tercera División RFEF - Group 3,Selaya - Bezana,1x2:dep,Deplasman,2.45,2.1,0.143,0.367,0.427,bekliyor,,
