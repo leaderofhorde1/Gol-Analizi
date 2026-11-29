@@ -4913,11 +4913,14 @@
     "dep": "RB Leipzig",
     "lig": "Germany - Bundesliga",
     "etiket": "2.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "2-2"
    }
   ],
-  "sonuc": "bekliyor",
-  "tg": 1822
+  "sonuc": "isabet",
+  "tg": 1822,
+  "oran_gercek": 3.71,
+  "kar": 271
  },
  {
   "tarih": "2026-11-29",
