@@ -4554,7 +4554,8 @@
     "dep": "Llosetense",
     "lig": "Spain - Tercera División RFEF - Group 11",
     "etiket": "2.5 Alt",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "0-0"
    },
    {
     "tur": "alt35",
@@ -4779,7 +4780,8 @@
     "dep": "Conquense",
     "lig": "Spain - Segunda División RFEF - Group 5",
     "etiket": "2.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "2-2"
    },
    {
     "tur": "ust25",
@@ -4812,8 +4814,10 @@
     "skor": ""
    }
   ],
-  "sonuc": "bekliyor",
-  "tg": 1821
+  "sonuc": "isabet",
+  "tg": 1821,
+  "oran_gercek": 2.94,
+  "kar": 194
  },
  {
   "tarih": "2026-11-29",
