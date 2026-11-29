@@ -4988,7 +4988,8 @@
     "dep": "Forli",
     "lig": "Italy - Serie C - Girone B",
     "etiket": "3.5 Alt",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "1-2"
    },
    {
     "tur": "alt35",
@@ -5017,11 +5018,14 @@
     "dep": "Al Jahra",
     "lig": "Kuwait - Premier League",
     "etiket": "3.5 Alt",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "3-0"
    }
   ],
-  "sonuc": "bekliyor",
-  "tg": 1862
+  "sonuc": "isabet",
+  "tg": 1862,
+  "oran_gercek": 2.71,
+  "kar": 171
  },
  {
   "tarih": "2026-11-29",
