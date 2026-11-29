@@ -1119,4 +1119,5 @@ tarih,fixture_id,lig,mac,dakika,skor,taraf,baski,baski_rakip,guven,ai_onay,ai_yo
 2026-11-29,1570471,Spain - La Liga,Real Sociedad - Sevilla,57,1-2,,Real Sociedad,,düşük,,,evet,ıska,,0.419,0.411,baski,0.0353,0.03617,2.31,-100,1937,uyarı,72,7/10,nötr,+3%,,,,,,0.0362,0.03871,0.0405,,,,,,,
 2026-11-29,1552833,France - Ligue 1,Lyon - Monaco,78,1-2,,Monaco,,düşük,,,evet,isabet,90,0.454,0.409,baski,0.03751,0.04109,2.32,132,1940,uyarı,90,6/10,nötr,,,,,,,0.03799,0.04532,,,,,,,,
 2026-11-29,1505577,Chile - Primera División,U. Catolica - Huachipato,48,1-0,,U. Catolica,,düşük,,,evet,isabet,59,0.494,,baski,,,,,1943,uyarı,63,3/10,,+2%,,,,,,,,,,,,,,,
-2026-11-29,1492477,Brazil - Serie A,Mirassol - Atletico Paranaense,59,2-0,,2-0,,orta,,değer filtresi: fark 0.076 < 0.09,gölge,bekliyor,,0.53,0.453,kg,0.03173,veri yok,,,,,,8/10,veri yok,+6%,home:küme hattında,,,2.05,0.086,0.03079,veri yok,,,,,,,,
+2026-11-29,1492477,Brazil - Serie A,Mirassol - Atletico Paranaense,59,2-0,,2-0,,orta,,değer filtresi: fark 0.076 < 0.09,gölge,bekliyor,,0.53,0.453,kg,0.03173,veri yok,,,,,,8/10,veri yok,+6%,home:küme hattında,,,2.05,0.086,0.03079,veri yok,veri yok,,,,,,,
+2026-11-29,1492473,Brazil - Serie A,Corinthians - Gremio,78,3-1,,,,orta,,,gölge,bekliyor,,0.577,0.513,alt,0.03939,,,,,,4.5,10/20,,+3%,home:küme hattına yakın;away:küme hattına yakın,,,1.8,0.038,,,,,,,,,,
