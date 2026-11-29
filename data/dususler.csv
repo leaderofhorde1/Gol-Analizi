@@ -440,11 +440,11 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-11-29,1628613,18:00,Nigeria - NPFL,Inter Lagos - Bendel Insurance,1x2:dep,Deplasman,4.5,2.35,0.478,0.201,0.381,isabet,1-3,135
 2026-11-29,1641362,18:00,Ethiopia - Premier League,Negelle Arsi - Sidama Bunna,1x2:ev,Ev sahibi,2.62,2.1,0.198,0.339,0.424,ıska,0-2,-100
 2026-11-29,1632550,16:00,Rwanda - National Soccer League,Marines - Etoile de l'Est,1x2:dep,Deplasman,6.0,5.0,0.167,0.15,0.18,ıska,1-1,-100
-2026-11-29,1555434,18:30,Switzerland - Super League,FC Sion - BSC Young Boys,ou:alt,Alt 2.5,3.4,2.88,0.153,0.281,0.327,bekliyor,,
-2026-11-29,1593371,18:30,Greece - Super League 1,OFI - Levadiakos,1x2:dep,Deplasman,3.8,3.3,0.132,0.247,0.284,bekliyor,,
+2026-11-29,1555434,18:30,Switzerland - Super League,FC Sion - BSC Young Boys,ou:alt,Alt 2.5,3.4,2.88,0.153,0.281,0.327,isabet,0-1,188
+2026-11-29,1593371,18:30,Greece - Super League 1,OFI - Levadiakos,1x2:dep,Deplasman,3.8,3.3,0.132,0.247,0.284,ıska,1-0,-100
 2026-11-29,1613429,18:15,Spain - Tercera División RFEF - Group 3,Selaya - Bezana,1x2:dep,Deplasman,2.45,2.1,0.143,0.367,0.427,ıska,2-1,-100
-2026-11-29,1617710,18:30,Spain - Tercera División RFEF - Group 17,Caspe - CDJ Tamarite,ou:ust,Üst 2.5,2.25,1.85,0.178,0.419,0.513,bekliyor,,
-2026-11-29,1617710,18:30,Spain - Tercera División RFEF - Group 17,Caspe - CDJ Tamarite,1x2:ev,Ev sahibi,1.95,1.45,0.256,0.457,0.616,bekliyor,,
+2026-11-29,1617710,18:30,Spain - Tercera División RFEF - Group 17,Caspe - CDJ Tamarite,ou:ust,Üst 2.5,2.25,1.85,0.178,0.419,0.513,ıska,2-0,-100
+2026-11-29,1617710,18:30,Spain - Tercera División RFEF - Group 17,Caspe - CDJ Tamarite,1x2:ev,Ev sahibi,1.95,1.45,0.256,0.457,0.616,isabet,2-0,45
 2026-11-29,1550207,20:00,Italy - Serie A,AS Roma - Monza,1x2:x,Beraberlik,8.0,7.0,0.125,0.119,0.134,bekliyor,,
 2026-11-29,1550207,20:00,Italy - Serie A,AS Roma - Monza,1x2:dep,Deplasman,15.0,10.0,0.333,0.064,0.094,bekliyor,,
 2026-11-29,1612817,19:00,Spain - Tercera División RFEF - Group 1,Sarriana - Atlético Arteixo,1x2:dep,Deplasman,5.5,4.0,0.273,0.163,0.224,bekliyor,,

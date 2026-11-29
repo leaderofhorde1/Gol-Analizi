@@ -4514,12 +4514,15 @@
     "dep": "Levadiakos",
     "lig": "Greece - Super League 1",
     "etiket": "Korner 8.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "1-0, 13 korner"
    }
   ],
-  "sonuc": "bekliyor",
+  "sonuc": "ıska",
   "tg": 1818,
-  "yatti": true
+  "yatti": true,
+  "oran_gercek": 3.33,
+  "kar": -100
  },
  {
   "tarih": "2026-11-29",
