@@ -5322,10 +5322,14 @@
     "dep": "SSV Jahn Regensburg",
     "lig": "Germany - 3. Liga",
     "etiket": "2.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "1-1",
+    "neden": "3 gol gerekiyordu, maçta 2 gol oldu (1-1). Şutlar 18-10, isabetli 8-3. Takımlar pozisyona girdi ama golü bulamadı."
    }
   ],
-  "sonuc": "bekliyor",
-  "tg": 1865
+  "sonuc": "ıska",
+  "tg": 1865,
+  "oran_gercek": 4.21,
+  "kar": -100
  }
 ]
