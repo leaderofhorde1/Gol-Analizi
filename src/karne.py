@@ -431,7 +431,6 @@ def build(days=7):
                 L.append("")
     except Exception as e:
         L += [f"(Oran düşüşü özeti alınamadı: {e})", ""]
-    L += iddaa_block(recent, f"son {days} gün") + iddaa_block(rows, "tüm zamanlar")
     text = "\n".join(L)
     RAPOR.mkdir(parents=True, exist_ok=True)
     (RAPOR / "karne.md").write_text(text, encoding="utf-8")

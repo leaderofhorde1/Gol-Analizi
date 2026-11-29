@@ -95,6 +95,7 @@ FORM_MIN_TEAM = {t.strip() for t in os.environ.get("FORM_TAKIM_SART", "korner,iy
 FORM_SADECE_KAYIT = {"gol", "alt"}
 FORM_MIN_RATIO = float(os.environ.get("FORM_TAKIM_ORAN", "0.5"))  # her takımın bu sezonki son maçlarının en az bu kadarı çizgiyi geçmeli
 FORM_H2H_TERS = float(os.environ.get("FORM_H2H_TERS", "0.2"))      # aralarındaki maçlarda bu orana kadar = ters (en az 3 maç)
+VALUE_MIN = float(os.environ.get("VALUE_MIN", "0.09"))  # değer filtresi: model − piyasa en az bu kadar olmalı
 GOLGE = {t.strip() for t in os.environ.get("GOLGE", "alt").split(",") if t.strip()}  # gruba gitmez, ölçülür
 STEAM_MIN = 5            # dk: oran akışı bu kadar öncesiyle karşılaştırılır
 STEAM_UP, STEAM_DOWN = 1.15, 0.87  # gol hızında %15 artış / %13 düşüş "akış" sayılır
@@ -190,7 +191,7 @@ _IDDAA = None
 def iddaa_info(m, row: dict) -> str | None:
     """Aynı bahsin iddaa.com canlı oranı (kayda yazılır, mesajda kısa gösterilir). Hata sinyali engellemez."""
     global _IDDAA
-    if m is None or os.environ.get("IDDAA", "1") == "0":
+    if m is None or os.environ.get("IDDAA", "0") == "0":
         return None
     try:
         import iddaa
@@ -1684,6 +1685,10 @@ class ProEngine:
             row["gonderildi"] = "gölge"
             log(f"GÖLGE[{tur}] {m.name} {m.minute}' model={p:.2f} piyasa={p_mkt} çizgi={cizgi}")
             return
+        if tur != "baski" and (gap is None or gap < VALUE_MIN):  # değer filtresi: elenen gölgede ölçülür
+            row["gonderildi"], row["ai_yorum"] = "gölge", f"değer filtresi: fark {'yok' if gap is None else round(gap, 3)} < {VALUE_MIN}"
+            log(f"DEĞER[{tur}] {m.name} {m.minute}' model={p:.2f} piyasa={p_mkt} → gölge")
+            return
         engel = self.presend_check(m)
         if engel:
             row["gonderildi"], row["ai_yorum"] = "hayır", f"veri kontrolü: {engel}"
@@ -1728,7 +1733,8 @@ class ProEngine:
         gap = (p_model - p_mkt) if p_mkt is not None else None
         conf = "yüksek" if (gap and gap >= 0.10) else "orta" if (gap and gap >= 0.06) else "düşük"
         ai = None
-        if self.claude.available() and self.claude.calls < MAX_CLAUDE:
+        deger_ok = gap is not None and gap >= VALUE_MIN  # değer filtresi: geçmeyen Claude'a sorulmaz, gölgede ölçülür
+        if deger_ok and self.claude.available() and self.claude.calls < MAX_CLAUDE:
             ctx = {"lig": m.league, "mac": m.name, "dakika": m.minute, "skor": f"{m.gh}-{m.ga}",
                    "pencere_dk": pr["span"], "ev_son_pencere": pr["d_home"], "dep_son_pencere": pr["d_away"],
                    "ev_toplam": pr["cur"]["stats"]["home"], "dep_toplam": pr["cur"]["stats"]["away"],
@@ -1745,7 +1751,7 @@ class ProEngine:
             except Exception as e:
                 log("Claude hatası:", e)
         # Claude'un açık onayı zorunlu: yanıt yoksa (hata, sınır, zaman aşımı) sinyal gönderilmez
-        send = bool(ai and ai.get("onay"))
+        send = bool(deger_ok and ai and ai.get("onay"))
         if ai is None:
             ai = {"onay": False, "yorum": "Claude yanıt vermedi (onay zorunlu, gönderilmedi)"}
         # Karar anı fiyat kontrolü: Claude düşünürken oran kaçtıysa sinyal gönderilmez
@@ -1782,6 +1788,9 @@ class ProEngine:
             "form": f"{form['hits']}/{form['n']}" if form and "hits" in form else "",
             "oran_akisi": f"{(form['akis'] - 1) * 100:+.0f}%" if form and form.get("akis") else "",
             "baglam": self.context_tag(m)})
+        if not deger_ok:
+            row["gonderildi"], row["ai_onay"] = "gölge", ""
+            row["ai_yorum"] = f"değer filtresi: fark {'yok' if gap is None else round(gap, 3)} < {VALUE_MIN}"
         self.clv_start(m, row, "gol", line)
         self.price_fields(m, row, "gol", line, p_model)
         self.rows_today.append(row)
