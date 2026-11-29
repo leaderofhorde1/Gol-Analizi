@@ -213,7 +213,7 @@ def odd_line(row: dict, minute, m=None) -> list[str]:
     idd = iddaa_info(m, row)
     if o in ("", None):
         return [idd] if idd else []
-    out = [f"💰 Oran: {float(o):.2f}" + (f"  •  {idd}" if idd else "")]
+    out = [f"💰 Oran: {f'{float(o):.3f}'.rstrip('0').rstrip('.') if round(float(o), 2) != round(float(o), 3) else f'{float(o):.2f}'}" + (f"  •  {idd}" if idd else "")]
     st = stake(row.get("p_model"), o)
     if st:  # kayıt için (karnede ölçülür); mesajda tek güç göstergesi "Sinyal gücü" satırıdır
         row["guc"], row["pay"] = st
