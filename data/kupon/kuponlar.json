@@ -5477,7 +5477,8 @@
     "dep": "Dinamo Bucuresti",
     "lig": "Romania - Liga I",
     "etiket": "1.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "3-1"
    },
    {
     "tur": "kg",
@@ -5838,10 +5839,13 @@
     "dep": "FC Nordsjaelland",
     "lig": "Denmark - Superliga",
     "etiket": "KG Var",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "2-1"
    }
   ],
-  "sonuc": "bekliyor",
-  "tg": 1970
+  "sonuc": "isabet",
+  "tg": 1970,
+  "oran_gercek": 2.23,
+  "kar": 123
  }
 ]
