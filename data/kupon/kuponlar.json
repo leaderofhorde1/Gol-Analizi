@@ -5741,5 +5741,102 @@
   ],
   "sonuc": "bekliyor",
   "tg": 1957
+ },
+ {
+  "tarih": "2026-11-30",
+  "id": "2026-11-30-gol-18",
+  "parti": 18,
+  "tur": "gol",
+  "baslik": "🎯 Gol kuponu (akşam)",
+  "oran": 2.23,
+  "p_piyasa": 0.367,
+  "bacaklar": [
+   {
+    "tur": "ust15",
+    "oran": 1.22,
+    "p": 0.7662835249042146,
+    "cizgi": 1.5,
+    "form_ev": [
+     8,
+     10
+    ],
+    "form_dep": [
+     10,
+     10
+    ],
+    "oran_form": 0.9,
+    "h2h": [
+     3,
+     3
+    ],
+    "sira_puan": 0.3636,
+    "fixture_id": "1622670",
+    "saat": "19:35",
+    "ts": 1796056500,
+    "mac": "Kazma - Al Fahaheel",
+    "ev": "Kazma",
+    "dep": "Al Fahaheel",
+    "lig": "Kuwait - Premier League",
+    "etiket": "1.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust15",
+    "oran": 1.22,
+    "p": 0.7662835249042146,
+    "cizgi": 1.5,
+    "form_ev": [
+     8,
+     10
+    ],
+    "form_dep": [
+     10,
+     10
+    ],
+    "oran_form": 0.9,
+    "h2h": null,
+    "sira_puan": 0.3636,
+    "fixture_id": "1603617",
+    "saat": "20:00",
+    "ts": 1796058000,
+    "mac": "Nea Salamis - Omonia Nicosia",
+    "ev": "Nea Salamis",
+    "dep": "Omonia Nicosia",
+    "lig": "Cyprus - 1. Division",
+    "etiket": "1.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "kg",
+    "oran": 1.5,
+    "p": 0.625,
+    "cizgi": null,
+    "form_ev": [
+     8,
+     10
+    ],
+    "form_dep": [
+     7,
+     10
+    ],
+    "oran_form": 0.75,
+    "h2h": [
+     2,
+     3
+    ],
+    "sira_puan": 0.3125,
+    "fixture_id": "1549066",
+    "saat": "21:00",
+    "ts": 1796061600,
+    "mac": "Odense - FC Nordsjaelland",
+    "ev": "Odense",
+    "dep": "FC Nordsjaelland",
+    "lig": "Denmark - Superliga",
+    "etiket": "KG Var",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": 1970
  }
 ]
