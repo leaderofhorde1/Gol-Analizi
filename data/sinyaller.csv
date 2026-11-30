@@ -1148,5 +1148,5 @@ tarih,fixture_id,lig,mac,dakika,skor,taraf,baski,baski_rakip,guven,ai_onay,ai_yo
 2026-11-30,1570045,Spain - Segunda División,Oviedo - Celta de Vigo II,81,2-1,,Celta de Vigo II,,düşük,,,evet,isabet,89,0.401,0.369,baski,,,2.57,157,1988,uyarı,90,5/10,,+13%,,,,,,,,,,,,,,,
 2026-11-30,1575548,Portugal - Primeira Liga,Casa Pia - SC Braga,48,1-0,,Casa Pia,,düşük,,,evet,ıska,,0.422,0.392,baski,0.03323,0.03381,2.42,-100,1990,uyarı,63,3/10,nötr,+8%,,,,,,0.06668,0.0357,0.04472,,,,,,,
 2026-11-30,1550208,Italy - Serie A,Cagliari - AC Milan,82,0-1,,2,,orta,,değer filtresi: fark 0.071 < 0.09,gölge,isabet,3,0.608,0.537,kart,,,1.73,73,,,2.5,15/20,,,,,,1.727,0.05,,,,,,,,,,
-2026-11-30,1570467,Spain - La Liga,Espanyol - Getafe,82,0-0,,Espanyol,,düşük,,,evet,bekliyor,,0.253,0.297,baski,,,,,1992,,90,6/10,,+12%,,,,,,,,,,,,,,,
-2026-11-30,1575547,Portugal - Primeira Liga,Benfica - Famalicao,78,3-0,,3-0,,yüksek,,,evet,bekliyor,,0.339,0.146,kg,0.04172,,,,1993,,,7/10,,,,,,6.5,1.203,,,,Güçlü,2.0,3400,acik,,,
+2026-11-30,1570467,Spain - La Liga,Espanyol - Getafe,82,0-0,,Espanyol,,düşük,,,evet,ıska,,0.253,0.297,baski,,,3.2,-100,1992,uyarı,90,6/10,,+12%,,,,,,,,,,,,,,,
+2026-11-30,1575547,Portugal - Primeira Liga,Benfica - Famalicao,78,3-0,,3-0,,yüksek,,,evet,bekliyor,,0.339,0.146,kg,0.04172,veri yok,,,1993,,,7/10,veri yok,,,,,6.5,1.203,veri yok,,,Güçlü,2.0,3400,acik,,,
