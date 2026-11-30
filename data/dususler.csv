@@ -468,3 +468,8 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-11-30,1636998,16:00,Greece - Super League 2,Kallithea - Zakynthos,1x2:dep,Deplasman,41.0,34.0,0.171,0.023,0.028,bekliyor,,
 2026-11-30,1581569,18:00,Armenia - Premier League,Gandzasar - Alashkert,1x2:ev,Ev sahibi,9.0,7.5,0.167,0.099,0.119,bekliyor,,
 2026-11-30,1641363,18:00,Ethiopia - Premier League,Sheger Ketema - Gamo Chencha,1x2:dep,Deplasman,3.75,3.0,0.2,0.24,0.3,bekliyor,,
+2026-11-30,1622670,19:35,Kuwait - Premier League,Kazma - Al Fahaheel,1x2:x,Beraberlik,3.8,3.3,0.132,0.235,0.269,bekliyor,,
+2026-11-30,1622670,19:35,Kuwait - Premier League,Kazma - Al Fahaheel,1x2:dep,Deplasman,4.33,3.75,0.134,0.206,0.237,bekliyor,,
+2026-11-30,1507265,17:00,Georgia - Erovnuli Liga 2,Gori - Gareji,ou:ust,Üst 2.5,2.25,1.75,0.222,0.419,0.539,bekliyor,,
+2026-11-30,1507268,17:00,Georgia - Erovnuli Liga 2,Shturmi - Telavi,1x2:dep,Deplasman,3.9,3.4,0.128,0.229,0.262,bekliyor,,
+2026-11-30,1509226,18:00,Georgia - Erovnuli Liga,Rustavi - Spaeri,1x2:dep,Deplasman,4.75,4.1,0.137,0.188,0.219,bekliyor,,
