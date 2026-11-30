@@ -475,8 +475,8 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-11-30,1509226,18:00,Georgia - Erovnuli Liga,Rustavi - Spaeri,1x2:dep,Deplasman,4.75,4.1,0.137,0.188,0.219,ıska,2-1,-100
 2026-11-30,1555554,21:00,Israel - Ligat Ha'al,Maccabi Netanya - Hapoel Beer Sheva,1x2:ev,Ev sahibi,2.8,2.3,0.179,0.32,0.39,isabet,4-0,130
 2026-11-30,1584476,21:00,Turkey - Süper Lig,Beşiktaş - Galatasaray,kg:yok,KG Yok,2.62,2.25,0.141,0.355,0.411,ıska,1-1,-100
-2026-11-30,1621098,22:00,England - Premier League 2 Division One,Everton U21 - Leeds United U21,1x2:ev,Ev sahibi,2.05,1.73,0.156,0.435,0.511,bekliyor,,
-2026-11-30,1621103,22:00,England - Premier League 2 Division One,Wolves U21 - Middlesbrough U21,1x2:ev,Ev sahibi,2.3,1.85,0.196,0.388,0.481,bekliyor,,
+2026-11-30,1621098,22:00,England - Premier League 2 Division One,Everton U21 - Leeds United U21,1x2:ev,Ev sahibi,2.05,1.73,0.156,0.435,0.511,ıska,1-1,-100
+2026-11-30,1621103,22:00,England - Premier League 2 Division One,Wolves U21 - Middlesbrough U21,1x2:ev,Ev sahibi,2.3,1.85,0.196,0.388,0.481,isabet,2-1,85
 2026-11-30,1650866,20:00,World - Friendlies Women,Algeria W - Nigeria W,1x2:ev,Ev sahibi,6.5,5.5,0.154,0.137,0.163,ıska,0-2,-100
 2026-11-30,1651748,23:00,Morocco - Botola Pro,Ittihad Tanger - Hassania Agadir,ou:ust,Üst 2.5,2.6,2.15,0.173,0.363,0.437,bekliyor,,
 2026-11-30,1651748,23:00,Morocco - Botola Pro,Ittihad Tanger - Hassania Agadir,kg:var,KG Var,2.2,1.83,0.168,0.424,0.5,bekliyor,,
