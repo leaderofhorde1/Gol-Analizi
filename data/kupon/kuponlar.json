@@ -5504,7 +5504,8 @@
     "dep": "Celta de Vigo II",
     "lig": "Spain - Segunda División",
     "etiket": "KG Var",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "2-2"
    },
    {
     "tur": "ust15",
@@ -5533,11 +5534,14 @@
     "dep": "Grosseto",
     "lig": "Italy - Serie C - Girone B",
     "etiket": "1.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "4-1"
    }
   ],
-  "sonuc": "bekliyor",
-  "tg": 1955
+  "sonuc": "isabet",
+  "tg": 1955,
+  "oran_gercek": 2.93,
+  "kar": 193
  },
  {
   "tarih": "2026-11-30",
