@@ -463,9 +463,9 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-11-30,1650509,15:00,Kosovo - Superliga,Drenica Skënderaj - Vushtrria,1x2:dep,Deplasman,5.5,4.75,0.136,0.162,0.189,ıska,3-1,-100
 2026-11-30,1581572,14:00,Armenia - Premier League,Sardarapat - Ararat-Armenia,1x2:ev,Ev sahibi,7.0,5.75,0.179,0.127,0.156,ıska,0-4,-100
 2026-11-30,1604076,15:35,Saudi-Arabia - Division 1,Al Okhdood - Hajer,1x2:dep,Deplasman,3.25,2.8,0.138,0.275,0.317,ıska,3-2,-100
-2026-11-30,1611462,16:00,Algeria - Ligue 1,JS El Biar - ASO Chlef,1x2:dep,Deplasman,4.5,3.6,0.2,0.199,0.247,bekliyor,,
-2026-11-30,1636998,16:00,Greece - Super League 2,Kallithea - Zakynthos,ou:alt,Alt 2.5,4.5,3.4,0.244,0.208,0.281,bekliyor,,
-2026-11-30,1636998,16:00,Greece - Super League 2,Kallithea - Zakynthos,1x2:dep,Deplasman,41.0,34.0,0.171,0.023,0.028,bekliyor,,
+2026-11-30,1611462,16:00,Algeria - Ligue 1,JS El Biar - ASO Chlef,1x2:dep,Deplasman,4.5,3.6,0.2,0.199,0.247,ıska,2-0,-100
+2026-11-30,1636998,16:00,Greece - Super League 2,Kallithea - Zakynthos,ou:alt,Alt 2.5,4.5,3.4,0.244,0.208,0.281,ıska,2-1,-100
+2026-11-30,1636998,16:00,Greece - Super League 2,Kallithea - Zakynthos,1x2:dep,Deplasman,41.0,34.0,0.171,0.023,0.028,ıska,2-1,-100
 2026-11-30,1581569,18:00,Armenia - Premier League,Gandzasar - Alashkert,1x2:ev,Ev sahibi,9.0,7.5,0.167,0.099,0.119,bekliyor,,
 2026-11-30,1641363,18:00,Ethiopia - Premier League,Sheger Ketema - Gamo Chencha,1x2:dep,Deplasman,3.75,3.0,0.2,0.24,0.3,bekliyor,,
 2026-11-30,1622670,19:35,Kuwait - Premier League,Kazma - Al Fahaheel,1x2:x,Beraberlik,3.8,3.3,0.132,0.235,0.269,bekliyor,,
