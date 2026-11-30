@@ -5634,11 +5634,14 @@
     "dep": "Ironi Modi'in",
     "lig": "Israel - Liga Leumit",
     "etiket": "2.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "5-0"
    }
   ],
-  "sonuc": "bekliyor",
-  "tg": 1956
+  "sonuc": "isabet",
+  "tg": 1956,
+  "oran_gercek": 2.26,
+  "kar": 126
  },
  {
   "tarih": "2026-11-30",
@@ -5805,7 +5808,8 @@
     "dep": "Omonia Nicosia",
     "lig": "Cyprus - 1. Division",
     "etiket": "1.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "0-2"
    },
    {
     "tur": "kg",
