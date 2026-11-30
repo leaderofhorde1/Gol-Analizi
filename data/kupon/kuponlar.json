@@ -5376,7 +5376,9 @@
     "dep": "Semen Padang",
     "lig": "Indonesia - Liga 2",
     "etiket": "2.5 Alt",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "2-2",
+    "neden": "En fazla 2 gol olmalıydı, maçta 4 gol oldu (2-2). Gol dakikaları: 12' Semen Padang, 16' Semen Padang, 19' Bekasi City, 82' Bekasi City. Bahsi kaybettiren 3. gol 19. dakikada geldi."
    },
    {
     "tur": "alt25",
@@ -5435,7 +5437,8 @@
    }
   ],
   "sonuc": "bekliyor",
-  "tg": 1954
+  "tg": 1954,
+  "yatti": true
  },
  {
   "tarih": "2026-11-30",
@@ -5672,7 +5675,8 @@
     "dep": "Vushtrria",
     "lig": "Kosovo - Superliga",
     "etiket": "2.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "3-1"
    },
    {
     "tur": "alt25",
