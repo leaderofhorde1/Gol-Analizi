@@ -5434,12 +5434,15 @@
     "dep": "Ostia Mare",
     "lig": "Italy - Serie C - Girone B",
     "etiket": "3.5 Alt",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "2-0"
    }
   ],
-  "sonuc": "bekliyor",
+  "sonuc": "ıska",
   "tg": 1954,
-  "yatti": true
+  "yatti": true,
+  "oran_gercek": 4.48,
+  "kar": -100
  },
  {
   "tarih": "2026-11-30",
