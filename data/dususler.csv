@@ -488,10 +488,10 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-12-01,1649096,13:00,Turkey - Türkiye Kupası,Nilüfer Belediye - Rizespor,ou:alt,Alt 2.5,3.5,2.88,0.177,0.271,0.327,ıska,1-2,-100
 2026-12-01,1649096,13:00,Turkey - Türkiye Kupası,Nilüfer Belediye - Rizespor,1x2:ev,Ev sahibi,19.0,12.0,0.368,0.048,0.077,ıska,1-2,-100
 2026-12-01,1649096,13:00,Turkey - Türkiye Kupası,Nilüfer Belediye - Rizespor,1x2:x,Beraberlik,7.5,5.5,0.267,0.123,0.168,ıska,1-2,-100
-2026-12-01,1598759,14:00,Portugal - Liga Revelação U23,Marítimo U23 - Farense U23,1x2:ev,Ev sahibi,3.2,2.7,0.156,0.281,0.329,bekliyor,,
-2026-12-01,1635027,14:00,Vietnam - V.League 2,Hung Yen - Văn Hiến,ou:alt,Alt 2.5,2.3,1.85,0.196,0.41,0.513,bekliyor,,
-2026-12-01,1635027,14:00,Vietnam - V.League 2,Hung Yen - Văn Hiến,1x2:x,Beraberlik,5.0,4.33,0.134,0.18,0.207,bekliyor,,
-2026-12-01,1635027,14:00,Vietnam - V.League 2,Hung Yen - Văn Hiến,1x2:dep,Deplasman,9.0,7.5,0.167,0.1,0.119,bekliyor,,
+2026-12-01,1598759,14:00,Portugal - Liga Revelação U23,Marítimo U23 - Farense U23,1x2:ev,Ev sahibi,3.2,2.7,0.156,0.281,0.329,ıska,2-2,-100
+2026-12-01,1635027,14:00,Vietnam - V.League 2,Hung Yen - Văn Hiến,ou:alt,Alt 2.5,2.3,1.85,0.196,0.41,0.513,ıska,4-0,-100
+2026-12-01,1635027,14:00,Vietnam - V.League 2,Hung Yen - Văn Hiến,1x2:x,Beraberlik,5.0,4.33,0.134,0.18,0.207,ıska,4-0,-100
+2026-12-01,1635027,14:00,Vietnam - V.League 2,Hung Yen - Văn Hiến,1x2:dep,Deplasman,9.0,7.5,0.167,0.1,0.119,ıska,4-0,-100
 2026-12-01,1648202,14:00,Poland - Cup,Avia Świdnik - Gornik Zabrze,1x2:ev,Ev sahibi,7.0,6.0,0.143,0.128,0.151,iptal,,0
 2026-12-01,1650869,14:35,World - Friendlies Women,China W - Albania W,ou:alt,Alt 2.5,4.0,3.4,0.15,0.234,0.277,bekliyor,,
 2026-12-01,1650869,14:35,World - Friendlies Women,China W - Albania W,1x2:x,Beraberlik,10.0,8.0,0.2,0.093,0.116,bekliyor,,
