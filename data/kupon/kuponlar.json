@@ -6190,5 +6190,290 @@
   ],
   "sonuc": "bekliyor",
   "tg": 2003
+ },
+ {
+  "tarih": "2026-12-01",
+  "id": "2026-12-01-gol-18",
+  "parti": 18,
+  "tur": "gol",
+  "baslik": "🎯 Gol kuponu (akşam)",
+  "oran": 2.76,
+  "p_piyasa": 0.297,
+  "bacaklar": [
+   {
+    "tur": "ust15",
+    "oran": 1.33,
+    "p": 0.7096069868995633,
+    "cizgi": 1.5,
+    "form_ev": [
+     9,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.85,
+    "h2h": [
+     1,
+     1
+    ],
+    "sira_puan": 0.3533,
+    "fixture_id": "1653464",
+    "saat": "19:00",
+    "ts": 1796140800,
+    "mac": "Estonia W - Lithuania W",
+    "ev": "Estonia W",
+    "dep": "Lithuania W",
+    "lig": "World - Friendlies Women",
+    "etiket": "1.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust15",
+    "oran": 1.22,
+    "p": 0.7662835249042146,
+    "cizgi": 1.5,
+    "form_ev": [
+     8,
+     10
+    ],
+    "form_dep": [
+     10,
+     10
+    ],
+    "oran_form": 0.9,
+    "h2h": [
+     1,
+     2
+    ],
+    "sira_puan": 0.3636,
+    "fixture_id": "1603620",
+    "saat": "20:00",
+    "ts": 1796144400,
+    "mac": "AEK Larnaca - AEL",
+    "ev": "AEK Larnaca",
+    "dep": "AEL",
+    "lig": "Cyprus - 1. Division",
+    "etiket": "1.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "kg",
+    "oran": 1.7,
+    "p": 0.5466666666666666,
+    "cizgi": null,
+    "form_ev": [
+     7,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.75,
+    "h2h": null,
+    "sira_puan": 0.3673,
+    "fixture_id": "1651659",
+    "saat": "21:00",
+    "ts": 1796148000,
+    "mac": "Antequera - Levante",
+    "ev": "Antequera",
+    "dep": "Levante",
+    "lig": "Spain - Copa del Rey",
+    "etiket": "KG Var",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": 2022
+ },
+ {
+  "tarih": "2026-12-01",
+  "id": "2026-12-01-ust-18",
+  "parti": 18,
+  "tur": "ust",
+  "baslik": "⚽ Üst kuponu (akşam)",
+  "oran": 4.71,
+  "p_piyasa": 0.179,
+  "bacaklar": [
+   {
+    "tur": "ust25",
+    "oran": 1.85,
+    "p": 0.513157894736842,
+    "cizgi": 2.5,
+    "form_ev": [
+     7,
+     10
+    ],
+    "form_dep": [
+     7,
+     10
+    ],
+    "oran_form": 0.7,
+    "h2h": [
+     1,
+     1
+    ],
+    "sira_puan": 0.3408,
+    "fixture_id": "1648187",
+    "saat": "22:00",
+    "ts": 1796151600,
+    "mac": "Willem II - Excelsior",
+    "ev": "Willem II",
+    "dep": "Excelsior",
+    "lig": "Netherlands - KNVB Beker",
+    "etiket": "2.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust25",
+    "oran": 1.62,
+    "p": 0.5813953488372093,
+    "cizgi": 2.5,
+    "form_ev": [
+     8,
+     10
+    ],
+    "form_dep": [
+     9,
+     10
+    ],
+    "oran_form": 0.85,
+    "h2h": null,
+    "sira_puan": 0.443,
+    "fixture_id": "1597002",
+    "saat": "22:45",
+    "ts": 1796154300,
+    "mac": "Alvechurch - Hitchin Town",
+    "ev": "Alvechurch",
+    "dep": "Hitchin Town",
+    "lig": "England - Non League Premier - Southern Central",
+    "etiket": "2.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust25",
+    "oran": 1.57,
+    "p": 0.5994897959183673,
+    "cizgi": 2.5,
+    "form_ev": [
+     9,
+     10
+    ],
+    "form_dep": [
+     7,
+     10
+    ],
+    "oran_form": 0.8,
+    "h2h": [
+     1,
+     2
+    ],
+    "sira_puan": 0.3804,
+    "fixture_id": "1597398",
+    "saat": "22:45",
+    "ts": 1796154300,
+    "mac": "Berkhamsted - Basingstoke Town",
+    "ev": "Berkhamsted",
+    "dep": "Basingstoke Town",
+    "lig": "England - Non League Premier - Southern South",
+    "etiket": "2.5 Üst",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": 2023
+ },
+ {
+  "tarih": "2026-12-01",
+  "id": "2026-12-01-karisik-18",
+  "parti": 18,
+  "tur": "karisik",
+  "baslik": "🎲 Karışık kupon (akşam)",
+  "oran": 3.94,
+  "p_piyasa": 0.207,
+  "bacaklar": [
+   {
+    "tur": "kg",
+    "oran": 1.75,
+    "p": 0.5333333333333333,
+    "cizgi": null,
+    "form_ev": [
+     8,
+     10
+    ],
+    "form_dep": [
+     6,
+     10
+    ],
+    "oran_form": 0.7,
+    "h2h": null,
+    "sira_puan": 0.3267,
+    "fixture_id": "1651677",
+    "saat": "21:00",
+    "ts": 1796148000,
+    "mac": "Reddis - Racing Santander",
+    "ev": "Reddis",
+    "dep": "Racing Santander",
+    "lig": "Spain - Copa del Rey",
+    "etiket": "KG Var",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "korner",
+    "oran": 1.73,
+    "p": 0.5361930294906166,
+    "cizgi": 9.5,
+    "form_ev": [
+     7,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.75,
+    "h2h": null,
+    "sira_puan": 0.3747,
+    "fixture_id": "1564447",
+    "saat": "22:45",
+    "ts": 1796154300,
+    "mac": "Notts County - AFC Wimbledon",
+    "ev": "Notts County",
+    "dep": "AFC Wimbledon",
+    "lig": "England - League One",
+    "etiket": "Korner 9.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust15",
+    "oran": 1.3,
+    "p": 0.7234042553191489,
+    "cizgi": 1.5,
+    "form_ev": [
+     8,
+     10
+    ],
+    "form_dep": [
+     9,
+     10
+    ],
+    "oran_form": 0.85,
+    "h2h": null,
+    "sira_puan": 0.3436,
+    "fixture_id": "1563895",
+    "saat": "22:45",
+    "ts": 1796154300,
+    "mac": "Northampton - Fleetwood Town",
+    "ev": "Northampton",
+    "dep": "Fleetwood Town",
+    "lig": "England - League Two",
+    "etiket": "1.5 Üst",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": 2024
  }
 ]
