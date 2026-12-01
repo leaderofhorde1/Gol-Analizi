@@ -6196,11 +6196,15 @@
     "dep": "Ipswich",
     "lig": "England - Premier League",
     "etiket": "2.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "2-0",
+    "neden": "3 gol gerekiyordu, maçta 2 gol oldu (2-0). Şutlar 21-13, isabetli 8-2, xG 2.1-1.1. Takımlar pozisyona girdi ama golü bulamadı."
    }
   ],
-  "sonuc": "bekliyor",
-  "tg": 2003
+  "sonuc": "ıska",
+  "tg": 2003,
+  "oran_gercek": 5.24,
+  "kar": -100
  },
  {
   "tarih": "2026-12-01",
@@ -6343,7 +6347,9 @@
     "dep": "Excelsior",
     "lig": "Netherlands - KNVB Beker",
     "etiket": "2.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "1-1",
+    "neden": "3 gol gerekiyordu, maçta 2 gol oldu (1-1). Şutlar 16-22, isabetli 5-5. Takımlar pozisyona girdi ama golü bulamadı."
    },
    {
     "tur": "ust25",
@@ -6404,9 +6410,11 @@
     "neden": "3 gol gerekiyordu, maçta 1 gol oldu (0-1). Şutlar 0-0, isabetli 0-0."
    }
   ],
-  "sonuc": "bekliyor",
+  "sonuc": "ıska",
   "tg": 2023,
-  "yatti": true
+  "yatti": true,
+  "oran_gercek": 4.71,
+  "kar": -100
  },
  {
   "tarih": "2026-12-01",
