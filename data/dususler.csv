@@ -512,7 +512,7 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-12-01,1640304,18:00,Egypt - League Cup,National Bank of Egypt - Smouha SC,1x2:dep,Deplasman,3.4,2.9,0.147,0.263,0.31,ıska,1-1,-100
 2026-12-01,1604080,17:30,Saudi-Arabia - Division 1,Al-Adalah - Al-Raed,ou:alt,Alt 2.5,2.05,1.75,0.146,0.461,0.539,ıska,2-2,-100
 2026-12-01,1653464,19:00,World - Friendlies Women,Estonia W - Lithuania W,1x2:ev,Ev sahibi,2.9,2.5,0.138,0.309,0.357,ıska,0-0,-100
-2026-12-01,1603620,20:00,Cyprus - 1. Division,AEK Larnaca - AEL,1x2:dep,Deplasman,5.0,4.33,0.134,0.183,0.213,bekliyor,,
+2026-12-01,1603620,20:00,Cyprus - 1. Division,AEK Larnaca - AEL,1x2:dep,Deplasman,5.0,4.33,0.134,0.183,0.213,ıska,1-1,-100
 2026-12-01,1649099,20:30,Turkey - Türkiye Kupası,Karabük İdman Yurdu - Konyaspor,1x2:dep,Deplasman,2.0,1.62,0.19,0.468,0.565,bekliyor,,
 2026-12-01,1632282,21:00,Romania - Cupa României,Bihor Oradea - Arges Pitesti,1x2:ev,Ev sahibi,1.75,1.45,0.171,0.52,0.634,bekliyor,,
 2026-12-01,1640305,21:00,Egypt - League Cup,Pyramids FC - Future FC,1x2:ev,Ev sahibi,2.7,1.65,0.389,0.334,0.546,bekliyor,,
@@ -521,7 +521,7 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-12-01,1651659,21:00,Spain - Copa del Rey,Antequera - Levante,1x2:x,Beraberlik,4.1,3.6,0.122,0.23,0.259,bekliyor,,
 2026-12-01,1580536,22:30,Wales - FAW Championship,Bangor City 1876 FC - Ruthin Town,1x2:ev,Ev sahibi,1.5,1.3,0.133,0.595,0.685,bekliyor,,
 2026-12-01,1640794,22:00,World - CAF Confederation Cup,CR Belouizdad - AC Douane,1x2:dep,Deplasman,19.0,15.0,0.211,0.049,0.062,bekliyor,,
-2026-12-01,1646038,20:00,World - World Cup - Women - Qualification Europe,Poland W - Republic of Ireland W,1x2:dep,Deplasman,2.75,2.2,0.2,0.329,0.409,bekliyor,,
+2026-12-01,1646038,20:00,World - World Cup - Women - Qualification Europe,Poland W - Republic of Ireland W,1x2:dep,Deplasman,2.75,2.2,0.2,0.329,0.409,isabet,0-1,120
 2026-12-01,1646040,22:25,World - World Cup - Women - Qualification Europe,Scotland W - Sweden W,1x2:ev,Ev sahibi,6.5,5.5,0.154,0.14,0.164,bekliyor,,
 2026-12-01,1646044,22:15,World - World Cup - Women - Qualification Europe,Wales W - Norway W,1x2:ev,Ev sahibi,8.0,6.25,0.219,0.113,0.143,bekliyor,,
 2026-12-01,1646044,22:15,World - World Cup - Women - Qualification Europe,Wales W - Norway W,1x2:x,Beraberlik,4.33,3.75,0.134,0.208,0.239,bekliyor,,
