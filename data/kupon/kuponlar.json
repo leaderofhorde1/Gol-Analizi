@@ -5923,11 +5923,14 @@
     "dep": "Stevenage",
     "lig": "England - League One",
     "etiket": "Korner 9.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "1-0, 6 korner",
+    "neden": "En az 10 korner gerekiyordu, 6 korner oldu (Huddersfield 5, Stevenage 1)."
    }
   ],
   "sonuc": "bekliyor",
-  "tg": 2000
+  "tg": 2000,
+  "yatti": true
  },
  {
   "tarih": "2026-12-01",
@@ -6094,11 +6097,14 @@
     "dep": "Crewe",
     "lig": "England - League Two",
     "etiket": "1.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "0-2"
    }
   ],
-  "sonuc": "bekliyor",
-  "tg": 2002
+  "sonuc": "isabet",
+  "tg": 2002,
+  "oran_gercek": 2.0,
+  "kar": 100
  },
  {
   "tarih": "2026-12-01",
@@ -6133,7 +6139,8 @@
     "dep": "Rochdale",
     "lig": "England - League Two",
     "etiket": "2.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "1-2"
    },
    {
     "tur": "ust25",
@@ -6159,7 +6166,8 @@
     "dep": "Leicester",
     "lig": "England - League One",
     "etiket": "2.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "3-0"
    },
    {
     "tur": "ust25",
@@ -6361,7 +6369,8 @@
     "dep": "Hitchin Town",
     "lig": "England - Non League Premier - Southern Central",
     "etiket": "2.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "3-0"
    },
    {
     "tur": "ust25",
@@ -6390,11 +6399,14 @@
     "dep": "Basingstoke Town",
     "lig": "England - Non League Premier - Southern South",
     "etiket": "2.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "0-1",
+    "neden": "3 gol gerekiyordu, maçta 1 gol oldu (0-1). Şutlar 0-0, isabetli 0-0."
    }
   ],
   "sonuc": "bekliyor",
-  "tg": 2023
+  "tg": 2023,
+  "yatti": true
  },
  {
   "tarih": "2026-12-01",
@@ -6456,7 +6468,9 @@
     "dep": "AFC Wimbledon",
     "lig": "England - League One",
     "etiket": "Korner 9.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "1-1, 7 korner",
+    "neden": "En az 10 korner gerekiyordu, 7 korner oldu (Notts County 4, AFC Wimbledon 3)."
    },
    {
     "tur": "ust15",
@@ -6482,10 +6496,14 @@
     "dep": "Fleetwood Town",
     "lig": "England - League Two",
     "etiket": "1.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "0-1",
+    "neden": "2 gol gerekiyordu, maçta 1 gol oldu (0-1). Şutlar 5-8, isabetli 1-2, xG 0.3-0.9."
    }
   ],
-  "sonuc": "bekliyor",
-  "tg": 2024
+  "sonuc": "ıska",
+  "tg": 2024,
+  "oran_gercek": 3.94,
+  "kar": -100
  }
 ]

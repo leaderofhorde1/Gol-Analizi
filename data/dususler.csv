@@ -532,14 +532,14 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-12-01,1648190,22:00,Netherlands - KNVB Beker,Almere City FC - Vvsb,1x2:dep,Deplasman,26.0,21.0,0.192,0.036,0.045,ıska,3-0,-100
 2026-12-01,1648197,22:00,Netherlands - KNVB Beker,NAC Breda - SC Genemuiden,ou:alt,Alt 2.5,3.6,2.6,0.278,0.262,0.363,ıska,5-1,-100
 2026-12-01,1648197,22:00,Netherlands - KNVB Beker,NAC Breda - SC Genemuiden,kg:yok,KG Yok,1.83,1.57,0.142,0.5,0.589,ıska,5-1,-100
-2026-12-01,1563894,22:45,England - League Two,Newport County - Walsall,1x2:dep,Deplasman,2.9,2.55,0.121,0.321,0.364,bekliyor,,
-2026-12-01,1563898,22:45,England - League Two,York - Shrewsbury,1x2:dep,Deplasman,4.2,3.4,0.19,0.222,0.273,bekliyor,,
-2026-12-01,1564447,22:45,England - League One,Notts County - AFC Wimbledon,ou:alt,Alt 2.5,1.95,1.7,0.128,0.487,0.553,bekliyor,,
+2026-12-01,1563894,22:45,England - League Two,Newport County - Walsall,1x2:dep,Deplasman,2.9,2.55,0.121,0.321,0.364,ıska,2-2,-100
+2026-12-01,1563898,22:45,England - League Two,York - Shrewsbury,1x2:dep,Deplasman,4.2,3.4,0.19,0.222,0.273,ıska,4-1,-100
+2026-12-01,1564447,22:45,England - League One,Notts County - AFC Wimbledon,ou:alt,Alt 2.5,1.95,1.7,0.128,0.487,0.553,isabet,1-1,70
 2026-12-01,1596115,22:45,England - Non League Premier - Isthmian,Leatherhead - Eastbourne Borough,1x2:dep,Deplasman,2.2,1.8,0.182,0.404,0.494,iptal,,0
 2026-12-01,1648125,23:15,San-Marino - Campionato,Murata - Fiorentino,1x2:ev,Ev sahibi,6.5,4.33,0.334,0.138,0.207,bekliyor,,
 2026-12-01,1648125,23:15,San-Marino - Campionato,Murata - Fiorentino,1x2:x,Beraberlik,4.75,4.0,0.158,0.189,0.224,bekliyor,,
-2026-12-01,1648352,22:45,Germany - DFB Pokal,Bayern München - Hertha BSC,ou:alt,Alt 2.5,3.6,3.1,0.139,0.262,0.305,bekliyor,,
-2026-12-01,1648352,22:45,Germany - DFB Pokal,Bayern München - Hertha BSC,1x2:x,Beraberlik,7.5,6.25,0.167,0.125,0.15,bekliyor,,
-2026-12-01,1648353,22:45,Germany - DFB Pokal,Borussia Mönchengladbach - SV Darmstadt 98,ou:alt,Alt 2.5,2.7,2.35,0.13,0.348,0.401,bekliyor,,
-2026-12-01,1648353,22:45,Germany - DFB Pokal,Borussia Mönchengladbach - SV Darmstadt 98,1x2:x,Beraberlik,5.0,4.33,0.134,0.188,0.216,bekliyor,,
-2026-12-01,1648353,22:45,Germany - DFB Pokal,Borussia Mönchengladbach - SV Darmstadt 98,1x2:dep,Deplasman,5.75,5.0,0.13,0.164,0.187,bekliyor,,
+2026-12-01,1648352,22:45,Germany - DFB Pokal,Bayern München - Hertha BSC,ou:alt,Alt 2.5,3.6,3.1,0.139,0.262,0.305,ıska,6-1,-100
+2026-12-01,1648352,22:45,Germany - DFB Pokal,Bayern München - Hertha BSC,1x2:x,Beraberlik,7.5,6.25,0.167,0.125,0.15,ıska,6-1,-100
+2026-12-01,1648353,22:45,Germany - DFB Pokal,Borussia Mönchengladbach - SV Darmstadt 98,ou:alt,Alt 2.5,2.7,2.35,0.13,0.348,0.401,ıska,1-2,-100
+2026-12-01,1648353,22:45,Germany - DFB Pokal,Borussia Mönchengladbach - SV Darmstadt 98,1x2:x,Beraberlik,5.0,4.33,0.134,0.188,0.216,ıska,1-2,-100
+2026-12-01,1648353,22:45,Germany - DFB Pokal,Borussia Mönchengladbach - SV Darmstadt 98,1x2:dep,Deplasman,5.75,5.0,0.13,0.164,0.187,isabet,1-2,400
