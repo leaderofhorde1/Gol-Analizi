@@ -5857,5 +5857,338 @@
   "tg": 1970,
   "oran_gercek": 2.23,
   "kar": 123
+ },
+ {
+  "tarih": "2026-12-01",
+  "id": "2026-12-01-korner",
+  "parti": 10,
+  "tur": "korner",
+  "baslik": "🚩 Korner kuponu",
+  "oran": 3.29,
+  "p_piyasa": 0.257,
+  "bacaklar": [
+   {
+    "tur": "korner",
+    "oran": 1.83,
+    "p": 0.5,
+    "cizgi": 9.5,
+    "form_ev": [
+     4,
+     6
+    ],
+    "form_dep": [
+     6,
+     7
+    ],
+    "oran_form": 0.7692307692307693,
+    "h2h": [
+     1,
+     1
+    ],
+    "sira_puan": 0.4192,
+    "fixture_id": "1640305",
+    "saat": "21:00",
+    "ts": 1796148000,
+    "mac": "Pyramids FC - Future FC",
+    "ev": "Pyramids FC",
+    "dep": "Future FC",
+    "lig": "Egypt - League Cup",
+    "etiket": "Korner 9.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "korner",
+    "oran": 1.8,
+    "p": 0.5148247978436657,
+    "cizgi": 9.5,
+    "form_ev": [
+     8,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.8,
+    "h2h": [
+     1,
+     2
+    ],
+    "sira_puan": 0.4396,
+    "fixture_id": "1564444",
+    "saat": "22:45",
+    "ts": 1796154300,
+    "mac": "Huddersfield - Stevenage",
+    "ev": "Huddersfield",
+    "dep": "Stevenage",
+    "lig": "England - League One",
+    "etiket": "Korner 9.5 Üst",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": 2000
+ },
+ {
+  "tarih": "2026-12-01",
+  "id": "2026-12-01-alt",
+  "parti": 10,
+  "tur": "alt",
+  "baslik": "🧊 Alt kuponu",
+  "oran": 2.02,
+  "p_piyasa": 0.428,
+  "bacaklar": [
+   {
+    "tur": "alt35",
+    "oran": 1.44,
+    "p": 0.645320197044335,
+    "cizgi": 3.5,
+    "form_ev": [
+     8,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.8,
+    "h2h": null,
+    "sira_puan": 0.3483,
+    "fixture_id": "1646668",
+    "saat": "21:00",
+    "ts": 1796148000,
+    "mac": "Brühl - FC Aarau",
+    "ev": "Brühl",
+    "dep": "FC Aarau",
+    "lig": "Switzerland - Schweizer Cup",
+    "etiket": "3.5 Alt",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "alt35",
+    "oran": 1.4,
+    "p": 0.6626506024096386,
+    "cizgi": 3.5,
+    "form_ev": [
+     8,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.8,
+    "h2h": [
+     1,
+     2
+    ],
+    "sira_puan": 0.3361,
+    "fixture_id": "1563897",
+    "saat": "22:45",
+    "ts": 1796154300,
+    "mac": "Tranmere - Salford City",
+    "ev": "Tranmere",
+    "dep": "Salford City",
+    "lig": "England - League Two",
+    "etiket": "3.5 Alt",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": 2001
+ },
+ {
+  "tarih": "2026-12-01",
+  "id": "2026-12-01-gol",
+  "parti": 10,
+  "tur": "gol",
+  "baslik": "🎯 Gol kuponu",
+  "oran": 2.0,
+  "p_piyasa": 0.411,
+  "bacaklar": [
+   {
+    "tur": "ust15",
+    "oran": 1.28,
+    "p": 0.7322175732217574,
+    "cizgi": 1.5,
+    "form_ev": [
+     9,
+     10
+    ],
+    "form_dep": [
+     10,
+     10
+    ],
+    "oran_form": 0.95,
+    "h2h": [
+     1,
+     1
+    ],
+    "sira_puan": 0.4374,
+    "fixture_id": "1649000",
+    "saat": "19:00",
+    "ts": 1796140800,
+    "mac": "Northern Ireland W - Greece W",
+    "ev": "Northern Ireland W",
+    "dep": "Greece W",
+    "lig": "World - Friendlies Women",
+    "etiket": "1.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust15",
+    "oran": 1.22,
+    "p": 0.7662835249042146,
+    "cizgi": 1.5,
+    "form_ev": [
+     10,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.9,
+    "h2h": [
+     0,
+     1
+    ],
+    "sira_puan": 0.3636,
+    "fixture_id": "1555562",
+    "saat": "20:45",
+    "ts": 1796147100,
+    "mac": "Maccabi Petah Tikva - Hapoel Petah Tikva",
+    "ev": "Maccabi Petah Tikva",
+    "dep": "Hapoel Petah Tikva",
+    "lig": "Israel - Ligat Ha'al",
+    "etiket": "1.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust15",
+    "oran": 1.28,
+    "p": 0.7322175732217574,
+    "cizgi": 1.5,
+    "form_ev": [
+     9,
+     10
+    ],
+    "form_dep": [
+     9,
+     10
+    ],
+    "oran_form": 0.9,
+    "h2h": [
+     3,
+     3
+    ],
+    "sira_puan": 0.3874,
+    "fixture_id": "1563887",
+    "saat": "22:45",
+    "ts": 1796154300,
+    "mac": "Accrington ST - Crewe",
+    "ev": "Accrington ST",
+    "dep": "Crewe",
+    "lig": "England - League Two",
+    "etiket": "1.5 Üst",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": 2002
+ },
+ {
+  "tarih": "2026-12-01",
+  "id": "2026-12-01-ust",
+  "parti": 10,
+  "tur": "ust",
+  "baslik": "⚽ Üst kuponu",
+  "oran": 5.24,
+  "p_piyasa": 0.161,
+  "bacaklar": [
+   {
+    "tur": "ust25",
+    "oran": 1.75,
+    "p": 0.5394736842105263,
+    "cizgi": 2.5,
+    "form_ev": [
+     7,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.75,
+    "h2h": null,
+    "sira_puan": 0.3724,
+    "fixture_id": "1563889",
+    "saat": "22:45",
+    "ts": 1796154300,
+    "mac": "Cheltenham - Rochdale",
+    "ev": "Cheltenham",
+    "dep": "Rochdale",
+    "lig": "England - League Two",
+    "etiket": "2.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust25",
+    "oran": 1.73,
+    "p": 0.5459317585301837,
+    "cizgi": 2.5,
+    "form_ev": [
+     7,
+     10
+    ],
+    "form_dep": [
+     7,
+     10
+    ],
+    "oran_form": 0.7,
+    "h2h": null,
+    "sira_puan": 0.3178,
+    "fixture_id": "1564443",
+    "saat": "22:45",
+    "ts": 1796154300,
+    "mac": "Cambridge United - Leicester",
+    "ev": "Cambridge United",
+    "dep": "Leicester",
+    "lig": "England - League One",
+    "etiket": "2.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust25",
+    "oran": 1.73,
+    "p": 0.5483028720626633,
+    "cizgi": 2.5,
+    "form_ev": [
+     8,
+     10
+    ],
+    "form_dep": [
+     7,
+     10
+    ],
+    "oran_form": 0.75,
+    "h2h": [
+     1,
+     2
+    ],
+    "sira_puan": 0.3662,
+    "fixture_id": "1557491",
+    "saat": "23:00",
+    "ts": 1796155200,
+    "mac": "Coventry - Ipswich",
+    "ev": "Coventry",
+    "dep": "Ipswich",
+    "lig": "England - Premier League",
+    "etiket": "2.5 Üst",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": 2003
  }
 ]
