@@ -5894,7 +5894,8 @@
     "dep": "Future FC",
     "lig": "Egypt - League Cup",
     "etiket": "Korner 9.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "bilinmiyor",
+    "skor": "4-2"
    },
    {
     "tur": "korner",
@@ -5928,9 +5929,11 @@
     "neden": "En az 10 korner gerekiyordu, 6 korner oldu (Huddersfield 5, Stevenage 1)."
    }
   ],
-  "sonuc": "bekliyor",
+  "sonuc": "ıska",
   "tg": 2000,
-  "yatti": true
+  "yatti": true,
+  "oran_gercek": 1.8,
+  "kar": -100
  },
  {
   "tarih": "2026-12-01",
