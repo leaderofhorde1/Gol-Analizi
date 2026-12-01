@@ -1175,4 +1175,4 @@ tarih,fixture_id,lig,mac,dakika,skor,taraf,baski,baski_rakip,guven,ai_onay,ai_yo
 2026-12-01,1555556,Israel - Ligat Ha'al,Hapoel Katamon - Hapoel Haifa,51,1-0,,1-0,,orta,,değer filtresi: fark 0.067 < 0.09,gölge,isabet,65,0.729,0.663,kg,0.03224,0.03382,1.4,40,,,,8/10,lehte,+12%,,,,1.4,0.021,0.03207,0.03257,,,,,,,,
 2026-12-01,1640794,World - CAF Confederation Cup,CR Belouizdad - AC Douane,13,0-0,,2,,orta,,değer filtresi: fark 0.077 < 0.09,gölge,bekliyor,,0.54,0.463,korner,,,,,,,10.5,,,,rovans:0-0,,,2.0,0.081,,,,,,,,,,
 2026-12-01,1555560,Israel - Ligat Ha'al,Ironi Kiryat Shmona - Maccabi Tel Aviv,51,1-1,,Maccabi Tel Aviv,,düşük,,,evet,isabet,59,0.514,0.475,baski,0.04293,0.04383,2.0,100,2041,uyarı,66,8/10,nötr,+7%,,,,,,0.04502,,,,,,,,,
-2026-12-01,1555556,Israel - Ligat Ha'al,Hapoel Katamon - Hapoel Haifa,71,1-1,,Hapoel Haifa,,düşük,,,evet,bekliyor,,0.409,0.429,baski,0.03737,0.03851,,,2042,,86,6/10,nötr,+215%,,,,,,0.03663,,,,,,,,,
+2026-12-01,1555556,Israel - Ligat Ha'al,Hapoel Katamon - Hapoel Haifa,71,1-1,,Hapoel Haifa,,düşük,,,evet,isabet,80,0.409,0.429,baski,0.03737,0.03851,2.21,121,2042,uyarı,86,6/10,nötr,+215%,,,,,,0.03663,,,,,,,,,
