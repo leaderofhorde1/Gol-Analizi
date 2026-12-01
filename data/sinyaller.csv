@@ -1177,4 +1177,6 @@ tarih,fixture_id,lig,mac,dakika,skor,taraf,baski,baski_rakip,guven,ai_onay,ai_yo
 2026-12-01,1555560,Israel - Ligat Ha'al,Ironi Kiryat Shmona - Maccabi Tel Aviv,51,1-1,,Maccabi Tel Aviv,,düşük,,,evet,isabet,59,0.514,0.475,baski,0.04293,0.04383,2.0,100,2041,uyarı,66,8/10,nötr,+7%,,,,,,0.04502,,,,,,,,,
 2026-12-01,1555556,Israel - Ligat Ha'al,Hapoel Katamon - Hapoel Haifa,71,1-1,,Hapoel Haifa,,düşük,,,evet,isabet,80,0.409,0.429,baski,0.03737,0.03851,2.21,121,2042,uyarı,86,6/10,nötr,+215%,,,,,,0.03663,,,,,,,,,
 2026-12-01,1648188,Netherlands - KNVB Beker,AFC Amsterdam - Purmersteijn,37,0-0,,AFC Amsterdam,,düşük,,,evet,ıska,,0.344,0.287,baski,0.03376,0.0355,3.31,-100,2043,uyarı,45,7/10,lehte,-2%,,,,,,0.03499,,,,,,,,,
-2026-12-01,1648352,Germany - DFB Pokal,Bayern München - Hertha BSC,9,1-0,,1,,yüksek,,,evet,bekliyor,,0.589,0.463,kart,0.02974,,,,,,3.5,7/20,,,,,,2.0,0.177,,,,Güçlü,2.0,3070,acik,,,
+2026-12-01,1648352,Germany - DFB Pokal,Bayern München - Hertha BSC,9,1-0,,1,,yüksek,,,evet,bekliyor,,0.589,0.463,kart,0.02974,0.02909,,,2044,,3.5,7/20,aleyhte,,,,,2.0,0.177,0.03046,0.03008,,Güçlü,2.0,3070,acik,,,
+2026-12-01,1645558,Bolivia - Primera División,Real Oruro - ABB,46,0-2,,3,,orta,,,evet,bekliyor,,0.579,0.485,korner,0.09567,,,,,,7.5,10/14,,,,,,2.0,0.158,,,,Güçlü,1.5,2300,acik,,,
+2026-12-01,1645558,Bolivia - Primera División,Real Oruro - ABB,46,0-2,,ABB,,düşük,,,evet,bekliyor,,0.787,,baski,,,,,,,61,5/10,,,,,,,,,,,,,,,,,

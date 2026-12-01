@@ -5962,7 +5962,8 @@
     "dep": "FC Aarau",
     "lig": "Switzerland - Schweizer Cup",
     "etiket": "3.5 Alt",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "1-0"
    },
    {
     "tur": "alt35",
@@ -6287,12 +6288,16 @@
     "dep": "Levante",
     "lig": "Spain - Copa del Rey",
     "etiket": "KG Var",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "2-0",
+    "neden": "Levante gol atamadı (2-0). Şutlar 9-4, isabetli 2-2."
    }
   ],
-  "sonuc": "bekliyor",
+  "sonuc": "ıska",
   "tg": 2022,
-  "yatti": true
+  "yatti": true,
+  "oran_gercek": 2.76,
+  "kar": -100
  },
  {
   "tarih": "2026-12-01",
@@ -6424,7 +6429,8 @@
     "dep": "Racing Santander",
     "lig": "Spain - Copa del Rey",
     "etiket": "KG Var",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "3-1"
    },
    {
     "tur": "korner",
