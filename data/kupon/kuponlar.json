@@ -7118,11 +7118,14 @@
     "dep": "Raków Częstochowa",
     "lig": "Poland - Cup",
     "etiket": "KG Var",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "3-2"
    }
   ],
-  "sonuc": "bekliyor",
-  "tg": 2113
+  "sonuc": "isabet",
+  "tg": 2113,
+  "oran_gercek": 2.68,
+  "kar": 168
  },
  {
   "tarih": "2026-12-02",
