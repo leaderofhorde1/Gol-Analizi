@@ -6516,5 +6516,390 @@
   "tg": 2024,
   "oran_gercek": 3.94,
   "kar": -100
+ },
+ {
+  "tarih": "2026-12-02",
+  "id": "2026-12-02-alt",
+  "parti": 10,
+  "tur": "alt",
+  "baslik": "🧊 Alt kuponu",
+  "oran": 3.56,
+  "p_piyasa": 0.231,
+  "bacaklar": [
+   {
+    "tur": "alt35",
+    "oran": 1.4,
+    "p": 0.6626506024096386,
+    "cizgi": 3.5,
+    "form_ev": [
+     8,
+     10
+    ],
+    "form_dep": [
+     9,
+     10
+    ],
+    "oran_form": 0.85,
+    "h2h": null,
+    "sira_puan": 0.3861,
+    "fixture_id": "1649101",
+    "saat": "13:30",
+    "ts": 1796207400,
+    "mac": "Keçiörengücü - Mardin 1969",
+    "ev": "Keçiörengücü",
+    "dep": "Mardin 1969",
+    "lig": "Turkey - Türkiye Kupası",
+    "etiket": "3.5 Alt",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "alt25",
+    "oran": 1.57,
+    "p": 0.5994897959183673,
+    "cizgi": 2.5,
+    "form_ev": [
+     9,
+     9
+    ],
+    "form_dep": [
+     8,
+     9
+    ],
+    "oran_form": 0.9444444444444444,
+    "h2h": null,
+    "sira_puan": 0.5248,
+    "fixture_id": "1642656",
+    "saat": "16:00",
+    "ts": 1796216400,
+    "mac": "Ilisiakos - Asteras Magoula",
+    "ev": "Ilisiakos",
+    "dep": "Asteras Magoula",
+    "lig": "Greece - Gamma Ethniki - Group 9",
+    "etiket": "2.5 Alt",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "alt25",
+    "oran": 1.62,
+    "p": 0.5813953488372093,
+    "cizgi": 2.5,
+    "form_ev": [
+     8,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.8,
+    "h2h": [
+     5,
+     5
+    ],
+    "sira_puan": 0.393,
+    "fixture_id": "1590109",
+    "saat": "20:30",
+    "ts": 1796232600,
+    "mac": "Teuta Durrës - Vllaznia Shkodër",
+    "ev": "Teuta Durrës",
+    "dep": "Vllaznia Shkodër",
+    "lig": "Albania - Superliga",
+    "etiket": "2.5 Alt",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": 2096
+ },
+ {
+  "tarih": "2026-12-02",
+  "id": "2026-12-02-gol",
+  "parti": 10,
+  "tur": "gol",
+  "baslik": "🎯 Gol kuponu",
+  "oran": 2.63,
+  "p_piyasa": 0.304,
+  "bacaklar": [
+   {
+    "tur": "ust15",
+    "oran": 1.18,
+    "p": 0.7922535211267606,
+    "cizgi": 1.5,
+    "form_ev": [
+     10,
+     10
+    ],
+    "form_dep": [
+     10,
+     10
+    ],
+    "oran_form": 1.0,
+    "h2h": [
+     1,
+     1
+    ],
+    "sira_puan": 0.4454,
+    "fixture_id": "1649108",
+    "saat": "13:30",
+    "ts": 1796207400,
+    "mac": "Sivasspor - Muğlaspor",
+    "ev": "Sivasspor",
+    "dep": "Muğlaspor",
+    "lig": "Turkey - Türkiye Kupası",
+    "etiket": "1.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "kg",
+    "oran": 1.83,
+    "p": 0.5,
+    "cizgi": null,
+    "form_ev": [
+     6,
+     10
+    ],
+    "form_dep": [
+     9,
+     10
+    ],
+    "oran_form": 0.75,
+    "h2h": [
+     1,
+     1
+    ],
+    "sira_puan": 0.4,
+    "fixture_id": "1635515",
+    "saat": "20:00",
+    "ts": 1796230800,
+    "mac": "Kalamata - PAOK",
+    "ev": "Kalamata",
+    "dep": "PAOK",
+    "lig": "Greece - Cup",
+    "etiket": "KG Var",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust15",
+    "oran": 1.22,
+    "p": 0.7662835249042146,
+    "cizgi": 1.5,
+    "form_ev": [
+     10,
+     10
+    ],
+    "form_dep": [
+     9,
+     10
+    ],
+    "oran_form": 0.95,
+    "h2h": [
+     4,
+     5
+    ],
+    "sira_puan": 0.4136,
+    "fixture_id": "1651665",
+    "saat": "20:30",
+    "ts": 1796232600,
+    "mac": "AD Ceuta FC - Cadiz",
+    "ev": "AD Ceuta FC",
+    "dep": "Cadiz",
+    "lig": "Spain - Copa del Rey",
+    "etiket": "1.5 Üst",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": null
+ },
+ {
+  "tarih": "2026-12-02",
+  "id": "2026-12-02-ust",
+  "parti": 10,
+  "tur": "ust",
+  "baslik": "⚽ Üst kuponu",
+  "oran": 3.3,
+  "p_piyasa": 0.246,
+  "bacaklar": [
+   {
+    "tur": "ust25",
+    "oran": 1.44,
+    "p": 0.645320197044335,
+    "cizgi": 2.5,
+    "form_ev": [
+     7,
+     7
+    ],
+    "form_dep": [
+     5,
+     7
+    ],
+    "oran_form": 0.8571428571428571,
+    "h2h": [
+     2,
+     3
+    ],
+    "sira_puan": 0.4054,
+    "fixture_id": "1639115",
+    "saat": "14:00",
+    "ts": 1796209200,
+    "mac": "Davao Aguilas - Kaya",
+    "ev": "Davao Aguilas",
+    "dep": "Kaya",
+    "lig": "Philippines - PFL",
+    "etiket": "2.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust25",
+    "oran": 1.53,
+    "p": 0.6106870229007634,
+    "cizgi": 2.5,
+    "form_ev": [
+     7,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.75,
+    "h2h": null,
+    "sira_puan": 0.3225,
+    "fixture_id": "1649100",
+    "saat": "15:30",
+    "ts": 1796214600,
+    "mac": "Karacabey Belediyespor - Çorum FK",
+    "ev": "Karacabey Belediyespor",
+    "dep": "Çorum FK",
+    "lig": "Turkey - Türkiye Kupası",
+    "etiket": "2.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust25",
+    "oran": 1.5,
+    "p": 0.625,
+    "cizgi": 2.5,
+    "form_ev": [
+     10,
+     10
+    ],
+    "form_dep": [
+     6,
+     10
+    ],
+    "oran_form": 0.8,
+    "h2h": [
+     2,
+     3
+    ],
+    "sira_puan": 0.3625,
+    "fixture_id": "1648049",
+    "saat": "16:30",
+    "ts": 1796218200,
+    "mac": "Sampdoria U19 - Renate U19",
+    "ev": "Sampdoria U19",
+    "dep": "Renate U19",
+    "lig": "Italy - Coppa Italia Primavera",
+    "etiket": "2.5 Üst",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": null
+ },
+ {
+  "tarih": "2026-12-02",
+  "id": "2026-12-02-karisik",
+  "parti": 10,
+  "tur": "karisik",
+  "baslik": "🎲 Karışık kupon",
+  "oran": 2.55,
+  "p_piyasa": 0.326,
+  "bacaklar": [
+   {
+    "tur": "ust15",
+    "oran": 1.22,
+    "p": 0.7662835249042146,
+    "cizgi": 1.5,
+    "form_ev": [
+     8,
+     10
+    ],
+    "form_dep": [
+     10,
+     10
+    ],
+    "oran_form": 0.9,
+    "h2h": null,
+    "sira_puan": 0.3636,
+    "fixture_id": "1649107",
+    "saat": "13:30",
+    "ts": 1796207400,
+    "mac": "Silivrispor - Bursaspor",
+    "ev": "Silivrispor",
+    "dep": "Bursaspor",
+    "lig": "Turkey - Türkiye Kupası",
+    "etiket": "1.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "alt25",
+    "oran": 1.57,
+    "p": 0.5994897959183673,
+    "cizgi": 2.5,
+    "form_ev": [
+     7,
+     10
+    ],
+    "form_dep": [
+     9,
+     10
+    ],
+    "oran_form": 0.8,
+    "h2h": null,
+    "sira_puan": 0.3804,
+    "fixture_id": "1642535",
+    "saat": "16:00",
+    "ts": 1796216400,
+    "mac": "Amfiali - Apollon Kalyt.",
+    "ev": "Amfiali",
+    "dep": "Apollon Kalyt.",
+    "lig": "Greece - Gamma Ethniki - Group 8",
+    "etiket": "2.5 Alt",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "alt35",
+    "oran": 1.33,
+    "p": 0.7096069868995633,
+    "cizgi": 3.5,
+    "form_ev": [
+     8,
+     10
+    ],
+    "form_dep": [
+     9,
+     10
+    ],
+    "oran_form": 0.85,
+    "h2h": [
+     4,
+     5
+    ],
+    "sira_puan": 0.3533,
+    "fixture_id": "1648204",
+    "saat": "20:00",
+    "ts": 1796230800,
+    "mac": "Odra Opole - Ruch Chorzów",
+    "ev": "Odra Opole",
+    "dep": "Ruch Chorzów",
+    "lig": "Poland - Cup",
+    "etiket": "3.5 Alt",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": null
  }
 ]
