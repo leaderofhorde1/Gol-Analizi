@@ -6996,7 +6996,9 @@
     "dep": "Castellón",
     "lig": "Spain - Copa del Rey",
     "etiket": "3.5 Alt",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "0-4",
+    "neden": "En fazla 3 gol olmalıydı, maçta 4 gol oldu (0-4). Gol dakikaları: 41' Castellón, 49' Castellón, 57' Castellón, 69' Castellón. Bahsi kaybettiren 4. gol 69. dakikada geldi."
    },
    {
     "tur": "alt25",
@@ -7026,7 +7028,8 @@
    }
   ],
   "sonuc": "bekliyor",
-  "tg": 2112
+  "tg": 2112,
+  "yatti": true
  },
  {
   "tarih": "2026-12-02",
@@ -7088,7 +7091,8 @@
     "dep": "Tenerife",
     "lig": "Spain - Copa del Rey",
     "etiket": "1.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "1-2"
    },
    {
     "tur": "kg",
@@ -7183,7 +7187,9 @@
     "dep": "Anderlecht U21",
     "lig": "World - Premier League International Cup",
     "etiket": "2.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "0-1",
+    "neden": "3 gol gerekiyordu, maçta 1 gol oldu (0-1). Şutlar 0-0, isabetli 0-0."
    },
    {
     "tur": "ust25",
@@ -7209,11 +7215,15 @@
     "dep": "Quick Boys",
     "lig": "Netherlands - KNVB Beker",
     "etiket": "2.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "2-0",
+    "neden": "3 gol gerekiyordu, maçta 2 gol oldu (2-0). Şutlar 15-17, isabetli 7-3. Takımlar pozisyona girdi ama golü bulamadı."
    }
   ],
-  "sonuc": "bekliyor",
-  "tg": 2114
+  "sonuc": "ıska",
+  "tg": 2114,
+  "oran_gercek": 2.2,
+  "kar": -100
  },
  {
   "tarih": "2026-12-02",
