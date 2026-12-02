@@ -7326,11 +7326,14 @@
     "dep": "Sporting CP B",
     "lig": "Portugal - Segunda Liga",
     "etiket": "1.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "1-1"
    }
   ],
-  "sonuc": "bekliyor",
+  "sonuc": "ıska",
   "tg": 2115,
-  "yatti": true
+  "yatti": true,
+  "oran_gercek": 3.09,
+  "kar": -100
  }
 ]
