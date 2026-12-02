@@ -6918,11 +6918,14 @@
     "dep": "Ruch Chorzów",
     "lig": "Poland - Cup",
     "etiket": "3.5 Alt",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "1-1"
    }
   ],
-  "sonuc": "bekliyor",
-  "tg": 2099
+  "sonuc": "isabet",
+  "tg": 2099,
+  "oran_gercek": 2.55,
+  "kar": 155
  },
  {
   "tarih": "2026-12-02",
