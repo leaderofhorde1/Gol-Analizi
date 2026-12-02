@@ -547,10 +547,10 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-12-02,1648394,11:30,Indonesia - League Cup Indonesia,PSIM Yogyakarta - Persikad Depok FC,1x2:dep,Deplasman,5.75,3.3,0.426,0.156,0.272,isabet,0-4,230
 2026-12-02,1653465,11:30,World - Friendlies Women,Bhutan W - Indonesia W,1x2:ev,Ev sahibi,6.0,5.25,0.125,0.15,0.171,ıska,0-0,-100
 2026-12-02,1645470,11:35,World - Friendlies Women,Australia W - Colombia W,1x2:ev,Ev sahibi,1.85,1.55,0.162,0.493,0.59,ıska,1-1,-100
-2026-12-02,1551502,14:00,Macedonia - First League,Shkendija - Aresimi,1x2:dep,Deplasman,15.0,13.0,0.133,0.061,0.073,bekliyor,,
-2026-12-02,1551503,14:00,Macedonia - First League,Struga - Tikveš,1x2:dep,Deplasman,4.0,3.25,0.188,0.224,0.274,bekliyor,,
+2026-12-02,1551502,14:00,Macedonia - First League,Shkendija - Aresimi,1x2:dep,Deplasman,15.0,13.0,0.133,0.061,0.073,ıska,0-0,-100
+2026-12-02,1551503,14:00,Macedonia - First League,Struga - Tikveš,1x2:dep,Deplasman,4.0,3.25,0.188,0.224,0.274,ıska,1-0,-100
 2026-12-02,1635030,13:00,Vietnam - V.League 2,Sanna Khanh Hoa - Ho Chi Minh,1x2:ev,Ev sahibi,2.5,2.1,0.16,0.356,0.424,ıska,2-2,-100
-2026-12-02,1639115,14:00,Philippines - PFL,Davao Aguilas - Kaya,1x2:ev,Ev sahibi,4.33,3.75,0.134,0.208,0.24,bekliyor,,
+2026-12-02,1639115,14:00,Philippines - PFL,Davao Aguilas - Kaya,1x2:ev,Ev sahibi,4.33,3.75,0.134,0.208,0.24,ıska,0-2,-100
 2026-12-02,1649107,13:30,Turkey - Türkiye Kupası,Silivrispor - Bursaspor,1x2:ev,Ev sahibi,4.2,3.6,0.143,0.213,0.248,ıska,2-7,-100
 2026-12-02,1639314,15:00,Croatia - Cup,Slavonija Požega - HNK Hajduk Split,ou:alt,Alt 2.5,3.4,2.75,0.191,0.277,0.337,bekliyor,,
 2026-12-02,1639314,15:00,Croatia - Cup,Slavonija Požega - HNK Hajduk Split,1x2:ev,Ev sahibi,19.0,15.0,0.211,0.049,0.062,bekliyor,,
@@ -558,7 +558,7 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-12-02,1648462,15:00,Azerbaijan - Cup,Qabala - Şahdağ,1x2:ev,Ev sahibi,1.95,1.67,0.144,0.469,0.549,bekliyor,,
 2026-12-02,1649001,15:00,World - Friendlies Women,Montenegro W - Moldova W,ou:ust,Üst 2.5,1.65,1.4,0.152,0.571,0.663,bekliyor,,
 2026-12-02,1649087,15:00,Turkey - Türkiye Kupası,Antalyaspor - Bursa Yıldırımspor,ou:alt,Alt 2.5,3.4,2.6,0.235,0.281,0.363,bekliyor,,
-2026-12-02,1551502,14:00,Macedonia - First League,Shkendija - Aresimi,1x2:x,Beraberlik,8.0,7.0,0.125,0.114,0.134,bekliyor,,
+2026-12-02,1551502,14:00,Macedonia - First League,Shkendija - Aresimi,1x2:x,Beraberlik,8.0,7.0,0.125,0.114,0.134,isabet,0-0,600
 2026-12-02,1590106,15:30,Albania - Superliga,Laci - Dinamo Tirana,1x2:dep,Deplasman,2.62,2.2,0.16,0.344,0.408,bekliyor,,
 2026-12-02,1620216,16:00,Greece - Gamma Ethniki - Group 3,Doxa Mascholouriou - PAS Giannina,1x2:dep,Deplasman,2.3,1.7,0.261,0.389,0.533,bekliyor,,
 2026-12-02,1628400,15:30,Albania - 1st Division,Bylis - Oriku,ou:ust,Üst 2.5,1.7,1.4,0.176,0.553,0.663,bekliyor,,
