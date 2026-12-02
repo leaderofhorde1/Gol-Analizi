@@ -6811,12 +6811,16 @@
     "dep": "Renate U19",
     "lig": "Italy - Coppa Italia Primavera",
     "etiket": "2.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "1-0",
+    "neden": "3 gol gerekiyordu, maçta 1 gol oldu (1-0)."
    }
   ],
-  "sonuc": "bekliyor",
+  "sonuc": "ıska",
   "tg": 2098,
-  "yatti": true
+  "yatti": true,
+  "oran_gercek": 3.3,
+  "kar": -100
  },
  {
   "tarih": "2026-12-02",
