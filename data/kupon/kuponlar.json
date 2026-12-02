@@ -6683,7 +6683,8 @@
     "dep": "PAOK",
     "lig": "Greece - Cup",
     "etiket": "KG Var",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "2-2"
    },
    {
     "tur": "ust15",
@@ -7239,7 +7240,9 @@
     "dep": "Velež",
     "lig": "Bosnia - Premijer Liga",
     "etiket": "2.5 Alt",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "4-2",
+    "neden": "En fazla 2 gol olmalıydı, maçta 6 gol oldu (4-2). Gol dakikaları: 19' FK Sarajevo, 43' FK Sarajevo, 47' FK Sarajevo, 56' Velež, 59' FK Sarajevo, 88' Velež. Bahsi kaybettiren 3. gol 47. dakikada geldi."
    },
    {
     "tur": "kg",
@@ -7301,6 +7304,7 @@
    }
   ],
   "sonuc": "bekliyor",
-  "tg": 2115
+  "tg": 2115,
+  "yatti": true
  }
 ]

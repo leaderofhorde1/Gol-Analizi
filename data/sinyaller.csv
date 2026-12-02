@@ -1227,4 +1227,4 @@ tarih,fixture_id,lig,mac,dakika,skor,taraf,baski,baski_rakip,guven,ai_onay,ai_yo
 2026-12-02,1560051,Czech-Republic - Czech Liga,Slovan Liberec - Baník Ostrava,47,1-0,,5,,orta,,,evet,bekliyor,,0.671,0.577,korner,0.10849,0.11121,,,2120,,9.5,9/14,nötr,,,,,1.615,0.084,0.11087,olay,olay,Güçlü,1.5,4120,acik,,,
 2026-12-02,1576531,Portugal - Segunda Liga,Benfica B - AVS,18,1-0,,AVS,,düşük,,,evet,ıska,,0.413,0.402,baski,0.03425,0.03437,2.36,-100,2121,uyarı,33,7/10,nötr,+14%,,,,,,0.03517,0.03396,0.03486,,,,,,,
 2026-12-02,1570561,Spain - La Liga,Real Sociedad - Real Madrid,27,0-0,,Real Madrid,,düşük,,,evet,ıska,,0.49,0.442,baski,0.03885,0.04198,2.15,-100,2122,uyarı,42,7/10,lehte,+2%,,,,,,0.04004,0.04111,0.0409,,,,,,,
-2026-12-02,1648195,Netherlands - KNVB Beker,Heerenveen - De Treffers,46,2-0,,Heerenveen,,yüksek,,,evet,bekliyor,,0.605,0.504,baski,0.04669,0.04946,,,2123,,61,8/10,lehte,+6%,,,,,,0.04872,,,,,,,,,
+2026-12-02,1648195,Netherlands - KNVB Beker,Heerenveen - De Treffers,46,2-0,,Heerenveen,,yüksek,,,evet,isabet,59,0.605,0.504,baski,0.04669,0.04946,1.88,88,2123,uyarı,61,8/10,lehte,+6%,,,,,,0.04872,0.05064,,,,,,,,
