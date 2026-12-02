@@ -6912,5 +6912,387 @@
   ],
   "sonuc": "bekliyor",
   "tg": 2099
+ },
+ {
+  "tarih": "2026-12-02",
+  "id": "2026-12-02-alt-18",
+  "parti": 18,
+  "tur": "alt",
+  "baslik": "🧊 Alt kuponu (akşam)",
+  "oran": 3.85,
+  "p_piyasa": 0.215,
+  "bacaklar": [
+   {
+    "tur": "alt25",
+    "oran": 1.53,
+    "p": 0.6086956521739131,
+    "cizgi": 2.5,
+    "form_ev": [
+     7,
+     10
+    ],
+    "form_dep": [
+     7,
+     9
+    ],
+    "oran_form": 0.7368421052631579,
+    "h2h": [
+     1,
+     2
+    ],
+    "sira_puan": 0.3108,
+    "fixture_id": "1632479",
+    "saat": "19:30",
+    "ts": 1796229000,
+    "mac": "Rayon Sports - Mukura",
+    "ev": "Rayon Sports",
+    "dep": "Mukura",
+    "lig": "Rwanda - National Soccer League",
+    "etiket": "2.5 Alt",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "alt35",
+    "oran": 1.36,
+    "p": 0.6880733944954128,
+    "cizgi": 3.5,
+    "form_ev": [
+     9,
+     10
+    ],
+    "form_dep": [
+     9,
+     10
+    ],
+    "oran_form": 0.9,
+    "h2h": [
+     1,
+     2
+    ],
+    "sira_puan": 0.4183,
+    "fixture_id": "1651666",
+    "saat": "22:00",
+    "ts": 1796238000,
+    "mac": "Cultural Leonesa - Castellón",
+    "ev": "Cultural Leonesa",
+    "dep": "Castellón",
+    "lig": "Spain - Copa del Rey",
+    "etiket": "3.5 Alt",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "alt25",
+    "oran": 1.85,
+    "p": 0.513157894736842,
+    "cizgi": 2.5,
+    "form_ev": [
+     8,
+     10
+    ],
+    "form_dep": [
+     6,
+     10
+    ],
+    "oran_form": 0.7,
+    "h2h": null,
+    "sira_puan": 0.3408,
+    "fixture_id": "1651675",
+    "saat": "23:00",
+    "ts": 1796241600,
+    "mac": "Rayo Majadahonda - Mallorca",
+    "ev": "Rayo Majadahonda",
+    "dep": "Mallorca",
+    "lig": "Spain - Copa del Rey",
+    "etiket": "2.5 Alt",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": 2112
+ },
+ {
+  "tarih": "2026-12-02",
+  "id": "2026-12-02-gol-18",
+  "parti": 18,
+  "tur": "gol",
+  "baslik": "🎯 Gol kuponu (akşam)",
+  "oran": 2.68,
+  "p_piyasa": 0.299,
+  "bacaklar": [
+   {
+    "tur": "ust15",
+    "oran": 1.22,
+    "p": 0.7662835249042146,
+    "cizgi": 1.5,
+    "form_ev": [
+     9,
+     10
+    ],
+    "form_dep": [
+     10,
+     10
+    ],
+    "oran_form": 0.95,
+    "h2h": null,
+    "sira_puan": 0.4136,
+    "fixture_id": "1651679",
+    "saat": "21:00",
+    "ts": 1796234400,
+    "mac": "Sant Andreu - Eibar",
+    "ev": "Sant Andreu",
+    "dep": "Eibar",
+    "lig": "Spain - Copa del Rey",
+    "etiket": "1.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust15",
+    "oran": 1.4,
+    "p": 0.6626506024096386,
+    "cizgi": 1.5,
+    "form_ev": [
+     9,
+     10
+    ],
+    "form_dep": [
+     9,
+     10
+    ],
+    "oran_form": 0.9,
+    "h2h": null,
+    "sira_puan": 0.4361,
+    "fixture_id": "1651667",
+    "saat": "22:00",
+    "ts": 1796238000,
+    "mac": "Eldense - Tenerife",
+    "ev": "Eldense",
+    "dep": "Tenerife",
+    "lig": "Spain - Copa del Rey",
+    "etiket": "1.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "kg",
+    "oran": 1.57,
+    "p": 0.5890052356020942,
+    "cizgi": null,
+    "form_ev": [
+     7,
+     10
+    ],
+    "form_dep": [
+     9,
+     10
+    ],
+    "oran_form": 0.8,
+    "h2h": null,
+    "sira_puan": 0.3877,
+    "fixture_id": "1648205",
+    "saat": "23:00",
+    "ts": 1796241600,
+    "mac": "Polonia Warszawa - Raków Częstochowa",
+    "ev": "Polonia Warszawa",
+    "dep": "Raków Częstochowa",
+    "lig": "Poland - Cup",
+    "etiket": "KG Var",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": 2113
+ },
+ {
+  "tarih": "2026-12-02",
+  "id": "2026-12-02-ust-18",
+  "parti": 18,
+  "tur": "ust",
+  "baslik": "⚽ Üst kuponu (akşam)",
+  "oran": 3.17,
+  "p_piyasa": 0.256,
+  "bacaklar": [
+   {
+    "tur": "ust25",
+    "oran": 1.44,
+    "p": 0.645320197044335,
+    "cizgi": 2.5,
+    "form_ev": [
+     8,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.8,
+    "h2h": null,
+    "sira_puan": 0.3483,
+    "fixture_id": "1623290",
+    "saat": "22:00",
+    "ts": 1796238000,
+    "mac": "Tottenham Hotspur U21 - Borussia M'gladbach II",
+    "ev": "Tottenham Hotspur U21",
+    "dep": "Borussia M'gladbach II",
+    "lig": "World - Premier League International Cup",
+    "etiket": "2.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust25",
+    "oran": 1.4,
+    "p": 0.6626506024096386,
+    "cizgi": 2.5,
+    "form_ev": [
+     9,
+     10
+    ],
+    "form_dep": [
+     7,
+     10
+    ],
+    "oran_form": 0.8,
+    "h2h": [
+     1,
+     1
+    ],
+    "sira_puan": 0.3361,
+    "fixture_id": "1623282",
+    "saat": "22:00",
+    "ts": 1796238000,
+    "mac": "Sunderland U21 - Anderlecht U21",
+    "ev": "Sunderland U21",
+    "dep": "Anderlecht U21",
+    "lig": "World - Premier League International Cup",
+    "etiket": "2.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust25",
+    "oran": 1.57,
+    "p": 0.5994897959183673,
+    "cizgi": 2.5,
+    "form_ev": [
+     9,
+     10
+    ],
+    "form_dep": [
+     6,
+     10
+    ],
+    "oran_form": 0.75,
+    "h2h": null,
+    "sira_puan": 0.3304,
+    "fixture_id": "1648191",
+    "saat": "22:00",
+    "ts": 1796238000,
+    "mac": "FC Eindhoven - Quick Boys",
+    "ev": "FC Eindhoven",
+    "dep": "Quick Boys",
+    "lig": "Netherlands - KNVB Beker",
+    "etiket": "2.5 Üst",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": 2114
+ },
+ {
+  "tarih": "2026-12-02",
+  "id": "2026-12-02-karisik-18",
+  "parti": 18,
+  "tur": "karisik",
+  "baslik": "🎲 Karışık kupon (akşam)",
+  "oran": 3.09,
+  "p_piyasa": 0.268,
+  "bacaklar": [
+   {
+    "tur": "alt25",
+    "oran": 1.65,
+    "p": 0.5714285714285715,
+    "cizgi": 2.5,
+    "form_ev": [
+     7,
+     10
+    ],
+    "form_dep": [
+     7,
+     10
+    ],
+    "oran_form": 0.7,
+    "h2h": [
+     5,
+     7
+    ],
+    "sira_puan": 0.3,
+    "fixture_id": "1635114",
+    "saat": "20:00",
+    "ts": 1796230800,
+    "mac": "FK Sarajevo - Velež",
+    "ev": "FK Sarajevo",
+    "dep": "Velež",
+    "lig": "Bosnia - Premijer Liga",
+    "etiket": "2.5 Alt",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "kg",
+    "oran": 1.5,
+    "p": 0.625,
+    "cizgi": null,
+    "form_ev": [
+     8,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.8,
+    "h2h": [
+     3,
+     3
+    ],
+    "sira_puan": 0.3625,
+    "fixture_id": "1570561",
+    "saat": "21:00",
+    "ts": 1796234400,
+    "mac": "Real Sociedad - Real Madrid",
+    "ev": "Real Sociedad",
+    "dep": "Real Madrid",
+    "lig": "Spain - La Liga",
+    "etiket": "KG Var",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust15",
+    "oran": 1.25,
+    "p": 0.75,
+    "cizgi": 1.5,
+    "form_ev": [
+     8,
+     10
+    ],
+    "form_dep": [
+     10,
+     10
+    ],
+    "oran_form": 0.9,
+    "h2h": [
+     1,
+     2
+    ],
+    "sira_puan": 0.375,
+    "fixture_id": "1576533",
+    "saat": "23:15",
+    "ts": 1796242500,
+    "mac": "União de Leiria - Sporting CP B",
+    "ev": "União de Leiria",
+    "dep": "Sporting CP B",
+    "lig": "Portugal - Segunda Liga",
+    "etiket": "1.5 Üst",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": 2115
  }
 ]
