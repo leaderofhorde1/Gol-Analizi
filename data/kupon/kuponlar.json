@@ -6550,7 +6550,9 @@
     "dep": "Mardin 1969",
     "lig": "Turkey - Türkiye Kupası",
     "etiket": "3.5 Alt",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "4-1",
+    "neden": "En fazla 3 gol olmalıydı, maçta 5 gol oldu (4-1). Gol dakikaları: 16' Keçiörengücü, 38' Mardin 1969, 68' Keçiörengücü, 76' Keçiörengücü, 84' Keçiörengücü. Bahsi kaybettiren 4. gol 76. dakikada geldi."
    },
    {
     "tur": "alt25",
@@ -6609,7 +6611,8 @@
    }
   ],
   "sonuc": "bekliyor",
-  "tg": 2096
+  "tg": 2096,
+  "yatti": true
  },
  {
   "tarih": "2026-12-02",
@@ -6647,7 +6650,9 @@
     "dep": "Muğlaspor",
     "lig": "Turkey - Türkiye Kupası",
     "etiket": "1.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "1-0",
+    "neden": "2 gol gerekiyordu, maçta 1 gol oldu (1-0)."
    },
    {
     "tur": "kg",
@@ -6709,7 +6714,8 @@
    }
   ],
   "sonuc": "bekliyor",
-  "tg": 2097
+  "tg": 2097,
+  "yatti": true
  },
  {
   "tarih": "2026-12-02",
@@ -6841,7 +6847,8 @@
     "dep": "Bursaspor",
     "lig": "Turkey - Türkiye Kupası",
     "etiket": "1.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "2-7"
    },
    {
     "tur": "alt25",
