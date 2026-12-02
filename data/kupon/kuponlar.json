@@ -6716,12 +6716,15 @@
     "dep": "Cadiz",
     "lig": "Spain - Copa del Rey",
     "etiket": "1.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "1-1"
    }
   ],
-  "sonuc": "bekliyor",
+  "sonuc": "ıska",
   "tg": 2097,
-  "yatti": true
+  "yatti": true,
+  "oran_gercek": 2.63,
+  "kar": -100
  },
  {
   "tarih": "2026-12-02",
@@ -7058,7 +7061,8 @@
     "dep": "Eibar",
     "lig": "Spain - Copa del Rey",
     "etiket": "1.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "3-0"
    },
    {
     "tur": "ust15",
@@ -7278,7 +7282,9 @@
     "dep": "Real Madrid",
     "lig": "Spain - La Liga",
     "etiket": "KG Var",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "0-4",
+    "neden": "Real Sociedad gol atamadı (0-4). Şutlar 8-16, isabetli 3-9, xG 0.3-1.8."
    },
    {
     "tur": "ust15",
