@@ -6609,12 +6609,15 @@
     "dep": "Vllaznia Shkodër",
     "lig": "Albania - Superliga",
     "etiket": "2.5 Alt",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "2-0"
    }
   ],
-  "sonuc": "bekliyor",
+  "sonuc": "ıska",
   "tg": 2096,
-  "yatti": true
+  "yatti": true,
+  "oran_gercek": 3.56,
+  "kar": -100
  },
  {
   "tarih": "2026-12-02",
@@ -7143,7 +7146,8 @@
     "dep": "Borussia M'gladbach II",
     "lig": "World - Premier League International Cup",
     "etiket": "2.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "iptal",
+    "skor": ""
    },
    {
     "tur": "ust25",

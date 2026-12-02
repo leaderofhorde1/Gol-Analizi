@@ -573,7 +573,7 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-12-02,1648048,17:00,Italy - Coppa Italia Primavera,Napoli U19 - Bari U19,1x2:ev,Ev sahibi,2.1,1.73,0.176,0.429,0.521,ıska,1-1,-100
 2026-12-02,1648049,16:30,Italy - Coppa Italia Primavera,Sampdoria U19 - Renate U19,1x2:ev,Ev sahibi,1.62,1.42,0.123,0.549,0.631,isabet,1-0,42
 2026-12-02,1651868,17:30,Serbia - Cup,Radnik Surdulica - Grafičar,1x2:dep,Deplasman,6.25,4.75,0.24,0.144,0.189,ıska,2-1,-100
-2026-12-02,1632287,20:30,Romania - Cupa României,FC Politehnica Timisoara - Corvinul Hunedoara,1x2:dep,Deplasman,1.42,1.22,0.141,0.642,0.744,bekliyor,,
+2026-12-02,1632287,20:30,Romania - Cupa României,FC Politehnica Timisoara - Corvinul Hunedoara,1x2:dep,Deplasman,1.42,1.22,0.141,0.642,0.744,ıska,1-1,-100
 2026-12-02,1648357,20:00,Germany - DFB Pokal,1. FC Kaiserslautern - SC Freiburg,ou:alt,Alt 2.5,2.35,2.0,0.149,0.401,0.474,ıska,1-2,-100
 2026-12-02,1645895,20:00,Cameroon - Elite One,Unisport Bafang - Cotonsport,1x2:dep,Deplasman,2.62,2.25,0.141,0.341,0.394,ıska,0-0,-100
 2026-12-02,1646670,21:00,Switzerland - Schweizer Cup,Stade Lausanne-Ouchy - FC Sion,1x2:ev,Ev sahibi,4.5,3.7,0.178,0.207,0.256,bekliyor,,
@@ -584,3 +584,6 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-12-02,1640308,21:00,Egypt - League Cup,Masr - Wadi Degla,1x2:ev,Ev sahibi,2.7,2.3,0.148,0.333,0.39,bekliyor,,
 2026-12-02,1570555,23:30,Spain - La Liga,Barcelona - Atletico Madrid,kg:yok,KG Yok,2.62,2.25,0.141,0.355,0.411,bekliyor,,
 2026-12-02,1648129,23:15,San-Marino - Campionato,Pennarossa - La Fiorita,1x2:ev,Ev sahibi,7.5,6.5,0.133,0.12,0.139,bekliyor,,
+2026-12-02,1651675,23:00,Spain - Copa del Rey,Rayo Majadahonda - Mallorca,1x2:ev,Ev sahibi,4.33,3.4,0.215,0.217,0.277,bekliyor,,
+2026-12-02,1651680,23:00,Spain - Copa del Rey,Sestao River - Villarreal,ou:alt,Alt 2.5,3.4,2.4,0.294,0.281,0.389,bekliyor,,
+2026-12-02,1651680,23:00,Spain - Copa del Rey,Sestao River - Villarreal,kg:yok,KG Yok,2.05,1.75,0.146,0.453,0.533,bekliyor,,
