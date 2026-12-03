@@ -1304,4 +1304,4 @@ tarih,fixture_id,lig,mac,dakika,skor,taraf,baski,baski_rakip,guven,ai_onay,ai_yo
 2026-12-03,1648193,Netherlands - KNVB Beker,Emmen - Utrecht,70,2-4,,6,,orta,,değer filtresi: fark 0.075 < 0.09,gölge,bekliyor,,0.575,0.5,korner,0.11142,0.11874,,,,,8.5,16/20,nötr,,,,,1.833,0.054,0.11886,0.16953,olay,,,,,,,
 2026-12-03,1648193,Netherlands - KNVB Beker,Emmen - Utrecht,85,2-5,,7,,orta,,,evet,bekliyor,,0.674,0.577,korner,,,,,2220,,7.5,17/20,,,,,,1.615,0.088,,,,Güçlü,1.5,1410,acik,,,
 2026-12-03,1648199,Netherlands - KNVB Beker,Roda - RKAV Volendam,31,1-0,,1-0,,orta,,değer filtresi: fark 0.084 < 0.09,gölge,isabet,33,0.621,0.537,kg,0.03376,,1.73,73,,,,9/10,,,,,,1.727,0.072,,,,,,,,,,
-2026-12-03,1645564,Bolivia - Primera División,San Antonio Bulo Bulo - Gualberto Villarroel SJ,35,1-0,,1-0,,orta,,değer filtresi: fark 0.077 < 0.09,gölge,bekliyor,,0.654,0.577,kg,0.05046,,,,,,,7/10,,+5%,,,,1.615,0.055,0.05223,,,,,,,,,
+2026-12-03,1645564,Bolivia - Primera División,San Antonio Bulo Bulo - Gualberto Villarroel SJ,35,1-0,,1-0,,orta,,değer filtresi: fark 0.077 < 0.09,gölge,isabet,44,0.654,0.577,kg,0.05046,0.05513,1.61,62,,,,7/10,lehte,+5%,,,,1.615,0.055,0.05223,,,,,,,,,
