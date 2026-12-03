@@ -625,8 +625,8 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-12-03,1648199,22:00,Netherlands - KNVB Beker,Roda - RKAV Volendam,ou:alt,Alt 2.5,3.4,2.5,0.265,0.281,0.375,ıska,2-2,-100
 2026-12-03,1648199,22:00,Netherlands - KNVB Beker,Roda - RKAV Volendam,kg:yok,KG Yok,2.5,2.1,0.16,0.375,0.443,ıska,2-2,-100
 2026-12-03,1632289,21:00,Romania - Cupa României,Sporting Lieşti - Chindia Targoviste,1x2:ev,Ev sahibi,5.25,3.2,0.39,0.171,0.279,ıska,3-3,-100
-2026-12-03,1638134,23:00,Italy - Coppa Italia,Juventus - Sassuolo,1x2:dep,Deplasman,10.0,7.5,0.25,0.094,0.123,bekliyor,,
-2026-12-03,1648189,23:00,Netherlands - KNVB Beker,Ajax - Den Bosch,1x2:dep,Deplasman,26.0,19.0,0.269,0.035,0.049,bekliyor,,
+2026-12-03,1638134,23:00,Italy - Coppa Italia,Juventus - Sassuolo,1x2:dep,Deplasman,10.0,7.5,0.25,0.094,0.123,ıska,2-1,-100
+2026-12-03,1648189,23:00,Netherlands - KNVB Beker,Ajax - Den Bosch,1x2:dep,Deplasman,26.0,19.0,0.269,0.035,0.049,ıska,5-2,-100
 2026-12-03,1646673,22:30,Switzerland - Schweizer Cup,Neuchatel Xamax FC - Servette FC,ou:alt,Alt 2.5,2.3,1.95,0.152,0.41,0.487,ıska,0-3,-100
 2026-12-03,1646673,22:30,Switzerland - Schweizer Cup,Neuchatel Xamax FC - Servette FC,kg:yok,KG Yok,2.2,1.83,0.168,0.424,0.5,isabet,0-3,83
 2026-12-03,1623292,22:00,World - Premier League International Cup,Middlesbrough U21 - Monaco U21,1x2:dep,Deplasman,1.83,1.5,0.18,0.493,0.602,isabet,3-4,50
