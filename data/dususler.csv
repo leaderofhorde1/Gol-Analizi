@@ -601,8 +601,8 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-12-03,1649094,15:30,Turkey - Türkiye Kupası,Eyüpspor - Muş Sport Klübü,1x2:dep,Deplasman,3.7,3.25,0.122,0.244,0.275,isabet,1-2,225
 2026-12-03,1649094,15:30,Turkey - Türkiye Kupası,Eyüpspor - Muş Sport Klübü,kg:yok,KG Yok,2.75,2.38,0.135,0.337,0.391,ıska,1-2,-100
 2026-12-03,1630426,15:15,World - AFC Champions League Two,Phnom Penh Crown - Gangwon FC,1x2:ev,Ev sahibi,5.0,4.33,0.134,0.179,0.207,ıska,0-2,-100
-2026-12-03,1642134,16:05,Oman - Professional League,Dhofar - Al-Shabab,1x2:ev,Ev sahibi,5.25,4.5,0.143,0.171,0.2,bekliyor,,
-2026-12-03,1642134,16:05,Oman - Professional League,Dhofar - Al-Shabab,kg:var,KG Var,2.1,1.83,0.129,0.443,0.5,bekliyor,,
+2026-12-03,1642134,16:05,Oman - Professional League,Dhofar - Al-Shabab,1x2:ev,Ev sahibi,5.25,4.5,0.143,0.171,0.2,isabet,1-0,350
+2026-12-03,1642134,16:05,Oman - Professional League,Dhofar - Al-Shabab,kg:var,KG Var,2.1,1.83,0.129,0.443,0.5,ıska,1-0,-100
 2026-12-03,1642538,16:00,Greece - Gamma Ethniki - Group 8,Ionikos - PAO Rouf,1x2:ev,Ev sahibi,2.15,1.73,0.195,0.417,0.52,bekliyor,,
 2026-12-03,1628063,16:00,Iraq - Iraqi League,Al Quwa Al Jawiya - Zakho,1x2:dep,Deplasman,3.2,2.8,0.125,0.281,0.32,ıska,0-0,-100
 2026-12-03,1647212,17:20,Kuwait - Division 1,Burgan - Sporty,1x2:x,Beraberlik,13.0,10.0,0.231,0.072,0.094,bekliyor,,

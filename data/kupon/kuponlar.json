@@ -7633,5 +7633,102 @@
   ],
   "sonuc": "bekliyor",
   "tg": 2186
+ },
+ {
+  "tarih": "2026-12-03",
+  "id": "2026-12-03-gol-18",
+  "parti": 18,
+  "tur": "gol",
+  "baslik": "🎯 Gol kuponu (akşam)",
+  "oran": 3.71,
+  "p_piyasa": 0.22,
+  "bacaklar": [
+   {
+    "tur": "ust15",
+    "oran": 1.33,
+    "p": 0.7096069868995633,
+    "cizgi": 1.5,
+    "form_ev": [
+     9,
+     10
+    ],
+    "form_dep": [
+     9,
+     10
+    ],
+    "oran_form": 0.9,
+    "h2h": [
+     5,
+     7
+    ],
+    "sira_puan": 0.4033,
+    "fixture_id": "1632290",
+    "saat": "21:00",
+    "ts": 1796320800,
+    "mac": "Universitatea Craiova - Dinamo Bucuresti",
+    "ev": "Universitatea Craiova",
+    "dep": "Dinamo Bucuresti",
+    "lig": "Romania - Cupa României",
+    "etiket": "1.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "kg",
+    "oran": 1.67,
+    "p": 0.557029177718833,
+    "cizgi": null,
+    "form_ev": [
+     6,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.7,
+    "h2h": [
+     1,
+     1
+    ],
+    "sira_puan": 0.3101,
+    "fixture_id": "1632281",
+    "saat": "21:00",
+    "ts": 1796320800,
+    "mac": "FC Bacau - FC Voluntari",
+    "ev": "FC Bacau",
+    "dep": "FC Voluntari",
+    "lig": "Romania - Cupa României",
+    "etiket": "KG Var",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "kg",
+    "oran": 1.67,
+    "p": 0.557029177718833,
+    "cizgi": null,
+    "form_ev": [
+     7,
+     10
+    ],
+    "form_dep": [
+     7,
+     10
+    ],
+    "oran_form": 0.7,
+    "h2h": null,
+    "sira_puan": 0.3101,
+    "fixture_id": "1648199",
+    "saat": "22:00",
+    "ts": 1796324400,
+    "mac": "Roda - RKAV Volendam",
+    "ev": "Roda",
+    "dep": "RKAV Volendam",
+    "lig": "Netherlands - KNVB Beker",
+    "etiket": "KG Var",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": 2202
  }
 ]
