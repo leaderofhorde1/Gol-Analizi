@@ -589,9 +589,9 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-12-02,1651680,23:00,Spain - Copa del Rey,Sestao River - Villarreal,kg:yok,KG Yok,2.05,1.75,0.146,0.453,0.533,ıska,1-2,-100
 2026-12-03,1653477,04:00,Honduras - Liga Nacional,Lobos Upnfm - CD Motagua,ou:alt,Alt 2.5,2.05,1.8,0.122,0.461,0.526,ıska,2-3,-100
 2026-12-03,1653641,05:00,Nicaragua - Primera Division,Real Estelí - Diriangén,1x2:x,Beraberlik,3.3,2.8,0.152,0.271,0.325,ıska,2-0,-100
-2026-12-03,1581906,13:00,Ukraine - Persha Liga,Chernihiv - Inhulets,1x2:ev,Ev sahibi,2.45,2.1,0.143,0.367,0.427,bekliyor,,
-2026-12-03,1630422,13:00,World - AFC Champions League Two,Home United - Wofoo Tai Po,1x2:dep,Deplasman,29.0,23.0,0.207,0.032,0.04,bekliyor,,
-2026-12-03,1630423,13:00,World - AFC Champions League Two,Machida Zelvia - Tampines Rovers,1x2:dep,Deplasman,15.0,13.0,0.133,0.061,0.07,bekliyor,,
+2026-12-03,1581906,13:00,Ukraine - Persha Liga,Chernihiv - Inhulets,1x2:ev,Ev sahibi,2.45,2.1,0.143,0.367,0.427,isabet,2-1,110
+2026-12-03,1630422,13:00,World - AFC Champions League Two,Home United - Wofoo Tai Po,1x2:dep,Deplasman,29.0,23.0,0.207,0.032,0.04,ıska,3-0,-100
+2026-12-03,1630423,13:00,World - AFC Champions League Two,Machida Zelvia - Tampines Rovers,1x2:dep,Deplasman,15.0,13.0,0.133,0.061,0.07,ıska,2-1,-100
 2026-12-03,1595152,15:30,Egypt - Second League,Masar - Mega Sport,1x2:dep,Deplasman,7.5,6.5,0.133,0.12,0.138,bekliyor,,
 2026-12-03,1630586,15:00,Zambia - Super League,Kansanshi Dynamos - Power Dynamos,1x2:ev,Ev sahibi,4.75,3.75,0.211,0.189,0.239,bekliyor,,
 2026-12-03,1642080,15:15,Lebanon - Premier League,Shabab Al Sahel - Tripoli SC,1x2:dep,Deplasman,3.5,2.75,0.214,0.256,0.324,bekliyor,,
