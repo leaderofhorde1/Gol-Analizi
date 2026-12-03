@@ -1280,3 +1280,6 @@ tarih,fixture_id,lig,mac,dakika,skor,taraf,baski,baski_rakip,guven,ai_onay,ai_yo
 2026-12-03,1653454,Mexico - Liga MX,Toluca - Cruz Azul,81,2-0,,6,,yüksek,,,evet,isabet,7,0.73,0.625,kart,,,1.5,50,2181,evet,6.5,5/20,,,,,,1.5,0.094,,,,Güçlü,2.0,1060,kapandi,1590,,
 2026-12-03,1653396,USA - Major League Soccer,San Jose Earthquakes - Houston Dynamo,75,2-1,,,,orta,,,gölge,ıska,82,0.561,0.5,alt,0.03648,0.04744,1.83,-100,,,3.5,6/20,aleyhte,+2%,,,,1.833,0.028,0.03907,,,,,,,,,
 2026-12-03,1630423,World - AFC Champions League Two,Machida Zelvia - Tampines Rovers,52,0-1,,Machida Zelvia,,düşük,,,evet,ıska,,0.633,,baski,,,,,2190,uyarı,67,7/10,,,,,,,,,,,,,,,,,
+2026-12-03,1630424,World - AFC Champions League Two,Shanghai Shenhua - Svay Rieng,76,0-0,,5,,yüksek,,,evet,bekliyor,,0.737,0.577,korner,0.04776,0.04074,,,2191,,5.5,11/13,aleyhte,,,,,1.615,0.19,0.04519,,,Güçlü,2.0,1190,acik,,,
+2026-12-03,1630421,World - AFC Champions League Two,Adelaide United - BG Pathum United,76,1-2,,4,,orta,,değer filtresi: fark 0.09 < 0.09,gölge,bekliyor,,0.679,0.589,korner,0.11006,,,,,,5.5,15/17,,,,,,1.571,0.066,0.11239,,,,,,,,,
+2026-12-03,1630421,World - AFC Champions League Two,Adelaide United - BG Pathum United,77,1-2,,Adelaide United,,düşük,,,evet,bekliyor,,0.467,0.506,baski,0.04701,,,,2192,,90,5/10,,+14%,,,,,,0.04709,,,,,,,,,
