@@ -7640,12 +7640,15 @@
     "dep": "FC Nordsjaelland",
     "lig": "Denmark - DBU Pokalen",
     "etiket": "2.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "4-0"
    }
   ],
-  "sonuc": "bekliyor",
+  "sonuc": "ıska",
   "tg": 2186,
-  "yatti": true
+  "yatti": true,
+  "oran_gercek": 4.17,
+  "kar": -100
  },
  {
   "tarih": "2026-12-03",
