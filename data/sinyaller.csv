@@ -1298,3 +1298,5 @@ tarih,fixture_id,lig,mac,dakika,skor,taraf,baski,baski_rakip,guven,ai_onay,ai_yo
 2026-12-03,1548504,Croatia - HNL,HNK Rijeka - Dinamo Zagreb,10,0-0,,Dinamo Zagreb,,düşük,,,evet,ıska,,0.369,0.353,baski,0.02905,0.02966,2.69,-100,2210,uyarı,25,7/10,nötr,,,,,,,0.02976,0.03028,0.03082,,,,,,,
 2026-12-03,1560225,Hungary - NB I,Ferencvarosi TC - Budapest Honved,63,1-0,,1-0,,yüksek,,,evet,ıska,,0.391,0.234,kg,0.03505,0.03985,4.0,-100,2213,evet,,9/10,lehte,-4%,,,,4.0,0.565,0.03747,0.04232,0.04332,Güçlü,2.0,1880,kapandi,0,,
 2026-12-03,1651661,Spain - Copa del Rey,Atlético Paso - Sevilla,29,0-3,,Sevilla,,yüksek,,,evet,isabet,34,0.514,0.404,baski,0.03448,0.03544,2.35,135,2214,uyarı,44,6/10,nötr,+3%,,,,,,0.03557,,,,,,,,,
+2026-12-03,1648193,Netherlands - KNVB Beker,Emmen - Utrecht,58,1-4,,Emmen,,yüksek,,,evet,bekliyor,,0.57,0.454,baski,0.04034,,,,2217,,73,5/10,,-1%,,,,,,0.04077,,,,,,,,,
+2026-12-03,1603091,Saudi-Arabia - Pro League,Al-Hilal Saudi FC - Al Diriyah,75,3-0,,Al-Hilal Saudi FC,,düşük,,,evet,bekliyor,,0.544,0.54,baski,0.04574,,,,2219,,90,8/10,,+23%,,,,,,,,,,,,,,,
