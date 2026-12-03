@@ -1278,3 +1278,4 @@ tarih,fixture_id,lig,mac,dakika,skor,taraf,baski,baski_rakip,guven,ai_onay,ai_yo
 2026-12-03,1653395,USA - Major League Soccer,St. Louis City - Los Angeles FC,63,1-0,,St. Louis City,,düşük,,,evet,ıska,,0.365,0.397,baski,0.03373,0.03574,2.39,-100,2180,uyarı,78,5/10,lehte,+9%,,,,,,0.03282,0.03932,0.0409,,,,,,,
 2026-12-03,1653454,Mexico - Liga MX,Toluca - Cruz Azul,49,2-0,,3,,orta,,değer filtresi: fark 0.07 < 0.09,gölge,isabet,6,0.585,0.515,kart,0.06076,0.06685,1.8,80,,,5.5,6/20,lehte,,,,,1.8,0.053,0.06358,0.07223,0.10532,,,,,,,
 2026-12-03,1653454,Mexico - Liga MX,Toluca - Cruz Azul,81,2-0,,6,,yüksek,,,evet,isabet,7,0.73,0.625,kart,,,1.5,50,2181,evet,6.5,5/20,,,,,,1.5,0.094,,,,Güçlü,2.0,1060,kapandi,1590,,
+2026-12-03,1653396,USA - Major League Soccer,San Jose Earthquakes - Houston Dynamo,75,2-1,,,,orta,,,gölge,ıska,82,0.561,0.5,alt,0.03648,0.04744,1.83,-100,,,3.5,6/20,aleyhte,+2%,,,,1.833,0.028,0.03907,,,,,,,,,
