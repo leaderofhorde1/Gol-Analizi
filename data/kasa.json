@@ -99,10 +99,10 @@
  "2026-12-03": {
   "baslangic": 20000.0,
   "nakit": 17749.4,
-  "acik": 2000.0,
+  "acik": 1000.0,
   "bahis": 14,
   "kazanan": 7,
-  "kaybeden": 5,
+  "kaybeden": 6,
   "atlanan": 0,
   "ekler": [
    "otomatik-1"
