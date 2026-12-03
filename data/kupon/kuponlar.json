@@ -7338,5 +7338,296 @@
   "yatti": true,
   "oran_gercek": 3.09,
   "kar": -100
+ },
+ {
+  "tarih": "2026-12-03",
+  "id": "2026-12-03-alt",
+  "parti": 10,
+  "tur": "alt",
+  "baslik": "🧊 Alt kuponu",
+  "oran": 3.29,
+  "p_piyasa": 0.253,
+  "bacaklar": [
+   {
+    "tur": "alt25",
+    "oran": 1.5,
+    "p": 0.625,
+    "cizgi": 2.5,
+    "form_ev": [
+     8,
+     10
+    ],
+    "form_dep": [
+     7,
+     10
+    ],
+    "oran_form": 0.75,
+    "h2h": null,
+    "sira_puan": 0.3125,
+    "fixture_id": "1642538",
+    "saat": "16:00",
+    "ts": 1796302800,
+    "mac": "Ionikos - PAO Rouf",
+    "ev": "Ionikos",
+    "dep": "PAO Rouf",
+    "lig": "Greece - Gamma Ethniki - Group 8",
+    "etiket": "2.5 Alt",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "alt25",
+    "oran": 1.65,
+    "p": 0.5714285714285715,
+    "cizgi": 2.5,
+    "form_ev": [
+     7,
+     10
+    ],
+    "form_dep": [
+     7,
+     10
+    ],
+    "oran_form": 0.7,
+    "h2h": [
+     0,
+     1
+    ],
+    "sira_puan": 0.3,
+    "fixture_id": "1649634",
+    "saat": "16:00",
+    "ts": 1796302800,
+    "mac": "Al Salt - Al Arabi",
+    "ev": "Al Salt",
+    "dep": "Al Arabi",
+    "lig": "Jordan - League",
+    "etiket": "2.5 Alt",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "alt35",
+    "oran": 1.33,
+    "p": 0.7096069868995633,
+    "cizgi": 3.5,
+    "form_ev": [
+     8,
+     10
+    ],
+    "form_dep": [
+     9,
+     10
+    ],
+    "oran_form": 0.85,
+    "h2h": [
+     0,
+     1
+    ],
+    "sira_puan": 0.3533,
+    "fixture_id": "1603096",
+    "saat": "17:45",
+    "ts": 1796309100,
+    "mac": "Al Taawon - Abha",
+    "ev": "Al Taawon",
+    "dep": "Abha",
+    "lig": "Saudi-Arabia - Pro League",
+    "etiket": "3.5 Alt",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": null
+ },
+ {
+  "tarih": "2026-12-03",
+  "id": "2026-12-03-gol",
+  "parti": 10,
+  "tur": "gol",
+  "baslik": "🎯 Gol kuponu",
+  "oran": 3.38,
+  "p_piyasa": 0.244,
+  "bacaklar": [
+   {
+    "tur": "kg",
+    "oran": 1.5,
+    "p": 0.625,
+    "cizgi": null,
+    "form_ev": [
+     7,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.75,
+    "h2h": [
+     1,
+     2
+    ],
+    "sira_puan": 0.3125,
+    "fixture_id": "1643069",
+    "saat": "15:45",
+    "ts": 1796301900,
+    "mac": "Al Wahda FC - Al-Wasl FC",
+    "ev": "Al Wahda FC",
+    "dep": "Al-Wasl FC",
+    "lig": "United-Arab-Emirates - Pro League",
+    "etiket": "KG Var",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "kg",
+    "oran": 1.8,
+    "p": 0.5199999999999999,
+    "cizgi": null,
+    "form_ev": [
+     8,
+     10
+    ],
+    "form_dep": [
+     7,
+     10
+    ],
+    "oran_form": 0.75,
+    "h2h": null,
+    "sira_puan": 0.386,
+    "fixture_id": "1651661",
+    "saat": "21:00",
+    "ts": 1796320800,
+    "mac": "Atlético Paso - Sevilla",
+    "ev": "Atlético Paso",
+    "dep": "Sevilla",
+    "lig": "Spain - Copa del Rey",
+    "etiket": "KG Var",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust15",
+    "oran": 1.25,
+    "p": 0.75,
+    "cizgi": 1.5,
+    "form_ev": [
+     9,
+     10
+    ],
+    "form_dep": [
+     9,
+     10
+    ],
+    "oran_form": 0.9,
+    "h2h": [
+     2,
+     2
+    ],
+    "sira_puan": 0.375,
+    "fixture_id": "1653398",
+    "saat": "21:00",
+    "ts": 1796320800,
+    "mac": "Varbergs BoIS FC - Orgryte IS",
+    "ev": "Varbergs BoIS FC",
+    "dep": "Orgryte IS",
+    "lig": "Sweden - Allsvenskan",
+    "etiket": "1.5 Üst",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": null
+ },
+ {
+  "tarih": "2026-12-03",
+  "id": "2026-12-03-ust",
+  "parti": 10,
+  "tur": "ust",
+  "baslik": "⚽ Üst kuponu",
+  "oran": 4.17,
+  "p_piyasa": 0.199,
+  "bacaklar": [
+   {
+    "tur": "ust25",
+    "oran": 1.65,
+    "p": 0.5714285714285715,
+    "cizgi": 2.5,
+    "form_ev": [
+     8,
+     10
+    ],
+    "form_dep": [
+     6,
+     10
+    ],
+    "oran_form": 0.7,
+    "h2h": null,
+    "sira_puan": 0.3,
+    "fixture_id": "1649086",
+    "saat": "18:00",
+    "ts": 1796310000,
+    "mac": "Ankaragücü - Gençlerbirliği S.K.",
+    "ev": "Ankaragücü",
+    "dep": "Gençlerbirliği S.K.",
+    "lig": "Turkey - Türkiye Kupası",
+    "etiket": "2.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust25",
+    "oran": 1.65,
+    "p": 0.5714285714285715,
+    "cizgi": 2.5,
+    "form_ev": [
+     8,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.8,
+    "h2h": [
+     1,
+     1
+    ],
+    "sira_puan": 0.4,
+    "fixture_id": "1621404",
+    "saat": "20:00",
+    "ts": 1796317200,
+    "mac": "Maccabi Neve Sha'anan - Ironi Nesher",
+    "ev": "Maccabi Neve Sha'anan",
+    "dep": "Ironi Nesher",
+    "lig": "Israel - Liga Alef",
+    "etiket": "2.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust25",
+    "oran": 1.53,
+    "p": 0.6106870229007634,
+    "cizgi": 2.5,
+    "form_ev": [
+     8,
+     10
+    ],
+    "form_dep": [
+     7,
+     10
+    ],
+    "oran_form": 0.75,
+    "h2h": [
+     1,
+     1
+    ],
+    "sira_puan": 0.3225,
+    "fixture_id": "1648692",
+    "saat": "22:00",
+    "ts": 1796324400,
+    "mac": "Lyngby - FC Nordsjaelland",
+    "ev": "Lyngby",
+    "dep": "FC Nordsjaelland",
+    "lig": "Denmark - DBU Pokalen",
+    "etiket": "2.5 Üst",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": null
  }
 ]
