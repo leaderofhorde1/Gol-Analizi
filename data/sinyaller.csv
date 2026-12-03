@@ -1292,3 +1292,5 @@ tarih,fixture_id,lig,mac,dakika,skor,taraf,baski,baski_rakip,guven,ai_onay,ai_yo
 2026-12-03,1650308,Qatar - Stars League,Al Ahli Doha - Al Sadd,27,0-0,,Al Sadd,,düşük,,,evet,ıska,,0.483,0.424,baski,0.03682,0.03903,2.24,-100,2204,uyarı,42,6/10,lehte,+1%,,,,,,0.03795,0.03978,0.04,,,,,,,
 2026-12-03,1603095,Saudi-Arabia - Pro League,Al Shabab - Al-Ettifaq,59,0-0,,Al Shabab,,düşük,,,evet,ıska,,0.44,0.431,baski,0.03756,0.03858,2.2,-100,2205,uyarı,74,5/10,nötr,+3%,,,,,,0.03895,0.04065,0.04444,,,,,,,
 2026-12-03,1603095,Saudi-Arabia - Pro League,Al Shabab - Al-Ettifaq,80,0-0,,,,orta,,,gölge,ıska,90,0.602,0.515,alt,,,1.8,-100,,,0.5,8/20,,+5%,,,,1.8,0.084,,,,,,,,,,
+2026-12-03,1643070,United-Arab-Emirates - Pro League,Al-Jazira - Al Ain,46,2-0,,5,,orta,,,evet,bekliyor,,0.636,0.537,korner,0.10148,olay,,,2206,,9.5,10/14,olay,,,,,1.75,0.114,0.10327,,,Güçlü,1.5,1580,acik,,,
+2026-12-03,1653633,World - World Cup - U17,Brazil U17 - Morocco U17,82,1-0,,Brazil U17,,düşük,,,evet,bekliyor,,0.493,,baski,,,,,2207,,90,7/10,,,,,,,,,,,,,,,,,
