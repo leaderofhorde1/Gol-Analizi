@@ -1295,4 +1295,4 @@ tarih,fixture_id,lig,mac,dakika,skor,taraf,baski,baski_rakip,guven,ai_onay,ai_yo
 2026-12-03,1643070,United-Arab-Emirates - Pro League,Al-Jazira - Al Ain,46,2-0,,5,,orta,,,evet,isabet,10,0.636,0.537,korner,0.10148,olay,1.75,75,2206,evet,9.5,10/14,olay,,,,,1.75,0.114,0.10327,olay,veri yok,Güçlü,1.5,1580,kapandi,2765,,
 2026-12-03,1653633,World - World Cup - U17,Brazil U17 - Morocco U17,82,1-0,,Brazil U17,,düşük,,,evet,isabet,89,0.493,,baski,,,,,2207,uyarı,90,7/10,,,,,,,,,,,,,,,,,
 2026-12-03,1643070,United-Arab-Emirates - Pro League,Al-Jazira - Al Ain,52,2-0,,2-0,,orta,,değer filtresi: fark 0.065 < 0.09,gölge,isabet,81,0.642,0.577,kg,0.03639,0.03747,1.61,62,,,,8/10,lehte,+2%,,,,1.615,0.037,0.03631,0.03727,0.03764,,,,,,,
-2026-12-03,1548504,Croatia - HNL,HNK Rijeka - Dinamo Zagreb,10,0-0,,Dinamo Zagreb,,düşük,,,evet,bekliyor,,0.369,0.353,baski,0.02905,0.02966,,,2210,,25,7/10,nötr,,,,,,,0.02976,0.03028,0.03082,,,,,,,
+2026-12-03,1548504,Croatia - HNL,HNK Rijeka - Dinamo Zagreb,10,0-0,,Dinamo Zagreb,,düşük,,,evet,ıska,,0.369,0.353,baski,0.02905,0.02966,2.69,-100,2210,uyarı,25,7/10,nötr,,,,,,,0.02976,0.03028,0.03082,,,,,,,
