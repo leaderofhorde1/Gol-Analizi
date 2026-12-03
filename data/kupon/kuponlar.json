@@ -7743,10 +7743,13 @@
     "dep": "RKAV Volendam",
     "lig": "Netherlands - KNVB Beker",
     "etiket": "KG Var",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "2-2"
    }
   ],
-  "sonuc": "bekliyor",
-  "tg": 2202
+  "sonuc": "isabet",
+  "tg": 2202,
+  "oran_gercek": 3.71,
+  "kar": 271
  }
 ]

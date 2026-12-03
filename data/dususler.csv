@@ -622,8 +622,8 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-12-03,1651676,21:00,Spain - Copa del Rey,Real Ávila - Getafe,1x2:ev,Ev sahibi,7.0,5.75,0.179,0.134,0.164,isabet,1-0,475
 2026-12-03,1615888,21:45,Spain - Tercera División RFEF - Group 11,Santanyí - Andratx,1x2:ev,Ev sahibi,2.1,1.8,0.143,0.428,0.496,ıska,1-1,-100
 2026-12-03,1646673,22:30,Switzerland - Schweizer Cup,Neuchatel Xamax FC - Servette FC,1x2:ev,Ev sahibi,5.25,4.5,0.143,0.178,0.211,ıska,0-3,-100
-2026-12-03,1648199,22:00,Netherlands - KNVB Beker,Roda - RKAV Volendam,ou:alt,Alt 2.5,3.4,2.5,0.265,0.281,0.375,bekliyor,,
-2026-12-03,1648199,22:00,Netherlands - KNVB Beker,Roda - RKAV Volendam,kg:yok,KG Yok,2.5,2.1,0.16,0.375,0.443,bekliyor,,
+2026-12-03,1648199,22:00,Netherlands - KNVB Beker,Roda - RKAV Volendam,ou:alt,Alt 2.5,3.4,2.5,0.265,0.281,0.375,ıska,2-2,-100
+2026-12-03,1648199,22:00,Netherlands - KNVB Beker,Roda - RKAV Volendam,kg:yok,KG Yok,2.5,2.1,0.16,0.375,0.443,ıska,2-2,-100
 2026-12-03,1632289,21:00,Romania - Cupa României,Sporting Lieşti - Chindia Targoviste,1x2:ev,Ev sahibi,5.25,3.2,0.39,0.171,0.279,ıska,3-3,-100
 2026-12-03,1638134,23:00,Italy - Coppa Italia,Juventus - Sassuolo,1x2:dep,Deplasman,10.0,7.5,0.25,0.094,0.123,bekliyor,,
 2026-12-03,1648189,23:00,Netherlands - KNVB Beker,Ajax - Den Bosch,1x2:dep,Deplasman,26.0,19.0,0.269,0.035,0.049,bekliyor,,
