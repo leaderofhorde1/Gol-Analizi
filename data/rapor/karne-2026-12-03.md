@@ -4,13 +4,13 @@ Sadece gruba gönderilen sinyaller sayılır (Claude bölümü hariç). Sanal k�
 
 ## Son 7 gün
 
-**373 sinyal sonuçlandı (283 farklı maç): ✅ 181 tuttu, ❌ 192 tutmadı (%49)**
+**383 sinyal sonuçlandı (292 farklı maç): ✅ 183 tuttu, ❌ 200 tutmadı (%48)**
 
 _Aynı maçtaki sinyaller birbirinden bağımsız değildir; gerçek kanıt gücü maç sayısına yakındır._
 
-%90 güven aralığı (maç bazlı): piyasaya göre fark -5 ile +4 puan, sanal kâr -5413 ile +559 TL. **Aralık sıfırı içeriyor: henüz piyasadan iyi olduğu kanıtlanmadı.**
+%90 güven aralığı (maç bazlı): piyasaya göre fark -5 ile +4 puan, sanal kâr -6021 ile +228 TL. **Aralık sıfırı içeriyor: henüz piyasadan iyi olduğu kanıtlanmadı.**
 
-Piyasanın beklediği isabet: %47 → fark +1 puan • Sanal kâr: -2495 TL • Piyasa bizim yönümüze döndü: %52 (216)
+Piyasanın beklediği isabet: %47 → fark +1 puan • Sanal kâr: -3012 TL • Piyasa bizim yönümüze döndü: %53 (223)
 
 ### 📈 Öncü gösterge: piyasa bizim yönümüze gitti mi?
 
@@ -20,15 +20,15 @@ Sonuç şansa çok bağlıdır; piyasanın sinyalden sonraki hareketi çok daha 
 |---|---|---|---|---|
 | ⚽ Üst (gol) | 29 | %90 | +9.4% | ✅ piyasadan önce |
 | ⚽ Üst (gol) (gölge) | 1 | %100 | +2.3% | veri az |
-| 🧊 Alt (gölge) | 19 | %42 | -2.4% | ➖ belirsiz |
+| 🧊 Alt (gölge) | 21 | %38 | -3.2% | ➖ belirsiz |
 | 🚩 Korner | 14 | %86 | +10.2% | ✅ piyasadan önce |
 | 🚩 Korner (gölge) | 5 | %100 | +21.1% | veri az |
-| 🟨 Kart | 7 | %43 | +0.5% | veri az |
-| 🟨 Kart (gölge) | 2 | %100 | +3.7% | veri az |
+| 🟨 Kart | 8 | %50 | +3.8% | veri az |
+| 🟨 Kart (gölge) | 3 | %100 | +4.3% | veri az |
 | ⏱ İlk yarı (gölge) | 3 | %100 | +6.4% | veri az |
-| 🤝 KG | 22 | %68 | +1.6% | ➖ belirsiz |
-| 🤝 KG (gölge) | 23 | %87 | +3.3% | ✅ piyasadan önce |
-| 🔥 Baskı alarmı | 73 | %78 | +2.1% | ✅ piyasadan önce |
+| 🤝 KG | 23 | %70 | +1.7% | ➖ belirsiz |
+| 🤝 KG (gölge) | 25 | %84 | +3.0% | ✅ piyasadan önce |
+| 🔥 Baskı alarmı | 77 | %78 | +2.1% | ✅ piyasadan önce |
 
 ### Tür bazında
 
@@ -36,9 +36,9 @@ Sonuç şansa çok bağlıdır; piyasanın sinyalden sonraki hareketi çok daha 
 |---|---|---|---|---|---|---|---|
 | ⚽ Üst (gol) | 63 | %62 | %62 | +0 puan | -372 TL | %60 (43) | 🟡 piyasa kadar |
 | 🚩 Korner | 51 | %55 | %51 | +4 puan | +130 TL | %57 (21) | 🟢 umut verici |
-| 🟨 Kart | 18 | %56 | %49 | +6 puan | +81 TL | %33 (9) | ⏳ veri az (18/30) |
-| 🤝 KG | 43 | %47 | %41 | +6 puan | -76 TL | %47 (32) | 🟡 piyasa kadar |
-| 🔥 Baskı alarmı | 198 | %42 | %41 | +2 puan | -2258 TL | %51 (111) | 🟡 piyasa kadar |
+| 🟨 Kart | 20 | %55 | %50 | +5 puan | +31 TL | %40 (10) | ⏳ veri az (20/30) |
+| 🤝 KG | 45 | %44 | %41 | +3 puan | -276 TL | %47 (34) | 🟡 piyasa kadar |
+| 🔥 Baskı alarmı | 204 | %42 | %41 | +1 puan | -2525 TL | %52 (115) | 🟡 piyasa kadar |
 
 ### Lig bazında (en az 5 sonuç)
 
@@ -51,17 +51,17 @@ Sonuç şansa çok bağlıdır; piyasanın sinyalden sonraki hareketi çok daha 
 | World - World Cup - Women - Qualification Europe | 11 | %55 | %49 | +207 TL |
 | Netherlands - Eredivisie | 6 | %67 | %48 | +174 TL |
 | Chile - Primera División | 6 | %83 | %59 | +162 TL |
-| Colombia - Primera A | 5 | %80 | %46 | +157 TL |
 | Germany - DFB Pokal | 6 | %50 | %44 | +153 TL |
 | Israel - Ligat Ha'al | 9 | %56 | %51 | +149 TL |
 | Netherlands - Eerste Divisie | 9 | %67 | %55 | +98 TL |
 | England - League One | 9 | %33 | %40 | +98 TL |
-| USA - Major League Soccer | 8 | %50 | %47 | +40 TL |
+| Colombia - Primera A | 7 | %57 | %44 | +57 TL |
 | Belgium - Jupiler Pro League | 6 | %50 | %51 | +3 TL |
 | World - World Cup - U17 | 10 | %70 | - | - |
 | Serbia - Super Liga | 5 | %40 | %43 | +0 TL |
 | Japan - J1 League | 7 | %57 | %49 | -6 TL |
 | Netherlands - KNVB Beker | 8 | %50 | %47 | -59 TL |
+| USA - Major League Soccer | 9 | %44 | %46 | -60 TL |
 | England - Premier League | 12 | %42 | %41 | -101 TL |
 | England - Championship | 7 | %43 | %48 | -114 TL |
 | Czech-Republic - Czech Liga | 7 | %29 | %44 | -148 TL |
@@ -78,6 +78,7 @@ Sonuç şansa çok bağlıdır; piyasanın sinyalden sonraki hareketi çok daha 
 | Bolivia - Primera División | 14 | %43 | %47 | -373 TL |
 | Italy - Serie B | 8 | %25 | %43 | -417 TL |
 | Germany - 2. Bundesliga | 12 | %33 | %48 | -472 TL |
+| Brazil - Serie A | 10 | %20 | %44 | -516 TL |
 | Belgium - Challenger Pro League | 8 | %25 | %52 | -563 TL |
 
 ### 🤖 Claude filtresi (gol sinyalleri)
@@ -98,8 +99,8 @@ Sonuç şansa çok bağlıdır; piyasanın sinyalden sonraki hareketi çok daha 
 
 | Form | Sonuç | İsabet | Piyasa | Sanal kâr |
 |---|---|---|---|---|
-| ✅ destekliyor | 216 | %52 | %49 | -696 TL |
-| nötr | 150 | %43 | %45 | -2159 TL |
+| ✅ destekliyor | 219 | %51 | %49 | -896 TL |
+| nötr | 157 | %42 | %45 | -2476 TL |
 | ⚠️ ters | 5 | %100 | %44 | +560 TL |
 
 ### 💹 Canlı oran akışı (sinyal anında)
@@ -107,13 +108,13 @@ Sonuç şansa çok bağlıdır; piyasanın sinyalden sonraki hareketi çok daha 
 | Akış | Sonuç | İsabet | Piyasa | Sanal kâr |
 |---|---|---|---|---|
 | aynı yönde | 22 | %59 | %48 | +451 TL |
-| nötr | 203 | %46 | %47 | -1874 TL |
+| nötr | 210 | %45 | %46 | -2341 TL |
 
 ### 🏆 Maç bağlamı
 
 | Bağlam | Sonuç | İsabet | Piyasa | Sanal kâr |
 |---|---|---|---|---|
-| 🏆 yarıştaki takım | 23 | %43 | %46 | -177 TL |
+| 🏆 yarıştaki takım | 28 | %39 | %46 | -444 TL |
 
 ### 📈 Piyasa hareketi ve sonuç
 
@@ -121,9 +122,9 @@ Sinyalden 5 dk sonra aynı çizgide piyasa bizim yönümüze döndüyse **lehte*
 
 | Piyasa | Sonuç | İsabet | Sanal kâr |
 |---|---|---|---|
-| lehte | 113 | %35 | -3892 TL |
-| nötr | 71 | %37 | -2227 TL |
-| aleyhte | 32 | %47 | -117 TL |
+| lehte | 118 | %33 | -4392 TL |
+| nötr | 72 | %36 | -2327 TL |
+| aleyhte | 33 | %45 | -217 TL |
 
 ### 🎚 Oran aralığına göre
 
@@ -132,9 +133,9 @@ Sinyal anındaki gerçek orana göre. İsabet piyasanın beklentisinin altında 
 | Oran | Sonuç | İsabet | Piyasa | Sanal kâr (100 TL) |
 |---|---|---|---|---|
 | 1.00-1.49 | 33 | %76 | %73 | -70 TL |
-| 1.50-1.99 | 85 | %53 | %54 | -764 TL |
+| 1.50-1.99 | 88 | %52 | %54 | -914 TL |
 | 2.00-2.99 | 44 | %59 | %41 | +1597 TL |
-| 3.00-3.99 | 7 | %14 | %29 | -400 TL |
+| 3.00-3.99 | 8 | %12 | %29 | -500 TL |
 | 4.00+ | 6 | %0 | %20 | -600 TL |
 
 ### 💪 Sinyal gücü
@@ -143,8 +144,8 @@ Güç, modelin olasılığı ve gerçek orandan (Kelly'nin onda biri) hesaplanı
 
 | Güç | Sonuç | İsabet | Piyasa | Sanal kâr (100 TL) | Payla kâr |
 |---|---|---|---|---|---|
-| Güçlü | 80 | %50 | %49 | -299 TL | -9.5 birim |
-| Orta | 48 | %48 | %51 | -822 TL | -8.2 birim |
+| Güçlü | 83 | %49 | %50 | -449 TL | -12.0 birim |
+| Orta | 49 | %47 | %51 | -922 TL | -9.2 birim |
 | Hafif | 39 | %69 | %57 | +737 TL | +3.7 birim |
 
 ### 💰 Beklenen getiri (sunulan gerçek oranla)
@@ -153,7 +154,7 @@ EV = model olasılığı × gerçek oran − 1. Negatif EV'li sinyal, model piya
 
 | EV | Sonuç | İsabet | Ort. oran | Sanal kâr |
 |---|---|---|---|---|
-| EV > +%2 | 151 | %52 | 2.05 | -229 TL |
+| EV > +%2 | 155 | %52 | 2.05 | -479 TL |
 | EV 0 ile +%2 | 16 | %69 | 1.31 | -155 TL |
 | EV negatif | 8 | %88 | 1.42 | +147 TL |
 
@@ -161,30 +162,30 @@ EV = model olasılığı × gerçek oran − 1. Negatif EV'li sinyal, model piya
 
 | Tür | Sonuç | İsabet | Piyasa | Fark | Sanal kâr | Durum |
 |---|---|---|---|---|---|---|
-| 🧊 Alt | 29 | %52 | %46 | +6 puan | +264 TL | ⏳ veri az (29/30) |
-| 🤝 KG | 38 | %50 | %44 | +6 puan | -11 TL | 🟡 piyasa kadar |
+| 🧊 Alt | 32 | %50 | %45 | +5 puan | +239 TL | 🟢 umut verici |
+| 🤝 KG | 40 | %50 | %44 | +6 puan | +27 TL | 🟢 umut verici |
 | ⏱ İlk yarı | 3 | %67 | %51 | +15 puan | +17 TL | ⏳ veri az (3/30) |
-| 🟨 Kart | 9 | %44 | %50 | -6 puan | -135 TL | ⏳ veri az (9/30) |
-| 🚩 Korner | 16 | %44 | %51 | -7 puan | -284 TL | ⏳ veri az (16/30) |
+| 🟨 Kart | 10 | %50 | %50 | +0 puan | -55 TL | ⏳ veri az (10/30) |
+| 🚩 Korner | 17 | %41 | %50 | -9 puan | -384 TL | ⏳ veri az (17/30) |
 | ⚽ Üst (gol) | 1 | %0 | %55 | -55 puan | -100 TL | ⏳ veri az (1/30) |
 
 ### 📶 Güven seviyesine göre
 
 | Güven | Sonuç | İsabet | Piyasa | Sanal kâr |
 |---|---|---|---|---|
-| yüksek | 89 | %45 | %44 | -604 TL |
-| orta | 133 | %58 | %54 | +85 TL |
-| düşük | 151 | %42 | %40 | -1976 TL |
+| yüksek | 91 | %45 | %44 | -654 TL |
+| orta | 136 | %57 | %54 | +18 TL |
+| düşük | 156 | %41 | %40 | -2376 TL |
 
 ## Tüm zamanlar
 
-**1054 sinyal sonuçlandı (703 farklı maç): ✅ 517 tuttu, ❌ 537 tutmadı (%49)**
+**1064 sinyal sonuçlandı (712 farklı maç): ✅ 519 tuttu, ❌ 545 tutmadı (%49)**
 
 _Aynı maçtaki sinyaller birbirinden bağımsız değildir; gerçek kanıt gücü maç sayısına yakındır._
 
-%90 güven aralığı (maç bazlı): piyasaya göre fark -2 ile +3 puan, sanal kâr -9612 ile +559 TL. **Aralık sıfırı içeriyor: henüz piyasadan iyi olduğu kanıtlanmadı.**
+%90 güven aralığı (maç bazlı): piyasaya göre fark -2 ile +3 puan, sanal kâr -10109 ile -120 TL. **Aralık sıfırı içeriyor: henüz piyasadan iyi olduğu kanıtlanmadı.**
 
-Piyasanın beklediği isabet: %48 → fark +1 puan • Sanal kâr: -4860 TL • Piyasa bizim yönümüze döndü: %56 (564)
+Piyasanın beklediği isabet: %48 → fark +0 puan • Sanal kâr: -5377 TL • Piyasa bizim yönümüze döndü: %56 (571)
 
 ### 📈 Öncü gösterge: piyasa bizim yönümüze gitti mi?
 
@@ -195,16 +196,16 @@ Sonuç şansa çok bağlıdır; piyasanın sinyalden sonraki hareketi çok daha 
 | ⚽ Üst (gol) | 111 | %83 | +5.9% | ✅ piyasadan önce |
 | ⚽ Üst (gol) (gölge) | 1 | %100 | +2.3% | veri az |
 | 🧊 Alt | 17 | %53 | +2.6% | ➖ belirsiz |
-| 🧊 Alt (gölge) | 30 | %33 | -3.5% | ➖ belirsiz |
+| 🧊 Alt (gölge) | 32 | %31 | -3.9% | ❌ piyasanın gerisinde |
 | 🚩 Korner | 39 | %92 | +17.9% | ✅ piyasadan önce |
 | 🚩 Korner (gölge) | 5 | %100 | +21.1% | veri az |
-| 🟨 Kart | 20 | %65 | +6.6% | ➖ belirsiz |
-| 🟨 Kart (gölge) | 2 | %100 | +3.7% | veri az |
+| 🟨 Kart | 21 | %67 | +7.5% | ➖ belirsiz |
+| 🟨 Kart (gölge) | 3 | %100 | +4.3% | veri az |
 | ⏱ İlk yarı | 5 | %80 | +7.1% | veri az |
 | ⏱ İlk yarı (gölge) | 3 | %100 | +6.4% | veri az |
-| 🤝 KG | 69 | %74 | +11.5% | ✅ piyasadan önce |
-| 🤝 KG (gölge) | 23 | %87 | +3.3% | ✅ piyasadan önce |
-| 🔥 Baskı alarmı | 140 | %80 | +2.6% | ✅ piyasadan önce |
+| 🤝 KG | 70 | %74 | +11.3% | ✅ piyasadan önce |
+| 🤝 KG (gölge) | 25 | %84 | +3.0% | ✅ piyasadan önce |
+| 🔥 Baskı alarmı | 144 | %80 | +2.6% | ✅ piyasadan önce |
 
 ### Tür bazında
 
@@ -213,10 +214,10 @@ Sonuç şansa çok bağlıdır; piyasanın sinyalden sonraki hareketi çok daha 
 | ⚽ Üst (gol) | 219 | %63 | %62 | +0 puan | -1169 TL | %62 (149) | 🟡 piyasa kadar |
 | 🧊 Alt | 85 | %46 | %45 | +1 puan | -334 TL | %39 (23) | 🟡 piyasa kadar |
 | 🚩 Korner | 153 | %53 | %51 | +2 puan | +151 TL | %68 (53) | 🟡 piyasa kadar |
-| 🟨 Kart | 73 | %59 | %50 | +9 puan | +857 TL | %43 (30) | 🟢 umut verici |
+| 🟨 Kart | 75 | %59 | %50 | +9 puan | +807 TL | %45 (31) | 🟢 umut verici |
 | ⏱ İlk yarı | 20 | %50 | %53 | -3 puan | -210 TL | %80 (5) | ⏳ veri az (20/30) |
-| 🤝 KG | 142 | %46 | %41 | +5 puan | +195 TL | %50 (101) | 🟢 umut verici |
-| 🔥 Baskı alarmı | 362 | %39 | %40 | -1 puan | -4350 TL | %55 (203) | 🟡 piyasa kadar |
+| 🤝 KG | 144 | %45 | %41 | +4 puan | -5 TL | %50 (103) | 🟡 piyasa kadar |
+| 🔥 Baskı alarmı | 368 | %39 | %40 | -1 puan | -4617 TL | %56 (207) | 🟡 piyasa kadar |
 
 ### Lig bazında (en az 5 sonuç)
 
@@ -231,7 +232,6 @@ Sonuç şansa çok bağlıdır; piyasanın sinyalden sonraki hareketi çok daha 
 | Paraguay - Division Profesional - Clausura | 7 | %71 | %46 | +469 TL |
 | United-Arab-Emirates - Pro League | 5 | %60 | %44 | +465 TL |
 | France - Ligue 2 | 21 | %57 | %47 | +374 TL |
-| Colombia - Primera A | 7 | %71 | %47 | +242 TL |
 | Thailand - Thai League 1 | 6 | %83 | %51 | +225 TL |
 | Turkey - 1. Lig | 15 | %53 | %47 | +220 TL |
 | World - World Cup - Women - Qualification Europe | 11 | %55 | %49 | +207 TL |
@@ -242,10 +242,12 @@ Sonuç şansa çok bağlıdır; piyasanın sinyalden sonraki hareketi çok daha 
 | Chile - Primera División | 10 | %70 | %51 | +152 TL |
 | Israel - Ligat Ha'al | 9 | %56 | %51 | +149 TL |
 | Netherlands - Eerste Divisie | 34 | %53 | %54 | +144 TL |
-| USA - Major League Soccer | 10 | %60 | %51 | +123 TL |
+| Colombia - Primera A | 9 | %56 | %45 | +142 TL |
 | Norway - Eliteserien | 14 | %64 | %57 | +78 TL |
 | Belgium - Challenger Pro League | 17 | %59 | %52 | +53 TL |
+| USA - Major League Soccer | 11 | %55 | %50 | +23 TL |
 | World - World Cup - U17 | 26 | %50 | - | - |
+| Mexico - Liga MX | 5 | %60 | %57 | -11 TL |
 | England - Premier League | 31 | %52 | %47 | -12 TL |
 | World - UEFA Europa League | 30 | %57 | %50 | -30 TL |
 | Hungary - NB I | 15 | %60 | %53 | -38 TL |
@@ -254,7 +256,6 @@ Sonuç şansa çok bağlıdır; piyasanın sinyalden sonraki hareketi çok daha 
 | Netherlands - KNVB Beker | 8 | %50 | %47 | -59 TL |
 | India - Indian Super League | 7 | %43 | %42 | -68 TL |
 | Denmark - Superliga | 13 | %46 | %50 | -99 TL |
-| Brazil - Serie A | 14 | %43 | %43 | -114 TL |
 | Sweden - Allsvenskan | 11 | %55 | %56 | -127 TL |
 | Saudi-Arabia - Pro League | 12 | %50 | %51 | -130 TL |
 | Czech-Republic - Czech Liga | 17 | %41 | %48 | -157 TL |
@@ -272,6 +273,7 @@ Sonuç şansa çok bağlıdır; piyasanın sinyalden sonraki hareketi çok daha 
 | Japan - J1 League | 20 | %45 | %48 | -432 TL |
 | Australia - A-League | 6 | %17 | %53 | -456 TL |
 | Argentina - Liga Profesional Argentina | 12 | %25 | %39 | -479 TL |
+| Brazil - Serie A | 20 | %35 | %43 | -481 TL |
 | England - Championship | 43 | %42 | %49 | -559 TL |
 | Greece - Super League 1 | 10 | %20 | %44 | -560 TL |
 | Austria - 2. Liga | 6 | %0 | %41 | -600 TL |
@@ -309,8 +311,8 @@ Sonuç şansa çok bağlıdır; piyasanın sinyalden sonraki hareketi çok daha 
 
 | Form | Sonuç | İsabet | Piyasa | Sanal kâr |
 |---|---|---|---|---|
-| ✅ destekliyor | 530 | %51 | %49 | -1244 TL |
-| nötr | 371 | %45 | %47 | -3643 TL |
+| ✅ destekliyor | 533 | %51 | %49 | -1444 TL |
+| nötr | 378 | %45 | %47 | -3960 TL |
 | ⚠️ ters | 24 | %54 | %48 | +154 TL |
 
 ### 💹 Canlı oran akışı (sinyal anında)
@@ -318,14 +320,14 @@ Sonuç şansa çok bağlıdır; piyasanın sinyalden sonraki hareketi çok daha 
 | Akış | Sonuç | İsabet | Piyasa | Sanal kâr |
 |---|---|---|---|---|
 | aynı yönde | 62 | %48 | %47 | +22 TL |
-| nötr | 507 | %47 | %49 | -4981 TL |
+| nötr | 514 | %47 | %49 | -5448 TL |
 | ters yönde | 8 | %62 | %47 | +102 TL |
 
 ### 🏆 Maç bağlamı
 
 | Bağlam | Sonuç | İsabet | Piyasa | Sanal kâr |
 |---|---|---|---|---|
-| 🏆 yarıştaki takım | 41 | %41 | %47 | -243 TL |
+| 🏆 yarıştaki takım | 46 | %39 | %46 | -510 TL |
 
 ### 📈 Piyasa hareketi ve sonuç
 
@@ -333,9 +335,9 @@ Sinyalden 5 dk sonra aynı çizgide piyasa bizim yönümüze döndüyse **lehte*
 
 | Piyasa | Sonuç | İsabet | Sanal kâr |
 |---|---|---|---|
-| lehte | 317 | %40 | -8181 TL |
-| nötr | 163 | %40 | -4471 TL |
-| aleyhte | 84 | %46 | -464 TL |
+| lehte | 322 | %39 | -8681 TL |
+| nötr | 164 | %40 | -4571 TL |
+| aleyhte | 85 | %46 | -564 TL |
 
 ### 🎚 Oran aralığına göre
 
@@ -344,9 +346,9 @@ Sinyal anındaki gerçek orana göre. İsabet piyasanın beklentisinin altında 
 | Oran | Sonuç | İsabet | Piyasa | Sanal kâr (100 TL) |
 |---|---|---|---|---|
 | 1.00-1.49 | 105 | %73 | %73 | -559 TL |
-| 1.50-1.99 | 260 | %54 | %54 | -1703 TL |
+| 1.50-1.99 | 263 | %54 | %54 | -1853 TL |
 | 2.00-2.99 | 161 | %54 | %42 | +3569 TL |
-| 3.00-3.99 | 24 | %21 | %29 | -785 TL |
+| 3.00-3.99 | 25 | %20 | %29 | -885 TL |
 | 4.00+ | 17 | %12 | %18 | -667 TL |
 
 ### 💪 Sinyal gücü
@@ -355,8 +357,8 @@ Güç, modelin olasılığı ve gerçek orandan (Kelly'nin onda biri) hesaplanı
 
 | Güç | Sonuç | İsabet | Piyasa | Sanal kâr (100 TL) | Payla kâr |
 |---|---|---|---|---|---|
-| Güçlü | 130 | %55 | %49 | +504 TL | +5.9 birim |
-| Orta | 84 | %44 | %49 | -1331 TL | -13.3 birim |
+| Güçlü | 133 | %54 | %49 | +354 TL | +3.4 birim |
+| Orta | 85 | %44 | %49 | -1431 TL | -14.3 birim |
 | Hafif | 88 | %61 | %55 | +294 TL | +1.5 birim |
 
 ### 💰 Beklenen getiri (sunulan gerçek oranla)
@@ -365,7 +367,7 @@ EV = model olasılığı × gerçek oran − 1. Negatif EV'li sinyal, model piya
 
 | EV | Sonuç | İsabet | Ort. oran | Sanal kâr |
 |---|---|---|---|---|
-| EV > +%2 | 492 | %52 | 2.09 | +186 TL |
+| EV > +%2 | 496 | %52 | 2.09 | -64 TL |
 | EV 0 ile +%2 | 55 | %69 | 1.32 | -595 TL |
 | EV negatif | 20 | %85 | 1.41 | +264 TL |
 
@@ -373,20 +375,20 @@ EV = model olasılığı × gerçek oran − 1. Negatif EV'li sinyal, model piya
 
 | Tür | Sonuç | İsabet | Piyasa | Fark | Sanal kâr | Durum |
 |---|---|---|---|---|---|---|
-| 🚩 Korner | 17 | %47 | %51 | -4 puan | -217 TL | ⏳ veri az (17/30) |
-| 🧊 Alt | 43 | %49 | %48 | +1 puan | -122 TL | 🟡 piyasa kadar |
-| 🤝 KG | 38 | %50 | %44 | +6 puan | -11 TL | 🟡 piyasa kadar |
+| 🚩 Korner | 18 | %44 | %51 | -6 puan | -317 TL | ⏳ veri az (18/30) |
+| 🧊 Alt | 46 | %48 | %47 | +1 puan | -147 TL | 🟡 piyasa kadar |
+| 🤝 KG | 40 | %50 | %44 | +6 puan | +27 TL | 🟢 umut verici |
 | ⏱ İlk yarı | 3 | %67 | %51 | +15 puan | +17 TL | ⏳ veri az (3/30) |
-| 🟨 Kart | 9 | %44 | %50 | -6 puan | -135 TL | ⏳ veri az (9/30) |
+| 🟨 Kart | 10 | %50 | %50 | +0 puan | -55 TL | ⏳ veri az (10/30) |
 | ⚽ Üst (gol) | 1 | %0 | %55 | -55 puan | -100 TL | ⏳ veri az (1/30) |
 
 ### 📶 Güven seviyesine göre
 
 | Güven | Sonuç | İsabet | Piyasa | Sanal kâr |
 |---|---|---|---|---|
-| yüksek | 279 | %48 | %44 | +683 TL |
-| orta | 482 | %54 | %54 | -2261 TL |
-| düşük | 293 | %42 | %42 | -3282 TL |
+| yüksek | 281 | %48 | %44 | +633 TL |
+| orta | 485 | %54 | %53 | -2328 TL |
+| düşük | 298 | %41 | %42 | -3682 TL |
 
 ## 🧪 Deneme kuponları (son 7 gün)
 
@@ -402,11 +404,11 @@ Düşen oran o sonucun gerçekleşmesi demek; piyasa = uyarı anındaki adil iht
 
 | Uyarı | Sonuç | İsabet | Piyasa | Sanal kâr |
 |---|---|---|---|---|
-| Hepsi | 278 | %28 | %35 | -7585 TL |
+| Hepsi | 280 | %28 | %35 | -7785 TL |
 | Ev sahibi | 85 | %29 | %35 | -1192 TL |
-| Beraberlik | 29 | %10 | %19 | -1215 TL |
+| Beraberlik | 30 | %10 | %20 | -1315 TL |
 | Deplasman | 89 | %25 | %30 | -3154 TL |
-| Alt 2.5 | 49 | %33 | %42 | -1411 TL |
+| Alt 2.5 | 50 | %32 | %42 | -1511 TL |
 | KG Yok | 8 | %12 | %49 | -580 TL |
 | Üst 2.5 | 14 | %71 | %58 | +217 TL |
 | KG Var | 4 | %25 | %54 | -250 TL |
@@ -417,11 +419,11 @@ Düşen oran o sonucun gerçekleşmesi demek; piyasa = uyarı anındaki adil iht
 
 | Uyarı | Sonuç | İsabet | Piyasa | Sanal kâr |
 |---|---|---|---|---|
-| Hepsi | 582 | %32 | %34 | -8290 TL |
+| Hepsi | 584 | %32 | %34 | -8490 TL |
 | Deplasman | 200 | %28 | %29 | -5245 TL |
-| Alt 2.5 | 90 | %38 | %42 | -1447 TL |
+| Alt 2.5 | 91 | %37 | %42 | -1547 TL |
 | Ev sahibi | 178 | %34 | %34 | +3 TL |
-| Beraberlik | 57 | %16 | %20 | -1082 TL |
+| Beraberlik | 58 | %16 | %20 | -1182 TL |
 | KG Var | 7 | %43 | %48 | -75 TL |
 | Üst 2.5 | 29 | %59 | %58 | -110 TL |
 | KG Yok | 21 | %38 | %46 | -334 TL |
