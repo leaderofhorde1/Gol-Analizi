@@ -7507,7 +7507,8 @@
     "dep": "Sevilla",
     "lig": "Spain - Copa del Rey",
     "etiket": "KG Var",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "1-8"
    },
    {
     "tur": "ust15",
@@ -7536,11 +7537,14 @@
     "dep": "Orgryte IS",
     "lig": "Sweden - Allsvenskan",
     "etiket": "1.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "1-1"
    }
   ],
-  "sonuc": "bekliyor",
-  "tg": 2185
+  "sonuc": "isabet",
+  "tg": 2185,
+  "oran_gercek": 3.38,
+  "kar": 238
  },
  {
   "tarih": "2026-12-03",
@@ -7679,7 +7683,8 @@
     "dep": "Dinamo Bucuresti",
     "lig": "Romania - Cupa României",
     "etiket": "1.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "3-0"
    },
    {
     "tur": "kg",
@@ -7708,7 +7713,8 @@
     "dep": "FC Voluntari",
     "lig": "Romania - Cupa României",
     "etiket": "KG Var",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "1-2"
    },
    {
     "tur": "kg",
