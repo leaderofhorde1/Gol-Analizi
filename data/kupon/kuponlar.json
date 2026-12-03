@@ -7401,7 +7401,9 @@
     "dep": "Al Arabi",
     "lig": "Jordan - League",
     "etiket": "2.5 Alt",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "1-2",
+    "neden": "En fazla 2 gol olmalıydı, maçta 3 gol oldu (1-2). Gol dakikaları: 18' Al Arabi, 66' Al Salt, 87' Al Arabi. Bahsi kaybettiren 3. gol 87. dakikada geldi."
    },
    {
     "tur": "alt35",
@@ -7434,7 +7436,8 @@
    }
   ],
   "sonuc": "bekliyor",
-  "tg": 2184
+  "tg": 2184,
+  "yatti": true
  },
  {
   "tarih": "2026-12-03",

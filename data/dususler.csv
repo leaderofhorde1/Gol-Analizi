@@ -595,8 +595,8 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-12-03,1595152,15:30,Egypt - Second League,Masar - Mega Sport,1x2:dep,Deplasman,7.5,6.5,0.133,0.12,0.138,bekliyor,,
 2026-12-03,1630586,15:00,Zambia - Super League,Kansanshi Dynamos - Power Dynamos,1x2:ev,Ev sahibi,4.75,3.75,0.211,0.189,0.239,ıska,0-0,-100
 2026-12-03,1642080,15:15,Lebanon - Premier League,Shabab Al Sahel - Tripoli SC,1x2:dep,Deplasman,3.5,2.75,0.214,0.256,0.324,ıska,2-1,-100
-2026-12-03,1642082,15:45,Lebanon - Premier League,Al Ansar - Jwaaya FC,ou:alt,Alt 2.5,1.95,1.7,0.128,0.487,0.553,bekliyor,,
-2026-12-03,1642082,15:45,Lebanon - Premier League,Al Ansar - Jwaaya FC,1x2:dep,Deplasman,4.0,3.4,0.15,0.224,0.265,bekliyor,,
+2026-12-03,1642082,15:45,Lebanon - Premier League,Al Ansar - Jwaaya FC,ou:alt,Alt 2.5,1.95,1.7,0.128,0.487,0.553,isabet,1-0,70
+2026-12-03,1642082,15:45,Lebanon - Premier League,Al Ansar - Jwaaya FC,1x2:dep,Deplasman,4.0,3.4,0.15,0.224,0.265,ıska,1-0,-100
 2026-12-03,1649094,15:30,Turkey - Türkiye Kupası,Eyüpspor - Muş Sport Klübü,ou:alt,Alt 2.5,3.4,2.7,0.206,0.281,0.348,ıska,1-2,-100
 2026-12-03,1649094,15:30,Turkey - Türkiye Kupası,Eyüpspor - Muş Sport Klübü,1x2:dep,Deplasman,3.7,3.25,0.122,0.244,0.275,isabet,1-2,225
 2026-12-03,1649094,15:30,Turkey - Türkiye Kupası,Eyüpspor - Muş Sport Klübü,kg:yok,KG Yok,2.75,2.38,0.135,0.337,0.391,ıska,1-2,-100
@@ -604,7 +604,7 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-12-03,1642134,16:05,Oman - Professional League,Dhofar - Al-Shabab,1x2:ev,Ev sahibi,5.25,4.5,0.143,0.171,0.2,bekliyor,,
 2026-12-03,1642134,16:05,Oman - Professional League,Dhofar - Al-Shabab,kg:var,KG Var,2.1,1.83,0.129,0.443,0.5,bekliyor,,
 2026-12-03,1642538,16:00,Greece - Gamma Ethniki - Group 8,Ionikos - PAO Rouf,1x2:ev,Ev sahibi,2.15,1.73,0.195,0.417,0.52,bekliyor,,
-2026-12-03,1628063,16:00,Iraq - Iraqi League,Al Quwa Al Jawiya - Zakho,1x2:dep,Deplasman,3.2,2.8,0.125,0.281,0.32,bekliyor,,
+2026-12-03,1628063,16:00,Iraq - Iraqi League,Al Quwa Al Jawiya - Zakho,1x2:dep,Deplasman,3.2,2.8,0.125,0.281,0.32,ıska,0-0,-100
 2026-12-03,1647212,17:20,Kuwait - Division 1,Burgan - Sporty,1x2:x,Beraberlik,13.0,10.0,0.231,0.072,0.094,bekliyor,,
 2026-12-03,1647212,17:20,Kuwait - Division 1,Burgan - Sporty,1x2:dep,Deplasman,23.0,19.0,0.174,0.041,0.05,bekliyor,,
 2026-12-03,1647213,17:20,Kuwait - Division 1,Ittihad Al-Shorta - Al Jazira,1x2:dep,Deplasman,1.73,1.2,0.306,0.517,0.759,bekliyor,,
