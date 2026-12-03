@@ -1307,3 +1307,5 @@ tarih,fixture_id,lig,mac,dakika,skor,taraf,baski,baski_rakip,guven,ai_onay,ai_yo
 2026-12-03,1645564,Bolivia - Primera División,San Antonio Bulo Bulo - Gualberto Villarroel SJ,35,1-0,,1-0,,orta,,değer filtresi: fark 0.077 < 0.09,gölge,isabet,44,0.654,0.577,kg,0.05046,0.05513,1.61,62,,,,7/10,lehte,+5%,,,,1.615,0.055,0.05223,,,,,,,,,
 2026-12-03,1645564,Bolivia - Primera División,San Antonio Bulo Bulo - Gualberto Villarroel SJ,50,1-1,,Gualberto Villarroel SJ,,yüksek,,,evet,ıska,,0.647,0.534,baski,0.05093,0.05119,1.78,-100,2223,uyarı,65,6/10,nötr,-4%,,,,,,0.05336,0.0566,0.06365,,,,,,,
 2026-12-03,1638134,Italy - Coppa Italia,Juventus - Sassuolo,19,1-0,,0,,yüksek,,,evet,bekliyor,,0.599,0.442,kart,0.03262,0.0382,,,2224,,2.5,12/20,lehte,,,,,2.1,0.258,0.03351,0.04114,0.04214,Güçlü,2.0,1050,acik,,,
+2026-12-03,1651658,Spain - Copa del Rey,Amorebieta - Osasuna,47,0-1,,Osasuna,,düşük,,,evet,isabet,50,0.448,0.394,baski,0.03342,,2.41,141,2225,uyarı,62,5/10,,+4%,,,,,,0.03396,,,,,,,,,
+2026-12-03,1648189,Netherlands - KNVB Beker,Ajax - Den Bosch,47,3-1,,Ajax,,yüksek,,,evet,isabet,50,0.71,0.527,baski,0.04986,,1.8,80,2226,uyarı,62,6/10,,-0%,,,,,,0.05207,,,,,,,,,
