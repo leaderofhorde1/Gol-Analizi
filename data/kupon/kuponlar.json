@@ -7434,12 +7434,15 @@
     "dep": "Abha",
     "lig": "Saudi-Arabia - Pro League",
     "etiket": "3.5 Alt",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "2-1"
    }
   ],
-  "sonuc": "bekliyor",
+  "sonuc": "ıska",
   "tg": 2184,
-  "yatti": true
+  "yatti": true,
+  "oran_gercek": 3.29,
+  "kar": -100
  },
  {
   "tarih": "2026-12-03",
