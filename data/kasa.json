@@ -97,12 +97,15 @@
   "atlanan": 0
  },
  "2026-12-03": {
-  "baslangic": 10000.0,
-  "nakit": 169.40000000000055,
-  "acik": 4050.0,
-  "bahis": 13,
-  "kazanan": 4,
+  "baslangic": 20000.0,
+  "nakit": 12034.400000000001,
+  "acik": 4540.0,
+  "bahis": 14,
+  "kazanan": 6,
   "kaybeden": 5,
-  "atlanan": 0
+  "atlanan": 0,
+  "ekler": [
+   "otomatik-1"
+  ]
  }
 }
