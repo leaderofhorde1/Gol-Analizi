@@ -1310,7 +1310,7 @@ tarih,fixture_id,lig,mac,dakika,skor,taraf,baski,baski_rakip,guven,ai_onay,ai_yo
 2026-12-03,1651658,Spain - Copa del Rey,Amorebieta - Osasuna,47,0-1,,Osasuna,,düşük,,,evet,isabet,50,0.448,0.394,baski,0.03342,,2.41,141,2225,uyarı,62,5/10,,+4%,,,,,,0.03396,,,,,,,,,
 2026-12-03,1648189,Netherlands - KNVB Beker,Ajax - Den Bosch,47,3-1,,Ajax,,yüksek,,,evet,isabet,50,0.71,0.527,baski,0.04986,,1.8,80,2226,uyarı,62,6/10,,-0%,,,,,,0.05207,,,,,,,,,
 2026-12-03,1638134,Italy - Coppa Italia,Juventus - Sassuolo,52,2-1,,4,,yüksek,,,evet,isabet,8,0.577,0.423,korner,0.07897,0.10405,2.2,120,2227,evet,7.5,17/20,lehte,,,,,2.2,0.27,0.09887,0.10636,olay,Güçlü,2.0,1000,kapandi,2200,,
-2026-12-03,1651658,Spain - Copa del Rey,Amorebieta - Osasuna,60,0-3,,5,,yüksek,,,evet,bekliyor,,0.575,0.463,korner,0.10294,0.13973,,,2228,,8.5,6/9,lehte,,,,,2.0,0.15,0.10192,0.14181,veri yok,Güçlü,1.5,1000,acik,,,
+2026-12-03,1651658,Spain - Copa del Rey,Amorebieta - Osasuna,60,0-3,,5,,yüksek,,,evet,ıska,6,0.575,0.463,korner,0.10294,0.13973,2.0,-100,2228,evet,8.5,6/9,lehte,,,,,2.0,0.15,0.10192,0.14181,veri yok,Güçlü,1.5,1000,kapandi,0,,
 2026-12-03,1651670,Spain - Copa del Rey,Real Jaén - Valencia,68,0-1,,0-1,,yüksek,,,evet,ıska,,0.427,0.312,kg,0.03512,veri yok,3.0,-100,2230,evet,,8/10,veri yok,+7%,,,,3.0,0.282,veri yok,veri yok,veri yok,Güçlü,1.5,1000,kapandi,0,,
 2026-12-03,1557496,England - Premier League,Tottenham - Fulham,76,1-1,,,,orta,,,gölge,isabet,,0.583,0.5,alt,0.03851,0.04092,1.91,91,,,2.5,9/20,nötr,+11%,,,,1.909,0.113,0.04012,0.05276,,,,,,,,
 2026-12-03,1638134,Italy - Coppa Italia,Juventus - Sassuolo,74,2-1,,7,,yüksek,,,evet,isabet,9,0.596,0.411,korner,0.07043,0.11988,2.25,125,2232,evet,8.5,12/20,lehte,,,,,2.25,0.341,0.11006,olay,olay,Güçlü,2.0,2540,kapandi,5715,,
