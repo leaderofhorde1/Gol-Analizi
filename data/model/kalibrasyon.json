@@ -1,5 +1,5 @@
 {
- "olusturma": "2026-12-03T05:14+03:00",
+ "olusturma": "2026-12-04T05:13+03:00",
  "gol": {
   "orneklem": 312,
   "kullan": true,
@@ -13,17 +13,17 @@
   ]
  },
  "alt": {
-  "orneklem": 128,
+  "orneklem": 134,
   "kullan": false,
   "not": "en az 300 sonuç gerekli"
  },
  "korner": {
-  "orneklem": 170,
+  "orneklem": 180,
   "kullan": false,
   "not": "en az 300 sonuç gerekli"
  },
  "kart": {
-  "orneklem": 78,
+  "orneklem": 83,
   "kullan": false,
   "not": "en az 300 sonuç gerekli"
  },
@@ -33,7 +33,7 @@
   "not": "en az 300 sonuç gerekli"
  },
  "kg": {
-  "orneklem": 181,
+  "orneklem": 193,
   "kullan": false,
   "not": "en az 300 sonuç gerekli"
  }
