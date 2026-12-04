@@ -1330,4 +1330,6 @@ tarih,fixture_id,lig,mac,dakika,skor,taraf,baski,baski_rakip,guven,ai_onay,ai_yo
 2026-12-04,1603089,Saudi-Arabia - Pro League,Al-Ahli Jeddah - Al-Faisaly FC,75,2-0,,2-0,,yüksek,,,evet,isabet,80,0.378,0.277,kg,0.04524,0.04951,3.4,240,2265,evet,,8/10,lehte,+4%,,,,3.4,0.284,0.04798,,,Orta,1.0,1880,kapandi,6392,,
 2026-12-04,1560090,Czech-Republic - Czech Liga,Pardubice - Slavia Praha,45,0-1,,0-1,,yüksek,,,evet,bekliyor,,0.692,0.577,kg,0.02829,0.02988,,,2264,,,8/10,lehte,-3%,,,,1.615,0.118,0.02734,0.03058,0.03266,Güçlü,2.0,2500,acik,,,
 2026-12-04,1560090,Czech-Republic - Czech Liga,Pardubice - Slavia Praha,52,0-1,,7,,yüksek,,,evet,isabet,11,0.695,0.558,korner,0.09416,veri yok,1.67,67,2268,evet,10.5,9/17,veri yok,,,,,1.666,0.157,0.09624,,,Güçlü,2.0,3000,kapandi,4998,,
-2026-12-04,1560090,Czech-Republic - Czech Liga,Pardubice - Slavia Praha,72,0-1,,Pardubice,,düşük,,,evet,bekliyor,,0.438,0.411,baski,0.03524,,,,2272,,87,5/10,,,,,,,,0.03736,,,,,,,,,
+2026-12-04,1560090,Czech-Republic - Czech Liga,Pardubice - Slavia Praha,72,0-1,,Pardubice,,düşük,,,evet,bekliyor,,0.438,0.411,baski,0.03524,0.03925,,,2272,,87,5/10,lehte,,,,,,,0.03736,0.03745,,,,,,,,
+2026-12-04,1584488,Turkey - Süper Lig,Galatasaray - Rizespor,41,2-0,,2-0,,orta,,değer filtresi: fark 0.086 < 0.09,gölge,bekliyor,,0.663,0.577,kg,0.04013,,,,,,,8/10,,+4%,,,,1.615,0.07,0.0417,,,,,,,,,
+2026-12-04,1576252,Germany - 2. Bundesliga,Energie Cottbus - VfL Osnabrück,16,0-1,,VfL Osnabrück,,orta,,,evet,bekliyor,,0.442,0.375,baski,0.03129,,,,2273,,31,3/10,,+6%,,,,,,0.03083,,,,,,,,,
