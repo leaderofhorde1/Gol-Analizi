@@ -8039,12 +8039,15 @@
     "dep": "Concordia",
     "lig": "Romania - Liga II",
     "etiket": "2.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "3-1"
    }
   ],
-  "sonuc": "bekliyor",
+  "sonuc": "ıska",
   "tg": 2245,
-  "yatti": true
+  "yatti": true,
+  "oran_gercek": 4.54,
+  "kar": -100
  },
  {
   "tarih": "2026-12-04",
