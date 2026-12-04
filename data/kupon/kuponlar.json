@@ -8456,7 +8456,9 @@
     "dep": "Kazma",
     "lig": "Kuwait - Premier League",
     "etiket": "1.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "1-0",
+    "neden": "2 gol gerekiyordu, maçta 1 gol oldu (1-0). Şutlar 0-0, isabetli 0-0."
    },
    {
     "tur": "kg",
@@ -8515,6 +8517,7 @@
    }
   ],
   "sonuc": "bekliyor",
-  "tg": 2260
+  "tg": 2260,
+  "yatti": true
  }
 ]
