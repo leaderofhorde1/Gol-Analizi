@@ -7941,12 +7941,15 @@
     "dep": "Al-Faisaly FC",
     "lig": "Saudi-Arabia - Pro League",
     "etiket": "KG Var",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "2-1"
    }
   ],
-  "sonuc": "bekliyor",
+  "sonuc": "ıska",
   "tg": 2244,
-  "yatti": true
+  "yatti": true,
+  "oran_gercek": 2.99,
+  "kar": -100
  },
  {
   "tarih": "2026-12-04",
