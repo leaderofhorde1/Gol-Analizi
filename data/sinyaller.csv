@@ -1337,4 +1337,6 @@ tarih,fixture_id,lig,mac,dakika,skor,taraf,baski,baski_rakip,guven,ai_onay,ai_yo
 2026-12-04,1494824,Norway - Eliteserien,Molde - Viking,32,1-1,,Molde,,yüksek,,,evet,isabet,40,0.59,0.446,baski,0.03936,0.04281,2.13,113,2279,uyarı,45,8/10,lehte,-8%,away:şampiyonluk yarışında,,,,,0.04067,,,,,,,,,
 2026-12-04,1584488,Turkey - Süper Lig,Galatasaray - Rizespor,81,3-2,,Rizespor,,orta,,,evet,ıska,,0.539,0.458,baski,,,2.07,-100,2280,uyarı,90,6/10,,+7%,,,,,,,,,,,,,,,
 2026-12-04,1559215,Belgium - Challenger Pro League,KAA Gent II - Excelsior Virton,45,2-0,,2-0,,orta,,değer filtresi: fark 0.065 < 0.09,gölge,bekliyor,,0.654,0.589,kg,0.03593,,,,,,,8/10,,,,,,1.571,0.028,,,,,,,,,,
-2026-12-04,1649689,England - FA Cup,Wimborne Town - Bradford,24,0-0,,Bradford,,düşük,,,evet,bekliyor,,0.379,0.366,baski,0.03038,,,,2281,,39,6/10,,+2%,,,,,,,,,,,,,,,
+2026-12-04,1649689,England - FA Cup,Wimborne Town - Bradford,24,0-0,,Bradford,,düşük,,,evet,bekliyor,,0.379,0.366,baski,0.03038,0.03072,,,2281,,39,6/10,nötr,+2%,,,,,,0.03127,0.03207,,,,,,,,
+2026-12-04,1649689,England - FA Cup,Wimborne Town - Bradford,27,0-0,,3,,orta,,değer filtresi: fark 0.077 < 0.09,gölge,bekliyor,,0.52,0.442,korner,0.1086,olay,,,,,10.5,6/11,olay,,,,,2.1,0.092,0.11194,,,,,,,,,
+2026-12-04,1649689,England - FA Cup,Wimborne Town - Bradford,27,0-0,,0-0,,orta,,değer filtresi: fark 0.067 < 0.09,gölge,bekliyor,,0.317,0.25,kg,0.03174,0.0322,,,,,,13/20,nötr,+7%,,,,3.75,0.188,0.03072,,,,,,,,,

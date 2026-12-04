@@ -7818,7 +7818,8 @@
     "dep": "Nasarawa United",
     "lig": "Nigeria - NPFL",
     "etiket": "2.5 Alt",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "0-0"
    },
    {
     "tur": "alt25",
@@ -7848,8 +7849,10 @@
     "skor": "1-1"
    }
   ],
-  "sonuc": "bekliyor",
-  "tg": 2243
+  "sonuc": "isabet",
+  "tg": 2243,
+  "oran_gercek": 3.55,
+  "kar": 255
  },
  {
   "tarih": "2026-12-04",
@@ -8357,7 +8360,8 @@
     "dep": "Waldhof Mannheim",
     "lig": "Germany - 3. Liga",
     "etiket": "2.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "3-1"
    },
    {
     "tur": "ust25",
