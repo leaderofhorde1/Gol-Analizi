@@ -1320,3 +1320,4 @@ tarih,fixture_id,lig,mac,dakika,skor,taraf,baski,baski_rakip,guven,ai_onay,ai_yo
 2026-12-04,1556171,Japan - J1 League,FC Tokyo - Kawasaki Frontale,51,1-0,,FC Tokyo,,orta,,,evet,ıska,,0.515,0.422,baski,0.03653,0.03648,2.25,-100,2249,uyarı,66,8/10,nötr,-0%,,,,,,0.03542,0.03615,0.03839,,,,,,,
 2026-12-04,1509233,Georgia - Erovnuli Liga,Dila - Spaeri,71,2-2,,Dila,,düşük,,,evet,ıska,,0.382,,baski,,,,,2250,uyarı,86,3/10,,,away:küme hattında,,,,,,,,,,,,,,
 2026-12-04,1556171,Japan - J1 League,FC Tokyo - Kawasaki Frontale,73,1-0,,1-0,,orta,,değer filtresi: fark 0.06 < 0.09,gölge,ıska,,0.398,0.337,kg,0.04138,0.04499,2.75,-100,,,,10/10,lehte,+13%,,,,2.75,0.093,0.04459,0.04942,0.06959,,,,,,,
+2026-12-04,1598092,Thailand - Thai League 1,Rayong FC - Sukhothai FC,46,2-1,,Sukhothai FC,,düşük,,,evet,isabet,48,0.415,0.38,baski,0.03184,,2.5,150,2252,uyarı,61,3/10,,+0%,,,,,,,,,,,,,,,
