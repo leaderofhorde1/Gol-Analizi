@@ -1323,4 +1323,4 @@ tarih,fixture_id,lig,mac,dakika,skor,taraf,baski,baski_rakip,guven,ai_onay,ai_yo
 2026-12-04,1598092,Thailand - Thai League 1,Rayong FC - Sukhothai FC,46,2-1,,Sukhothai FC,,düşük,,,evet,isabet,48,0.415,0.38,baski,0.03184,,2.5,150,2252,uyarı,61,3/10,,+0%,,,,,,,,,,,,,,,
 2026-12-04,1603092,Saudi-Arabia - Pro League,Al Khaleej Saihat - Al-Ittihad FC,21,1-1,,Al-Ittihad FC,,düşük,,,evet,ıska,,0.455,0.414,baski,0.03565,0.03589,2.29,-100,2253,uyarı,36,5/10,nötr,+7%,,,,,,0.03666,0.03557,0.03667,,,,,,,
 2026-12-04,1650309,Qatar - Stars League,Al Shahaniya - Al-Gharafa,66,3-1,,4,,orta,,değer filtresi: fark 0.079 < 0.09,gölge,bekliyor,,0.521,0.442,korner,0.08737,veri yok,,,,,6.5,17/18,veri yok,,,,,2.1,0.095,0.11747,veri yok,veri yok,,,,,,,
-2026-12-04,1650309,Qatar - Stars League,Al Shahaniya - Al-Gharafa,79,3-2,,Al-Gharafa,,düşük,,,evet,bekliyor,,0.477,0.487,baski,0.05128,0.06225,,,2256,,90,6/10,lehte,+10%,,,,,,0.05332,0.094,,,,,,,,
+2026-12-04,1650309,Qatar - Stars League,Al Shahaniya - Al-Gharafa,79,3-2,,Al-Gharafa,,düşük,,,evet,ıska,,0.477,0.487,baski,0.05128,0.06225,1.95,-100,2256,uyarı,90,6/10,lehte,+10%,,,,,,0.05332,0.094,,,,,,,,
