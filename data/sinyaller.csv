@@ -1325,3 +1325,5 @@ tarih,fixture_id,lig,mac,dakika,skor,taraf,baski,baski_rakip,guven,ai_onay,ai_yo
 2026-12-04,1650309,Qatar - Stars League,Al Shahaniya - Al-Gharafa,66,3-1,,4,,orta,,değer filtresi: fark 0.079 < 0.09,gölge,ıska,6,0.521,0.442,korner,0.08737,veri yok,2.1,-100,,,6.5,17/18,veri yok,,,,,2.1,0.095,0.11747,veri yok,veri yok,,,,,,,
 2026-12-04,1650309,Qatar - Stars League,Al Shahaniya - Al-Gharafa,79,3-2,,Al-Gharafa,,düşük,,,evet,ıska,,0.477,0.487,baski,0.05128,0.06225,1.95,-100,2256,uyarı,90,6/10,lehte,+10%,,,,,,0.05332,0.094,,,,,,,,
 2026-12-04,1653776,World - World Cup - U17,Japan U17 - Colombia U17,18,1-0,,Japan U17,,düşük,,,evet,isabet,25,0.412,,baski,,,,,2261,uyarı,33,7/10,,,,,,,,,,,,,,,,,
+2026-12-04,1643072,United-Arab-Emirates - Pro League,Al Nasr - Shabab Al Ahli Dubai,51,0-1,,0-1,,orta,,değer filtresi: fark 0.064 < 0.09,gölge,bekliyor,,0.64,0.577,kg,0.03554,0.03648,,,,,,7/10,nötr,+12%,,,,1.615,0.034,0.03542,,,,,,,,,
+2026-12-04,1650310,Qatar - Stars League,Al-Sailiya - Al-Duhail SC,48,1-2,,Al-Duhail SC,,yüksek,,,evet,bekliyor,,0.569,0.468,baski,0.04202,,,,2263,,63,9/10,,+7%,,,,,,0.04219,,,,,,,,,
