@@ -8192,7 +8192,9 @@
     "dep": "Cádiz II",
     "lig": "Spain - Tercera División RFEF - Group 10",
     "etiket": "2.5 Alt",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "2-1",
+    "neden": "En fazla 2 gol olmalıydı, maçta 3 gol oldu (2-1). Gol dakikaları: 26' Xerez Deportivo, 51' Xerez Deportivo, 90' Cádiz II. Bahsi kaybettiren 3. gol 90. dakikada geldi."
    },
    {
     "tur": "alt25",
@@ -8225,7 +8227,8 @@
    }
   ],
   "sonuc": "bekliyor",
-  "tg": 2257
+  "tg": 2257,
+  "yatti": true
  },
  {
   "tarih": "2026-12-04",
@@ -8290,7 +8293,8 @@
     "dep": "Raith Rovers",
     "lig": "Scotland - Championship",
     "etiket": "1.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "3-1"
    },
    {
     "tur": "ust15",
@@ -8491,7 +8495,8 @@
     "dep": "Arka Gdynia",
     "lig": "Poland - I Liga",
     "etiket": "KG Var",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "2-2"
    },
    {
     "tur": "korner",
