@@ -8145,11 +8145,15 @@
     "dep": "Al Wihdat",
     "lig": "Jordan - League",
     "etiket": "2.5 Alt",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "2-1",
+    "neden": "En fazla 2 gol olmalıydı, maçta 3 gol oldu (2-1). Gol dakikaları: 58' Al Faisaly, 75' Al Wihdat, 90'+5 Al Faisaly. Bahsi kaybettiren 3. gol 90'+5. dakikada geldi."
    }
   ],
-  "sonuc": "bekliyor",
-  "tg": 2246
+  "sonuc": "ıska",
+  "tg": 2246,
+  "oran_gercek": 4.38,
+  "kar": -100
  },
  {
   "tarih": "2026-12-04",
