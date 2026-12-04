@@ -8141,5 +8141,367 @@
   ],
   "sonuc": "bekliyor",
   "tg": 2246
+ },
+ {
+  "tarih": "2026-12-04",
+  "id": "2026-12-04-alt-18",
+  "parti": 18,
+  "tur": "alt",
+  "baslik": "🧊 Alt kuponu (akşam)",
+  "oran": 2.75,
+  "p_piyasa": 0.323,
+  "bacaklar": [
+   {
+    "tur": "alt25",
+    "oran": 1.75,
+    "p": 0.5394736842105263,
+    "cizgi": 2.5,
+    "form_ev": [
+     6,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.7,
+    "h2h": null,
+    "sira_puan": 0.3224,
+    "fixture_id": "1615582",
+    "saat": "22:30",
+    "ts": 1796412600,
+    "mac": "Xerez Deportivo - Cádiz II",
+    "ev": "Xerez Deportivo",
+    "dep": "Cádiz II",
+    "lig": "Spain - Tercera División RFEF - Group 10",
+    "etiket": "2.5 Alt",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "alt25",
+    "oran": 1.57,
+    "p": 0.5994897959183673,
+    "cizgi": 2.5,
+    "form_ev": [
+     6,
+     7
+    ],
+    "form_dep": [
+     5,
+     7
+    ],
+    "oran_form": 0.7857142857142857,
+    "h2h": [
+     2,
+     2
+    ],
+    "sira_puan": 0.3661,
+    "fixture_id": "1653646",
+    "saat": "22:50",
+    "ts": 1796413800,
+    "mac": "Police - Nouakchott King's",
+    "ev": "Police",
+    "dep": "Nouakchott King's",
+    "lig": "Mauritania - Premier League",
+    "etiket": "2.5 Alt",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": 2257
+ },
+ {
+  "tarih": "2026-12-04",
+  "id": "2026-12-04-gol-18",
+  "parti": 18,
+  "tur": "gol",
+  "baslik": "🎯 Gol kuponu (akşam)",
+  "oran": 2.01,
+  "p_piyasa": 0.415,
+  "bacaklar": [
+   {
+    "tur": "ust15",
+    "oran": 1.18,
+    "p": 0.7922535211267606,
+    "cizgi": 1.5,
+    "form_ev": [
+     9,
+     10
+    ],
+    "form_dep": [
+     10,
+     10
+    ],
+    "oran_form": 0.95,
+    "h2h": null,
+    "sira_puan": 0.3954,
+    "fixture_id": "1559215",
+    "saat": "22:00",
+    "ts": 1796410800,
+    "mac": "KAA Gent II - Excelsior Virton",
+    "ev": "KAA Gent II",
+    "dep": "Excelsior Virton",
+    "lig": "Belgium - Challenger Pro League",
+    "etiket": "1.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust15",
+    "oran": 1.36,
+    "p": 0.6880733944954128,
+    "cizgi": 1.5,
+    "form_ev": [
+     8,
+     10
+    ],
+    "form_dep": [
+     9,
+     10
+    ],
+    "oran_form": 0.85,
+    "h2h": [
+     1,
+     1
+    ],
+    "sira_puan": 0.3683,
+    "fixture_id": "1556906",
+    "saat": "22:30",
+    "ts": 1796412600,
+    "mac": "Livingston - Raith Rovers",
+    "ev": "Livingston",
+    "dep": "Raith Rovers",
+    "lig": "Scotland - Championship",
+    "etiket": "1.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust15",
+    "oran": 1.25,
+    "p": 0.7619047619047619,
+    "cizgi": 1.5,
+    "form_ev": [
+     8,
+     10
+    ],
+    "form_dep": [
+     10,
+     10
+    ],
+    "oran_form": 0.9,
+    "h2h": [
+     3,
+     4
+    ],
+    "sira_puan": 0.3667,
+    "fixture_id": "1550218",
+    "saat": "22:45",
+    "ts": 1796413500,
+    "mac": "Bologna - AS Roma",
+    "ev": "Bologna",
+    "dep": "AS Roma",
+    "lig": "Italy - Serie A",
+    "etiket": "1.5 Üst",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": 2258
+ },
+ {
+  "tarih": "2026-12-04",
+  "id": "2026-12-04-ust-18",
+  "parti": 18,
+  "tur": "ust",
+  "baslik": "⚽ Üst kuponu (akşam)",
+  "oran": 3.84,
+  "p_piyasa": 0.216,
+  "bacaklar": [
+   {
+    "tur": "ust25",
+    "oran": 1.57,
+    "p": 0.5994897959183673,
+    "cizgi": 2.5,
+    "form_ev": [
+     8,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.8,
+    "h2h": [
+     2,
+     2
+    ],
+    "sira_puan": 0.3804,
+    "fixture_id": "1584095",
+    "saat": "21:00",
+    "ts": 1796407200,
+    "mac": "MSV Duisburg - Waldhof Mannheim",
+    "ev": "MSV Duisburg",
+    "dep": "Waldhof Mannheim",
+    "lig": "Germany - 3. Liga",
+    "etiket": "2.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust25",
+    "oran": 1.44,
+    "p": 0.6521739130434782,
+    "cizgi": 2.5,
+    "form_ev": [
+     8,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.8,
+    "h2h": [
+     1,
+     2
+    ],
+    "sira_puan": 0.3435,
+    "fixture_id": "1551908",
+    "saat": "22:00",
+    "ts": 1796410800,
+    "mac": "Helmond Sport - Jong Utrecht",
+    "ev": "Helmond Sport",
+    "dep": "Jong Utrecht",
+    "lig": "Netherlands - Eerste Divisie",
+    "etiket": "2.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust25",
+    "oran": 1.7,
+    "p": 0.5526315789473685,
+    "cizgi": 2.5,
+    "form_ev": [
+     9,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.85,
+    "h2h": [
+     1,
+     1
+    ],
+    "sira_puan": 0.4632,
+    "fixture_id": "1576035",
+    "saat": "22:45",
+    "ts": 1796413500,
+    "mac": "Trefelin - Cardiff MET",
+    "ev": "Trefelin",
+    "dep": "Cardiff MET",
+    "lig": "Wales - Premier League",
+    "etiket": "2.5 Üst",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": 2259
+ },
+ {
+  "tarih": "2026-12-04",
+  "id": "2026-12-04-karisik-18",
+  "parti": 18,
+  "tur": "karisik",
+  "baslik": "🎲 Karışık kupon (akşam)",
+  "oran": 3.84,
+  "p_piyasa": 0.212,
+  "bacaklar": [
+   {
+    "tur": "ust15",
+    "oran": 1.33,
+    "p": 0.7096069868995633,
+    "cizgi": 1.5,
+    "form_ev": [
+     8,
+     10
+    ],
+    "form_dep": [
+     9,
+     10
+    ],
+    "oran_form": 0.85,
+    "h2h": [
+     2,
+     3
+    ],
+    "sira_puan": 0.3533,
+    "fixture_id": "1622673",
+    "saat": "19:35",
+    "ts": 1796402100,
+    "mac": "Al Qadsia - Kazma",
+    "ev": "Al Qadsia",
+    "dep": "Kazma",
+    "lig": "Kuwait - Premier League",
+    "etiket": "1.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "kg",
+    "oran": 1.67,
+    "p": 0.557029177718833,
+    "cizgi": null,
+    "form_ev": [
+     6,
+     10
+    ],
+    "form_dep": [
+     9,
+     10
+    ],
+    "oran_form": 0.75,
+    "h2h": null,
+    "sira_puan": 0.3601,
+    "fixture_id": "1558301",
+    "saat": "22:30",
+    "ts": 1796412600,
+    "mac": "Stal Mielec - Arka Gdynia",
+    "ev": "Stal Mielec",
+    "dep": "Arka Gdynia",
+    "lig": "Poland - I Liga",
+    "etiket": "KG Var",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "korner",
+    "oran": 1.73,
+    "p": 0.5361930294906166,
+    "cizgi": 9.5,
+    "form_ev": [
+     9,
+     10
+    ],
+    "form_dep": [
+     6,
+     10
+    ],
+    "oran_form": 0.75,
+    "h2h": [
+     1,
+     1
+    ],
+    "sira_puan": 0.3747,
+    "fixture_id": "1649690",
+    "saat": "22:45",
+    "ts": 1796413500,
+    "mac": "Wycombe - Milton Keynes Dons",
+    "ev": "Wycombe",
+    "dep": "Milton Keynes Dons",
+    "lig": "England - FA Cup",
+    "etiket": "Korner 9.5 Üst",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": 2260
  }
 ]
