@@ -7751,5 +7751,387 @@
   "tg": 2202,
   "oran_gercek": 3.71,
   "kar": 271
+ },
+ {
+  "tarih": "2026-12-04",
+  "id": "2026-12-04-alt",
+  "parti": 10,
+  "tur": "alt",
+  "baslik": "🧊 Alt kuponu",
+  "oran": 3.55,
+  "p_piyasa": 0.237,
+  "bacaklar": [
+   {
+    "tur": "alt35",
+    "oran": 1.2,
+    "p": 0.783001808318264,
+    "cizgi": 3.5,
+    "form_ev": [
+     10,
+     10
+    ],
+    "form_dep": [
+     9,
+     10
+    ],
+    "oran_form": 0.95,
+    "h2h": [
+     4,
+     6
+    ],
+    "sira_puan": 0.4019,
+    "fixture_id": "1551164",
+    "saat": "13:30",
+    "ts": 1796380200,
+    "mac": "Slavia Sofia - Botev Vratsa",
+    "ev": "Slavia Sofia",
+    "dep": "Botev Vratsa",
+    "lig": "Bulgaria - First League",
+    "etiket": "3.5 Alt",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "alt25",
+    "oran": 1.85,
+    "p": 0.513157894736842,
+    "cizgi": 2.5,
+    "form_ev": [
+     9,
+     10
+    ],
+    "form_dep": [
+     7,
+     10
+    ],
+    "oran_form": 0.8,
+    "h2h": [
+     2,
+     2
+    ],
+    "sira_puan": 0.4408,
+    "fixture_id": "1628626",
+    "saat": "18:00",
+    "ts": 1796396400,
+    "mac": "Kun Khalifat FC - Nasarawa United",
+    "ev": "Kun Khalifat FC",
+    "dep": "Nasarawa United",
+    "lig": "Nigeria - NPFL",
+    "etiket": "2.5 Alt",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "alt25",
+    "oran": 1.6,
+    "p": 0.5897435897435896,
+    "cizgi": 2.5,
+    "form_ev": [
+     4,
+     5
+    ],
+    "form_dep": [
+     6,
+     7
+    ],
+    "oran_form": 0.8333333333333334,
+    "h2h": null,
+    "sira_puan": 0.4205,
+    "fixture_id": "1653645",
+    "saat": "20:00",
+    "ts": 1796403600,
+    "mac": "Nouakchott Academie - Armée",
+    "ev": "Nouakchott Academie",
+    "dep": "Armée",
+    "lig": "Mauritania - Premier League",
+    "etiket": "2.5 Alt",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": null
+ },
+ {
+  "tarih": "2026-12-04",
+  "id": "2026-12-04-gol",
+  "parti": 10,
+  "tur": "gol",
+  "baslik": "🎯 Gol kuponu",
+  "oran": 2.99,
+  "p_piyasa": 0.271,
+  "bacaklar": [
+   {
+    "tur": "ust15",
+    "oran": 1.22,
+    "p": 0.7662835249042146,
+    "cizgi": 1.5,
+    "form_ev": [
+     9,
+     10
+    ],
+    "form_dep": [
+     9,
+     10
+    ],
+    "oran_form": 0.9,
+    "h2h": null,
+    "sira_puan": 0.3636,
+    "fixture_id": "1653365",
+    "saat": "11:30",
+    "ts": 1796373000,
+    "mac": "Preston Lions - Sydney United",
+    "ev": "Preston Lions",
+    "dep": "Sydney United",
+    "lig": "Australia - Australian Championship",
+    "etiket": "1.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust15",
+    "oran": 1.36,
+    "p": 0.6880733944954128,
+    "cizgi": 1.5,
+    "form_ev": [
+     10,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.9,
+    "h2h": [
+     2,
+     4
+    ],
+    "sira_puan": 0.4183,
+    "fixture_id": "1642136",
+    "saat": "15:40",
+    "ts": 1796388000,
+    "mac": "Smail - Sur",
+    "ev": "Smail",
+    "dep": "Sur",
+    "lig": "Oman - Professional League",
+    "etiket": "1.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "kg",
+    "oran": 1.8,
+    "p": 0.5148247978436657,
+    "cizgi": null,
+    "form_ev": [
+     8,
+     10
+    ],
+    "form_dep": [
+     7,
+     10
+    ],
+    "oran_form": 0.75,
+    "h2h": null,
+    "sira_puan": 0.3896,
+    "fixture_id": "1603089",
+    "saat": "18:15",
+    "ts": 1796397300,
+    "mac": "Al-Ahli Jeddah - Al-Faisaly FC",
+    "ev": "Al-Ahli Jeddah",
+    "dep": "Al-Faisaly FC",
+    "lig": "Saudi-Arabia - Pro League",
+    "etiket": "KG Var",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": null
+ },
+ {
+  "tarih": "2026-12-04",
+  "id": "2026-12-04-ust",
+  "parti": 10,
+  "tur": "ust",
+  "baslik": "⚽ Üst kuponu",
+  "oran": 4.54,
+  "p_piyasa": 0.183,
+  "bacaklar": [
+   {
+    "tur": "ust25",
+    "oran": 1.7,
+    "p": 0.5526315789473685,
+    "cizgi": 2.5,
+    "form_ev": [
+     8,
+     10
+    ],
+    "form_dep": [
+     7,
+     10
+    ],
+    "oran_form": 0.75,
+    "h2h": null,
+    "sira_puan": 0.3632,
+    "fixture_id": "1621405",
+    "saat": "14:00",
+    "ts": 1796382000,
+    "mac": "Maccabi Nujeidat Ahmed - Hapoel Nazareth Illit",
+    "ev": "Maccabi Nujeidat Ahmed",
+    "dep": "Hapoel Nazareth Illit",
+    "lig": "Israel - Liga Alef",
+    "etiket": "2.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust25",
+    "oran": 1.7,
+    "p": 0.5526315789473685,
+    "cizgi": 2.5,
+    "form_ev": [
+     9,
+     10
+    ],
+    "form_dep": [
+     6,
+     10
+    ],
+    "oran_form": 0.75,
+    "h2h": [
+     0,
+     1
+    ],
+    "sira_puan": 0.3632,
+    "fixture_id": "1634798",
+    "saat": "17:20",
+    "ts": 1796394000,
+    "mac": "Al Nasar - Al Sulaibikhat",
+    "ev": "Al Nasar",
+    "dep": "Al Sulaibikhat",
+    "lig": "Kuwait - Premier League",
+    "etiket": "2.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust25",
+    "oran": 1.57,
+    "p": 0.5994897959183673,
+    "cizgi": 2.5,
+    "form_ev": [
+     9,
+     10
+    ],
+    "form_dep": [
+     9,
+     10
+    ],
+    "oran_form": 0.9,
+    "h2h": null,
+    "sira_puan": 0.4804,
+    "fixture_id": "1602581",
+    "saat": "18:00",
+    "ts": 1796396400,
+    "mac": "Popești-Leordeni - Concordia",
+    "ev": "Popești-Leordeni",
+    "dep": "Concordia",
+    "lig": "Romania - Liga II",
+    "etiket": "2.5 Üst",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": null
+ },
+ {
+  "tarih": "2026-12-04",
+  "id": "2026-12-04-karisik",
+  "parti": 10,
+  "tur": "karisik",
+  "baslik": "🎲 Karışık kupon",
+  "oran": 4.38,
+  "p_piyasa": 0.188,
+  "bacaklar": [
+   {
+    "tur": "alt25",
+    "oran": 1.62,
+    "p": 0.5813953488372093,
+    "cizgi": 2.5,
+    "form_ev": [
+     10,
+     10
+    ],
+    "form_dep": [
+     6,
+     10
+    ],
+    "oran_form": 0.8,
+    "h2h": [
+     2,
+     2
+    ],
+    "sira_puan": 0.393,
+    "fixture_id": "1615273",
+    "saat": "14:00",
+    "ts": 1796382000,
+    "mac": "Marbelli - Motril",
+    "ev": "Marbelli",
+    "dep": "Motril",
+    "lig": "Spain - Tercera División RFEF - Group 9",
+    "etiket": "2.5 Alt",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "kg",
+    "oran": 1.67,
+    "p": 0.557029177718833,
+    "cizgi": null,
+    "form_ev": [
+     6,
+     10
+    ],
+    "form_dep": [
+     9,
+     10
+    ],
+    "oran_form": 0.75,
+    "h2h": null,
+    "sira_puan": 0.3601,
+    "fixture_id": "1643071",
+    "saat": "15:45",
+    "ts": 1796388300,
+    "mac": "Ajman - Dubai United",
+    "ev": "Ajman",
+    "dep": "Dubai United",
+    "lig": "United-Arab-Emirates - Pro League",
+    "etiket": "KG Var",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "alt25",
+    "oran": 1.62,
+    "p": 0.5813953488372093,
+    "cizgi": 2.5,
+    "form_ev": [
+     6,
+     10
+    ],
+    "form_dep": [
+     10,
+     10
+    ],
+    "oran_form": 0.8,
+    "h2h": [
+     5,
+     6
+    ],
+    "sira_puan": 0.393,
+    "fixture_id": "1649637",
+    "saat": "19:00",
+    "ts": 1796400000,
+    "mac": "Al Faisaly - Al Wihdat",
+    "ev": "Al Faisaly",
+    "dep": "Al Wihdat",
+    "lig": "Jordan - League",
+    "etiket": "2.5 Alt",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": null
  }
 ]
