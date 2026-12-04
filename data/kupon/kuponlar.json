@@ -8223,12 +8223,15 @@
     "dep": "Nouakchott King's",
     "lig": "Mauritania - Premier League",
     "etiket": "2.5 Alt",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "0-1"
    }
   ],
-  "sonuc": "bekliyor",
+  "sonuc": "ıska",
   "tg": 2257,
-  "yatti": true
+  "yatti": true,
+  "oran_gercek": 2.75,
+  "kar": -100
  },
  {
   "tarih": "2026-12-04",
@@ -8323,11 +8326,15 @@
     "dep": "AS Roma",
     "lig": "Italy - Serie A",
     "etiket": "1.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "1-0",
+    "neden": "2 gol gerekiyordu, maçta 1 gol oldu (1-0). Şutlar 13-21, isabetli 7-4, xG 1.0-2.9. Takımlar pozisyona girdi ama golü bulamadı."
    }
   ],
-  "sonuc": "bekliyor",
-  "tg": 2258
+  "sonuc": "ıska",
+  "tg": 2258,
+  "oran_gercek": 2.01,
+  "kar": -100
  },
  {
   "tarih": "2026-12-04",
@@ -8425,11 +8432,15 @@
     "dep": "Cardiff MET",
     "lig": "Wales - Premier League",
     "etiket": "2.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "0-1",
+    "neden": "3 gol gerekiyordu, maçta 1 gol oldu (0-1). Şutlar 0-0, isabetli 0-0."
    }
   ],
-  "sonuc": "bekliyor",
-  "tg": 2259
+  "sonuc": "ıska",
+  "tg": 2259,
+  "oran_gercek": 3.84,
+  "kar": -100
  },
  {
   "tarih": "2026-12-04",
@@ -8525,11 +8536,14 @@
     "dep": "Milton Keynes Dons",
     "lig": "England - FA Cup",
     "etiket": "Korner 9.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "0-2, 11 korner"
    }
   ],
-  "sonuc": "bekliyor",
+  "sonuc": "ıska",
   "tg": 2260,
-  "yatti": true
+  "yatti": true,
+  "oran_gercek": 3.84,
+  "kar": -100
  }
 ]
