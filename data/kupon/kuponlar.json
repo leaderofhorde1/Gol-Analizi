@@ -8579,7 +8579,9 @@
     "dep": "Academica",
     "lig": "Portugal - Segunda Liga",
     "etiket": "Korner 9.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "2-3, 9 korner",
+    "neden": "En az 10 korner gerekiyordu, 9 korner oldu (FC Porto B 3, Academica 6)."
    },
    {
     "tur": "korner",
@@ -8612,7 +8614,8 @@
    }
   ],
   "sonuc": "bekliyor",
-  "tg": 2312
+  "tg": 2312,
+  "yatti": true
  },
  {
   "tarih": "2026-12-05",
