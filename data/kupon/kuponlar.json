@@ -9434,10 +9434,14 @@
     "dep": "Lask Linz",
     "lig": "Austria - Bundesliga",
     "etiket": "2.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "0-1",
+    "neden": "3 gol gerekiyordu, maçta 1 gol oldu (0-1). Şutlar 19-11, isabetli 6-4, xG 2.7-0.8. Takımlar pozisyona girdi ama golü bulamadı."
    }
   ],
-  "sonuc": "bekliyor",
-  "tg": 2369
+  "sonuc": "ıska",
+  "tg": 2369,
+  "oran_gercek": 4.08,
+  "kar": -100
  }
 ]
