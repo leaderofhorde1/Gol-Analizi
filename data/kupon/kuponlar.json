@@ -8545,5 +8545,455 @@
   "yatti": true,
   "oran_gercek": 3.84,
   "kar": -100
+ },
+ {
+  "tarih": "2026-12-05",
+  "id": "2026-12-05-korner",
+  "parti": 10,
+  "tur": "korner",
+  "baslik": "🚩 Korner kuponu",
+  "oran": 2.89,
+  "p_piyasa": 0.299,
+  "bacaklar": [
+   {
+    "tur": "korner",
+    "oran": 1.73,
+    "p": 0.5361930294906166,
+    "cizgi": 9.5,
+    "form_ev": [
+     4,
+     5
+    ],
+    "form_dep": [
+     4,
+     5
+    ],
+    "oran_form": 0.8,
+    "h2h": null,
+    "sira_puan": 0.4247,
+    "fixture_id": "1576550",
+    "saat": "14:00",
+    "ts": 1796468400,
+    "mac": "FC Porto B - Academica",
+    "ev": "FC Porto B",
+    "dep": "Academica",
+    "lig": "Portugal - Segunda Liga",
+    "etiket": "Korner 9.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "korner",
+    "oran": 1.67,
+    "p": 0.557029177718833,
+    "cizgi": 9.5,
+    "form_ev": [
+     7,
+     9
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.7894736842105263,
+    "h2h": [
+     2,
+     2
+    ],
+    "sira_puan": 0.3996,
+    "fixture_id": "1552248",
+    "saat": "23:00",
+    "ts": 1796500800,
+    "mac": "Fortuna Sittard - PEC Zwolle",
+    "ev": "Fortuna Sittard",
+    "dep": "PEC Zwolle",
+    "lig": "Netherlands - Eredivisie",
+    "etiket": "Korner 9.5 Üst",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": 2312
+ },
+ {
+  "tarih": "2026-12-05",
+  "id": "2026-12-05-alt",
+  "parti": 10,
+  "tur": "alt",
+  "baslik": "🧊 Alt kuponu",
+  "oran": 4.59,
+  "p_piyasa": 0.185,
+  "bacaklar": [
+   {
+    "tur": "alt25",
+    "oran": 1.67,
+    "p": 0.5628272251308901,
+    "cizgi": 2.5,
+    "form_ev": [
+     8,
+     10
+    ],
+    "form_dep": [
+     9,
+     10
+    ],
+    "oran_form": 0.85,
+    "h2h": null,
+    "sira_puan": 0.456,
+    "fixture_id": "1572456",
+    "saat": "14:00",
+    "ts": 1796468400,
+    "mac": "Náxara - Calamocha",
+    "ev": "Náxara",
+    "dep": "Calamocha",
+    "lig": "Spain - Segunda División RFEF - Group 2",
+    "etiket": "2.5 Alt",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "alt35",
+    "oran": 1.44,
+    "p": 0.6563245823389022,
+    "cizgi": 3.5,
+    "form_ev": [
+     9,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.85,
+    "h2h": null,
+    "sira_puan": 0.3906,
+    "fixture_id": "1563310",
+    "saat": "18:00",
+    "ts": 1796482800,
+    "mac": "Wolves - Southampton",
+    "ev": "Wolves",
+    "dep": "Southampton",
+    "lig": "England - Championship",
+    "etiket": "3.5 Alt",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "alt25",
+    "oran": 1.91,
+    "p": 0.5,
+    "cizgi": 2.5,
+    "form_ev": [
+     6,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.7,
+    "h2h": [
+     1,
+     2
+    ],
+    "sira_puan": 0.35,
+    "fixture_id": "1557505",
+    "saat": "20:30",
+    "ts": 1796491800,
+    "mac": "Nottingham Forest - Brighton",
+    "ev": "Nottingham Forest",
+    "dep": "Brighton",
+    "lig": "England - Premier League",
+    "etiket": "2.5 Alt",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": 2313
+ },
+ {
+  "tarih": "2026-12-05",
+  "id": "2026-12-05-gol",
+  "parti": 10,
+  "tur": "gol",
+  "baslik": "🎯 Gol kuponu",
+  "oran": 3.95,
+  "p_piyasa": 0.209,
+  "bacaklar": [
+   {
+    "tur": "kg",
+    "oran": 1.8,
+    "p": 0.5148247978436657,
+    "cizgi": null,
+    "form_ev": [
+     7,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.75,
+    "h2h": null,
+    "sira_puan": 0.3896,
+    "fixture_id": "1598093",
+    "saat": "14:00",
+    "ts": 1796468400,
+    "mac": "Chonburi FC - Rasi Salai United",
+    "ev": "Chonburi FC",
+    "dep": "Rasi Salai United",
+    "lig": "Thailand - Thai League 1",
+    "etiket": "KG Var",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "kg",
+    "oran": 1.8,
+    "p": 0.5199999999999999,
+    "cizgi": null,
+    "form_ev": [
+     8,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.8,
+    "h2h": [
+     0,
+     1
+    ],
+    "sira_puan": 0.436,
+    "fixture_id": "1556725",
+    "saat": "18:00",
+    "ts": 1796482800,
+    "mac": "Celtic - ST Johnstone",
+    "ev": "Celtic",
+    "dep": "ST Johnstone",
+    "lig": "Scotland - Premiership",
+    "etiket": "KG Var",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust15",
+    "oran": 1.22,
+    "p": 0.7801801801801801,
+    "cizgi": 1.5,
+    "form_ev": [
+     10,
+     10
+    ],
+    "form_dep": [
+     9,
+     10
+    ],
+    "oran_form": 0.95,
+    "h2h": [
+     2,
+     4
+    ],
+    "sira_puan": 0.4039,
+    "fixture_id": "1556726",
+    "saat": "18:00",
+    "ts": 1796482800,
+    "mac": "Dundee - Falkirk",
+    "ev": "Dundee",
+    "dep": "Falkirk",
+    "lig": "Scotland - Premiership",
+    "etiket": "1.5 Üst",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": 2314
+ },
+ {
+  "tarih": "2026-12-05",
+  "id": "2026-12-05-ust",
+  "parti": 10,
+  "tur": "ust",
+  "baslik": "⚽ Üst kuponu",
+  "oran": 5.18,
+  "p_piyasa": 0.163,
+  "bacaklar": [
+   {
+    "tur": "ust25",
+    "oran": 1.62,
+    "p": 0.5813953488372093,
+    "cizgi": 2.5,
+    "form_ev": [
+     4,
+     6
+    ],
+    "form_dep": [
+     6,
+     6
+    ],
+    "oran_form": 0.8333333333333334,
+    "h2h": null,
+    "sira_puan": 0.4264,
+    "fixture_id": "1640136",
+    "saat": "11:30",
+    "ts": 1796459400,
+    "mac": "Rahmatgonj MFS - City Club",
+    "ev": "Rahmatgonj MFS",
+    "dep": "City Club",
+    "lig": "Bangladesh - Premier League",
+    "etiket": "2.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust25",
+    "oran": 1.73,
+    "p": 0.5459317585301837,
+    "cizgi": 2.5,
+    "form_ev": [
+     7,
+     10
+    ],
+    "form_dep": [
+     9,
+     10
+    ],
+    "oran_form": 0.8,
+    "h2h": null,
+    "sira_puan": 0.4178,
+    "fixture_id": "1591708",
+    "saat": "13:00",
+    "ts": 1796464800,
+    "mac": "Beyoğlu Yeni Çarşı - Fethiyespor",
+    "ev": "Beyoğlu Yeni Çarşı",
+    "dep": "Fethiyespor",
+    "lig": "Turkey - 2. Lig",
+    "etiket": "2.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust25",
+    "oran": 1.85,
+    "p": 0.513157894736842,
+    "cizgi": 2.5,
+    "form_ev": [
+     8,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.8,
+    "h2h": null,
+    "sira_puan": 0.4408,
+    "fixture_id": "1617412",
+    "saat": "14:00",
+    "ts": 1796468400,
+    "mac": "Cenicero - Anguiano",
+    "ev": "Cenicero",
+    "dep": "Anguiano",
+    "lig": "Spain - Tercera División RFEF - Group 16",
+    "etiket": "2.5 Üst",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": 2315
+ },
+ {
+  "tarih": "2026-12-05",
+  "id": "2026-12-05-karisik",
+  "parti": 10,
+  "tur": "karisik",
+  "baslik": "🎲 Karışık kupon",
+  "oran": 3.94,
+  "p_piyasa": 0.211,
+  "bacaklar": [
+   {
+    "tur": "ust25",
+    "oran": 1.85,
+    "p": 0.513157894736842,
+    "cizgi": 2.5,
+    "form_ev": [
+     6,
+     10
+    ],
+    "form_dep": [
+     9,
+     10
+    ],
+    "oran_form": 0.75,
+    "h2h": [
+     2,
+     3
+    ],
+    "sira_puan": 0.3908,
+    "fixture_id": "1571653",
+    "saat": "13:30",
+    "ts": 1796466600,
+    "mac": "Vihren - Hebar 1918",
+    "ev": "Vihren",
+    "dep": "Hebar 1918",
+    "lig": "Bulgaria - Second League",
+    "etiket": "2.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "alt35",
+    "oran": 1.44,
+    "p": 0.645320197044335,
+    "cizgi": 3.5,
+    "form_ev": [
+     8,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.8,
+    "h2h": [
+     1,
+     2
+    ],
+    "sira_puan": 0.3483,
+    "fixture_id": "1565550",
+    "saat": "14:00",
+    "ts": 1796468400,
+    "mac": "Polessya - Epitsentr Dunayivtsi",
+    "ev": "Polessya",
+    "dep": "Epitsentr Dunayivtsi",
+    "lig": "Ukraine - Premier League",
+    "etiket": "3.5 Alt",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust25",
+    "oran": 1.48,
+    "p": 0.6372549019607844,
+    "cizgi": 2.5,
+    "form_ev": [
+     8,
+     10
+    ],
+    "form_dep": [
+     9,
+     10
+    ],
+    "oran_form": 0.85,
+    "h2h": [
+     1,
+     2
+    ],
+    "sira_puan": 0.4039,
+    "fixture_id": "1584485",
+    "saat": "19:00",
+    "ts": 1796486400,
+    "mac": "Başakşehir - Fenerbahçe",
+    "ev": "Başakşehir",
+    "dep": "Fenerbahçe",
+    "lig": "Turkey - Süper Lig",
+    "etiket": "2.5 Üst",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": 2316
  }
 ]
