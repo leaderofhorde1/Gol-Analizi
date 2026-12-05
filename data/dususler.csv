@@ -723,8 +723,8 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-12-05,1567974,19:30,Austria - 2. Liga,FC BW Linz - Schwarz-Weiß Bregenz,ou:alt,Alt 2.5,2.5,2.15,0.14,0.375,0.437,ıska,3-0,-100
 2026-12-05,1570482,20:30,Spain - La Liga,Villarreal - Real Sociedad,1x2:dep,Deplasman,3.6,3.1,0.139,0.267,0.304,bekliyor,,
 2026-12-05,1572454,20:00,Spain - Segunda División RFEF - Group 2,Espanyol II - Tudelano,1x2:dep,Deplasman,5.2,4.5,0.135,0.173,0.201,ıska,1-1,-100
-2026-12-05,1576030,20:15,Wales - Premier League,Barry Town - Colwyn Bay,ou:alt,Alt 2.5,2.1,1.7,0.19,0.447,0.553,bekliyor,,
-2026-12-05,1576030,20:15,Wales - Premier League,Barry Town - Colwyn Bay,kg:yok,KG Yok,2.2,1.73,0.214,0.424,0.536,bekliyor,,
+2026-12-05,1576030,20:15,Wales - Premier League,Barry Town - Colwyn Bay,ou:alt,Alt 2.5,2.1,1.7,0.19,0.447,0.553,isabet,1-1,70
+2026-12-05,1576030,20:15,Wales - Premier League,Barry Town - Colwyn Bay,kg:yok,KG Yok,2.2,1.73,0.214,0.424,0.536,ıska,1-1,-100
 2026-12-05,1587942,18:00,England - National League - North,Spalding United - Buxton,ou:alt,Alt 2.5,2.35,2.05,0.128,0.401,0.461,ıska,3-1,-100
 2026-12-05,1587942,18:00,England - National League - North,Spalding United - Buxton,kg:yok,KG Yok,2.5,2.1,0.16,0.375,0.443,ıska,3-1,-100
 2026-12-05,1592085,20:30,Portugal - Júniores U19,SC Farense U19 - Benfica U19,1x2:ev,Ev sahibi,6.5,5.25,0.192,0.138,0.171,bekliyor,,

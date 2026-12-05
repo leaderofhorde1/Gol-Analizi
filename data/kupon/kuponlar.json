@@ -9288,7 +9288,9 @@
     "dep": "Briton Ferry",
     "lig": "Wales - Premier League",
     "etiket": "2.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "1-1",
+    "neden": "3 gol gerekiyordu, maçta 2 gol oldu (1-1). Şutlar 0-0, isabetli 0-0."
    },
    {
     "tur": "ust25",
@@ -9318,7 +9320,8 @@
    }
   ],
   "sonuc": "bekliyor",
-  "tg": 2368
+  "tg": 2368,
+  "yatti": true
  },
  {
   "tarih": "2026-12-05",
@@ -9386,7 +9389,8 @@
     "dep": "Penybont",
     "lig": "Wales - Premier League",
     "etiket": "2.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "4-2"
    },
    {
     "tur": "ust25",
