@@ -5998,11 +5998,14 @@
     "dep": "Salford City",
     "lig": "England - League Two",
     "etiket": "3.5 Alt",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "2-1"
    }
   ],
-  "sonuc": "bekliyor",
-  "tg": 2001
+  "sonuc": "isabet",
+  "tg": 2001,
+  "oran_gercek": 2.02,
+  "kar": 102
  },
  {
   "tarih": "2026-12-01",
@@ -8677,7 +8680,9 @@
     "dep": "Southampton",
     "lig": "England - Championship",
     "etiket": "3.5 Alt",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "4-1",
+    "neden": "En fazla 3 gol olmalıydı, maçta 5 gol oldu (4-1). Gol dakikaları: 15' Wolves, 24' Wolves, 46' Wolves, 54' Wolves, 90' Southampton. Bahsi kaybettiren 4. gol 54. dakikada geldi."
    },
    {
     "tur": "alt25",
@@ -8710,7 +8715,8 @@
    }
   ],
   "sonuc": "bekliyor",
-  "tg": 2313
+  "tg": 2313,
+  "yatti": true
  },
  {
   "tarih": "2026-12-05",
@@ -8775,7 +8781,8 @@
     "dep": "ST Johnstone",
     "lig": "Scotland - Premiership",
     "etiket": "KG Var",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "5-1"
    },
    {
     "tur": "ust15",
@@ -8804,11 +8811,15 @@
     "dep": "Falkirk",
     "lig": "Scotland - Premiership",
     "etiket": "1.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "1-0",
+    "neden": "2 gol gerekiyordu, maçta 1 gol oldu (1-0). Şutlar 21-9, isabetli 3-4, xG 2.0-0.5."
    }
   ],
-  "sonuc": "bekliyor",
-  "tg": 2314
+  "sonuc": "ıska",
+  "tg": 2314,
+  "oran_gercek": 3.95,
+  "kar": -100
  },
  {
   "tarih": "2026-12-05",
