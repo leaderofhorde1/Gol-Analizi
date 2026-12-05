@@ -9224,11 +9224,14 @@
     "dep": "Larne",
     "lig": "Northern-Ireland - Premiership",
     "etiket": "1.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "2-0"
    }
   ],
-  "sonuc": "bekliyor",
-  "tg": 2367
+  "sonuc": "isabet",
+  "tg": 2367,
+  "oran_gercek": 2.18,
+  "kar": 118
  },
  {
   "tarih": "2026-12-05",
