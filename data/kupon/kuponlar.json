@@ -8613,12 +8613,15 @@
     "dep": "PEC Zwolle",
     "lig": "Netherlands - Eredivisie",
     "etiket": "Korner 9.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "0-0, 14 korner"
    }
   ],
-  "sonuc": "bekliyor",
+  "sonuc": "ıska",
   "tg": 2312,
-  "yatti": true
+  "yatti": true,
+  "oran_gercek": 2.89,
+  "kar": -100
  },
  {
   "tarih": "2026-12-05",
