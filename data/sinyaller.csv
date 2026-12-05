@@ -1382,6 +1382,6 @@ tarih,fixture_id,lig,mac,dakika,skor,taraf,baski,baski_rakip,guven,ai_onay,ai_yo
 2026-12-05,1552544,France - Ligue 2,Dunkerque - RED Star FC 93,30,0-1,,RED Star FC 93,,düşük,,,evet,isabet,41,0.465,0.412,baski,0.0312,0.03129,2.31,131,2336,uyarı,45,6/10,nötr,+74%,,,,,,0.03104,0.0326,,,,,,,,
 2026-12-05,1555567,Israel - Ligat Ha'al,Maccabi Tel Aviv - Ironi Tiberias,30,0-0,,0-0,,orta,,değer filtresi: fark 0.064 < 0.09,gölge,bekliyor,,0.419,0.355,kg,0.04289,veri yok,,,,,,16/20,veri yok,+3%,,,,2.625,0.1,0.04427,veri yok,,,,,,,,
 2026-12-05,1563299,England - Championship,Bolton - Blackburn,48,3-0,,3-0,,orta,,değer filtresi: fark 0.075 < 0.09,gölge,isabet,53,0.633,0.558,kg,0.03387,,1.67,67,,,,9/10,,+117%,,,,1.666,0.054,0.03262,,,,,,,,,
-2026-12-05,1563299,England - Championship,Bolton - Blackburn,48,3-0,,6,,yüksek,,,evet,bekliyor,,0.684,0.558,korner,0.10846,olay,,,2338,,10.5,12/20,olay,,,,,1.666,0.139,0.11339,olay,,Güçlü,2.0,2470,acik,,,
-2026-12-05,1603090,Saudi-Arabia - Pro League,Al-Fayha - Al-Fateh,74,2-1,,6,,yüksek,,,evet,bekliyor,,0.631,0.515,kart,0.08629,olay,,,2339,,7.5,1/20,olay,,,,,1.8,0.136,olay,,,Güçlü,1.5,1850,acik,,,
+2026-12-05,1563299,England - Championship,Bolton - Blackburn,48,3-0,,6,,yüksek,,,evet,bekliyor,,0.684,0.558,korner,0.10846,olay,,,2338,,10.5,12/20,olay,,,,,1.666,0.139,0.11339,olay,olay,Güçlü,2.0,2470,acik,,,
+2026-12-05,1603090,Saudi-Arabia - Pro League,Al-Fayha - Al-Fateh,74,2-1,,6,,yüksek,,,evet,bekliyor,,0.631,0.515,kart,0.08629,olay,,,2339,,7.5,1/20,olay,,,,,1.8,0.136,olay,olay,olay,Güçlü,1.5,1850,acik,,,
 2026-12-05,1563309,England - Championship,Watford - Millwall,61,1-1,,Millwall,,düşük,,,evet,isabet,65,0.402,0.356,baski,0.02931,,2.67,167,2340,uyarı,76,4/10,,-4%,,,,,,0.02971,,,,,,,,,
