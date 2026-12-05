@@ -8711,12 +8711,15 @@
     "dep": "Brighton",
     "lig": "England - Premier League",
     "etiket": "2.5 Alt",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "0-0"
    }
   ],
-  "sonuc": "bekliyor",
+  "sonuc": "ıska",
   "tg": 2313,
-  "yatti": true
+  "yatti": true,
+  "oran_gercek": 4.59,
+  "kar": -100
  },
  {
   "tarih": "2026-12-05",
@@ -9187,7 +9190,8 @@
     "dep": "Heart Of Midlothian",
     "lig": "Scotland - Premiership",
     "etiket": "1.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "0-5"
    },
    {
     "tur": "ust15",
@@ -9316,12 +9320,16 @@
     "dep": "Oviedo",
     "lig": "Spain - Segunda División",
     "etiket": "2.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "1-0",
+    "neden": "3 gol gerekiyordu, maçta 1 gol oldu (1-0). Şutlar 18-8, isabetli 8-2, xG 1.2-0.5. Takımlar pozisyona girdi ama golü bulamadı."
    }
   ],
-  "sonuc": "bekliyor",
+  "sonuc": "ıska",
   "tg": 2368,
-  "yatti": true
+  "yatti": true,
+  "oran_gercek": 4.82,
+  "kar": -100
  },
  {
   "tarih": "2026-12-05",
