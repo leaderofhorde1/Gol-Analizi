@@ -668,11 +668,11 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-12-05,1550224,17:00,Italy - Serie A,Monza - Como,1x2:ev,Ev sahibi,7.5,6.5,0.133,0.127,0.144,bekliyor,,
 2026-12-05,1579553,17:15,Netherlands - Tweede Divisie,AFC Amsterdam - Quick Boys,ou:alt,Alt 2.5,2.5,2.15,0.14,0.375,0.437,bekliyor,,
 2026-12-05,1579553,17:15,Netherlands - Tweede Divisie,AFC Amsterdam - Quick Boys,1x2:ev,Ev sahibi,5.0,4.0,0.2,0.18,0.225,bekliyor,,
-2026-12-05,1579554,17:00,Netherlands - Tweede Divisie,Barendrecht - ROHDA Raalte,1x2:dep,Deplasman,5.25,4.5,0.143,0.171,0.199,bekliyor,,
+2026-12-05,1579554,17:00,Netherlands - Tweede Divisie,Barendrecht - ROHDA Raalte,1x2:dep,Deplasman,5.25,4.5,0.143,0.171,0.199,ıska,3-1,-100
 2026-12-05,1579557,17:00,Netherlands - Tweede Divisie,Almere City II - GVVV Veenendaal,ou:alt,Alt 2.5,3.25,2.62,0.194,0.29,0.355,bekliyor,,
 2026-12-05,1579557,17:00,Netherlands - Tweede Divisie,Almere City II - GVVV Veenendaal,1x2:ev,Ev sahibi,2.45,2.15,0.122,0.369,0.42,bekliyor,,
-2026-12-05,1580577,17:00,Wales - FAW Championship,Gresford Athletic - Bala Town,1x2:ev,Ev sahibi,8.5,6.5,0.235,0.105,0.137,bekliyor,,
-2026-12-05,1580577,17:00,Wales - FAW Championship,Gresford Athletic - Bala Town,1x2:x,Beraberlik,6.0,5.25,0.125,0.149,0.169,bekliyor,,
+2026-12-05,1580577,17:00,Wales - FAW Championship,Gresford Athletic - Bala Town,1x2:ev,Ev sahibi,8.5,6.5,0.235,0.105,0.137,ıska,1-3,-100
+2026-12-05,1580577,17:00,Wales - FAW Championship,Gresford Athletic - Bala Town,1x2:x,Beraberlik,6.0,5.25,0.125,0.149,0.169,ıska,1-3,-100
 2026-12-05,1580581,17:00,Wales - FAW Championship,Mold Alexandra - Ruthin Town,1x2:dep,Deplasman,5.75,4.75,0.174,0.155,0.189,bekliyor,,
 2026-12-05,1607490,16:00,Tunisia - Ligue 1,ES Zarzis - Progrès Sakiet Eddaïer,1x2:dep,Deplasman,3.9,3.4,0.128,0.23,0.264,ıska,1-1,-100
 2026-12-05,1563897,18:00,England - League Two,Tranmere - Salford City,1x2:ev,Ev sahibi,3.0,2.55,0.15,0.31,0.364,bekliyor,,
@@ -691,12 +691,12 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-12-05,1597036,18:00,England - Non League Premier - Southern Central,Bury Town - Anstey Nomads,1x2:dep,Deplasman,2.38,2.05,0.139,0.378,0.435,bekliyor,,
 2026-12-05,1597503,18:00,England - Non League Premier - Southern South,Hanworth Villa - Malvern Town,1x2:dep,Deplasman,5.5,4.75,0.136,0.163,0.189,bekliyor,,
 2026-12-05,1597828,18:00,Portugal - Liga 3,Fafe - São João Ver,1x2:dep,Deplasman,5.5,4.5,0.182,0.162,0.197,bekliyor,,
-2026-12-05,1601634,17:00,Italy - Serie B,Cesena - Carrarese,1x2:dep,Deplasman,3.4,2.9,0.147,0.277,0.322,bekliyor,,
+2026-12-05,1601634,17:00,Italy - Serie B,Cesena - Carrarese,1x2:dep,Deplasman,3.4,2.9,0.147,0.277,0.322,isabet,0-2,190
 2026-12-05,1643243,16:00,World - Friendlies Women,Denmark W - Zambia W,1x2:ev,Ev sahibi,1.22,1.07,0.123,0.736,0.873,isabet,9-0,7
 2026-12-05,1646052,18:00,World - World Cup - Women - Qualification Europe,Sweden W - Scotland W,1x2:dep,Deplasman,9.0,7.5,0.167,0.103,0.124,bekliyor,,
-2026-12-05,1648132,17:00,San-Marino - Campionato,Faetano - Tre Penne,1x2:ev,Ev sahibi,15.0,12.0,0.2,0.062,0.077,bekliyor,,
+2026-12-05,1648132,17:00,San-Marino - Campionato,Faetano - Tre Penne,1x2:ev,Ev sahibi,15.0,12.0,0.2,0.062,0.077,ıska,1-1,-100
 2026-12-05,1653340,16:00,Algeria - Ligue 2,WA Mostaganem - GC Mascara,1x2:dep,Deplasman,3.1,2.62,0.155,0.29,0.344,isabet,1-3,162
-2026-12-05,1554244,17:00,Serbia - Prva Liga,FK Spartak Zdrepceva KRV - Jedinstvo Ub,1x2:dep,Deplasman,5.0,4.1,0.18,0.18,0.218,bekliyor,,
+2026-12-05,1554244,17:00,Serbia - Prva Liga,FK Spartak Zdrepceva KRV - Jedinstvo Ub,1x2:dep,Deplasman,5.0,4.1,0.18,0.18,0.218,isabet,1-3,310
 2026-12-05,1572461,19:00,Spain - Segunda División RFEF - Group 2,Utebo - Manresa,1x2:dep,Deplasman,3.0,2.4,0.2,0.3,0.372,bekliyor,,
 2026-12-05,1573069,19:00,Spain - Segunda División RFEF - Group 4,Don Benito - Real Betis II,1x2:ev,Ev sahibi,3.6,3.1,0.139,0.248,0.29,bekliyor,,
 2026-12-05,1575559,18:30,Portugal - Primeira Liga,Nacional - Benfica,1x2:ev,Ev sahibi,15.0,13.0,0.133,0.062,0.072,bekliyor,,
