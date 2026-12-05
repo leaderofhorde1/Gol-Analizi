@@ -9016,11 +9016,14 @@
     "dep": "Fenerbahçe",
     "lig": "Turkey - Süper Lig",
     "etiket": "2.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "2-2"
    }
   ],
-  "sonuc": "bekliyor",
-  "tg": 2316
+  "sonuc": "isabet",
+  "tg": 2316,
+  "oran_gercek": 2.74,
+  "kar": 174
  },
  {
   "tarih": "2026-12-05",
@@ -9252,7 +9255,8 @@
     "dep": "Haro Deportivo",
     "lig": "Spain - Tercera División RFEF - Group 16",
     "etiket": "2.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "3-1"
    },
    {
     "tur": "ust25",
@@ -9349,7 +9353,8 @@
     "dep": "Feignies-Aulnoye",
     "lig": "France - National 2 - Group A",
     "etiket": "2.5 Alt",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "0-2"
    },
    {
     "tur": "ust25",

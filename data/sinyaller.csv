@@ -1471,5 +1471,5 @@ tarih,fixture_id,lig,mac,dakika,skor,taraf,baski,baski_rakip,guven,ai_onay,ai_yo
 2026-12-05,1552838,France - Ligue 1,Lille - Auxerre,46,0-1,,Lille,,düşük,,,evet,ıska,,0.44,0.406,baski,0.0347,0.03624,2.34,-100,2422,uyarı,61,5/10,lehte,-0%,,,,,,0.03621,,,,,,,,,
 2026-12-05,1646048,World - World Cup - Women - Qualification Europe,Republic of Ireland W - Poland W,25,0-0,,0,,düşük,,değer filtresi: fark 0.052 < 0.09,gölge,isabet,44,0.494,0.442,iy,0.02596,,2.1,110,,,0.5,15/18,,,rovans:1-0,,,2.1,0.037,,,,,,,,,,
 2026-12-05,1638249,World - World Cup - Women - Qualification Europe,South Africa W - Uzbekistan W,34,0-0,,South Africa W,,düşük,,,evet,ıska,,0.363,,baski,,,,,2426,uyarı,45,4/10,,,,,,,,,,,,,,,,,
-2026-12-05,1646051,World - World Cup - Women - Qualification Europe,Norway W - Wales W,78,7-0,,7-0,,yüksek,,,evet,bekliyor,,0.299,0.134,kg,0.04499,0.04942,,,2427,,,9/9,nötr,,rovans:9-1,,,7.0,1.094,0.04766,0.06288,,Güçlü,2.0,5110,acik,,,
-2026-12-05,1570047,Spain - Segunda División,FC Andorra - Oviedo,18,0-0,,FC Andorra,,düşük,,,evet,bekliyor,,0.344,0.316,baski,0.02532,,,,2428,,33,5/10,,+3%,,,,,,,,,,,,,,,
+2026-12-05,1646051,World - World Cup - Women - Qualification Europe,Norway W - Wales W,78,7-0,,7-0,,yüksek,,,evet,ıska,,0.299,0.134,kg,0.04499,0.04942,7.0,-100,2427,evet,,9/9,nötr,,rovans:9-1,,,7.0,1.094,0.04766,0.06288,,Güçlü,2.0,5110,kapandi,0,,
+2026-12-05,1570047,Spain - Segunda División,FC Andorra - Oviedo,18,0-0,,FC Andorra,,düşük,,,evet,isabet,23,0.344,0.316,baski,0.02532,0.0271,3.01,201,2428,uyarı,33,5/10,lehte,+3%,,,,,,0.026,,,,,,,,,
