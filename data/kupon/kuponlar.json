@@ -9118,11 +9118,15 @@
     "dep": "Racing Ferrol",
     "lig": "Spain - Primera División RFEF - Group 1",
     "etiket": "2.5 Alt",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "3-0",
+    "neden": "En fazla 2 gol olmalıydı, maçta 3 gol oldu (3-0). Gol dakikaları: 3' Cultural Leonesa, 61' Cultural Leonesa, 72' Cultural Leonesa. Bahsi kaybettiren 3. gol 72. dakikada geldi."
    }
   ],
-  "sonuc": "bekliyor",
-  "tg": 2366
+  "sonuc": "ıska",
+  "tg": 2366,
+  "oran_gercek": 3.98,
+  "kar": -100
  },
  {
   "tarih": "2026-12-05",
