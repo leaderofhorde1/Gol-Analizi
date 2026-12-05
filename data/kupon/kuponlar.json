@@ -9010,5 +9010,396 @@
   ],
   "sonuc": "bekliyor",
   "tg": 2316
+ },
+ {
+  "tarih": "2026-12-05",
+  "id": "2026-12-05-alt-18",
+  "parti": 18,
+  "tur": "alt",
+  "baslik": "🧊 Alt kuponu (akşam)",
+  "oran": 3.98,
+  "p_piyasa": 0.211,
+  "bacaklar": [
+   {
+    "tur": "alt35",
+    "oran": 1.33,
+    "p": 0.7096069868995633,
+    "cizgi": 3.5,
+    "form_ev": [
+     9,
+     10
+    ],
+    "form_dep": [
+     9,
+     10
+    ],
+    "oran_form": 0.9,
+    "h2h": null,
+    "sira_puan": 0.4033,
+    "fixture_id": "1608772",
+    "saat": "19:30",
+    "ts": 1796488200,
+    "mac": "Forli - Spezia",
+    "ev": "Forli",
+    "dep": "Spezia",
+    "lig": "Italy - Serie C - Girone B",
+    "etiket": "3.5 Alt",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "alt25",
+    "oran": 1.73,
+    "p": 0.5459317585301837,
+    "cizgi": 2.5,
+    "form_ev": [
+     7,
+     10
+    ],
+    "form_dep": [
+     7,
+     9
+    ],
+    "oran_form": 0.7368421052631579,
+    "h2h": [
+     2,
+     2
+    ],
+    "sira_puan": 0.3547,
+    "fixture_id": "1632557",
+    "saat": "19:30",
+    "ts": 1796488200,
+    "mac": "Rayon Sports - Etincelles",
+    "ev": "Rayon Sports",
+    "dep": "Etincelles",
+    "lig": "Rwanda - National Soccer League",
+    "etiket": "2.5 Alt",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "alt25",
+    "oran": 1.73,
+    "p": 0.5459317585301837,
+    "cizgi": 2.5,
+    "form_ev": [
+     7,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.75,
+    "h2h": null,
+    "sira_puan": 0.3678,
+    "fixture_id": "1570860",
+    "saat": "20:45",
+    "ts": 1796492700,
+    "mac": "Cultural Leonesa - Racing Ferrol",
+    "ev": "Cultural Leonesa",
+    "dep": "Racing Ferrol",
+    "lig": "Spain - Primera División RFEF - Group 1",
+    "etiket": "2.5 Alt",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": 2366
+ },
+ {
+  "tarih": "2026-12-05",
+  "id": "2026-12-05-gol-18",
+  "parti": 18,
+  "tur": "gol",
+  "baslik": "🎯 Gol kuponu (akşam)",
+  "oran": 2.18,
+  "p_piyasa": 0.378,
+  "bacaklar": [
+   {
+    "tur": "ust15",
+    "oran": 1.3,
+    "p": 0.7234042553191489,
+    "cizgi": 1.5,
+    "form_ev": [
+     9,
+     10
+    ],
+    "form_dep": [
+     9,
+     10
+    ],
+    "oran_form": 0.9,
+    "h2h": [
+     1,
+     1
+    ],
+    "sira_puan": 0.3936,
+    "fixture_id": "1601640",
+    "saat": "19:15",
+    "ts": 1796487300,
+    "mac": "Padova - Vicenza Virtus",
+    "ev": "Padova",
+    "dep": "Vicenza Virtus",
+    "lig": "Italy - Serie B",
+    "etiket": "1.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust15",
+    "oran": 1.2,
+    "p": 0.7894736842105263,
+    "cizgi": 1.5,
+    "form_ev": [
+     9,
+     10
+    ],
+    "form_dep": [
+     10,
+     10
+    ],
+    "oran_form": 0.95,
+    "h2h": [
+     4,
+     5
+    ],
+    "sira_puan": 0.3974,
+    "fixture_id": "1556729",
+    "saat": "20:30",
+    "ts": 1796491800,
+    "mac": "ST Mirren - Heart Of Midlothian",
+    "ev": "ST Mirren",
+    "dep": "Heart Of Midlothian",
+    "lig": "Scotland - Premiership",
+    "etiket": "1.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust15",
+    "oran": 1.4,
+    "p": 0.6626506024096386,
+    "cizgi": 1.5,
+    "form_ev": [
+     9,
+     10
+    ],
+    "form_dep": [
+     9,
+     10
+    ],
+    "oran_form": 0.9,
+    "h2h": [
+     3,
+     5
+    ],
+    "sira_puan": 0.4361,
+    "fixture_id": "1562138",
+    "saat": "21:00",
+    "ts": 1796493600,
+    "mac": "Linfield - Larne",
+    "ev": "Linfield",
+    "dep": "Larne",
+    "lig": "Northern-Ireland - Premiership",
+    "etiket": "1.5 Üst",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": 2367
+ },
+ {
+  "tarih": "2026-12-05",
+  "id": "2026-12-05-ust-18",
+  "parti": 18,
+  "tur": "ust",
+  "baslik": "⚽ Üst kuponu (akşam)",
+  "oran": 4.82,
+  "p_piyasa": 0.173,
+  "bacaklar": [
+   {
+    "tur": "ust25",
+    "oran": 1.75,
+    "p": 0.5394736842105263,
+    "cizgi": 2.5,
+    "form_ev": [
+     6,
+     10
+    ],
+    "form_dep": [
+     9,
+     10
+    ],
+    "oran_form": 0.75,
+    "h2h": [
+     1,
+     2
+    ],
+    "sira_puan": 0.3724,
+    "fixture_id": "1617417",
+    "saat": "19:00",
+    "ts": 1796486400,
+    "mac": "San Marcial - Haro Deportivo",
+    "ev": "San Marcial",
+    "dep": "Haro Deportivo",
+    "lig": "Spain - Tercera División RFEF - Group 16",
+    "etiket": "2.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust25",
+    "oran": 1.53,
+    "p": 0.6086956521739131,
+    "cizgi": 2.5,
+    "form_ev": [
+     10,
+     10
+    ],
+    "form_dep": [
+     7,
+     10
+    ],
+    "oran_form": 0.85,
+    "h2h": [
+     0,
+     1
+    ],
+    "sira_puan": 0.4239,
+    "fixture_id": "1576028",
+    "saat": "20:15",
+    "ts": 1796490900,
+    "mac": "Airbus UK - Briton Ferry",
+    "ev": "Airbus UK",
+    "dep": "Briton Ferry",
+    "lig": "Wales - Premier League",
+    "etiket": "2.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust25",
+    "oran": 1.8,
+    "p": 0.5263157894736842,
+    "cizgi": 2.5,
+    "form_ev": [
+     7,
+     10
+    ],
+    "form_dep": [
+     10,
+     10
+    ],
+    "oran_form": 0.85,
+    "h2h": null,
+    "sira_puan": 0.4816,
+    "fixture_id": "1570047",
+    "saat": "20:30",
+    "ts": 1796491800,
+    "mac": "FC Andorra - Oviedo",
+    "ev": "FC Andorra",
+    "dep": "Oviedo",
+    "lig": "Spain - Segunda División",
+    "etiket": "2.5 Üst",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": 2368
+ },
+ {
+  "tarih": "2026-12-05",
+  "id": "2026-12-05-karisik-18",
+  "parti": 18,
+  "tur": "karisik",
+  "baslik": "🎲 Karışık kupon (akşam)",
+  "oran": 4.08,
+  "p_piyasa": 0.205,
+  "bacaklar": [
+   {
+    "tur": "alt25",
+    "oran": 1.75,
+    "p": 0.5394736842105263,
+    "cizgi": 2.5,
+    "form_ev": [
+     7,
+     10
+    ],
+    "form_dep": [
+     7,
+     10
+    ],
+    "oran_form": 0.7,
+    "h2h": [
+     2,
+     2
+    ],
+    "sira_puan": 0.3224,
+    "fixture_id": "1599542",
+    "saat": "19:00",
+    "ts": 1796486400,
+    "mac": "Haguenau - Feignies-Aulnoye",
+    "ev": "Haguenau",
+    "dep": "Feignies-Aulnoye",
+    "lig": "France - National 2 - Group A",
+    "etiket": "2.5 Alt",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust25",
+    "oran": 1.62,
+    "p": 0.5813953488372093,
+    "cizgi": 2.5,
+    "form_ev": [
+     8,
+     10
+    ],
+    "form_dep": [
+     7,
+     10
+    ],
+    "oran_form": 0.75,
+    "h2h": [
+     3,
+     5
+    ],
+    "sira_puan": 0.343,
+    "fixture_id": "1576034",
+    "saat": "20:15",
+    "ts": 1796490900,
+    "mac": "The New Saints - Penybont",
+    "ev": "The New Saints",
+    "dep": "Penybont",
+    "lig": "Wales - Premier League",
+    "etiket": "2.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust25",
+    "oran": 1.44,
+    "p": 0.6521739130434782,
+    "cizgi": 2.5,
+    "form_ev": [
+     8,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.8,
+    "h2h": [
+     3,
+     5
+    ],
+    "sira_puan": 0.3435,
+    "fixture_id": "1561981",
+    "saat": "21:30",
+    "ts": 1796495400,
+    "mac": "Rapid Vienna - Lask Linz",
+    "ev": "Rapid Vienna",
+    "dep": "Lask Linz",
+    "lig": "Austria - Bundesliga",
+    "etiket": "2.5 Üst",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": 2369
  }
 ]
