@@ -1369,4 +1369,4 @@ tarih,fixture_id,lig,mac,dakika,skor,taraf,baski,baski_rakip,guven,ai_onay,ai_yo
 2026-12-05,1556178,Japan - J1 League,Urawa - Nagoya Grampus,65,0-0,,,,orta,,,gölge,isabet,,0.416,0.341,alt,0.03707,0.03899,2.75,175,,,0.5,7/20,nötr,-2%,,,,2.75,0.143,0.03764,0.04049,0.04744,,,,,,,
 2026-12-05,1556179,Japan - J1 League,Tokyo Verdy - Kyoto Sanga,73,1-0,,,,orta,,,gölge,isabet,,0.539,0.474,alt,0.03301,0.03707,1.9,90,,,1.5,8/20,aleyhte,+9%,,,,1.9,0.025,0.03511,0.04663,0.06025,,,,,,,
 2026-12-05,1556172,Japan - J1 League,Cerezo Osaka - Mito Hollyhock,68,0-1,,4,,orta,,,evet,isabet,6,0.669,0.577,korner,0.0745,,1.61,62,2317,evet,5.5,16/20,,,,,,1.615,0.08,veri yok,,,Güçlü,1.5,2500,kapandi,4038,,
-2026-12-05,1556180,Japan - J1 League,V-varen Nagasaki - Shimizu S-pulse,70,2-0,,2-0,,orta,,değer filtresi: fark 0.069 < 0.09,gölge,bekliyor,,0.423,0.355,kg,0.03398,0.03648,,,,,,5/10,lehte,+11%,,,,2.625,0.112,0.03286,,,,,,,,,
+2026-12-05,1556180,Japan - J1 League,V-varen Nagasaki - Shimizu S-pulse,70,2-0,,2-0,,orta,,değer filtresi: fark 0.069 < 0.09,gölge,isabet,81,0.423,0.355,kg,0.03398,0.03648,2.62,162,,,,5/10,lehte,+11%,,,,2.625,0.112,0.03286,0.14261,,,,,,,,
