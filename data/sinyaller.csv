@@ -1474,3 +1474,6 @@ tarih,fixture_id,lig,mac,dakika,skor,taraf,baski,baski_rakip,guven,ai_onay,ai_yo
 2026-12-05,1646051,World - World Cup - Women - Qualification Europe,Norway W - Wales W,78,7-0,,7-0,,yüksek,,,evet,ıska,,0.299,0.134,kg,0.04499,0.04942,7.0,-100,2427,evet,,9/9,nötr,,rovans:9-1,,,7.0,1.094,0.04766,0.06288,,Güçlü,2.0,5110,kapandi,0,,
 2026-12-05,1570047,Spain - Segunda División,FC Andorra - Oviedo,18,0-0,,FC Andorra,,düşük,,,evet,isabet,23,0.344,0.316,baski,0.02532,0.0271,3.01,201,2428,uyarı,33,5/10,lehte,+3%,,,,,,0.026,,,,,,,,,
 2026-12-05,1649677,England - FA Cup,Dover - Leicester,45,0-2,,0-2,,yüksek,,,evet,bekliyor,,0.61,0.467,kg,0.0434,,,,2431,,,9/10,,+5%,,,,2.0,0.22,,,,Güçlü,2.0,3830,acik,,,
+2026-12-05,1550220,Italy - Serie A,Frosinone - Inter,51,4-1,,Frosinone,,orta,,,evet,bekliyor,,0.594,0.502,baski,0.04643,0.04857,,,2432,,66,5/10,lehte,-1%,,,,,,0.04693,,,,,,,,,
+2026-12-05,1494827,Norway - Eliteserien,Valerenga - Rosenborg,48,0-3,,Rosenborg,,yüksek,,,evet,bekliyor,,0.67,0.479,baski,0.0434,0.04502,,,2433,,63,9/10,lehte,+4%,,,,,,0.04538,,,,,,,,,
+2026-12-05,1555441,Switzerland - Super League,FC Vaduz - BSC Young Boys,56,0-1,,0-1,,orta,,,evet,bekliyor,,0.583,0.485,kg,0.04134,0.04632,,,2434,,,9/10,lehte,-4%,home:küme hattında,,,1.909,0.114,0.04363,,,Orta,1.0,2880,acik,,,
