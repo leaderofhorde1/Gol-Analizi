@@ -738,7 +738,7 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-12-05,1653403,21:00,USA - USL Super League,DC Power W - Sporting JAX W,1x2:ev,Ev sahibi,2.75,2.38,0.135,0.327,0.379,ıska,0-2,-100
 2026-12-05,1580035,22:00,Belgium - First Amateur Division,Mandel United - Heist,1x2:ev,Ev sahibi,2.75,2.2,0.2,0.323,0.404,bekliyor,,
 2026-12-05,1623175,22:30,Andorra - 1a Divisió,Casa de Portugal - Penya Encarnada,1x2:ev,Ev sahibi,2.45,2.0,0.184,0.365,0.452,bekliyor,,
-2026-12-05,1639843,22:00,Ecuador - Liga Pro,Manta FC - Mushuc Runa SC,ou:alt,Alt 2.5,3.4,2.88,0.153,0.281,0.327,bekliyor,,
+2026-12-05,1639843,22:00,Ecuador - Liga Pro,Manta FC - Mushuc Runa SC,ou:alt,Alt 2.5,3.4,2.88,0.153,0.281,0.327,ıska,3-2,-100
 2026-12-05,1647682,22:00,World - CAF Champions League,Maghreb Fès - Al Hilal Omdurman,1x2:dep,Deplasman,6.5,5.25,0.192,0.138,0.171,bekliyor,,
 2026-12-05,1652888,22:30,Bolivia - Primera División,Real Oruro - Real Tomayapo,ou:alt,Alt 2.5,3.1,2.7,0.129,0.305,0.348,bekliyor,,
 2026-12-05,1652888,22:30,Bolivia - Primera División,Real Oruro - Real Tomayapo,1x2:dep,Deplasman,2.8,1.83,0.346,0.329,0.506,bekliyor,,
@@ -746,4 +746,4 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-12-05,1570476,23:00,Spain - La Liga,Barcelona - Celta Vigo,ou:alt,Alt 2.5,4.0,3.2,0.2,0.238,0.298,bekliyor,,
 2026-12-05,1570476,23:00,Spain - La Liga,Barcelona - Celta Vigo,1x2:x,Beraberlik,9.0,7.5,0.167,0.104,0.126,bekliyor,,
 2026-12-05,1652888,22:30,Bolivia - Primera División,Real Oruro - Real Tomayapo,1x2:ev,Ev sahibi,2.15,1.85,0.14,0.429,0.495,bekliyor,,
-2026-12-05,1639843,22:00,Ecuador - Liga Pro,Manta FC - Mushuc Runa SC,1x2:dep,Deplasman,2.6,1.83,0.296,0.351,0.497,bekliyor,,
+2026-12-05,1639843,22:00,Ecuador - Liga Pro,Manta FC - Mushuc Runa SC,1x2:dep,Deplasman,2.6,1.83,0.296,0.351,0.497,ıska,3-2,-100
