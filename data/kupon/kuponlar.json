@@ -8647,7 +8647,8 @@
     "dep": "Calamocha",
     "lig": "Spain - Segunda División RFEF - Group 2",
     "etiket": "2.5 Alt",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "0-0"
    },
    {
     "tur": "alt35",
@@ -8741,7 +8742,8 @@
     "dep": "Rasi Salai United",
     "lig": "Thailand - Thai League 1",
     "etiket": "KG Var",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "4-2"
    },
    {
     "tur": "kg",
@@ -8893,12 +8895,16 @@
     "dep": "Anguiano",
     "lig": "Spain - Tercera División RFEF - Group 16",
     "etiket": "2.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "0-1",
+    "neden": "3 gol gerekiyordu, maçta 1 gol oldu (0-1). Şutlar 0-0, isabetli 0-0."
    }
   ],
-  "sonuc": "bekliyor",
+  "sonuc": "ıska",
   "tg": 2315,
-  "yatti": true
+  "yatti": true,
+  "oran_gercek": 5.18,
+  "kar": -100
  },
  {
   "tarih": "2026-12-05",
