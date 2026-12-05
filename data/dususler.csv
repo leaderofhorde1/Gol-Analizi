@@ -707,11 +707,11 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-12-05,1588486,18:00,England - National League - South,Chelmsford City - Slough Town,kg:yok,KG Yok,2.62,2.25,0.141,0.355,0.411,ıska,4-1,-100
 2026-12-05,1600388,19:00,South-Africa - Premier Soccer League,Mamelodi Sundowns - Polokwane City,1x2:x,Beraberlik,5.75,4.75,0.174,0.16,0.193,ıska,3-0,-100
 2026-12-05,1600388,19:00,South-Africa - Premier Soccer League,Mamelodi Sundowns - Polokwane City,1x2:dep,Deplasman,13.0,10.0,0.231,0.071,0.092,ıska,3-0,-100
-2026-12-05,1609151,19:30,Italy - Serie C - Girone C,Team Altamura - Crotone,1x2:dep,Deplasman,3.6,2.8,0.222,0.249,0.318,bekliyor,,
+2026-12-05,1609151,19:30,Italy - Serie C - Girone C,Team Altamura - Crotone,1x2:dep,Deplasman,3.6,2.8,0.222,0.249,0.318,ıska,1-0,-100
 2026-12-05,1614045,19:00,Spain - Tercera División RFEF - Group 5,Badalona - Cerdanyola del Vallès,1x2:dep,Deplasman,4.75,4.1,0.137,0.189,0.22,ıska,3-2,-100
 2026-12-05,1615880,19:00,Spain - Tercera División RFEF - Group 11,Alcúdia - Migjorn,1x2:ev,Ev sahibi,1.75,1.5,0.143,0.512,0.597,isabet,5-0,50
 2026-12-05,1616192,19:00,Spain - Tercera División RFEF - Group 12,Tenerife C - Playas Sotavento,1x2:ev,Ev sahibi,1.67,1.42,0.15,0.537,0.635,ıska,1-1,-100
-2026-12-05,1634797,19:35,Kuwait - Premier League,Al Arabi - Al Sahel,1x2:dep,Deplasman,10.0,8.5,0.15,0.089,0.105,bekliyor,,
+2026-12-05,1634797,19:35,Kuwait - Premier League,Al Arabi - Al Sahel,1x2:dep,Deplasman,10.0,8.5,0.15,0.089,0.105,ıska,2-0,-100
 2026-12-05,1646051,19:00,World - World Cup - Women - Qualification Europe,Norway W - Wales W,1x2:dep,Deplasman,15.0,13.0,0.133,0.061,0.071,ıska,7-0,-100
 2026-12-05,1647679,19:00,World - CAF Champions League,Club Africain - Young Africans,1x2:dep,Deplasman,5.75,4.5,0.217,0.155,0.197,ıska,1-0,-100
 2026-12-05,1649682,18:00,England - FA Cup,Port Vale - Leyton Orient,ou:alt,Alt 2.5,2.3,1.91,0.17,0.413,0.5,ıska,2-2,-100
@@ -720,7 +720,7 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-12-05,1548575,20:00,Croatia - HNL,NK Slaven Belupo - HNK Hajduk Split,1x2:ev,Ev sahibi,4.33,3.4,0.215,0.215,0.276,iptal,,0
 2026-12-05,1556729,20:30,Scotland - Premiership,ST Mirren - Heart Of Midlothian,ou:alt,Alt 2.5,2.62,2.3,0.122,0.364,0.413,bekliyor,,
 2026-12-05,1560096,20:00,Czech-Republic - Czech Liga,Sparta Praha - Mlada Boleslav,1x2:dep,Deplasman,6.5,5.5,0.154,0.141,0.166,bekliyor,,
-2026-12-05,1567974,19:30,Austria - 2. Liga,FC BW Linz - Schwarz-Weiß Bregenz,ou:alt,Alt 2.5,2.5,2.15,0.14,0.375,0.437,bekliyor,,
+2026-12-05,1567974,19:30,Austria - 2. Liga,FC BW Linz - Schwarz-Weiß Bregenz,ou:alt,Alt 2.5,2.5,2.15,0.14,0.375,0.437,ıska,3-0,-100
 2026-12-05,1570482,20:30,Spain - La Liga,Villarreal - Real Sociedad,1x2:dep,Deplasman,3.6,3.1,0.139,0.267,0.304,bekliyor,,
 2026-12-05,1572454,20:00,Spain - Segunda División RFEF - Group 2,Espanyol II - Tudelano,1x2:dep,Deplasman,5.2,4.5,0.135,0.173,0.201,bekliyor,,
 2026-12-05,1576030,20:15,Wales - Premier League,Barry Town - Colwyn Bay,ou:alt,Alt 2.5,2.1,1.7,0.19,0.447,0.553,bekliyor,,
@@ -734,7 +734,7 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-12-05,1560293,21:15,Hungary - NB I,Nyiregyhaza - MTK Budapest,1x2:ev,Ev sahibi,2.15,1.83,0.149,0.417,0.489,bekliyor,,
 2026-12-05,1573379,21:00,Spain - Segunda División RFEF - Group 5,Salamanca UDS - Numancia,1x2:ev,Ev sahibi,2.88,2.1,0.271,0.312,0.421,bekliyor,,
 2026-12-05,1613439,21:30,Spain - Tercera División RFEF - Group 3,Velarde - Castro,1x2:ev,Ev sahibi,2.75,2.38,0.135,0.327,0.38,bekliyor,,
-2026-12-05,1646683,19:30,Belgium - Cup,Zulte Waregem - Cercle Brugge,ou:alt,Alt 2.5,2.15,1.85,0.14,0.437,0.513,bekliyor,,
+2026-12-05,1646683,19:30,Belgium - Cup,Zulte Waregem - Cercle Brugge,ou:alt,Alt 2.5,2.15,1.85,0.14,0.437,0.513,ıska,3-0,-100
 2026-12-05,1653403,21:00,USA - USL Super League,DC Power W - Sporting JAX W,1x2:ev,Ev sahibi,2.75,2.38,0.135,0.327,0.379,bekliyor,,
 2026-12-05,1580035,22:00,Belgium - First Amateur Division,Mandel United - Heist,1x2:ev,Ev sahibi,2.75,2.2,0.2,0.323,0.404,bekliyor,,
 2026-12-05,1623175,22:30,Andorra - 1a Divisió,Casa de Portugal - Penya Encarnada,1x2:ev,Ev sahibi,2.45,2.0,0.184,0.365,0.452,bekliyor,,
@@ -746,3 +746,4 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-12-05,1570476,23:00,Spain - La Liga,Barcelona - Celta Vigo,ou:alt,Alt 2.5,4.0,3.2,0.2,0.238,0.298,bekliyor,,
 2026-12-05,1570476,23:00,Spain - La Liga,Barcelona - Celta Vigo,1x2:x,Beraberlik,9.0,7.5,0.167,0.104,0.126,bekliyor,,
 2026-12-05,1652888,22:30,Bolivia - Primera División,Real Oruro - Real Tomayapo,1x2:ev,Ev sahibi,2.15,1.85,0.14,0.429,0.495,bekliyor,,
+2026-12-05,1639843,22:00,Ecuador - Liga Pro,Manta FC - Mushuc Runa SC,1x2:dep,Deplasman,2.6,1.83,0.296,0.351,0.497,bekliyor,,
