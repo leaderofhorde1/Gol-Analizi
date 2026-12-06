@@ -9638,11 +9638,14 @@
     "dep": "Antalyaspor",
     "lig": "Turkey - 1. Lig",
     "etiket": "1.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "1-1"
    }
   ],
-  "sonuc": "bekliyor",
-  "tg": 2496
+  "sonuc": "isabet",
+  "tg": 2496,
+  "oran_gercek": 2.15,
+  "kar": 115
  },
  {
   "tarih": "2026-12-06",
@@ -9841,11 +9844,14 @@
     "dep": "Levadiakos",
     "lig": "Greece - Super League 1",
     "etiket": "Korner 8.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "3-1, 11 korner"
    }
   ],
-  "sonuc": "bekliyor",
+  "sonuc": "ıska",
   "tg": 2498,
-  "yatti": true
+  "yatti": true,
+  "oran_gercek": 4.36,
+  "kar": -100
  }
 ]
