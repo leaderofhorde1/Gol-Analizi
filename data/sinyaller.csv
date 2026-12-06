@@ -1582,4 +1582,6 @@ tarih,fixture_id,lig,mac,dakika,skor,taraf,baski,baski_rakip,guven,ai_onay,ai_yo
 2026-12-06,1551914,Netherlands - Eerste Divisie,FC Eindhoven - Roda,74,1-0,,FC Eindhoven,,düşük,,,evet,ıska,,0.443,0.447,baski,0.03949,0.04034,2.13,-100,2547,uyarı,89,5/10,aleyhte,+14%,,,,,,0.04075,0.04879,0.06395,,,,,,,
 2026-12-06,1600392,South-Africa - Premier Soccer League,TS Galaxy - Richards Bay,76,1-1,,Richards Bay,,düşük,,,evet,ıska,,0.371,0.405,baski,0.03245,0.03615,2.35,-100,2548,uyarı,90,6/10,lehte,+12%,,,,,,0.03441,0.04047,,,,,,,,
 2026-12-06,1552243,Netherlands - Eredivisie,Ajax - Utrecht,85,4-0,deplasman,17.7,15.4,düşük,,değer filtresi: fark 0.058 < 0.09,gölge,ıska,,0.387,0.329,gol,,,2.85,-100,,,4.5,5/20,,+11%,,,0,2.85,0.103,,,,,,,,,,
-2026-12-06,1557504,England - Premier League,Newcastle - Sunderland,51,0-1,,Newcastle,,yüksek,,,evet,bekliyor,,0.503,0.379,baski,0.03176,0.0318,,,2554,,66,6/10,nötr,+17%,,,,,,0.03091,0.03231,,,,,,,,
+2026-12-06,1557504,England - Premier League,Newcastle - Sunderland,51,0-1,,Newcastle,,yüksek,,,evet,ıska,,0.503,0.379,baski,0.03176,0.0318,2.51,-100,2554,uyarı,66,6/10,nötr,+17%,,,,,,0.03091,0.03231,0.03289,,,,,,,
+2026-12-06,1557501,England - Premier League,Everton - Fulham,75,2-1,,Everton,,düşük,,,evet,bekliyor,,0.466,0.462,baski,0.03648,,,,2558,,90,4/10,,,,,,,,0.0353,,,,,,,,,
+2026-12-06,1552845,France - Ligue 1,Estac Troyes - Lyon,76,1-2,,1,,yüksek,,,evet,bekliyor,,0.616,0.392,kart,0.02767,,,,2559,,1.5,15/20,,,,,,2.375,0.462,,,,Güçlü,2.0,2940,acik,,,
