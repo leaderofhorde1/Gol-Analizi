@@ -10248,11 +10248,14 @@
     "dep": "Real Unión",
     "lig": "Spain - Primera División RFEF - Group 1",
     "etiket": "2.5 Alt",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "0-2"
    }
   ],
-  "sonuc": "bekliyor",
+  "sonuc": "ıska",
   "tg": 2553,
-  "yatti": true
+  "yatti": true,
+  "oran_gercek": 2.9,
+  "kar": -100
  }
 ]
