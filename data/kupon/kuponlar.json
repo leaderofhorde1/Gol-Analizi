@@ -9480,7 +9480,8 @@
     "dep": "Podbeskidzie",
     "lig": "Poland - I Liga",
     "etiket": "3.5 Alt",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "1-1"
    },
    {
     "tur": "alt25",
@@ -9509,7 +9510,9 @@
     "dep": "L'Hospitalet",
     "lig": "Spain - Tercera División RFEF - Group 5",
     "etiket": "2.5 Alt",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "3-1",
+    "neden": "En fazla 2 gol olmalıydı, maçta 4 gol oldu (3-1). Gol dakikaları: 6' Montañesa, 29' Montañesa, 40' L'Hospitalet, 76' Montañesa. Bahsi kaybettiren 3. gol 40. dakikada geldi."
    },
    {
     "tur": "alt35",
@@ -9542,7 +9545,8 @@
    }
   ],
   "sonuc": "bekliyor",
-  "tg": 2495
+  "tg": 2495,
+  "yatti": true
  },
  {
   "tarih": "2026-12-06",
@@ -9780,7 +9784,9 @@
     "dep": "Kirivong Sok Sen Chey",
     "lig": "Cambodia - C-League",
     "etiket": "2.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "1-0",
+    "neden": "3 gol gerekiyordu, maçta 1 gol oldu (1-0). Şutlar 0-0, isabetli 0-0."
    },
    {
     "tur": "ust25",
@@ -9806,7 +9812,9 @@
     "dep": "RSD Alcalá",
     "lig": "Spain - Segunda División RFEF - Group 5",
     "etiket": "2.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "1-0",
+    "neden": "3 gol gerekiyordu, maçta 1 gol oldu (1-0). Şutlar 0-0, isabetli 0-0."
    },
    {
     "tur": "korner",
@@ -9836,6 +9844,7 @@
    }
   ],
   "sonuc": "bekliyor",
-  "tg": 2498
+  "tg": 2498,
+  "yatti": true
  }
 ]

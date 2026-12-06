@@ -754,12 +754,12 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-12-06,1637732,11:30,Indonesia - Liga 2,Deltras - Persipura Jayapura,1x2:dep,Deplasman,3.0,2.62,0.127,0.3,0.343,ıska,0-0,-100
 2026-12-06,1639398,10:00,Chinese-Taipei - Taiwan Football Premier League,Hang Yuen - Tatung,1x2:dep,Deplasman,4.2,3.25,0.226,0.213,0.275,ıska,3-2,-100
 2026-12-06,1551505,14:00,Macedonia - First League,Aresimi - Struga,1x2:ev,Ev sahibi,6.0,5.0,0.167,0.15,0.18,ıska,1-3,-100
-2026-12-06,1598096,14:00,Thailand - Thai League 1,Chiangrai United - Ayutthaya FC,1x2:ev,Ev sahibi,1.9,1.65,0.132,0.472,0.544,bekliyor,,
-2026-12-06,1610673,14:00,Cambodia - C-League,Svay Rieng - Life Sihanoukville,1x2:dep,Deplasman,15.0,13.0,0.133,0.062,0.072,bekliyor,,
-2026-12-06,1612827,14:00,Spain - Tercera División RFEF - Group 1,Villalbés - Lalin,1x2:dep,Deplasman,3.1,2.7,0.129,0.288,0.333,bekliyor,,
+2026-12-06,1598096,14:00,Thailand - Thai League 1,Chiangrai United - Ayutthaya FC,1x2:ev,Ev sahibi,1.9,1.65,0.132,0.472,0.544,ıska,1-1,-100
+2026-12-06,1610673,14:00,Cambodia - C-League,Svay Rieng - Life Sihanoukville,1x2:dep,Deplasman,15.0,13.0,0.133,0.062,0.072,ıska,2-0,-100
+2026-12-06,1612827,14:00,Spain - Tercera División RFEF - Group 1,Villalbés - Lalin,1x2:dep,Deplasman,3.1,2.7,0.129,0.288,0.333,ıska,3-0,-100
 2026-12-06,1635037,14:00,Vietnam - V.League 2,Than Quang Ninh - Binh Dinh,ou:alt,Alt 2.5,2.25,1.7,0.244,0.419,0.553,ıska,3-1,-100
 2026-12-06,1635037,14:00,Vietnam - V.League 2,Than Quang Ninh - Binh Dinh,1x2:x,Beraberlik,3.5,3.0,0.143,0.255,0.297,ıska,3-1,-100
-2026-12-06,1635038,14:00,Vietnam - V.League 2,Binh Duong - Sanna Khanh Hoa,1x2:dep,Deplasman,8.0,7.0,0.125,0.112,0.129,bekliyor,,
+2026-12-06,1635038,14:00,Vietnam - V.League 2,Binh Duong - Sanna Khanh Hoa,1x2:dep,Deplasman,8.0,7.0,0.125,0.112,0.129,ıska,2-1,-100
 2026-12-06,1650216,13:00,Hong-Kong - League Cup,Eastern - Shatin,1x2:ev,Ev sahibi,1.91,1.57,0.178,0.47,0.58,isabet,1-0,57
 2026-12-06,1554240,15:00,Serbia - Prva Liga,Dubočica - Grafičar,1x2:dep,Deplasman,3.0,2.55,0.15,0.3,0.352,bekliyor,,
 2026-12-06,1554243,15:00,Serbia - Prva Liga,Semendrija 1924 - TSC Backa Topola,1x2:dep,Deplasman,2.0,1.73,0.135,0.453,0.52,bekliyor,,
