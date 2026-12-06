@@ -1554,5 +1554,5 @@ tarih,fixture_id,lig,mac,dakika,skor,taraf,baski,baski_rakip,guven,ai_onay,ai_yo
 2026-12-06,1550221,Italy - Serie A,Genoa - Torino,79,2-1,,,,orta,,,gölge,ıska,90,0.655,0.587,alt,0.03546,0.03548,1.61,-100,,,3.5,14/20,lehte,+10%,,,,1.615,0.058,0.03679,0.04969,,,,,,,,
 2026-12-06,1560089,Czech-Republic - Czech Liga,Bohemians 1905 - Zlin,52,1-0,,1-0,,orta,,,evet,isabet,68,0.469,0.375,kg,0.0284,veri yok,2.5,150,2516,evet,,5/10,veri yok,-4%,,,,2.5,0.173,0.02982,veri yok,,Orta,1.0,2110,kapandi,5275,,
 2026-12-06,1584486,Turkey - Süper Lig,Beşiktaş - Samsunspor,25,1-0,,1-0,,yüksek,,,evet,bekliyor,,0.636,0.5,kg,0.03772,0.04067,,,2517,,,8/10,lehte,+59%,,,,1.833,0.165,0.03642,0.04136,0.0434,Güçlü,2.0,1580,acik,,,
-2026-12-06,1563301,England - Championship,Burnley - Preston,72,1-1,,Preston,,düşük,,,evet,bekliyor,,0.433,0.437,baski,0.03826,0.04077,,,2519,,87,4/10,nötr,+7%,,,,,,0.03736,,,,,,,,,
-2026-12-06,1576259,Germany - 2. Bundesliga,VfL Wolfsburg - 1. FC Magdeburg,53,0-3,,1. FC Magdeburg,,orta,,,evet,bekliyor,,0.55,0.475,baski,0.04294,,,,2521,,68,5/10,,+7%,,,,,,,,,,,,,,,
+2026-12-06,1563301,England - Championship,Burnley - Preston,72,1-1,,Preston,,düşük,,,evet,ıska,,0.433,0.437,baski,0.03826,0.04077,2.17,-100,2519,uyarı,87,4/10,nötr,+7%,,,,,,0.03736,0.04698,0.06029,,,,,,,
+2026-12-06,1576259,Germany - 2. Bundesliga,VfL Wolfsburg - 1. FC Magdeburg,53,0-3,,1. FC Magdeburg,,orta,,,evet,bekliyor,,0.55,0.475,baski,0.04294,0.04363,,,2521,,68,5/10,nötr,+7%,,,,,,0.0427,0.04472,,,,,,,,
