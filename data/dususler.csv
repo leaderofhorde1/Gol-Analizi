@@ -782,10 +782,10 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-12-06,1551162,16:15,Bulgaria - First League,Lokomotiv Plovdiv - Levski Sofia,1x2:ev,Ev sahibi,11.0,9.5,0.136,0.085,0.099,ıska,1-1,-100
 2026-12-06,1555096,16:00,Switzerland - Challenge League,FC WIL 1900 - Étoile Carouge,1x2:ev,Ev sahibi,2.05,1.8,0.122,0.444,0.505,isabet,2-0,80
 2026-12-06,1560093,17:00,Czech-Republic - Czech Liga,Plzen - Teplice,1x2:dep,Deplasman,7.0,5.5,0.214,0.13,0.163,ıska,3-2,-100
-2026-12-06,1589558,18:00,Luxembourg - National Division,Victoria Rosport - Atert Bissen,1x2:ev,Ev sahibi,6.0,5.25,0.125,0.15,0.172,bekliyor,,
+2026-12-06,1589558,18:00,Luxembourg - National Division,Victoria Rosport - Atert Bissen,1x2:ev,Ev sahibi,6.0,5.25,0.125,0.15,0.172,ıska,2-3,-100
 2026-12-06,1590111,18:00,Albania - Superliga,Egnatia Rrogozhinë - Laci,1x2:dep,Deplasman,8.0,6.25,0.219,0.112,0.143,ıska,0-0,-100
 2026-12-06,1590112,18:00,Albania - Superliga,Tirana - Partizani,1x2:ev,Ev sahibi,2.0,1.62,0.19,0.448,0.552,ıska,0-2,-100
-2026-12-06,1615887,18:30,Spain - Tercera División RFEF - Group 11,Porreres - Binissalem,1x2:ev,Ev sahibi,1.8,1.48,0.178,0.503,0.611,bekliyor,,
+2026-12-06,1615887,18:30,Spain - Tercera División RFEF - Group 11,Porreres - Binissalem,1x2:ev,Ev sahibi,1.8,1.48,0.178,0.503,0.611,isabet,2-1,48
 2026-12-06,1624130,17:00,Italy - Serie D - Girone A,Borgosesia - Sanremese,1x2:dep,Deplasman,2.25,1.85,0.178,0.399,0.482,ıska,0-0,-100
 2026-12-06,1626607,16:30,Italy - Serie D - Girone G,Monastir - Paganese,1x2:dep,Deplasman,3.1,2.55,0.177,0.289,0.353,ıska,3-0,-100
 2026-12-06,1629153,16:00,Kenya - FKF Premier League,GOR Mahia - AFC Leopards,1x2:x,Beraberlik,3.1,2.62,0.155,0.289,0.329,ıska,1-0,-100
@@ -803,7 +803,7 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-12-06,1570053,20:30,Spain - Segunda División,Sporting Gijon - Granada CF,1x2:ev,Ev sahibi,2.3,2.0,0.13,0.406,0.464,bekliyor,,
 2026-12-06,1593377,18:30,Greece - Super League 1,Panathinaikos - Aris Thessalonikis,ou:alt,Alt 2.5,2.25,1.95,0.133,0.419,0.487,bekliyor,,
 2026-12-06,1593379,20:30,Greece - Super League 1,PAOK - Volos NFC,1x2:dep,Deplasman,15.0,13.0,0.133,0.063,0.071,bekliyor,,
-2026-12-06,1628625,18:00,Nigeria - NPFL,Ikorodu City - Katsina United,1x2:ev,Ev sahibi,1.45,1.27,0.124,0.616,0.697,bekliyor,,
+2026-12-06,1628625,18:00,Nigeria - NPFL,Ikorodu City - Katsina United,1x2:ev,Ev sahibi,1.45,1.27,0.124,0.616,0.697,isabet,2-1,27
 2026-12-06,1647686,19:00,World - CAF Champions League,Wiliete - Petro de Luanda,1x2:ev,Ev sahibi,3.6,3.0,0.167,0.247,0.299,bekliyor,,
 2026-12-06,1653685,20:00,Costa-Rica - Liga de Ascenso,AD Sarchí - ADR Jicaral,ou:alt,Alt 2.5,1.95,1.7,0.128,0.487,0.553,bekliyor,,
 2026-12-06,1602211,20:00,Ghana - Premier League,Asante Kotoko - Hearts of Oak,1x2:ev,Ev sahibi,2.45,1.8,0.265,0.368,0.5,bekliyor,,
@@ -814,3 +814,13 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-12-06,1639844,22:00,Ecuador - Liga Pro,Tecnico Universitario - Orense SC,1x2:dep,Deplasman,3.9,3.4,0.128,0.237,0.271,bekliyor,,
 2026-12-06,1649553,22:00,Brazil - Copa Do Brasil,Gremio - Palmeiras,1x2:ev,Ev sahibi,7.0,6.0,0.143,0.135,0.159,bekliyor,,
 2026-12-06,1653363,20:00,Guatemala - Liga Nacional,Mixco - Deportivo San Pedro,1x2:dep,Deplasman,7.0,6.0,0.143,0.128,0.149,bekliyor,,
+2026-12-06,1550217,22:45,Italy - Serie A,AC Milan - Parma,1x2:dep,Deplasman,11.0,9.5,0.136,0.085,0.099,bekliyor,,
+2026-12-06,1552839,22:45,France - Ligue 1,Marseille - Nice,ou:alt,Alt 2.5,2.5,2.2,0.12,0.38,0.432,bekliyor,,
+2026-12-06,1552839,22:45,France - Ligue 1,Marseille - Nice,kg:yok,KG Yok,2.62,2.25,0.141,0.355,0.411,bekliyor,,
+2026-12-06,1570475,23:00,Spain - La Liga,Atletico Madrid - Real Betis,ou:alt,Alt 2.5,2.62,2.3,0.122,0.364,0.413,bekliyor,,
+2026-12-06,1652891,23:00,Bolivia - Primera División,Bolívar - Aurora,ou:alt,Alt 2.5,3.4,2.88,0.153,0.281,0.327,bekliyor,,
+2026-12-06,1652891,23:00,Bolivia - Primera División,Bolívar - Aurora,1x2:x,Beraberlik,7.5,5.25,0.3,0.123,0.177,bekliyor,,
+2026-12-06,1652891,23:00,Bolivia - Primera División,Bolívar - Aurora,1x2:dep,Deplasman,17.0,10.0,0.412,0.054,0.093,bekliyor,,
+2026-12-06,1652891,23:00,Bolivia - Primera División,Bolívar - Aurora,kg:var,KG Var,2.1,1.8,0.143,0.443,0.515,bekliyor,,
+2026-12-06,1652892,23:00,Bolivia - Primera División,Guabirá - ABB,1x2:dep,Deplasman,6.0,5.25,0.125,0.154,0.175,bekliyor,,
+2026-12-06,1654252,23:00,Jamaica - Premier League,Tru-Juice - Arnett Gardens,1x2:ev,Ev sahibi,2.1,1.83,0.129,0.426,0.494,bekliyor,,
