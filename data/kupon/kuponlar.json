@@ -10160,11 +10160,15 @@
     "dep": "Parma",
     "lig": "Italy - Serie A",
     "etiket": "2.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "1-0",
+    "neden": "3 gol gerekiyordu, maçta 1 gol oldu (1-0). Şutlar 19-4, isabetli 4-0, xG 1.3-0.6."
    }
   ],
-  "sonuc": "bekliyor",
-  "tg": 2552
+  "sonuc": "ıska",
+  "tg": 2552,
+  "oran_gercek": 4.62,
+  "kar": -100
  },
  {
   "tarih": "2026-12-06",
