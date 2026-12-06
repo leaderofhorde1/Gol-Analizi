@@ -1542,4 +1542,6 @@ tarih,fixture_id,lig,mac,dakika,skor,taraf,baski,baski_rakip,guven,ai_onay,ai_yo
 2026-12-06,1585855,Turkey - 1. Lig,Kayserispor - Bodrum FK,66,2-3,,Bodrum FK,,düşük,,,evet,isabet,77,0.428,0.441,baski,0.03881,0.04264,2.15,115,2505,uyarı,81,6/10,lehte,+207%,,,,,,0.03985,0.04776,,,,,,,,
 2026-12-06,1642210,India - Indian Super League,Kerala Blasters - Churchill Brothers,30,2-0,,Kerala Blasters,,yüksek,,,evet,ıska,,0.499,0.388,baski,0.02884,0.02823,2.45,-100,2506,uyarı,45,3/8,aleyhte,+132%,,,,,,0.0284,0.02909,0.02964,,,,,,,
 2026-12-06,1585849,Turkey - 1. Lig,Batman Petrolspor - Keçiörengücü,80,2-0,,2-0,,orta,,değer filtresi: fark 0.08 < 0.09,gölge,ıska,,0.371,0.291,kg,,,3.25,-100,,,,9/10,,+15%,,,,3.25,0.205,,,,,,,,,,
-2026-12-06,1551159,Bulgaria - First League,Arda Kardzhali - Dunav Ruse,73,0-1,,6,,yüksek,,,evet,bekliyor,,0.635,0.463,korner,0.07448,olay,,,2508,,7.5,7/10,olay,,,,,2.0,0.269,0.12067,,,Güçlü,2.0,2250,acik,,,
+2026-12-06,1551159,Bulgaria - First League,Arda Kardzhali - Dunav Ruse,73,0-1,,6,,yüksek,,,evet,isabet,8,0.635,0.463,korner,0.07448,olay,2.0,100,2508,evet,7.5,7/10,olay,,,,,2.0,0.269,0.12067,olay,olay,Güçlü,2.0,2250,kapandi,4500,,
+2026-12-06,1565546,Ukraine - Premier League,Dynamo Kyiv - FC Kharkiv,68,2-0,,2-0,,orta,,değer filtresi: fark 0.082 < 0.09,gölge,bekliyor,,0.394,0.312,kg,0.02781,0.03301,,,,,,10/10,lehte,,,,,3.0,0.182,0.02888,,,,,,,,,
+2026-12-06,1598096,Thailand - Thai League 1,Chiangrai United - Ayutthaya FC,79,1-0,,,,orta,,,gölge,bekliyor,,0.63,0.558,alt,0.03894,,,,,,1.5,9/19,,+12%,,,,1.666,0.05,,,,,,,,,,
