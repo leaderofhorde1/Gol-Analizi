@@ -9853,5 +9853,393 @@
   "yatti": true,
   "oran_gercek": 4.36,
   "kar": -100
+ },
+ {
+  "tarih": "2026-12-06",
+  "id": "2026-12-06-alt-18",
+  "parti": 18,
+  "tur": "alt",
+  "baslik": "🧊 Alt kuponu (akşam)",
+  "oran": 2.75,
+  "p_piyasa": 0.295,
+  "bacaklar": [
+   {
+    "tur": "alt35",
+    "oran": 1.44,
+    "p": 0.645320197044335,
+    "cizgi": 3.5,
+    "form_ev": [
+     8,
+     10
+    ],
+    "form_dep": [
+     9,
+     10
+    ],
+    "oran_form": 0.85,
+    "h2h": [
+     4,
+     4
+    ],
+    "sira_puan": 0.3983,
+    "fixture_id": "1553933",
+    "saat": "19:00",
+    "ts": 1796572800,
+    "mac": "Vojvodina - Novi Pazar",
+    "ev": "Vojvodina",
+    "dep": "Novi Pazar",
+    "lig": "Serbia - Super Liga",
+    "etiket": "3.5 Alt",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "alt25",
+    "oran": 1.53,
+    "p": 0.6086956521739131,
+    "cizgi": 2.5,
+    "form_ev": [
+     4,
+     5
+    ],
+    "form_dep": [
+     4,
+     5
+    ],
+    "oran_form": 0.8,
+    "h2h": null,
+    "sira_puan": 0.3739,
+    "fixture_id": "1653800",
+    "saat": "19:00",
+    "ts": 1796572800,
+    "mac": "AS Kayes - Binga",
+    "ev": "AS Kayes",
+    "dep": "Binga",
+    "lig": "Mali - Première Division",
+    "etiket": "2.5 Alt",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "alt35",
+    "oran": 1.25,
+    "p": 0.75,
+    "cizgi": 3.5,
+    "form_ev": [
+     9,
+     10
+    ],
+    "form_dep": [
+     9,
+     10
+    ],
+    "oran_form": 0.9,
+    "h2h": [
+     2,
+     2
+    ],
+    "sira_puan": 0.375,
+    "fixture_id": "1570864",
+    "saat": "22:30",
+    "ts": 1796585400,
+    "mac": "Pontevedra - Unionistas de Salamanca",
+    "ev": "Pontevedra",
+    "dep": "Unionistas de Salamanca",
+    "lig": "Spain - Primera División RFEF - Group 1",
+    "etiket": "3.5 Alt",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": 2550
+ },
+ {
+  "tarih": "2026-12-06",
+  "id": "2026-12-06-gol-18",
+  "parti": 18,
+  "tur": "gol",
+  "baslik": "🎯 Gol kuponu (akşam)",
+  "oran": 2.11,
+  "p_piyasa": 0.384,
+  "bacaklar": [
+   {
+    "tur": "ust15",
+    "oran": 1.18,
+    "p": 0.7922535211267606,
+    "cizgi": 1.5,
+    "form_ev": [
+     10,
+     10
+    ],
+    "form_dep": [
+     9,
+     10
+    ],
+    "oran_form": 0.95,
+    "h2h": [
+     4,
+     6
+    ],
+    "sira_puan": 0.3954,
+    "fixture_id": "1494822",
+    "saat": "19:00",
+    "ts": 1796572800,
+    "mac": "KFUM Oslo - Fredrikstad",
+    "ev": "KFUM Oslo",
+    "dep": "Fredrikstad",
+    "lig": "Norway - Eliteserien",
+    "etiket": "1.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust15",
+    "oran": 1.28,
+    "p": 0.7322175732217574,
+    "cizgi": 1.5,
+    "form_ev": [
+     10,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.9,
+    "h2h": [
+     3,
+     3
+    ],
+    "sira_puan": 0.3874,
+    "fixture_id": "1622671",
+    "saat": "19:35",
+    "ts": 1796574900,
+    "mac": "Al Fahaheel - Al Salmiyah",
+    "ev": "Al Fahaheel",
+    "dep": "Al Salmiyah",
+    "lig": "Kuwait - Premier League",
+    "etiket": "1.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust15",
+    "oran": 1.4,
+    "p": 0.6626506024096386,
+    "cizgi": 1.5,
+    "form_ev": [
+     8,
+     10
+    ],
+    "form_dep": [
+     9,
+     10
+    ],
+    "oran_form": 0.85,
+    "h2h": [
+     5,
+     5
+    ],
+    "sira_puan": 0.3861,
+    "fixture_id": "1639844",
+    "saat": "22:00",
+    "ts": 1796583600,
+    "mac": "Tecnico Universitario - Orense SC",
+    "ev": "Tecnico Universitario",
+    "dep": "Orense SC",
+    "lig": "Ecuador - Liga Pro",
+    "etiket": "1.5 Üst",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": 2551
+ },
+ {
+  "tarih": "2026-12-06",
+  "id": "2026-12-06-ust-18",
+  "parti": 18,
+  "tur": "ust",
+  "baslik": "⚽ Üst kuponu (akşam)",
+  "oran": 4.62,
+  "p_piyasa": 0.183,
+  "bacaklar": [
+   {
+    "tur": "ust25",
+    "oran": 1.9,
+    "p": 0.5,
+    "cizgi": 2.5,
+    "form_ev": [
+     7,
+     10
+    ],
+    "form_dep": [
+     7,
+     10
+    ],
+    "oran_form": 0.7,
+    "h2h": null,
+    "sira_puan": 0.35,
+    "fixture_id": "1612824",
+    "saat": "19:00",
+    "ts": 1796572800,
+    "mac": "Estradense - Portonovo SD",
+    "ev": "Estradense",
+    "dep": "Portonovo SD",
+    "lig": "Spain - Tercera División RFEF - Group 1",
+    "etiket": "2.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust25",
+    "oran": 1.5,
+    "p": 0.625,
+    "cizgi": 2.5,
+    "form_ev": [
+     8,
+     9
+    ],
+    "form_dep": [
+     7,
+     10
+    ],
+    "oran_form": 0.7894736842105263,
+    "h2h": [
+     2,
+     4
+    ],
+    "sira_puan": 0.352,
+    "fixture_id": "1629756",
+    "saat": "21:00",
+    "ts": 1796580000,
+    "mac": "Tarxien Rainbows - Naxxar Lions",
+    "ev": "Tarxien Rainbows",
+    "dep": "Naxxar Lions",
+    "lig": "Malta - Challenge League",
+    "etiket": "2.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust25",
+    "oran": 1.62,
+    "p": 0.586734693877551,
+    "cizgi": 2.5,
+    "form_ev": [
+     7,
+     10
+    ],
+    "form_dep": [
+     9,
+     10
+    ],
+    "oran_form": 0.8,
+    "h2h": [
+     1,
+     2
+    ],
+    "sira_puan": 0.3893,
+    "fixture_id": "1550217",
+    "saat": "22:45",
+    "ts": 1796586300,
+    "mac": "AC Milan - Parma",
+    "ev": "AC Milan",
+    "dep": "Parma",
+    "lig": "Italy - Serie A",
+    "etiket": "2.5 Üst",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": 2552
+ },
+ {
+  "tarih": "2026-12-06",
+  "id": "2026-12-06-karisik-18",
+  "parti": 18,
+  "tur": "karisik",
+  "baslik": "🎲 Karışık kupon (akşam)",
+  "oran": 2.9,
+  "p_piyasa": 0.287,
+  "bacaklar": [
+   {
+    "tur": "ust15",
+    "oran": 1.22,
+    "p": 0.7662835249042146,
+    "cizgi": 1.5,
+    "form_ev": [
+     8,
+     10
+    ],
+    "form_dep": [
+     10,
+     10
+    ],
+    "oran_form": 0.9,
+    "h2h": null,
+    "sira_puan": 0.3636,
+    "fixture_id": "1601642",
+    "saat": "19:15",
+    "ts": 1796573700,
+    "mac": "Hellas Verona - Palermo",
+    "ev": "Hellas Verona",
+    "dep": "Palermo",
+    "lig": "Italy - Serie B",
+    "etiket": "1.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust15",
+    "oran": 1.25,
+    "p": 0.75,
+    "cizgi": 1.5,
+    "form_ev": [
+     10,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.9,
+    "h2h": [
+     2,
+     2
+    ],
+    "sira_puan": 0.375,
+    "fixture_id": "1603627",
+    "saat": "20:00",
+    "ts": 1796576400,
+    "mac": "AEL - Apollon Limassol",
+    "ev": "AEL",
+    "dep": "Apollon Limassol",
+    "lig": "Cyprus - 1. Division",
+    "etiket": "1.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "alt25",
+    "oran": 1.9,
+    "p": 0.5,
+    "cizgi": 2.5,
+    "form_ev": [
+     7,
+     10
+    ],
+    "form_dep": [
+     7,
+     10
+    ],
+    "oran_form": 0.7,
+    "h2h": null,
+    "sira_puan": 0.35,
+    "fixture_id": "1570859",
+    "saat": "20:15",
+    "ts": 1796577300,
+    "mac": "Cacereño - Real Unión",
+    "ev": "Cacereño",
+    "dep": "Real Unión",
+    "lig": "Spain - Primera División RFEF - Group 1",
+    "etiket": "2.5 Alt",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": 2553
  }
 ]
