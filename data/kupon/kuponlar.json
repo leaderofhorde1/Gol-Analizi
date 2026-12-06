@@ -9671,7 +9671,8 @@
     "dep": " Kahramanmaraş İstiklal Spor",
     "lig": "Turkey - 2. Lig",
     "etiket": "2.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "2-1"
    },
    {
     "tur": "ust25",
@@ -9736,9 +9737,11 @@
     "neden": "3 gol gerekiyordu, maçta 1 gol oldu (1-0). Şutlar 0-0, isabetli 0-0."
    }
   ],
-  "sonuc": "bekliyor",
+  "sonuc": "ıska",
   "tg": 2497,
-  "yatti": true
+  "yatti": true,
+  "oran_gercek": 5.09,
+  "kar": -100
  },
  {
   "tarih": "2026-12-06",
