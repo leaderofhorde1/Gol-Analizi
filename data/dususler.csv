@@ -795,8 +795,8 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-12-06,1589554,18:00,Luxembourg - National Division,Swift Hesperange - US Mondorf-les-bains,1x2:ev,Ev sahibi,19.0,15.0,0.211,0.05,0.063,ıska,0-4,-100
 2026-12-06,1593373,17:00,Greece - Super League 1,Asteras Tripolis - Kifisia,1x2:dep,Deplasman,3.3,2.75,0.167,0.286,0.343,isabet,1-4,175
 2026-12-06,1625038,17:00,Italy - Serie D - Girone I,Vigor Lamezia - Vibonese,1x2:ev,Ev sahibi,7.0,6.0,0.143,0.128,0.148,ıska,0-0,-100
-2026-12-06,1647731,19:00,World - CAF Confederation Cup,Réal Bamako - CS Sfaxien,ou:ust,Üst 2.5,2.7,2.05,0.241,0.348,0.461,bekliyor,,
-2026-12-06,1647731,19:00,World - CAF Confederation Cup,Réal Bamako - CS Sfaxien,1x2:ev,Ev sahibi,3.1,2.55,0.177,0.289,0.353,bekliyor,,
+2026-12-06,1647731,19:00,World - CAF Confederation Cup,Réal Bamako - CS Sfaxien,ou:ust,Üst 2.5,2.7,2.05,0.241,0.348,0.461,isabet,1-4,105
+2026-12-06,1647731,19:00,World - CAF Confederation Cup,Réal Bamako - CS Sfaxien,1x2:ev,Ev sahibi,3.1,2.55,0.177,0.289,0.353,ıska,1-4,-100
 2026-12-06,1550222,20:00,Italy - Serie A,Juventus - Udinese,ou:alt,Alt 2.5,2.0,1.73,0.135,0.474,0.548,bekliyor,,
 2026-12-06,1550222,20:00,Italy - Serie A,Juventus - Udinese,1x2:dep,Deplasman,7.5,6.5,0.133,0.126,0.144,bekliyor,,
 2026-12-06,1551613,20:00,Slovakia - Super Liga,FK Košice - Podbrezová,1x2:dep,Deplasman,3.1,2.7,0.129,0.304,0.349,bekliyor,,
@@ -804,7 +804,7 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-12-06,1593377,18:30,Greece - Super League 1,Panathinaikos - Aris Thessalonikis,ou:alt,Alt 2.5,2.25,1.95,0.133,0.419,0.487,isabet,2-0,95
 2026-12-06,1593379,20:30,Greece - Super League 1,PAOK - Volos NFC,1x2:dep,Deplasman,15.0,13.0,0.133,0.063,0.071,bekliyor,,
 2026-12-06,1628625,18:00,Nigeria - NPFL,Ikorodu City - Katsina United,1x2:ev,Ev sahibi,1.45,1.27,0.124,0.616,0.697,isabet,2-1,27
-2026-12-06,1647686,19:00,World - CAF Champions League,Wiliete - Petro de Luanda,1x2:ev,Ev sahibi,3.6,3.0,0.167,0.247,0.299,bekliyor,,
+2026-12-06,1647686,19:00,World - CAF Champions League,Wiliete - Petro de Luanda,1x2:ev,Ev sahibi,3.6,3.0,0.167,0.247,0.299,ıska,1-2,-100
 2026-12-06,1653685,20:00,Costa-Rica - Liga de Ascenso,AD Sarchí - ADR Jicaral,ou:alt,Alt 2.5,1.95,1.7,0.128,0.487,0.553,bekliyor,,
 2026-12-06,1602211,20:00,Ghana - Premier League,Asante Kotoko - Hearts of Oak,1x2:ev,Ev sahibi,2.45,1.8,0.265,0.368,0.5,bekliyor,,
 2026-12-06,1494821,21:15,Norway - Eliteserien,Ham-Kam - Sandefjord,1x2:x,Beraberlik,3.8,3.3,0.132,0.247,0.281,bekliyor,,

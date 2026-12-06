@@ -9541,12 +9541,15 @@
     "dep": "Iraklis 1908",
     "lig": "Greece - Super League 1",
     "etiket": "3.5 Alt",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "2-0"
    }
   ],
-  "sonuc": "bekliyor",
+  "sonuc": "ıska",
   "tg": 2495,
-  "yatti": true
+  "yatti": true,
+  "oran_gercek": 3.09,
+  "kar": -100
  },
  {
   "tarih": "2026-12-06",
@@ -9890,7 +9893,9 @@
     "dep": "Novi Pazar",
     "lig": "Serbia - Super Liga",
     "etiket": "3.5 Alt",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "2-3",
+    "neden": "En fazla 3 gol olmalıydı, maçta 5 gol oldu (2-3). Gol dakikaları: 2' Novi Pazar, 17' Vojvodina, 63' Novi Pazar, 71' Vojvodina, 90'+2 Novi Pazar. Bahsi kaybettiren 4. gol 71. dakikada geldi."
    },
    {
     "tur": "alt25",
@@ -9949,7 +9954,8 @@
    }
   ],
   "sonuc": "bekliyor",
-  "tg": 2550
+  "tg": 2550,
+  "yatti": true
  },
  {
   "tarih": "2026-12-06",
@@ -9987,7 +9993,8 @@
     "dep": "Fredrikstad",
     "lig": "Norway - Eliteserien",
     "etiket": "1.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "2-1"
    },
    {
     "tur": "ust15",
@@ -10084,7 +10091,8 @@
     "dep": "Portonovo SD",
     "lig": "Spain - Tercera División RFEF - Group 1",
     "etiket": "2.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "4-0"
    },
    {
     "tur": "ust25",
