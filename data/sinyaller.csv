@@ -1630,4 +1630,6 @@ tarih,fixture_id,lig,mac,dakika,skor,taraf,baski,baski_rakip,guven,ai_onay,ai_yo
 2026-12-06,1647684,World - CAF Champions League,Nouadhibou - ES Tunis,17,0-1,,ES Tunis,,düşük,,,evet,isabet,24,0.332,0.302,baski,0.02397,0.02445,3.15,215,2604,uyarı,32,4/10,nötr,+6%,,,,,,0.02348,,,,,,,,,
 2026-12-06,1639842,Ecuador - Liga Pro,Deportivo Cuenca - Delfin SC,18,0-0,,1,,orta,,değer filtresi: fark 0.075 < 0.09,gölge,bekliyor,,0.589,0.515,korner,0.10225,veri yok,,,,,8.5,14/20,veri yok,,,,,1.8,0.061,0.10364,veri yok,veri yok,,,,,,,
 2026-12-06,1639842,Ecuador - Liga Pro,Deportivo Cuenca - Delfin SC,20,0-0,,Deportivo Cuenca,,düşük,,,evet,ıska,,0.358,0.333,baski,0.02698,0.02894,2.85,-100,2605,uyarı,35,5/10,lehte,+7%,,,,,,0.02773,0.02884,0.03089,,,,,,,
-2026-12-06,1559211,Belgium - Challenger Pro League,RSC Anderlecht II - Dender,74,1-2,,Dender,,düşük,,,evet,bekliyor,,0.472,0.462,baski,0.04129,0.04448,,,2607,,89,8/10,nötr,+16%,,,,,,0.04308,,,,,,,,,
+2026-12-06,1559211,Belgium - Challenger Pro League,RSC Anderlecht II - Dender,74,1-2,,Dender,,düşük,,,evet,ıska,,0.472,0.462,baski,0.04129,0.04448,2.06,-100,2607,uyarı,89,8/10,nötr,+16%,,,,,,0.04308,0.05024,0.06395,,,,,,,
+2026-12-06,1494821,Norway - Eliteserien,Ham-Kam - Sandefjord,82,3-2,,,,orta,,,gölge,ıska,88,0.626,0.558,alt,,,1.61,-100,,,5.5,11/20,,+14%,home:küme hattına yakın;away:küme hattına yakın,,,1.615,0.011,,,,,,,,,,
+2026-12-06,1601636,Italy - Serie B,Virtus Entella - Empoli,75,0-1,,,,orta,,,gölge,bekliyor,,0.567,0.507,alt,0.03511,,,,,,1.5,12/20,,+9%,,,,1.85,0.049,,,,,,,,,,
