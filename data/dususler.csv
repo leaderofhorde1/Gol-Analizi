@@ -764,9 +764,9 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-12-06,1554240,15:00,Serbia - Prva Liga,Dubočica - Grafičar,1x2:dep,Deplasman,3.0,2.55,0.15,0.3,0.352,isabet,1-2,155
 2026-12-06,1554243,15:00,Serbia - Prva Liga,Semendrija 1924 - TSC Backa Topola,1x2:dep,Deplasman,2.0,1.73,0.135,0.453,0.52,ıska,3-0,-100
 2026-12-06,1571649,15:00,Bulgaria - Second League,Marek - Spartak Pleven,1x2:ev,Ev sahibi,1.91,1.67,0.126,0.47,0.537,isabet,2-1,67
-2026-12-06,1591706,15:30,Turkey - 2. Lig,Yeni Orduspor - Karacabey Belediyespor,1x2:dep,Deplasman,6.0,5.25,0.125,0.15,0.171,bekliyor,,
+2026-12-06,1591706,15:30,Turkey - 2. Lig,Yeni Orduspor - Karacabey Belediyespor,1x2:dep,Deplasman,6.0,5.25,0.125,0.15,0.171,ıska,1-1,-100
 2026-12-06,1591712,15:30,Turkey - 2. Lig,Sakaryaspor - İnegölspor,1x2:dep,Deplasman,9.0,7.5,0.167,0.098,0.119,isabet,0-2,650
-2026-12-06,1604083,15:35,Saudi-Arabia - Division 1,Al Ula - Al Saqer,1x2:dep,Deplasman,7.5,6.5,0.133,0.12,0.139,bekliyor,,
+2026-12-06,1604083,15:35,Saudi-Arabia - Division 1,Al Ula - Al Saqer,1x2:dep,Deplasman,7.5,6.5,0.133,0.12,0.139,ıska,4-0,-100
 2026-12-06,1637012,15:00,Greece - Super League 2,Zakynthos - Olympiakos Piraeus II,ou:alt,Alt 2.5,2.88,2.5,0.132,0.327,0.375,isabet,0-1,150
 2026-12-06,1637012,15:00,Greece - Super League 2,Zakynthos - Olympiakos Piraeus II,1x2:ev,Ev sahibi,4.1,3.6,0.122,0.22,0.26,ıska,0-1,-100
 2026-12-06,1637736,15:00,Indonesia - Liga 2,PSGC Ciamis - PSPS,1x2:dep,Deplasman,2.0,1.7,0.15,0.447,0.534,ıska,1-0,-100
@@ -797,3 +797,13 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-12-06,1625038,17:00,Italy - Serie D - Girone I,Vigor Lamezia - Vibonese,1x2:ev,Ev sahibi,7.0,6.0,0.143,0.128,0.148,bekliyor,,
 2026-12-06,1647731,19:00,World - CAF Confederation Cup,Réal Bamako - CS Sfaxien,ou:ust,Üst 2.5,2.7,2.05,0.241,0.348,0.461,bekliyor,,
 2026-12-06,1647731,19:00,World - CAF Confederation Cup,Réal Bamako - CS Sfaxien,1x2:ev,Ev sahibi,3.1,2.55,0.177,0.289,0.353,bekliyor,,
+2026-12-06,1550222,20:00,Italy - Serie A,Juventus - Udinese,ou:alt,Alt 2.5,2.0,1.73,0.135,0.474,0.548,bekliyor,,
+2026-12-06,1550222,20:00,Italy - Serie A,Juventus - Udinese,1x2:dep,Deplasman,7.5,6.5,0.133,0.126,0.144,bekliyor,,
+2026-12-06,1551613,20:00,Slovakia - Super Liga,FK Košice - Podbrezová,1x2:dep,Deplasman,3.1,2.7,0.129,0.304,0.349,bekliyor,,
+2026-12-06,1570053,20:30,Spain - Segunda División,Sporting Gijon - Granada CF,1x2:ev,Ev sahibi,2.3,2.0,0.13,0.406,0.464,bekliyor,,
+2026-12-06,1593377,18:30,Greece - Super League 1,Panathinaikos - Aris Thessalonikis,ou:alt,Alt 2.5,2.25,1.95,0.133,0.419,0.487,bekliyor,,
+2026-12-06,1593379,20:30,Greece - Super League 1,PAOK - Volos NFC,1x2:dep,Deplasman,15.0,13.0,0.133,0.063,0.071,bekliyor,,
+2026-12-06,1628625,18:00,Nigeria - NPFL,Ikorodu City - Katsina United,1x2:ev,Ev sahibi,1.45,1.27,0.124,0.616,0.697,bekliyor,,
+2026-12-06,1647686,19:00,World - CAF Champions League,Wiliete - Petro de Luanda,1x2:ev,Ev sahibi,3.6,3.0,0.167,0.247,0.299,bekliyor,,
+2026-12-06,1653685,20:00,Costa-Rica - Liga de Ascenso,AD Sarchí - ADR Jicaral,ou:alt,Alt 2.5,1.95,1.7,0.128,0.487,0.553,bekliyor,,
+2026-12-06,1602211,20:00,Ghana - Premier League,Asante Kotoko - Hearts of Oak,1x2:ev,Ev sahibi,2.45,1.8,0.265,0.368,0.5,bekliyor,,
