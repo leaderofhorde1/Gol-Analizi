@@ -9446,5 +9446,387 @@
   "tg": 2369,
   "oran_gercek": 4.08,
   "kar": -100
+ },
+ {
+  "tarih": "2026-12-06",
+  "id": "2026-12-06-alt",
+  "parti": 10,
+  "tur": "alt",
+  "baslik": "🧊 Alt kuponu",
+  "oran": 3.09,
+  "p_piyasa": 0.267,
+  "bacaklar": [
+   {
+    "tur": "alt35",
+    "oran": 1.44,
+    "p": 0.645320197044335,
+    "cizgi": 3.5,
+    "form_ev": [
+     8,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.8,
+    "h2h": null,
+    "sira_puan": 0.3483,
+    "fixture_id": "1558297",
+    "saat": "14:00",
+    "ts": 1796554800,
+    "mac": "Polonia Warszawa - Podbeskidzie",
+    "ev": "Polonia Warszawa",
+    "dep": "Podbeskidzie",
+    "lig": "Poland - I Liga",
+    "etiket": "3.5 Alt",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "alt25",
+    "oran": 1.65,
+    "p": 0.5714285714285715,
+    "cizgi": 2.5,
+    "form_ev": [
+     8,
+     10
+    ],
+    "form_dep": [
+     6,
+     10
+    ],
+    "oran_form": 0.7,
+    "h2h": [
+     1,
+     2
+    ],
+    "sira_puan": 0.3,
+    "fixture_id": "1614049",
+    "saat": "14:00",
+    "ts": 1796554800,
+    "mac": "Montañesa - L'Hospitalet",
+    "ev": "Montañesa",
+    "dep": "L'Hospitalet",
+    "lig": "Spain - Tercera División RFEF - Group 5",
+    "etiket": "2.5 Alt",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "alt35",
+    "oran": 1.3,
+    "p": 0.7234042553191489,
+    "cizgi": 3.5,
+    "form_ev": [
+     9,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.85,
+    "h2h": [
+     0,
+     1
+    ],
+    "sira_puan": 0.3436,
+    "fixture_id": "1593375",
+    "saat": "19:00",
+    "ts": 1796572800,
+    "mac": "OFI - Iraklis 1908",
+    "ev": "OFI",
+    "dep": "Iraklis 1908",
+    "lig": "Greece - Super League 1",
+    "etiket": "3.5 Alt",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": 2495
+ },
+ {
+  "tarih": "2026-12-06",
+  "id": "2026-12-06-gol",
+  "parti": 10,
+  "tur": "gol",
+  "baslik": "🎯 Gol kuponu",
+  "oran": 2.15,
+  "p_piyasa": 0.391,
+  "bacaklar": [
+   {
+    "tur": "ust15",
+    "oran": 1.18,
+    "p": 0.7922535211267606,
+    "cizgi": 1.5,
+    "form_ev": [
+     9,
+     10
+    ],
+    "form_dep": [
+     10,
+     10
+    ],
+    "oran_form": 0.95,
+    "h2h": null,
+    "sira_puan": 0.3954,
+    "fixture_id": "1585855",
+    "saat": "13:30",
+    "ts": 1796553000,
+    "mac": "Kayserispor - Bodrum FK",
+    "ev": "Kayserispor",
+    "dep": "Bodrum FK",
+    "lig": "Turkey - 1. Lig",
+    "etiket": "1.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust15",
+    "oran": 1.4,
+    "p": 0.6818181818181818,
+    "cizgi": 1.5,
+    "form_ev": [
+     8,
+     10
+    ],
+    "form_dep": [
+     9,
+     10
+    ],
+    "oran_form": 0.85,
+    "h2h": [
+     2,
+     2
+    ],
+    "sira_puan": 0.3727,
+    "fixture_id": "1550221",
+    "saat": "14:30",
+    "ts": 1796556600,
+    "mac": "Genoa - Torino",
+    "ev": "Genoa",
+    "dep": "Torino",
+    "lig": "Italy - Serie A",
+    "etiket": "1.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust15",
+    "oran": 1.3,
+    "p": 0.7234042553191489,
+    "cizgi": 1.5,
+    "form_ev": [
+     9,
+     10
+    ],
+    "form_dep": [
+     9,
+     10
+    ],
+    "oran_form": 0.9,
+    "h2h": null,
+    "sira_puan": 0.3936,
+    "fixture_id": "1585858",
+    "saat": "16:00",
+    "ts": 1796562000,
+    "mac": "Muğlaspor - Antalyaspor",
+    "ev": "Muğlaspor",
+    "dep": "Antalyaspor",
+    "lig": "Turkey - 1. Lig",
+    "etiket": "1.5 Üst",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": 2496
+ },
+ {
+  "tarih": "2026-12-06",
+  "id": "2026-12-06-ust",
+  "parti": 10,
+  "tur": "ust",
+  "baslik": "⚽ Üst kuponu",
+  "oran": 5.09,
+  "p_piyasa": 0.165,
+  "bacaklar": [
+   {
+    "tur": "ust25",
+    "oran": 1.73,
+    "p": 0.5459317585301837,
+    "cizgi": 2.5,
+    "form_ev": [
+     8,
+     10
+    ],
+    "form_dep": [
+     9,
+     10
+    ],
+    "oran_form": 0.85,
+    "h2h": null,
+    "sira_puan": 0.4678,
+    "fixture_id": "1591711",
+    "saat": "13:00",
+    "ts": 1796551200,
+    "mac": "Kütahyaspor -  Kahramanmaraş İstiklal Spor",
+    "ev": "Kütahyaspor",
+    "dep": " Kahramanmaraş İstiklal Spor",
+    "lig": "Turkey - 2. Lig",
+    "etiket": "2.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust25",
+    "oran": 1.73,
+    "p": 0.5459317585301837,
+    "cizgi": 2.5,
+    "form_ev": [
+     6,
+     10
+    ],
+    "form_dep": [
+     10,
+     10
+    ],
+    "oran_form": 0.8,
+    "h2h": [
+     1,
+     1
+    ],
+    "sira_puan": 0.4178,
+    "fixture_id": "1602578",
+    "saat": "13:00",
+    "ts": 1796551200,
+    "mac": "FC Bacau - Chindia Targoviste",
+    "ev": "FC Bacau",
+    "dep": "Chindia Targoviste",
+    "lig": "Romania - Liga II",
+    "etiket": "2.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust25",
+    "oran": 1.7,
+    "p": 0.5526315789473685,
+    "cizgi": 2.5,
+    "form_ev": [
+     8,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.8,
+    "h2h": [
+     2,
+     2
+    ],
+    "sira_puan": 0.4132,
+    "fixture_id": "1650216",
+    "saat": "13:00",
+    "ts": 1796551200,
+    "mac": "Eastern - Shatin",
+    "ev": "Eastern",
+    "dep": "Shatin",
+    "lig": "Hong-Kong - League Cup",
+    "etiket": "2.5 Üst",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": 2497
+ },
+ {
+  "tarih": "2026-12-06",
+  "id": "2026-12-06-karisik",
+  "parti": 10,
+  "tur": "karisik",
+  "baslik": "🎲 Karışık kupon",
+  "oran": 4.36,
+  "p_piyasa": 0.187,
+  "bacaklar": [
+   {
+    "tur": "ust25",
+    "oran": 1.4,
+    "p": 0.6626506024096386,
+    "cizgi": 2.5,
+    "form_ev": [
+     8,
+     8
+    ],
+    "form_dep": [
+     6,
+     8
+    ],
+    "oran_form": 0.875,
+    "h2h": [
+     3,
+     4
+    ],
+    "sira_puan": 0.4111,
+    "fixture_id": "1610677",
+    "saat": "14:00",
+    "ts": 1796554800,
+    "mac": "National Defense - Kirivong Sok Sen Chey",
+    "ev": "National Defense",
+    "dep": "Kirivong Sok Sen Chey",
+    "lig": "Cambodia - C-League",
+    "etiket": "2.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust25",
+    "oran": 1.8,
+    "p": 0.5263157894736842,
+    "cizgi": 2.5,
+    "form_ev": [
+     8,
+     10
+    ],
+    "form_dep": [
+     7,
+     10
+    ],
+    "oran_form": 0.75,
+    "h2h": null,
+    "sira_puan": 0.3816,
+    "fixture_id": "1573371",
+    "saat": "14:00",
+    "ts": 1796554800,
+    "mac": "Albacete II - RSD Alcalá",
+    "ev": "Albacete II",
+    "dep": "RSD Alcalá",
+    "lig": "Spain - Segunda División RFEF - Group 5",
+    "etiket": "2.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "korner",
+    "oran": 1.73,
+    "p": 0.5361930294906166,
+    "cizgi": 8.5,
+    "form_ev": [
+     5,
+     8
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.7222222222222222,
+    "h2h": null,
+    "sira_puan": 0.3469,
+    "fixture_id": "1593374",
+    "saat": "16:00",
+    "ts": 1796562000,
+    "mac": "Kalamata - Levadiakos",
+    "ev": "Kalamata",
+    "dep": "Levadiakos",
+    "lig": "Greece - Super League 1",
+    "etiket": "Korner 8.5 Üst",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": 2498
  }
 ]
