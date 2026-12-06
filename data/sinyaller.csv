@@ -1536,3 +1536,4 @@ tarih,fixture_id,lig,mac,dakika,skor,taraf,baski,baski_rakip,guven,ai_onay,ai_yo
 2026-12-06,1593711,Australia - A-League,Wellington Phoenix - Adelaide United,84,2-1,,7,,orta,,değer filtresi: fark 0.08 < 0.09,gölge,ıska,7,0.435,0.355,korner,,,2.62,-100,,,8.5,11/14,,,,,,2.625,0.143,,,,,,,,,,
 2026-12-06,1556177,Japan - J1 League,Sanfrecce Hiroshima - Vissel Kobe,67,0-1,,Sanfrecce Hiroshima,,düşük,,,evet,ıska,,0.431,0.46,baski,0.04113,0.04458,2.07,-100,2491,uyarı,82,7/10,lehte,+2%,,,,,,0.04182,0.04732,0.05454,,,,,,,
 2026-12-06,1647389,South-Korea - K League 1,Jeonbuk Motors - Incheon United,78,1-0,,7,,yüksek,,,evet,isabet,8,0.695,0.515,korner,0.04519,,1.8,80,2492,evet,7.5,10/17,,,,,,1.8,0.251,,,,Güçlü,2.0,1880,kapandi,3384,,
+2026-12-06,1556175,Japan - J1 League,Kashiwa Reysol - Avispa Fukuoka,76,1-0,,,,orta,,,gölge,bekliyor,,0.563,0.5,alt,0.03851,0.04842,,,,,1.5,11/20,aleyhte,+10%,,,,1.9,0.07,0.0425,,,,,,,,,
