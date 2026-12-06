@@ -9951,12 +9951,15 @@
     "dep": "Unionistas de Salamanca",
     "lig": "Spain - Primera División RFEF - Group 1",
     "etiket": "3.5 Alt",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "1-0"
    }
   ],
-  "sonuc": "bekliyor",
+  "sonuc": "ıska",
   "tg": 2550,
-  "yatti": true
+  "yatti": true,
+  "oran_gercek": 1.8,
+  "kar": -100
  },
  {
   "tarih": "2026-12-06",

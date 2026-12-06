@@ -1643,4 +1643,5 @@ tarih,fixture_id,lig,mac,dakika,skor,taraf,baski,baski_rakip,guven,ai_onay,ai_yo
 2026-12-06,1639842,Ecuador - Liga Pro,Deportivo Cuenca - Delfin SC,66,1-0,,1-0,,orta,,değer filtresi: fark 0.062 < 0.09,gölge,ıska,,0.454,0.392,kg,0.03629,0.0397,2.38,-100,,,,7/10,lehte,+3%,,,,2.375,0.079,0.03772,0.04469,0.04937,,,,,,,
 2026-12-06,1570475,Spain - La Liga,Atletico Madrid - Real Betis,34,2-0,,2-0,,orta,,değer filtresi: fark 0.068 < 0.09,gölge,isabet,40,0.644,0.577,kg,0.03328,0.03356,1.61,62,,,,8/10,nötr,,,,,1.615,0.041,0.03318,,,,,,,,,
 2026-12-06,1550217,Italy - Serie A,AC Milan - Parma,65,0-0,,AC Milan,,düşük,,,evet,ıska,,0.423,0.437,baski,0.03829,0.03837,2.17,-100,2616,uyarı,80,4/10,nötr,+9%,,,,,,0.03764,0.04188,0.04585,,,,,,,
-2026-12-06,1570054,Spain - Segunda División,Girona - Valladolid,70,1-0,,4,,yüksek,,,evet,bekliyor,,0.525,0.423,kart,0.09889,,,,2617,,6.5,9/20,,,,,,2.2,0.156,0.10255,,,Güçlü,1.5,3800,acik,,,
+2026-12-06,1570054,Spain - Segunda División,Girona - Valladolid,70,1-0,,4,,yüksek,,,evet,bekliyor,,0.525,0.423,kart,0.09889,veri yok,,,2617,,6.5,9/20,veri yok,,,,,2.2,0.156,0.10255,,,Güçlü,1.5,3800,acik,,,
+2026-12-06,1570475,Spain - La Liga,Atletico Madrid - Real Betis,73,4-4,,Atletico Madrid,,düşük,,,evet,bekliyor,,0.493,0.493,baski,0.04532,,,,2620,,88,6/10,,+13%,,,,,,0.04806,,,,,,,,,
