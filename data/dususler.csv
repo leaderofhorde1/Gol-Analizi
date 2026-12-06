@@ -801,7 +801,7 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-12-06,1550222,20:00,Italy - Serie A,Juventus - Udinese,1x2:dep,Deplasman,7.5,6.5,0.133,0.126,0.144,bekliyor,,
 2026-12-06,1551613,20:00,Slovakia - Super Liga,FK Košice - Podbrezová,1x2:dep,Deplasman,3.1,2.7,0.129,0.304,0.349,bekliyor,,
 2026-12-06,1570053,20:30,Spain - Segunda División,Sporting Gijon - Granada CF,1x2:ev,Ev sahibi,2.3,2.0,0.13,0.406,0.464,bekliyor,,
-2026-12-06,1593377,18:30,Greece - Super League 1,Panathinaikos - Aris Thessalonikis,ou:alt,Alt 2.5,2.25,1.95,0.133,0.419,0.487,bekliyor,,
+2026-12-06,1593377,18:30,Greece - Super League 1,Panathinaikos - Aris Thessalonikis,ou:alt,Alt 2.5,2.25,1.95,0.133,0.419,0.487,isabet,2-0,95
 2026-12-06,1593379,20:30,Greece - Super League 1,PAOK - Volos NFC,1x2:dep,Deplasman,15.0,13.0,0.133,0.063,0.071,bekliyor,,
 2026-12-06,1628625,18:00,Nigeria - NPFL,Ikorodu City - Katsina United,1x2:ev,Ev sahibi,1.45,1.27,0.124,0.616,0.697,isabet,2-1,27
 2026-12-06,1647686,19:00,World - CAF Champions League,Wiliete - Petro de Luanda,1x2:ev,Ev sahibi,3.6,3.0,0.167,0.247,0.299,bekliyor,,
