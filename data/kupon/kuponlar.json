@@ -9700,7 +9700,9 @@
     "dep": "Chindia Targoviste",
     "lig": "Romania - Liga II",
     "etiket": "2.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "0-2",
+    "neden": "3 gol gerekiyordu, maçta 2 gol oldu (0-2). Şutlar 0-0, isabetli 0-0."
    },
    {
     "tur": "ust25",
@@ -9729,11 +9731,14 @@
     "dep": "Shatin",
     "lig": "Hong-Kong - League Cup",
     "etiket": "2.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "1-0",
+    "neden": "3 gol gerekiyordu, maçta 1 gol oldu (1-0). Şutlar 0-0, isabetli 0-0."
    }
   ],
   "sonuc": "bekliyor",
-  "tg": 2497
+  "tg": 2497,
+  "yatti": true
  },
  {
   "tarih": "2026-12-06",

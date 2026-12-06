@@ -760,7 +760,7 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-12-06,1635037,14:00,Vietnam - V.League 2,Than Quang Ninh - Binh Dinh,ou:alt,Alt 2.5,2.25,1.7,0.244,0.419,0.553,bekliyor,,
 2026-12-06,1635037,14:00,Vietnam - V.League 2,Than Quang Ninh - Binh Dinh,1x2:x,Beraberlik,3.5,3.0,0.143,0.255,0.297,bekliyor,,
 2026-12-06,1635038,14:00,Vietnam - V.League 2,Binh Duong - Sanna Khanh Hoa,1x2:dep,Deplasman,8.0,7.0,0.125,0.112,0.129,bekliyor,,
-2026-12-06,1650216,13:00,Hong-Kong - League Cup,Eastern - Shatin,1x2:ev,Ev sahibi,1.91,1.57,0.178,0.47,0.58,bekliyor,,
+2026-12-06,1650216,13:00,Hong-Kong - League Cup,Eastern - Shatin,1x2:ev,Ev sahibi,1.91,1.57,0.178,0.47,0.58,isabet,1-0,57
 2026-12-06,1554240,15:00,Serbia - Prva Liga,Dubočica - Grafičar,1x2:dep,Deplasman,3.0,2.55,0.15,0.3,0.352,bekliyor,,
 2026-12-06,1554243,15:00,Serbia - Prva Liga,Semendrija 1924 - TSC Backa Topola,1x2:dep,Deplasman,2.0,1.73,0.135,0.453,0.52,bekliyor,,
 2026-12-06,1571649,15:00,Bulgaria - Second League,Marek - Spartak Pleven,1x2:ev,Ev sahibi,1.91,1.67,0.126,0.47,0.537,bekliyor,,
