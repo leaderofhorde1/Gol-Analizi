@@ -1,101 +1,101 @@
 {
- "olusturma": "2026-12-06T04:03+03:00",
+ "olusturma": "2026-12-07T04:05+03:00",
  "gol": {
-  "orneklem": 51173,
+  "orneklem": 57276,
   "kullan": true,
-  "logloss_piyasa_durum": 0.5685,
+  "logloss_piyasa_durum": 0.55653,
   "brier": {
-   "piyasa": 0.19093,
-   "piyasa_durum": 0.18995,
-   "tam": 0.1898
+   "piyasa": 0.18638,
+   "piyasa_durum": 0.18483,
+   "tam": 0.18466
   },
-  "test": 15352,
-  "oran": 0.259,
-  "logloss_piyasa": 0.57149,
-  "logloss_eski_model": 0.59816,
-  "logloss_yeni_model": 0.56707,
+  "test": 17183,
+  "oran": 0.248,
+  "logloss_piyasa": 0.56078,
+  "logloss_eski_model": 0.58184,
+  "logloss_yeni_model": 0.55533,
   "agirliklar": [
-   0.8113,
-   1.1712,
-   0.8107,
-   -0.4221,
-   0.1895,
-   -0.2872,
-   0.1773,
-   0.016,
-   -0.0386
+   0.8152,
+   1.1759,
+   0.811,
+   -0.3608,
+   0.1283,
+   -0.3039,
+   0.1771,
+   0.0234,
+   -0.0334
   ],
   "sinyal_sim": {
-   "adet": 307,
-   "isabet": 0.326,
-   "piyasa_ort": 0.227
+   "adet": 394,
+   "isabet": 0.279,
+   "piyasa_ort": 0.203
   }
  },
  "korner": {
-  "orneklem": 16392,
+  "orneklem": 19031,
   "kullan": true,
-  "logloss_piyasa_durum": 0.51645,
+  "logloss_piyasa_durum": 0.51096,
   "brier": {
-   "piyasa": 0.25845,
-   "piyasa_durum": 0.17065,
-   "tam": 0.15966
+   "piyasa": 0.26022,
+   "piyasa_durum": 0.16838,
+   "tam": 0.15817
   },
-  "test": 4918,
-  "oran": 0.224,
-  "logloss_piyasa": 0.815,
-  "logloss_eski_model": 0.4895,
-  "logloss_yeni_model": 0.4782,
+  "test": 5710,
+  "oran": 0.222,
+  "logloss_piyasa": 0.81231,
+  "logloss_eski_model": 0.48792,
+  "logloss_yeni_model": 0.47479,
   "agirliklar": [
-   -1.3667,
-   0.4974,
-   0.6076,
-   0.8567,
-   -0.0936,
-   0.4158,
-   0.1361,
-   0.0402,
-   0.0852,
-   -0.3584,
-   -0.8117
+   -1.3002,
+   0.4971,
+   0.633,
+   0.8676,
+   -0.0996,
+   0.426,
+   0.1294,
+   0.0311,
+   0.1574,
+   -0.3801,
+   -0.8567
   ],
   "sinyal_sim": {
-   "adet": 620,
-   "isabet": 0.287,
-   "piyasa_ort": 0.273
+   "adet": 732,
+   "isabet": 0.301,
+   "piyasa_ort": 0.275
   },
   "ek": true,
-  "tempo_orneklem": 64139
+  "tempo_orneklem": 73427
  },
  "kart": {
-  "orneklem": 5252,
+  "orneklem": 5801,
   "kullan": false,
-  "logloss_piyasa_durum": 0.6071,
+  "logloss_piyasa_durum": 0.62529,
   "brier": {
-   "piyasa": 0.23229,
-   "piyasa_durum": 0.20899,
-   "tam": 0.20942
+   "piyasa": 0.24054,
+   "piyasa_durum": 0.21745,
+   "tam": 0.21852
   },
-  "test": 1573,
-  "oran": 0.315,
-  "logloss_piyasa": 0.65856,
-  "logloss_eski_model": 0.62275,
-  "logloss_yeni_model": 0.60796,
+  "test": 1741,
+  "oran": 0.34,
+  "logloss_piyasa": 0.67663,
+  "logloss_eski_model": 0.64018,
+  "logloss_yeni_model": 0.62758,
   "agirliklar": [
-   -1.1093,
-   0.479,
-   -0.0949,
-   0.0469,
-   -0.0427,
-   0.8241,
-   -0.1128,
-   -0.1525,
-   -0.7293,
-   0.1712
+   -1.2522,
+   0.499,
+   -0.1417,
+   0.1055,
+   -0.0993,
+   0.9076,
+   -0.1297,
+   -0.1273,
+   -0.7863,
+   0.2072
   ],
   "sinyal_sim": {
-   "adet": 15,
-   "isabet": 0.133,
-   "piyasa_ort": 0.291
+   "adet": 11,
+   "isabet": 0.091,
+   "piyasa_ort": 0.312
   }
  }
 }
