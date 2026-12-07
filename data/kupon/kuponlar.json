@@ -10304,7 +10304,8 @@
     "dep": "Al Ain",
     "lig": "World - AFC Champions League Elite",
     "etiket": "Korner 9.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "1-0, 11 korner"
    },
    {
     "tur": "korner",
@@ -10435,11 +10436,15 @@
     "dep": "Teuta Durrës",
     "lig": "Albania - Superliga",
     "etiket": "2.5 Alt",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "1-2",
+    "neden": "En fazla 2 gol olmalıydı, maçta 3 gol oldu (1-2). Gol dakikaları: 8' Teuta Durrës, 73' Skenderbeu Korce, 75' Teuta Durrës. Bahsi kaybettiren 3. gol 75. dakikada geldi."
    }
   ],
-  "sonuc": "bekliyor",
-  "tg": 2631
+  "sonuc": "ıska",
+  "tg": 2631,
+  "oran_gercek": 3.65,
+  "kar": -100
  },
  {
   "tarih": "2026-12-07",
@@ -10477,7 +10482,8 @@
     "dep": "Corvinul Hunedoara",
     "lig": "Romania - Liga I",
     "etiket": "1.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "0-2"
    },
    {
     "tur": "kg",
@@ -10503,7 +10509,8 @@
     "dep": "Maccabi Bnei Raina",
     "lig": "Israel - Liga Leumit",
     "etiket": "KG Var",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "1-1"
    },
    {
     "tur": "ust15",
@@ -10529,11 +10536,14 @@
     "dep": "Extremadura 1924",
     "lig": "Spain - Primera División RFEF - Group 1",
     "etiket": "1.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "1-1"
    }
   ],
-  "sonuc": "bekliyor",
-  "tg": 2632
+  "sonuc": "isabet",
+  "tg": 2632,
+  "oran_gercek": 2.74,
+  "kar": 174
  },
  {
   "tarih": "2026-12-07",
@@ -10601,7 +10611,9 @@
     "dep": "Göztepe",
     "lig": "Turkey - Süper Lig",
     "etiket": "2.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "1-1",
+    "neden": "3 gol gerekiyordu, maçta 2 gol oldu (1-1). Şutlar 9-12, isabetli 4-3, xG 0.7-1.4."
    },
    {
     "tur": "ust25",
@@ -10627,11 +10639,15 @@
     "dep": "Slask Wroclaw",
     "lig": "Poland - Ekstraklasa",
     "etiket": "2.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "1-0",
+    "neden": "3 gol gerekiyordu, maçta 1 gol oldu (1-0). Şutlar 22-14, isabetli 6-5, xG 1.6-1.3. Takımlar pozisyona girdi ama golü bulamadı."
    }
   ],
-  "sonuc": "bekliyor",
-  "tg": 2633
+  "sonuc": "ıska",
+  "tg": 2633,
+  "oran_gercek": 4.63,
+  "kar": -100
  },
  {
   "tarih": "2026-12-07",
@@ -10666,7 +10682,8 @@
     "dep": "Sarıyer",
     "lig": "Turkey - 1. Lig",
     "etiket": "3.5 Alt",
-    "sonuc": "bekliyor"
+    "sonuc": "iptal",
+    "skor": ""
    },
    {
     "tur": "alt35",
@@ -10692,7 +10709,9 @@
     "dep": "Vanspor FK",
     "lig": "Turkey - 1. Lig",
     "etiket": "3.5 Alt",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "3-1",
+    "neden": "En fazla 3 gol olmalıydı, maçta 4 gol oldu (3-1). Gol dakikaları: 21' Fatih Karagümrük, 53' Fatih Karagümrük, 65' Vanspor FK, 79' Fatih Karagümrük. Bahsi kaybettiren 4. gol 79. dakikada geldi."
    },
    {
     "tur": "ust25",
@@ -10725,6 +10744,16 @@
    }
   ],
   "sonuc": "bekliyor",
-  "tg": 2634
+  "tg": 2634,
+  "yatti": true
+ },
+ {
+  "tarih": "2026-12-07",
+  "id": "2026-12-07-yok-18",
+  "parti": 18,
+  "tur": "yok",
+  "bacaklar": [],
+  "sonuc": "yok",
+  "tg": null
  }
 ]

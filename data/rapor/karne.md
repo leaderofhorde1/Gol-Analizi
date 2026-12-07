@@ -377,11 +377,11 @@ EV = model olasılığı × gerçek oran − 1. Negatif EV'li sinyal, model piya
 
 ## 🧪 Deneme kuponları (son 7 gün)
 
-Kupon: 10/44 tuttu (piyasanın beklediği ~11.2), kupon başına 100 TL ile sanal kâr: -1704 TL. Tek tek maçlar: 78/124 (piyasa beklentisi ~77.4).
+Kupon: 11/47 tuttu (piyasanın beklediği ~11.9), kupon başına 100 TL ile sanal kâr: -1730 TL. Tek tek maçlar: 84/133 (piyasa beklentisi ~83.0).
 
 ## 🧪 Deneme kuponları (tüm zamanlar)
 
-Kupon: 32/104 tuttu (piyasanın beklediği ~27.3), kupon başına 100 TL ile sanal kâr: -971 TL. Tek tek maçlar: 191/291 (piyasa beklentisi ~182.1).
+Kupon: 33/107 tuttu (piyasanın beklediği ~28.0), kupon başına 100 TL ile sanal kâr: -997 TL. Tek tek maçlar: 197/300 (piyasa beklentisi ~187.6).
 
 ## 📉 Oran düşüşü uyarıları (son 7 gün)
 
@@ -389,10 +389,10 @@ Düşen oran o sonucun gerçekleşmesi demek; piyasa = uyarı anındaki adil iht
 
 | Uyarı | Sonuç | İsabet | Piyasa | Sanal kâr |
 |---|---|---|---|---|
-| Hepsi | 342 | %32 | %35 | -5897 TL |
+| Hepsi | 344 | %32 | %35 | -6097 TL |
 | Ev sahibi | 104 | %38 | %36 | -473 TL |
 | Beraberlik | 28 | %11 | %21 | -1360 TL |
-| Deplasman | 128 | %30 | %28 | -1550 TL |
+| Deplasman | 130 | %30 | %28 | -1750 TL |
 | Alt 2.5 | 51 | %33 | %44 | -1596 TL |
 | Üst 2.5 | 14 | %50 | %56 | -231 TL |
 | KG Var | 4 | %50 | %52 | -70 TL |
@@ -404,8 +404,8 @@ Düşen oran o sonucun gerçekleşmesi demek; piyasa = uyarı anındaki adil iht
 
 | Uyarı | Sonuç | İsabet | Piyasa | Sanal kâr |
 |---|---|---|---|---|
-| Hepsi | 820 | %32 | %34 | -12474 TL |
-| Deplasman | 300 | %28 | %28 | -6413 TL |
+| Hepsi | 822 | %32 | %34 | -12674 TL |
+| Deplasman | 302 | %28 | %28 | -6613 TL |
 | Alt 2.5 | 125 | %37 | %43 | -2473 TL |
 | Ev sahibi | 247 | %35 | %35 | -595 TL |
 | Beraberlik | 70 | %16 | %20 | -1642 TL |
