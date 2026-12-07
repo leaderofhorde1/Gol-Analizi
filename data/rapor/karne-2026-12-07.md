@@ -18,16 +18,16 @@ Sonuç şansa çok bağlıdır; piyasanın sinyalden sonraki hareketi çok daha 
 
 | Tür | Ölçülen | Lehte | Hız değişimi | Gösterge |
 |---|---|---|---|---|
-| ⚽ Üst (gol) (gölge) | 3 | %67 | +70.5% | veri az |
+| ⚽ Üst (gol) (gölge) | 3 | %67 | +70.6% | veri az |
 | 🧊 Alt (gölge) | 27 | %30 | -4.6% | ❌ piyasanın gerisinde |
 | 🚩 Korner | 17 | %88 | +18.1% | ✅ piyasadan önce |
-| 🚩 Korner (gölge) | 14 | %93 | +8.9% | ✅ piyasadan önce |
+| 🚩 Korner (gölge) | 13 | %100 | +8.9% | ✅ piyasadan önce |
 | 🟨 Kart | 9 | %56 | +3.7% | veri az |
-| 🟨 Kart (gölge) | 1 | %100 | +6.2% | veri az |
+| 🟨 Kart (gölge) | 1 | %100 | +6.3% | veri az |
 | ⏱ İlk yarı (gölge) | 3 | %100 | +6.9% | veri az |
 | 🤝 KG | 25 | %84 | +4.8% | ✅ piyasadan önce |
 | 🤝 KG (gölge) | 45 | %89 | +4.5% | ✅ piyasadan önce |
-| 🔥 Baskı alarmı | 97 | %84 | +2.7% | ✅ piyasadan önce |
+| 🔥 Baskı alarmı | 96 | %84 | +2.7% | ✅ piyasadan önce |
 
 ### Tür bazında
 
@@ -99,9 +99,9 @@ Sinyalden 5 dk sonra aynı çizgide piyasa bizim yönümüze döndüyse **lehte*
 
 | Piyasa | Sonuç | İsabet | Sanal kâr |
 |---|---|---|---|
-| lehte | 122 | %34 | -2968 TL |
-| nötr | 60 | %33 | -1628 TL |
-| aleyhte | 26 | %38 | -507 TL |
+| lehte | 122 | %34 | -2711 TL |
+| nötr | 61 | %31 | -1985 TL |
+| aleyhte | 25 | %40 | -407 TL |
 
 ### 🎚 Oran aralığına göre
 
@@ -167,28 +167,28 @@ Sonuç şansa çok bağlıdır; piyasanın sinyalden sonraki hareketi çok daha 
 
 | Tür | Ölçülen | Lehte | Hız değişimi | Gösterge |
 |---|---|---|---|---|
-| ⚽ Üst (gol) | 111 | %83 | +5.9% | ✅ piyasadan önce |
-| ⚽ Üst (gol) (gölge) | 4 | %75 | +53.4% | veri az |
-| 🧊 Alt | 17 | %53 | +2.6% | ➖ belirsiz |
-| 🧊 Alt (gölge) | 52 | %31 | -4.3% | ❌ piyasanın gerisinde |
+| ⚽ Üst (gol) | 110 | %83 | +5.9% | ✅ piyasadan önce |
+| ⚽ Üst (gol) (gölge) | 4 | %75 | +53.5% | veri az |
+| 🧊 Alt | 16 | %50 | +2.6% | ➖ belirsiz |
+| 🧊 Alt (gölge) | 53 | %32 | -4.3% | ❌ piyasanın gerisinde |
 | 🚩 Korner | 51 | %92 | +19.2% | ✅ piyasadan önce |
-| 🚩 Korner (gölge) | 15 | %93 | +9.6% | ✅ piyasadan önce |
-| 🟨 Kart | 25 | %68 | +6.9% | ➖ belirsiz |
+| 🚩 Korner (gölge) | 14 | %100 | +9.6% | ✅ piyasadan önce |
+| 🟨 Kart | 26 | %69 | +6.9% | ➖ belirsiz |
 | 🟨 Kart (gölge) | 3 | %100 | +4.3% | veri az |
 | ⏱ İlk yarı | 5 | %80 | +7.1% | veri az |
 | ⏱ İlk yarı (gölge) | 4 | %100 | +6.9% | veri az |
 | 🤝 KG | 89 | %78 | +10.4% | ✅ piyasadan önce |
 | 🤝 KG (gölge) | 58 | %86 | +4.1% | ✅ piyasadan önce |
-| 🔥 Baskı alarmı | 220 | %81 | +2.7% | ✅ piyasadan önce |
+| 🔥 Baskı alarmı | 219 | %81 | +2.7% | ✅ piyasadan önce |
 
 ### Tür bazında
 
 | Tür | Sonuç | İsabet | Piyasa | Fark | Sanal kâr | Piyasa lehte | Durum |
 |---|---|---|---|---|---|---|---|
-| ⚽ Üst (gol) | 219 | %63 | %62 | +0 puan | -1169 TL | %62 (149) | 🟡 piyasa kadar |
-| 🧊 Alt | 85 | %46 | %45 | +1 puan | -334 TL | %39 (23) | 🟡 piyasa kadar |
+| ⚽ Üst (gol) | 219 | %63 | %62 | +0 puan | -1169 TL | %61 (149) | 🟡 piyasa kadar |
+| 🧊 Alt | 85 | %46 | %45 | +1 puan | -334 TL | %35 (23) | 🟡 piyasa kadar |
 | 🚩 Korner | 189 | %57 | %51 | +6 puan | +1506 TL | %70 (67) | 🟢 umut verici |
-| 🟨 Kart | 90 | %60 | %49 | +11 puan ✱ | +1194 TL | %47 (36) | ✅ güçlü |
+| 🟨 Kart | 90 | %60 | %49 | +11 puan ✱ | +1194 TL | %50 (36) | ✅ güçlü |
 | ⏱ İlk yarı | 20 | %50 | %53 | -3 puan | -210 TL | %80 (5) | ⏳ veri az (20/30) |
 | 🤝 KG | 173 | %43 | %40 | +3 puan | -242 TL | %55 (125) | 🟡 piyasa kadar |
 | 🔥 Baskı alarmı | 522 | %40 | %40 | -1 puan | -4845 TL | %55 (324) | 🟡 piyasa kadar |
@@ -320,9 +320,9 @@ Sinyalden 5 dk sonra aynı çizgide piyasa bizim yönümüze döndüyse **lehte*
 
 | Piyasa | Sonuç | İsabet | Sanal kâr |
 |---|---|---|---|
-| lehte | 416 | %39 | -10275 TL |
-| nötr | 211 | %39 | -5533 TL |
-| aleyhte | 102 | %45 | -809 TL |
+| lehte | 415 | %39 | -9923 TL |
+| nötr | 213 | %38 | -5985 TL |
+| aleyhte | 101 | %46 | -709 TL |
 
 ### 🎚 Oran aralığına göre
 
