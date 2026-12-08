@@ -1274,7 +1274,14 @@ def main():
     log("API planı:", plan)
     if plan and plan.lower() != "free":
         from pro import ProEngine
-        ProEngine(api, Claude()).run()
+        try:
+            ProEngine(api, Claude()).run()
+        except Exception as e:  # çökme: yöneticiye (ntfy) haber ver, iş akışı yeniden başlatır
+            try:
+                notify("⚠️ Motor çöktü", f"{type(e).__name__}: {e}"[:300], priority=4, telegram=False)
+            except Exception:
+                pass
+            raise
         return 0
     # Ücretsiz plan: kota küçük, sadece akşam oturumu çalışır.
     if dt.datetime.now(TZ).hour < 15 and os.environ.get("FORCE") != "1":

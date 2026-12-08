@@ -978,7 +978,8 @@ class ProEngine:
                    if r.get("sonuc") == "bekliyor" and r.get("fixture_id")}
         for fid in pending:  # sonucu beklenen sinyali olan maçlar da hızlı taranır (sonuç daha erken yazılır)
             if fid in self.matches:
-                self.meta.setdefault(fid, {})["sicak"] = max(self.meta[fid].get("sicak") or 0, 0.5)
+                mt = self.meta.setdefault(fid, {})
+                mt["sicak"] = max(mt.get("sicak") or 0, 0.5)
         hot = [m for m in self.matches.values() if m.status in LIVE and m.status != "HT"
                and self.meta.get(m.id, {}).get("sicak")]
         if not hot:
@@ -2433,7 +2434,10 @@ class ProEngine:
                         break
                     time.sleep(min(HOT_INTERVAL, left))
                     if n_live and deadline - time.time() > 2:
-                        self.hot_tick()
+                        try:  # hızlı taramadaki bir hata oturumu düşürmesin
+                            self.hot_tick()
+                        except Exception as e:
+                            log("Hızlı tarama hatası (tur):", repr(e))
             # Süre dolduysa ve gün bitmediyse bir sonraki oturumu iş akışı başlatsın
             now = dt.datetime.now(TZ)
             if now >= end:  # 7/24: gece molası yok (Asya ve Güney Amerika maçları)
