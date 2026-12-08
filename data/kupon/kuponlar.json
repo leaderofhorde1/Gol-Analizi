@@ -10950,11 +10950,15 @@
     "dep": "Modena",
     "lig": "Italy - Serie B",
     "etiket": "1.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "1-0",
+    "neden": "2 gol gerekiyordu, maçta 1 gol oldu (1-0). Şutlar 22-9, isabetli 5-2, xG 1.9-0.5."
    }
   ],
-  "sonuc": "bekliyor",
-  "tg": 2647
+  "sonuc": "ıska",
+  "tg": 2647,
+  "oran_gercek": 2.57,
+  "kar": -100
  },
  {
   "tarih": "2026-12-08",
