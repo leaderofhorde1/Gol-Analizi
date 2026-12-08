@@ -10825,7 +10825,8 @@
     "dep": "Club Brugge KV",
     "lig": "World - UEFA Champions League",
     "etiket": "Korner 9.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "2-1, 10 korner"
    },
    {
     "tur": "korner",
@@ -10856,9 +10857,11 @@
     "neden": "En az 10 korner gerekiyordu, 9 korner oldu (Barcelona 5, Manchester City 4)."
    }
   ],
-  "sonuc": "bekliyor",
+  "sonuc": "ıska",
   "tg": 2646,
-  "yatti": true
+  "yatti": true,
+  "oran_gercek": 5.26,
+  "kar": -100
  },
  {
   "tarih": "2026-12-08",
