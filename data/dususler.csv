@@ -828,3 +828,8 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-12-07,1551509,15:00,Macedonia - First League,Tikveš - Sileks,1x2:dep,Deplasman,3.5,3.0,0.143,0.255,0.297,isabet,0-2,200
 2026-12-07,1570862,20:15,Spain - Primera División RFEF - Group 1,Mirandes - Extremadura 1924,1x2:dep,Deplasman,4.0,2.8,0.3,0.224,0.318,ıska,1-1,-100
 2026-12-07,1630000,19:00,World - AFC Champions League Elite,Al-Qadisiyah FC - Al Shamal,1x2:dep,Deplasman,8.0,7.0,0.125,0.114,0.13,ıska,3-2,-100
+2026-12-08,1650735,11:30,Indonesia - Liga Nusantara,Nusantara United - Persikota Tangerang,1x2:ev,Ev sahibi,3.1,2.7,0.129,0.29,0.334,bekliyor,,
+2026-12-08,1650737,11:30,Indonesia - Liga Nusantara,Persibo - Persika Karanganyar,1x2:ev,Ev sahibi,3.0,2.55,0.15,0.3,0.353,bekliyor,,
+2026-12-08,1650738,11:30,Indonesia - Liga Nusantara,Persipa Pati - Persibangga Purbalingga,ou:ust,Üst 2.5,1.95,1.67,0.144,0.487,0.563,bekliyor,,
+2026-12-08,1640238,11:30,Bangladesh - Federation Cup,Brothers Union - Abahani,1x2:ev,Ev sahibi,5.75,4.75,0.174,0.156,0.19,bekliyor,,
+2026-12-08,1640240,11:30,Bangladesh - Federation Cup,Chattogram - Fortis,ou:ust,Üst 2.5,1.73,1.44,0.168,0.546,0.645,bekliyor,,
