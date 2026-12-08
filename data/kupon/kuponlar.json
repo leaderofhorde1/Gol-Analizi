@@ -11053,11 +11053,15 @@
     "dep": "Doncaster",
     "lig": "England - EFL Trophy",
     "etiket": "2.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "0-2",
+    "neden": "3 gol gerekiyordu, maçta 2 gol oldu (0-2). Şutlar 17-8, isabetli 3-3, xG 1.1-0.8."
    }
   ],
-  "sonuc": "bekliyor",
-  "tg": 2648
+  "sonuc": "ıska",
+  "tg": 2648,
+  "oran_gercek": 4.9,
+  "kar": -100
  },
  {
   "tarih": "2026-12-08",
