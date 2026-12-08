@@ -1677,4 +1677,4 @@ tarih,fixture_id,lig,mac,dakika,skor,taraf,baski,baski_rakip,guven,ai_onay,ai_yo
 2026-12-08,1652074,England - EFL Trophy,Huddersfield - Newcastle United U21,23,1-0,,Huddersfield,,orta,,,evet,ıska,,0.485,0.406,baski,0.03474,0.03435,2.34,-100,2685,uyarı,38,7/10,nötr,+3%,,,,,,0.03507,0.03619,0.03714,,,,,,,
 2026-12-08,1635749,World - UEFA Champions League,Villarreal - Sabah FA,81,3-2,,10,,yüksek,,,evet,bekliyor,,0.544,0.423,korner,,,,,2687,,11.5,7/12,,,,,,2.2,0.196,,,,Güçlü,1.5,2160,acik,,,
 2026-12-08,1652080,England - EFL Trophy,Stevenage - Gillingham,26,1-0,,Stevenage,,orta,,,evet,isabet,29,0.42,0.358,baski,0.02956,,2.65,165,2688,uyarı,41,5/10,,-2%,,,,,,0.02929,,,,,,,,,
-2026-12-08,1652078,England - EFL Trophy,Oxford United - Brentford U21,33,2-0,,2-0,,orta,,değer filtresi: fark 0.07 < 0.09,gölge,bekliyor,,0.733,0.663,kg,0.03717,,,,,,,9/10,,+8%,,,,1.4,0.026,0.03843,,,,,,,,,
+2026-12-08,1652078,England - EFL Trophy,Oxford United - Brentford U21,33,2-0,,2-0,,orta,,değer filtresi: fark 0.07 < 0.09,gölge,isabet,39,0.733,0.663,kg,0.03717,veri yok,1.4,40,,,,9/10,veri yok,+8%,,,,1.4,0.026,0.03843,,,,,,,,,
