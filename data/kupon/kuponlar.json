@@ -10761,5 +10761,390 @@
   "bacaklar": [],
   "sonuc": "yok",
   "tg": null
+ },
+ {
+  "tarih": "2026-12-08",
+  "id": "2026-12-08-korner",
+  "parti": 10,
+  "tur": "korner",
+  "baslik": "🚩 Korner kuponu",
+  "oran": 5.26,
+  "p_piyasa": 0.156,
+  "bacaklar": [
+   {
+    "tur": "korner",
+    "oran": 1.67,
+    "p": 0.557029177718833,
+    "cizgi": 9.5,
+    "form_ev": [
+     8,
+     10
+    ],
+    "form_dep": [
+     7,
+     10
+    ],
+    "oran_form": 0.75,
+    "h2h": [
+     1,
+     2
+    ],
+    "sira_puan": 0.3601,
+    "fixture_id": "1551903",
+    "saat": "20:45",
+    "ts": 1796751900,
+    "mac": "VVV Venlo - Waalwijk",
+    "ev": "VVV Venlo",
+    "dep": "Waalwijk",
+    "lig": "Netherlands - Eerste Divisie",
+    "etiket": "Korner 9.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "korner",
+    "oran": 1.82,
+    "p": 0.5210526315789473,
+    "cizgi": 9.5,
+    "form_ev": [
+     8,
+     10
+    ],
+    "form_dep": [
+     6,
+     8
+    ],
+    "oran_form": 0.7777777777777778,
+    "h2h": null,
+    "sira_puan": 0.413,
+    "fixture_id": "1635699",
+    "saat": "23:00",
+    "ts": 1796760000,
+    "mac": "Napoli - Club Brugge KV",
+    "ev": "Napoli",
+    "dep": "Club Brugge KV",
+    "lig": "World - UEFA Champions League",
+    "etiket": "Korner 9.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "korner",
+    "oran": 1.73,
+    "p": 0.5361930294906166,
+    "cizgi": 9.5,
+    "form_ev": [
+     6,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.7,
+    "h2h": null,
+    "sira_puan": 0.3247,
+    "fixture_id": "1635626",
+    "saat": "23:00",
+    "ts": 1796760000,
+    "mac": "Barcelona - Manchester City",
+    "ev": "Barcelona",
+    "dep": "Manchester City",
+    "lig": "World - UEFA Champions League",
+    "etiket": "Korner 9.5 Üst",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": 2646
+ },
+ {
+  "tarih": "2026-12-08",
+  "id": "2026-12-08-gol",
+  "parti": 10,
+  "tur": "gol",
+  "baslik": "🎯 Gol kuponu",
+  "oran": 2.57,
+  "p_piyasa": 0.319,
+  "bacaklar": [
+   {
+    "tur": "ust15",
+    "oran": 1.22,
+    "p": 0.7662835249042146,
+    "cizgi": 1.5,
+    "form_ev": [
+     10,
+     10
+    ],
+    "form_dep": [
+     9,
+     10
+    ],
+    "oran_form": 0.95,
+    "h2h": null,
+    "sira_puan": 0.4136,
+    "fixture_id": "1601645",
+    "saat": "14:30",
+    "ts": 1796729400,
+    "mac": "Benevento - Padova",
+    "ev": "Benevento",
+    "dep": "Padova",
+    "lig": "Italy - Serie B",
+    "etiket": "1.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "kg",
+    "oran": 1.62,
+    "p": 0.5759162303664922,
+    "cizgi": null,
+    "form_ev": [
+     9,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.85,
+    "h2h": [
+     1,
+     1
+    ],
+    "sira_puan": 0.4469,
+    "fixture_id": "1647627",
+    "saat": "17:00",
+    "ts": 1796738400,
+    "mac": "Potenza - Savoia",
+    "ev": "Potenza",
+    "dep": "Savoia",
+    "lig": "Italy - Coppa Italia Serie C",
+    "etiket": "KG Var",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust15",
+    "oran": 1.3,
+    "p": 0.7234042553191489,
+    "cizgi": 1.5,
+    "form_ev": [
+     9,
+     10
+    ],
+    "form_dep": [
+     10,
+     10
+    ],
+    "oran_form": 0.95,
+    "h2h": [
+     2,
+     2
+    ],
+    "sira_puan": 0.4436,
+    "fixture_id": "1601651",
+    "saat": "21:30",
+    "ts": 1796754600,
+    "mac": "Sampdoria - Modena",
+    "ev": "Sampdoria",
+    "dep": "Modena",
+    "lig": "Italy - Serie B",
+    "etiket": "1.5 Üst",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": 2647
+ },
+ {
+  "tarih": "2026-12-08",
+  "id": "2026-12-08-ust",
+  "parti": 10,
+  "tur": "ust",
+  "baslik": "⚽ Üst kuponu",
+  "oran": 4.9,
+  "p_piyasa": 0.172,
+  "bacaklar": [
+   {
+    "tur": "ust25",
+    "oran": 1.75,
+    "p": 0.5394736842105263,
+    "cizgi": 2.5,
+    "form_ev": [
+     7,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.75,
+    "h2h": null,
+    "sira_puan": 0.3724,
+    "fixture_id": "1615585",
+    "saat": "14:00",
+    "ts": 1796727600,
+    "mac": "Utrera - Egabrense",
+    "ev": "Utrera",
+    "dep": "Egabrense",
+    "lig": "Spain - Tercera División RFEF - Group 10",
+    "etiket": "2.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust25",
+    "oran": 1.6,
+    "p": 0.5897435897435896,
+    "cizgi": 2.5,
+    "form_ev": [
+     9,
+     10
+    ],
+    "form_dep": [
+     10,
+     10
+    ],
+    "oran_form": 0.95,
+    "h2h": [
+     1,
+     1
+    ],
+    "sira_puan": 0.5372,
+    "fixture_id": "1645621",
+    "saat": "18:30",
+    "ts": 1796743800,
+    "mac": "Al-Shabab - Al-Duhail SC",
+    "ev": "Al-Shabab",
+    "dep": "Al-Duhail SC",
+    "lig": "World - AGCFF Gulf Champions League",
+    "etiket": "2.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust25",
+    "oran": 1.75,
+    "p": 0.5394736842105263,
+    "cizgi": 2.5,
+    "form_ev": [
+     7,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.75,
+    "h2h": [
+     2,
+     2
+    ],
+    "sira_puan": 0.3724,
+    "fixture_id": "1652082",
+    "saat": "22:00",
+    "ts": 1796756400,
+    "mac": "Wigan - Doncaster",
+    "ev": "Wigan",
+    "dep": "Doncaster",
+    "lig": "England - EFL Trophy",
+    "etiket": "2.5 Üst",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": null
+ },
+ {
+  "tarih": "2026-12-08",
+  "id": "2026-12-08-karisik",
+  "parti": 10,
+  "tur": "karisik",
+  "baslik": "🎲 Karışık kupon",
+  "oran": 3.29,
+  "p_piyasa": 0.244,
+  "bacaklar": [
+   {
+    "tur": "korner",
+    "oran": 1.73,
+    "p": 0.5361930294906166,
+    "cizgi": 9.5,
+    "form_ev": [
+     6,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.7,
+    "h2h": null,
+    "sira_puan": 0.3247,
+    "fixture_id": "1601646",
+    "saat": "17:00",
+    "ts": 1796738400,
+    "mac": "Carrarese - Pisa",
+    "ev": "Carrarese",
+    "dep": "Pisa",
+    "lig": "Italy - Serie B",
+    "etiket": "Korner 9.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust15",
+    "oran": 1.4,
+    "p": 0.6626506024096386,
+    "cizgi": 1.5,
+    "form_ev": [
+     9,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.85,
+    "h2h": [
+     3,
+     3
+    ],
+    "sira_puan": 0.3861,
+    "fixture_id": "1612290",
+    "saat": "18:00",
+    "ts": 1796742000,
+    "mac": "National Bank of Egypt - El Gouna FC",
+    "ev": "National Bank of Egypt",
+    "dep": "El Gouna FC",
+    "lig": "Egypt - Premier League",
+    "etiket": "1.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust15",
+    "oran": 1.36,
+    "p": 0.6880733944954128,
+    "cizgi": 1.5,
+    "form_ev": [
+     9,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.85,
+    "h2h": [
+     0,
+     1
+    ],
+    "sira_puan": 0.3683,
+    "fixture_id": "1647762",
+    "saat": "18:00",
+    "ts": 1796742000,
+    "mac": "Campobasso FC - Spezia",
+    "ev": "Campobasso FC",
+    "dep": "Spezia",
+    "lig": "Italy - Coppa Italia Serie C",
+    "etiket": "1.5 Üst",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": null
  }
 ]
