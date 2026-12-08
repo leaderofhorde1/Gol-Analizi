@@ -10851,11 +10851,14 @@
     "dep": "Manchester City",
     "lig": "World - UEFA Champions League",
     "etiket": "Korner 9.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "2-1, 9 korner",
+    "neden": "En az 10 korner gerekiyordu, 9 korner oldu (Barcelona 5, Manchester City 4)."
    }
   ],
   "sonuc": "bekliyor",
-  "tg": 2646
+  "tg": 2646,
+  "yatti": true
  },
  {
   "tarih": "2026-12-08",
@@ -11203,7 +11206,8 @@
     "dep": "Woking",
     "lig": "England - National League",
     "etiket": "KG Var",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "1-2"
    },
    {
     "tur": "ust15",
@@ -11232,7 +11236,8 @@
     "dep": "Forest Green",
     "lig": "England - National League",
     "etiket": "1.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "1-1"
    },
    {
     "tur": "kg",
@@ -11261,11 +11266,14 @@
     "dep": "AFC Telford United",
     "lig": "England - National League - North",
     "etiket": "KG Var",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "2-4"
    }
   ],
-  "sonuc": "bekliyor",
-  "tg": 2661
+  "sonuc": "isabet",
+  "tg": 2661,
+  "oran_gercek": 3.41,
+  "kar": 241
  },
  {
   "tarih": "2026-12-08",
@@ -11303,7 +11311,9 @@
     "dep": "Buxton",
     "lig": "England - National League - North",
     "etiket": "2.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "0-1",
+    "neden": "3 gol gerekiyordu, maçta 1 gol oldu (0-1). Şutlar 0-0, isabetli 0-0."
    },
    {
     "tur": "ust25",
@@ -11332,7 +11342,8 @@
     "dep": "Halesowen Town",
     "lig": "England - Non League Premier - Southern Central",
     "etiket": "2.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "3-2"
    },
    {
     "tur": "ust25",
@@ -11366,8 +11377,10 @@
     "neden": "3 gol gerekiyordu, maçta 1 gol oldu (1-0). Şutlar 0-0, isabetli 0-0."
    }
   ],
-  "sonuc": "bekliyor",
+  "sonuc": "ıska",
   "tg": 2662,
-  "yatti": true
+  "yatti": true,
+  "oran_gercek": 4.53,
+  "kar": -100
  }
 ]

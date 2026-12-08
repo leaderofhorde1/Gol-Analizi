@@ -851,14 +851,14 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-12-08,1573659,20:00,Spain - Primera División Femenina,Barcelona W - Espanyol W,1x2:x,Beraberlik,26.0,17.0,0.346,0.037,0.056,ıska,4-1,-100
 2026-12-08,1628630,18:00,Nigeria - NPFL,Rivers United - Doma United,ou:ust,Üst 2.5,2.3,2.0,0.13,0.41,0.474,isabet,2-1,100
 2026-12-08,1585397,22:00,England - National League,Boreham Wood - Sutton Utd,1x2:dep,Deplasman,8.0,7.0,0.125,0.114,0.131,ıska,2-2,-100
-2026-12-08,1587950,22:45,England - National League - North,Hereford - Buxton,ou:alt,Alt 2.5,2.5,2.1,0.16,0.375,0.447,bekliyor,,
-2026-12-08,1588499,22:45,England - National League - South,Chesham United - Weston-super-Mare,ou:alt,Alt 2.5,2.35,2.05,0.128,0.401,0.461,bekliyor,,
-2026-12-08,1588499,22:45,England - National League - South,Chesham United - Weston-super-Mare,kg:yok,KG Yok,2.5,2.2,0.12,0.375,0.424,bekliyor,,
-2026-12-08,1588506,22:45,England - National League - South,Tonbridge Angels - Braintree,1x2:x,Beraberlik,4.33,3.8,0.122,0.209,0.237,bekliyor,,
-2026-12-08,1588506,22:45,England - National League - South,Tonbridge Angels - Braintree,1x2:dep,Deplasman,5.0,3.6,0.28,0.181,0.25,bekliyor,,
-2026-12-08,1596907,22:45,England - Non League Premier - Southern Central,Leiston - Halesowen Town,1x2:ev,Ev sahibi,3.2,2.7,0.156,0.282,0.335,bekliyor,,
+2026-12-08,1587950,22:45,England - National League - North,Hereford - Buxton,ou:alt,Alt 2.5,2.5,2.1,0.16,0.375,0.447,isabet,0-1,110
+2026-12-08,1588499,22:45,England - National League - South,Chesham United - Weston-super-Mare,ou:alt,Alt 2.5,2.35,2.05,0.128,0.401,0.461,isabet,2-0,105
+2026-12-08,1588499,22:45,England - National League - South,Chesham United - Weston-super-Mare,kg:yok,KG Yok,2.5,2.2,0.12,0.375,0.424,isabet,2-0,120
+2026-12-08,1588506,22:45,England - National League - South,Tonbridge Angels - Braintree,1x2:x,Beraberlik,4.33,3.8,0.122,0.209,0.237,ıska,3-0,-100
+2026-12-08,1588506,22:45,England - National League - South,Tonbridge Angels - Braintree,1x2:dep,Deplasman,5.0,3.6,0.28,0.181,0.25,ıska,3-0,-100
+2026-12-08,1596907,22:45,England - Non League Premier - Southern Central,Leiston - Halesowen Town,1x2:ev,Ev sahibi,3.2,2.7,0.156,0.282,0.335,isabet,3-2,170
 2026-12-08,1623294,22:00,World - Premier League International Cup,Fulham U21 - Brondby U21,1x2:dep,Deplasman,2.0,1.55,0.225,0.449,0.577,ıska,3-3,-100
 2026-12-08,1635615,23:00,World - UEFA Champions League,AS Roma - Sporting CP,1x2:dep,Deplasman,6.5,5.5,0.154,0.146,0.172,bekliyor,,
-2026-12-08,1635633,23:00,World - UEFA Champions League,Bayern München - Slavia Praha,1x2:dep,Deplasman,17.0,11.0,0.353,0.056,0.086,bekliyor,,
+2026-12-08,1635633,23:00,World - UEFA Champions League,Bayern München - Slavia Praha,1x2:dep,Deplasman,17.0,11.0,0.353,0.056,0.086,isabet,3-5,1000
 2026-12-08,1652078,22:00,England - EFL Trophy,Oxford United - Brentford U21,1x2:dep,Deplasman,8.0,7.0,0.125,0.112,0.129,ıska,5-1,-100
 2026-12-08,1635699,23:00,World - UEFA Champions League,Napoli - Club Brugge KV,1x2:dep,Deplasman,3.9,3.4,0.128,0.241,0.28,bekliyor,,
