@@ -1652,3 +1652,4 @@ tarih,fixture_id,lig,mac,dakika,skor,taraf,baski,baski_rakip,guven,ai_onay,ai_yo
 2026-12-06,1505579,Chile - Primera División,Cobresal - Colo Colo,80,1-0,,Cobresal,,düşük,,,evet,ıska,,0.569,,baski,,,,,2626,uyarı,90,8/10,,,,,,,,,,,,,,,,,
 2026-12-06,1505585,Chile - Primera División,Universidad de Chile - Union La Calera,59,0-0,,7,,orta,,değer filtresi: fark 0.075 < 0.09,gölge,bekliyor,,0.652,0.577,korner,0.11578,0.12008,,,,,10.5,7/12,nötr,,,,,1.615,0.053,0.11666,veri yok,olay,,,,,,,
 2026-12-08,1601645,Italy - Serie B,Benevento - Padova,47,1-1,,Benevento,,orta,,,evet,isabet,52,0.435,0.371,baski,0.0309,0.0313,2.56,156,2656,uyarı,62,6/10,nötr,+2%,,,,,,0.03396,,,,,,,,,
+2026-12-08,1601645,Italy - Serie B,Benevento - Padova,70,2-1,,3,,yüksek,,,evet,bekliyor,,0.594,0.485,kart,0.068,,,,2657,,4.5,9/20,,,,,,1.909,0.134,,,,Güçlü,1.5,2500,acik,,,
