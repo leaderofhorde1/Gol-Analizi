@@ -828,7 +828,7 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-12-07,1551509,15:00,Macedonia - First League,Tikveš - Sileks,1x2:dep,Deplasman,3.5,3.0,0.143,0.255,0.297,isabet,0-2,200
 2026-12-07,1570862,20:15,Spain - Primera División RFEF - Group 1,Mirandes - Extremadura 1924,1x2:dep,Deplasman,4.0,2.8,0.3,0.224,0.318,ıska,1-1,-100
 2026-12-07,1630000,19:00,World - AFC Champions League Elite,Al-Qadisiyah FC - Al Shamal,1x2:dep,Deplasman,8.0,7.0,0.125,0.114,0.13,ıska,3-2,-100
-2026-12-08,1650735,11:30,Indonesia - Liga Nusantara,Nusantara United - Persikota Tangerang,1x2:ev,Ev sahibi,3.1,2.7,0.129,0.29,0.334,bekliyor,,
+2026-12-08,1650735,11:30,Indonesia - Liga Nusantara,Nusantara United - Persikota Tangerang,1x2:ev,Ev sahibi,3.1,2.7,0.129,0.29,0.334,ıska,1-1,-100
 2026-12-08,1650737,11:30,Indonesia - Liga Nusantara,Persibo - Persika Karanganyar,1x2:ev,Ev sahibi,3.0,2.55,0.15,0.3,0.353,bekliyor,,
 2026-12-08,1650738,11:30,Indonesia - Liga Nusantara,Persipa Pati - Persibangga Purbalingga,ou:ust,Üst 2.5,1.95,1.67,0.144,0.487,0.563,bekliyor,,
 2026-12-08,1640238,11:30,Bangladesh - Federation Cup,Brothers Union - Abahani,1x2:ev,Ev sahibi,5.75,4.75,0.174,0.156,0.19,bekliyor,,
@@ -839,3 +839,4 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-12-08,1601645,14:30,Italy - Serie B,Benevento - Padova,1x2:dep,Deplasman,7.5,6.25,0.167,0.124,0.15,bekliyor,,
 2026-12-08,1615591,14:00,Spain - Tercera División RFEF - Group 10,Pozoblanco - Chiclana,1x2:dep,Deplasman,3.3,2.9,0.121,0.273,0.31,bekliyor,,
 2026-12-08,1637405,14:00,World - UEFA Youth League,Villarreal U19 - Sabah U19,kg:var,KG Var,4.0,3.4,0.15,0.234,0.277,bekliyor,,
+2026-12-08,1642088,15:45,Lebanon - Premier League,Al Ansar - Al Ahed,1x2:dep,Deplasman,6.0,4.33,0.278,0.151,0.209,bekliyor,,
