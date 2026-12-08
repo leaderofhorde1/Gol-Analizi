@@ -10334,11 +10334,14 @@
     "dep": "FC OSS",
     "lig": "Netherlands - Eerste Divisie",
     "etiket": "Korner 10.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "1-0, 11 korner"
    }
   ],
-  "sonuc": "bekliyor",
-  "tg": 2630
+  "sonuc": "isabet",
+  "tg": 2630,
+  "oran_gercek": 3.09,
+  "kar": 209
  },
  {
   "tarih": "2026-12-07",
@@ -10740,12 +10743,15 @@
     "dep": "Brighton U21",
     "lig": "England - Premier League Cup",
     "etiket": "2.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "1-2"
    }
   ],
-  "sonuc": "bekliyor",
+  "sonuc": "ıska",
   "tg": 2634,
-  "yatti": true
+  "yatti": true,
+  "oran_gercek": 1.87,
+  "kar": -100
  },
  {
   "tarih": "2026-12-07",
