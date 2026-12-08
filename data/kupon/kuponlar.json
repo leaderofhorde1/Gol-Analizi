@@ -11085,7 +11085,9 @@
     "dep": "Pisa",
     "lig": "Italy - Serie B",
     "etiket": "Korner 9.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "2-0, 9 korner",
+    "neden": "En az 10 korner gerekiyordu, 9 korner oldu (Carrarese 5, Pisa 4)."
    },
    {
     "tur": "ust15",
@@ -11147,7 +11149,8 @@
    }
   ],
   "sonuc": "bekliyor",
-  "tg": 2649
+  "tg": 2649,
+  "yatti": true
  },
  {
   "tarih": "2026-12-08",
