@@ -11148,5 +11148,205 @@
   ],
   "sonuc": "bekliyor",
   "tg": 2649
+ },
+ {
+  "tarih": "2026-12-08",
+  "id": "2026-12-08-gol-18",
+  "parti": 18,
+  "tur": "gol",
+  "baslik": "🎯 Gol kuponu (akşam)",
+  "oran": 3.41,
+  "p_piyasa": 0.237,
+  "bacaklar": [
+   {
+    "tur": "kg",
+    "oran": 1.67,
+    "p": 0.557029177718833,
+    "cizgi": null,
+    "form_ev": [
+     8,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.8,
+    "h2h": [
+     0,
+     1
+    ],
+    "sira_puan": 0.4101,
+    "fixture_id": "1585391",
+    "saat": "22:45",
+    "ts": 1796759100,
+    "mac": "Harrogate Town - Woking",
+    "ev": "Harrogate Town",
+    "dep": "Woking",
+    "lig": "England - National League",
+    "etiket": "KG Var",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust15",
+    "oran": 1.18,
+    "p": 0.7922535211267606,
+    "cizgi": 1.5,
+    "form_ev": [
+     10,
+     10
+    ],
+    "form_dep": [
+     9,
+     10
+    ],
+    "oran_form": 0.95,
+    "h2h": [
+     2,
+     3
+    ],
+    "sira_puan": 0.3954,
+    "fixture_id": "1585392",
+    "saat": "22:45",
+    "ts": 1796759100,
+    "mac": "Hartlepool - Forest Green",
+    "ev": "Hartlepool",
+    "dep": "Forest Green",
+    "lig": "England - National League",
+    "etiket": "1.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "kg",
+    "oran": 1.73,
+    "p": 0.5361930294906166,
+    "cizgi": null,
+    "form_ev": [
+     7,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.75,
+    "h2h": [
+     1,
+     1
+    ],
+    "sira_puan": 0.3747,
+    "fixture_id": "1587946",
+    "saat": "22:45",
+    "ts": 1796759100,
+    "mac": "Brackley Town - AFC Telford United",
+    "ev": "Brackley Town",
+    "dep": "AFC Telford United",
+    "lig": "England - National League - North",
+    "etiket": "KG Var",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": 2661
+ },
+ {
+  "tarih": "2026-12-08",
+  "id": "2026-12-08-ust-18",
+  "parti": 18,
+  "tur": "ust",
+  "baslik": "⚽ Üst kuponu (akşam)",
+  "oran": 4.53,
+  "p_piyasa": 0.185,
+  "bacaklar": [
+   {
+    "tur": "ust25",
+    "oran": 1.7,
+    "p": 0.5526315789473685,
+    "cizgi": 2.5,
+    "form_ev": [
+     7,
+     10
+    ],
+    "form_dep": [
+     9,
+     10
+    ],
+    "oran_form": 0.8,
+    "h2h": [
+     2,
+     3
+    ],
+    "sira_puan": 0.4132,
+    "fixture_id": "1587950",
+    "saat": "22:45",
+    "ts": 1796759100,
+    "mac": "Hereford - Buxton",
+    "ev": "Hereford",
+    "dep": "Buxton",
+    "lig": "England - National League - North",
+    "etiket": "2.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust25",
+    "oran": 1.48,
+    "p": 0.6372549019607844,
+    "cizgi": 2.5,
+    "form_ev": [
+     9,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.85,
+    "h2h": [
+     2,
+     2
+    ],
+    "sira_puan": 0.4039,
+    "fixture_id": "1596907",
+    "saat": "22:45",
+    "ts": 1796759100,
+    "mac": "Leiston - Halesowen Town",
+    "ev": "Leiston",
+    "dep": "Halesowen Town",
+    "lig": "England - Non League Premier - Southern Central",
+    "etiket": "2.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust25",
+    "oran": 1.8,
+    "p": 0.5263157894736842,
+    "cizgi": 2.5,
+    "form_ev": [
+     8,
+     10
+    ],
+    "form_dep": [
+     7,
+     10
+    ],
+    "oran_form": 0.75,
+    "h2h": [
+     0,
+     1
+    ],
+    "sira_puan": 0.3816,
+    "fixture_id": "1585390",
+    "saat": "22:45",
+    "ts": 1796759100,
+    "mac": "Eastleigh - AFC Hornchurch",
+    "ev": "Eastleigh",
+    "dep": "AFC Hornchurch",
+    "lig": "England - National League",
+    "etiket": "2.5 Üst",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": 2662
  }
 ]
