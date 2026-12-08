@@ -1663,3 +1663,5 @@ tarih,fixture_id,lig,mac,dakika,skor,taraf,baski,baski_rakip,guven,ai_onay,ai_yo
 2026-12-08,1630005,World - AFC Champions League Elite,Al-Gharafa - Al-Nassr,78,1-1,,Al-Gharafa,,orta,,,evet,isabet,90,0.541,0.469,baski,0.04519,0.06038,2.03,103,2671,uyarı,90,6/10,lehte,+10%,,,,,,0.05164,0.07305,,,,,,,,
 2026-12-08,1635749,World - UEFA Champions League,Villarreal - Sabah FA,10,0-0,,Villarreal,,yüksek,,,evet,isabet,10,0.569,0.444,baski,0.03912,,2.14,114,2673,uyarı,25,4/10,,,,,,,,,,,,,,,,,
 2026-12-08,1635744,World - UEFA Champions League,Viking - Feyenoord,19,1-0,,Viking,,düşük,,,evet,isabet,20,0.481,0.422,baski,0.0366,,2.25,125,2674,uyarı,34,7/10,,+7%,,,,,,,,,,,,,,,
+2026-12-08,1600391,South-Africa - Premier Soccer League,Siwelele - Durban City,45,2-0,,5,,yüksek,,,evet,bekliyor,,0.719,0.577,korner,0.0827,,,,2675,,8.5,10/14,,,,,,1.615,0.161,,,,Güçlü,2.0,2950,acik,,,
+2026-12-08,1635749,World - UEFA Champions League,Villarreal - Sabah FA,39,2-1,,1,,orta,,değer filtresi: fark 0.073 < 0.09,gölge,bekliyor,,0.536,0.463,kart,0.04597,,,,,,3.5,10/20,,,,,,2.0,0.073,,,,,,,,,,
