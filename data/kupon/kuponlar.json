@@ -11361,10 +11361,13 @@
     "dep": "AFC Hornchurch",
     "lig": "England - National League",
     "etiket": "2.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "1-0",
+    "neden": "3 gol gerekiyordu, maçta 1 gol oldu (1-0). Şutlar 0-0, isabetli 0-0."
    }
   ],
   "sonuc": "bekliyor",
-  "tg": 2662
+  "tg": 2662,
+  "yatti": true
  }
 ]
