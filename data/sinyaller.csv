@@ -1726,5 +1726,6 @@ tarih,fixture_id,lig,mac,dakika,skor,taraf,baski,baski_rakip,guven,ai_onay,ai_yo
 2026-12-09,1652079,England - EFL Trophy,Plymouth - Peterborough,52,1-1,,Plymouth,,yüksek,,,evet,isabet,61,0.475,0.368,baski,0.0306,0.03001,2.58,158,2771,uyarı,67,4/10,nötr,-6%,,,,,,0.03087,,,,,,,,,
 2026-12-09,1635687,World - UEFA Champions League,Liverpool - FC Porto,22,0-0,,1,,orta,,değer filtresi: fark 0.078 < 0.09,gölge,bekliyor,,0.521,0.442,kart,0.04727,0.0495,,,,,4.5,7/20,nötr,,,,,2.1,0.093,0.04862,veri yok,0.07323,,,,,,,
 2026-12-09,1635676,World - UEFA Champions League,Lask Linz - Fenerbahçe,33,0-1,,Fenerbahçe,,orta,,,evet,ıska,,0.473,0.386,baski,0.03486,0.03565,2.46,-100,2772,uyarı,45,5/10,nötr,-2%,,,,,,0.03605,0.03773,,,,,,,,
-2026-12-09,1601643,Italy - Serie B,Arezzo - Cesena,73,1-1,,,,orta,,,gölge,bekliyor,,0.566,0.5,alt,0.03301,0.0365,,,,,2.5,13/20,aleyhte,+5%,,,,1.833,0.038,0.03496,0.03985,,,,,,,,
-2026-12-09,1601648,Italy - Serie B,Empoli - Sudtirol,79,0-2,,0-2,,orta,,değer filtresi: fark 0.063 < 0.09,gölge,bekliyor,,0.34,0.277,kg,0.0367,0.04115,,,,,,7/10,nötr,+6%,,,,3.4,0.155,0.03615,0.03993,,,,,,,,
+2026-12-09,1601643,Italy - Serie B,Arezzo - Cesena,73,1-1,,,,orta,,,gölge,ıska,90,0.566,0.5,alt,0.03301,0.0365,1.83,-100,,,2.5,13/20,aleyhte,+5%,,,,1.833,0.038,0.03496,0.03985,0.0474,,,,,,,
+2026-12-09,1601648,Italy - Serie B,Empoli - Sudtirol,79,0-2,,0-2,,orta,,değer filtresi: fark 0.063 < 0.09,gölge,ıska,,0.34,0.277,kg,0.0367,0.04115,3.4,-100,,,,7/10,nötr,+6%,,,,3.4,0.155,0.03615,0.03993,,,,,,,,
+2026-12-09,1570006,Spain - Segunda División,Castellón - Eibar,45,2-0,,2-0,,orta,,değer filtresi: fark 0.068 < 0.09,gölge,bekliyor,,0.568,0.5,kg,0.03206,,,,,,,7/10,,-2%,,,,1.833,0.042,,,,,,,,,,
