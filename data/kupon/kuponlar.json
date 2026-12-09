@@ -11862,11 +11862,14 @@
     "dep": "Real Madrid",
     "lig": "World - UEFA Champions League",
     "etiket": "KG Var",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "2-4"
    }
   ],
-  "sonuc": "bekliyor",
-  "tg": 2745
+  "sonuc": "isabet",
+  "tg": 2745,
+  "oran_gercek": 2.11,
+  "kar": 111
  },
  {
   "tarih": "2026-12-09",
@@ -11965,12 +11968,15 @@
     "dep": "Fenerbahçe",
     "lig": "World - UEFA Champions League",
     "etiket": "2.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "2-2"
    }
   ],
-  "sonuc": "bekliyor",
+  "sonuc": "ıska",
   "tg": 2746,
-  "yatti": true
+  "yatti": true,
+  "oran_gercek": 3.39,
+  "kar": -100
  },
  {
   "tarih": "2026-12-09",
