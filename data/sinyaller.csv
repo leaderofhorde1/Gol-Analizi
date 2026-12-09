@@ -1723,4 +1723,5 @@ tarih,fixture_id,lig,mac,dakika,skor,taraf,baski,baski_rakip,guven,ai_onay,ai_yo
 2026-12-09,1635732,World - UEFA Champions League,Slovan Bratislava - Shakhtar Donetsk,76,0-3,,6,,orta,,değer filtresi: fark 0.083 < 0.09,gölge,ıska,7,0.568,0.485,korner,0.09066,0.09605,1.91,-100,,,7.5,14/16,nötr,,,,,1.909,0.085,0.09379,olay,,,,,,,,
 2026-12-09,1635637,World - UEFA Champions League,Real Betis - Como,80,0-0,,5,,yüksek,,,evet,isabet,6,0.612,0.442,kart,,,2.1,110,2766,evet,5.5,4/20,,,,,,2.1,0.286,,,,Güçlü,2.0,2150,kapandi,4515,,
 2026-12-09,1635732,World - UEFA Champions League,Slovan Bratislava - Shakhtar Donetsk,82,0-3,,1,,yüksek,,,evet,ıska,1,0.529,0.423,kart,,,2.2,-100,2767,evet,1.5,13/20,,,,,,2.2,0.164,,,,Güçlü,1.5,1610,kapandi,0,,
-2026-12-09,1652079,England - EFL Trophy,Plymouth - Peterborough,52,1-1,,Plymouth,,yüksek,,,evet,bekliyor,,0.475,0.368,baski,0.0306,0.03001,,,2771,,67,4/10,nötr,-6%,,,,,,0.03087,,,,,,,,,
+2026-12-09,1652079,England - EFL Trophy,Plymouth - Peterborough,52,1-1,,Plymouth,,yüksek,,,evet,isabet,61,0.475,0.368,baski,0.0306,0.03001,2.58,158,2771,uyarı,67,4/10,nötr,-6%,,,,,,0.03087,,,,,,,,,
+2026-12-09,1635687,World - UEFA Champions League,Liverpool - FC Porto,22,0-0,,1,,orta,,değer filtresi: fark 0.078 < 0.09,gölge,bekliyor,,0.521,0.442,kart,0.04727,,,,,,4.5,7/20,,,,,,2.1,0.093,0.04862,,,,,,,,,
