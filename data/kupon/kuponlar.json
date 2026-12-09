@@ -11677,11 +11677,14 @@
     "dep": "Lille U19",
     "lig": "World - UEFA Youth League",
     "etiket": "2.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "2-2"
    }
   ],
-  "sonuc": "bekliyor",
-  "tg": 2734
+  "sonuc": "isabet",
+  "tg": 2734,
+  "oran_gercek": 3.73,
+  "kar": 273
  },
  {
   "tarih": "2026-12-09",
