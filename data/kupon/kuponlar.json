@@ -11586,11 +11586,14 @@
     "dep": "FC Halifax Town",
     "lig": "England - National League",
     "etiket": "1.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "1-1"
    }
   ],
-  "sonuc": "bekliyor",
-  "tg": 2733
+  "sonuc": "isabet",
+  "tg": 2733,
+  "oran_gercek": 1.96,
+  "kar": 96
  },
  {
   "tarih": "2026-12-09",
@@ -12032,10 +12035,13 @@
     "dep": "Stoke City",
     "lig": "England - Championship",
     "etiket": "Korner 9.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "2-0, 11 korner"
    }
   ],
-  "sonuc": "bekliyor",
-  "tg": 2747
+  "sonuc": "isabet",
+  "tg": 2747,
+  "oran_gercek": 2.97,
+  "kar": 197
  }
 ]
