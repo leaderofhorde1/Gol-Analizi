@@ -1716,4 +1716,6 @@ tarih,fixture_id,lig,mac,dakika,skor,taraf,baski,baski_rakip,guven,ai_onay,ai_yo
 2026-12-09,1630433,World - AFC Champions League Two,Al-Rayyan SC - Al Taawon,77,0-3,ev,43.9,0.0,düşük,,değer filtresi: fark 0.058 < 0.09,gölge,isabet,81,0.618,0.56,gol,0.04829,,1.65,65,,,3.5,8/20,,,,,0,1.65,0.02,0.05185,,,,,,,,,
 2026-12-09,1600379,South-Africa - Premier Soccer League,Amazulu - Milford FC,28,0-0,,Milford FC,,düşük,,,evet,ıska,,0.42,,baski,,,,,2756,uyarı,43,4/10,,,,,,,,,,,,,,,,,
 2026-12-09,1601652,Italy - Serie B,Hellas Verona - Avellino,20,0-0,,3,,orta,,değer filtresi: fark 0.074 < 0.09,gölge,bekliyor,,0.56,0.485,korner,,,,,,,11.5,12/20,,,,,,1.909,0.068,,,,,,,,,,
-2026-12-09,1635732,World - UEFA Champions League,Slovan Bratislava - Shakhtar Donetsk,54,0-1,,3,,yüksek,,,evet,bekliyor,,0.687,0.577,korner,0.07498,,,,2759,,5.5,14/16,,,,,,1.615,0.109,,,,Güçlü,2.0,1880,acik,,,
+2026-12-09,1635732,World - UEFA Champions League,Slovan Bratislava - Shakhtar Donetsk,54,0-1,,3,,yüksek,,,evet,bekliyor,,0.687,0.577,korner,0.07498,veri yok,,,2759,,5.5,14/16,veri yok,,,,,1.615,0.109,veri yok,veri yok,,Güçlü,2.0,1880,acik,,,
+2026-12-09,1635637,World - UEFA Champions League,Real Betis - Como,65,0-0,,7,,yüksek,,,evet,bekliyor,,0.574,0.411,korner,0.08025,,,,2760,,9.5,10/20,,,,,,2.25,0.292,olay,,,Güçlü,2.0,1400,acik,,,
+2026-12-09,1601652,Italy - Serie B,Hellas Verona - Avellino,51,1-0,,Hellas Verona,,düşük,,,evet,bekliyor,,0.419,0.361,baski,0.02989,,,,2761,,66,5/10,,+3%,,,,,,,,,,,,,,,
