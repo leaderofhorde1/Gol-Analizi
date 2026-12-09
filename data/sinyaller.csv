@@ -1724,4 +1724,7 @@ tarih,fixture_id,lig,mac,dakika,skor,taraf,baski,baski_rakip,guven,ai_onay,ai_yo
 2026-12-09,1635637,World - UEFA Champions League,Real Betis - Como,80,0-0,,5,,yüksek,,,evet,isabet,6,0.612,0.442,kart,,,2.1,110,2766,evet,5.5,4/20,,,,,,2.1,0.286,,,,Güçlü,2.0,2150,kapandi,4515,,
 2026-12-09,1635732,World - UEFA Champions League,Slovan Bratislava - Shakhtar Donetsk,82,0-3,,1,,yüksek,,,evet,ıska,1,0.529,0.423,kart,,,2.2,-100,2767,evet,1.5,13/20,,,,,,2.2,0.164,,,,Güçlü,1.5,1610,kapandi,0,,
 2026-12-09,1652079,England - EFL Trophy,Plymouth - Peterborough,52,1-1,,Plymouth,,yüksek,,,evet,isabet,61,0.475,0.368,baski,0.0306,0.03001,2.58,158,2771,uyarı,67,4/10,nötr,-6%,,,,,,0.03087,,,,,,,,,
-2026-12-09,1635687,World - UEFA Champions League,Liverpool - FC Porto,22,0-0,,1,,orta,,değer filtresi: fark 0.078 < 0.09,gölge,bekliyor,,0.521,0.442,kart,0.04727,,,,,,4.5,7/20,,,,,,2.1,0.093,0.04862,,,,,,,,,
+2026-12-09,1635687,World - UEFA Champions League,Liverpool - FC Porto,22,0-0,,1,,orta,,değer filtresi: fark 0.078 < 0.09,gölge,bekliyor,,0.521,0.442,kart,0.04727,0.0495,,,,,4.5,7/20,nötr,,,,,2.1,0.093,0.04862,,,,,,,,,
+2026-12-09,1635676,World - UEFA Champions League,Lask Linz - Fenerbahçe,33,0-1,,Fenerbahçe,,orta,,,evet,bekliyor,,0.473,0.386,baski,0.03486,,,,2772,,45,5/10,,-2%,,,,,,0.03605,,,,,,,,,
+2026-12-09,1601643,Italy - Serie B,Arezzo - Cesena,73,1-1,,,,orta,,,gölge,bekliyor,,0.566,0.5,alt,0.03301,,,,,,2.5,13/20,,+5%,,,,1.833,0.038,0.03496,,,,,,,,,
+2026-12-09,1601648,Italy - Serie B,Empoli - Sudtirol,79,0-2,,0-2,,orta,,değer filtresi: fark 0.063 < 0.09,gölge,bekliyor,,0.34,0.277,kg,0.0367,,,,,,,7/10,,+6%,,,,3.4,0.155,,,,,,,,,,
