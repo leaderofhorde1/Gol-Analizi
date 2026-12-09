@@ -11422,7 +11422,9 @@
     "dep": "Goa",
     "lig": "India - Indian Super League",
     "etiket": "3.5 Alt",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "3-5",
+    "neden": "En fazla 3 gol olmalıydı, maçta 8 gol oldu (3-5). Gol dakikaları: 7' Odisha, 14' Goa, 25' Goa, 43' Goa, 64' Odisha, 68' Goa, 74' Goa, 85' Odisha. Bahsi kaybettiren 4. gol 43. dakikada geldi."
    },
    {
     "tur": "alt35",
@@ -11481,7 +11483,8 @@
    }
   ],
   "sonuc": "bekliyor",
-  "tg": 2732
+  "tg": 2732,
+  "yatti": true
  },
  {
   "tarih": "2026-12-09",
