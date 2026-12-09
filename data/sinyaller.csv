@@ -1729,3 +1729,4 @@ tarih,fixture_id,lig,mac,dakika,skor,taraf,baski,baski_rakip,guven,ai_onay,ai_yo
 2026-12-09,1601643,Italy - Serie B,Arezzo - Cesena,73,1-1,,,,orta,,,gölge,ıska,90,0.566,0.5,alt,0.03301,0.0365,1.83,-100,,,2.5,13/20,aleyhte,+5%,,,,1.833,0.038,0.03496,0.03985,0.0474,,,,,,,
 2026-12-09,1601648,Italy - Serie B,Empoli - Sudtirol,79,0-2,,0-2,,orta,,değer filtresi: fark 0.063 < 0.09,gölge,ıska,,0.34,0.277,kg,0.0367,0.04115,3.4,-100,,,,7/10,nötr,+6%,,,,3.4,0.155,0.03615,0.03993,,,,,,,,
 2026-12-09,1570006,Spain - Segunda División,Castellón - Eibar,45,2-0,,2-0,,orta,,değer filtresi: fark 0.068 < 0.09,gölge,bekliyor,,0.568,0.5,kg,0.03206,,,,,,,7/10,,-2%,,,,1.833,0.042,,,,,,,,,,
+2026-12-09,1563320,England - Championship,Lincoln - Stoke City,56,2-0,,6,,orta,,değer filtresi: fark 0.073 < 0.09,gölge,bekliyor,,0.536,0.463,korner,0.1178,olay,,,,,10.5,12/20,olay,,,,,2.0,0.072,0.12129,,,,,,,,,

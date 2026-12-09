@@ -11480,12 +11480,15 @@
     "dep": "Cesena",
     "lig": "Italy - Serie B",
     "etiket": "3.5 Alt",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "2-1"
    }
   ],
-  "sonuc": "bekliyor",
+  "sonuc": "ıska",
   "tg": 2732,
-  "yatti": true
+  "yatti": true,
+  "oran_gercek": 2.08,
+  "kar": -100
  },
  {
   "tarih": "2026-12-09",
@@ -11553,7 +11556,8 @@
     "dep": "Sudtirol",
     "lig": "Italy - Serie B",
     "etiket": "1.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "0-2"
    },
    {
     "tur": "ust15",
@@ -11828,7 +11832,8 @@
     "dep": "Virtus Entella",
     "lig": "Italy - Serie B",
     "etiket": "1.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "3-1"
    },
    {
     "tur": "kg",
@@ -11926,7 +11931,9 @@
     "dep": "Birmingham City U21",
     "lig": "England - Premier League Cup",
     "etiket": "2.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "2-0",
+    "neden": "3 gol gerekiyordu, maçta 2 gol oldu (2-0). Şutlar 0-0, isabetli 0-0."
    },
    {
     "tur": "ust25",
@@ -11959,7 +11966,8 @@
    }
   ],
   "sonuc": "bekliyor",
-  "tg": 2746
+  "tg": 2746,
+  "yatti": true
  },
  {
   "tarih": "2026-12-09",
