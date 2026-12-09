@@ -11385,5 +11385,393 @@
   "yatti": true,
   "oran_gercek": 4.53,
   "kar": -100
+ },
+ {
+  "tarih": "2026-12-09",
+  "id": "2026-12-09-alt",
+  "parti": 10,
+  "tur": "alt",
+  "baslik": "🧊 Alt kuponu",
+  "oran": 2.08,
+  "p_piyasa": 0.399,
+  "bacaklar": [
+   {
+    "tur": "alt35",
+    "oran": 1.33,
+    "p": 0.7096069868995633,
+    "cizgi": 3.5,
+    "form_ev": [
+     4,
+     5
+    ],
+    "form_dep": [
+     9,
+     10
+    ],
+    "oran_form": 0.8666666666666667,
+    "h2h": [
+     0,
+     1
+    ],
+    "sira_puan": 0.3699,
+    "fixture_id": "1642212",
+    "saat": "14:30",
+    "ts": 1796815800,
+    "mac": "Odisha - Goa",
+    "ev": "Odisha",
+    "dep": "Goa",
+    "lig": "India - Indian Super League",
+    "etiket": "3.5 Alt",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "alt35",
+    "oran": 1.25,
+    "p": 0.75,
+    "cizgi": 3.5,
+    "form_ev": [
+     9,
+     10
+    ],
+    "form_dep": [
+     10,
+     10
+    ],
+    "oran_form": 0.95,
+    "h2h": [
+     4,
+     5
+    ],
+    "sira_puan": 0.425,
+    "fixture_id": "1612295",
+    "saat": "21:00",
+    "ts": 1796839200,
+    "mac": "Zamalek SC - AL Masry",
+    "ev": "Zamalek SC",
+    "dep": "AL Masry",
+    "lig": "Egypt - Premier League",
+    "etiket": "3.5 Alt",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "alt35",
+    "oran": 1.25,
+    "p": 0.75,
+    "cizgi": 3.5,
+    "form_ev": [
+     10,
+     10
+    ],
+    "form_dep": [
+     9,
+     10
+    ],
+    "oran_form": 0.95,
+    "h2h": null,
+    "sira_puan": 0.425,
+    "fixture_id": "1601643",
+    "saat": "22:00",
+    "ts": 1796842800,
+    "mac": "Arezzo - Cesena",
+    "ev": "Arezzo",
+    "dep": "Cesena",
+    "lig": "Italy - Serie B",
+    "etiket": "3.5 Alt",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": 2732
+ },
+ {
+  "tarih": "2026-12-09",
+  "id": "2026-12-09-gol",
+  "parti": 10,
+  "tur": "gol",
+  "baslik": "🎯 Gol kuponu",
+  "oran": 1.96,
+  "p_piyasa": 0.422,
+  "bacaklar": [
+   {
+    "tur": "ust15",
+    "oran": 1.25,
+    "p": 0.75,
+    "cizgi": 1.5,
+    "form_ev": [
+     9,
+     10
+    ],
+    "form_dep": [
+     9,
+     10
+    ],
+    "oran_form": 0.9,
+    "h2h": [
+     2,
+     2
+    ],
+    "sira_puan": 0.375,
+    "fixture_id": "1646410",
+    "saat": "13:00",
+    "ts": 1796810400,
+    "mac": "Kashiwa Reysol - Fagiano Okayama",
+    "ev": "Kashiwa Reysol",
+    "dep": "Fagiano Okayama",
+    "lig": "Japan - Emperor Cup",
+    "etiket": "1.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust15",
+    "oran": 1.33,
+    "p": 0.7096069868995633,
+    "cizgi": 1.5,
+    "form_ev": [
+     9,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.85,
+    "h2h": [
+     1,
+     2
+    ],
+    "sira_puan": 0.3533,
+    "fixture_id": "1601648",
+    "saat": "22:00",
+    "ts": 1796842800,
+    "mac": "Empoli - Sudtirol",
+    "ev": "Empoli",
+    "dep": "Sudtirol",
+    "lig": "Italy - Serie B",
+    "etiket": "1.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust15",
+    "oran": 1.18,
+    "p": 0.7922535211267606,
+    "cizgi": 1.5,
+    "form_ev": [
+     9,
+     10
+    ],
+    "form_dep": [
+     10,
+     10
+    ],
+    "oran_form": 0.95,
+    "h2h": [
+     3,
+     3
+    ],
+    "sira_puan": 0.3954,
+    "fixture_id": "1585399",
+    "saat": "22:45",
+    "ts": 1796845500,
+    "mac": "Gateshead - FC Halifax Town",
+    "ev": "Gateshead",
+    "dep": "FC Halifax Town",
+    "lig": "England - National League",
+    "etiket": "1.5 Üst",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": null
+ },
+ {
+  "tarih": "2026-12-09",
+  "id": "2026-12-09-ust",
+  "parti": 10,
+  "tur": "ust",
+  "baslik": "⚽ Üst kuponu",
+  "oran": 3.73,
+  "p_piyasa": 0.219,
+  "bacaklar": [
+   {
+    "tur": "ust25",
+    "oran": 1.44,
+    "p": 0.645320197044335,
+    "cizgi": 2.5,
+    "form_ev": [
+     5,
+     7
+    ],
+    "form_dep": [
+     5,
+     5
+    ],
+    "oran_form": 0.8333333333333334,
+    "h2h": null,
+    "sira_puan": 0.3816,
+    "fixture_id": "1650659",
+    "saat": "15:30",
+    "ts": 1796819400,
+    "mac": "Eastern AA U22 - Tai Po U22",
+    "ev": "Eastern AA U22",
+    "dep": "Tai Po U22",
+    "lig": "Hong-Kong - Premier League U22",
+    "etiket": "2.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust25",
+    "oran": 1.85,
+    "p": 0.513157894736842,
+    "cizgi": 2.5,
+    "form_ev": [
+     7,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.75,
+    "h2h": [
+     2,
+     2
+    ],
+    "sira_puan": 0.3908,
+    "fixture_id": "1624414",
+    "saat": "16:30",
+    "ts": 1796823000,
+    "mac": "Leon - Milan II",
+    "ev": "Leon",
+    "dep": "Milan II",
+    "lig": "Italy - Serie D - Girone B",
+    "etiket": "2.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust25",
+    "oran": 1.4,
+    "p": 0.6626506024096386,
+    "cizgi": 2.5,
+    "form_ev": [
+     9,
+     10
+    ],
+    "form_dep": [
+     4,
+     5
+    ],
+    "oran_form": 0.8666666666666667,
+    "h2h": null,
+    "sira_puan": 0.4028,
+    "fixture_id": "1637414",
+    "saat": "17:00",
+    "ts": 1796824800,
+    "mac": "Stuttgart U19 - Lille U19",
+    "ev": "Stuttgart U19",
+    "dep": "Lille U19",
+    "lig": "World - UEFA Youth League",
+    "etiket": "2.5 Üst",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": null
+ },
+ {
+  "tarih": "2026-12-09",
+  "id": "2026-12-09-karisik",
+  "parti": 10,
+  "tur": "karisik",
+  "baslik": "🎲 Karışık kupon",
+  "oran": 4.07,
+  "p_piyasa": 0.205,
+  "bacaklar": [
+   {
+    "tur": "ust25",
+    "oran": 1.73,
+    "p": 0.5459317585301837,
+    "cizgi": 2.5,
+    "form_ev": [
+     7,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.75,
+    "h2h": null,
+    "sira_puan": 0.3678,
+    "fixture_id": "1622868",
+    "saat": "11:30",
+    "ts": 1796805000,
+    "mac": "PSIM Yogyakarta - PSS Sleman",
+    "ev": "PSIM Yogyakarta",
+    "dep": "PSS Sleman",
+    "lig": "Indonesia - Liga 1",
+    "etiket": "2.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust25",
+    "oran": 1.73,
+    "p": 0.5459317585301837,
+    "cizgi": 2.5,
+    "form_ev": [
+     8,
+     10
+    ],
+    "form_dep": [
+     7,
+     10
+    ],
+    "oran_form": 0.75,
+    "h2h": [
+     1,
+     1
+    ],
+    "sira_puan": 0.3678,
+    "fixture_id": "1630431",
+    "saat": "19:00",
+    "ts": 1796832000,
+    "mac": "Khalidiya - Al Kuwait",
+    "ev": "Khalidiya",
+    "dep": "Al Kuwait",
+    "lig": "World - AFC Champions League Two",
+    "etiket": "2.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "alt35",
+    "oran": 1.36,
+    "p": 0.6880733944954128,
+    "cizgi": 3.5,
+    "form_ev": [
+     9,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.85,
+    "h2h": [
+     2,
+     2
+    ],
+    "sira_puan": 0.3683,
+    "fixture_id": "1573660",
+    "saat": "20:00",
+    "ts": 1796835600,
+    "mac": "Deportivo de La Coruña W - Real Sociedad W",
+    "ev": "Deportivo de La Coruña W",
+    "dep": "Real Sociedad W",
+    "lig": "Spain - Primera División Femenina",
+    "etiket": "3.5 Alt",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": null
  }
 ]
