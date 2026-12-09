@@ -11749,7 +11749,9 @@
     "dep": "Al Kuwait",
     "lig": "World - AFC Champions League Two",
     "etiket": "2.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "0-0",
+    "neden": "3 gol gerekiyordu, maçta 0 gol oldu (0-0). Şutlar 11-10, isabetli 4-4, xG 0.9-2.3. Takımlar pozisyona girdi ama golü bulamadı."
    },
    {
     "tur": "alt35",
@@ -11782,7 +11784,8 @@
    }
   ],
   "sonuc": "bekliyor",
-  "tg": 2735
+  "tg": 2735,
+  "yatti": true
  },
  {
   "tarih": "2026-12-09",
@@ -11888,7 +11891,8 @@
     "dep": "Dinamo Zagreb U19",
     "lig": "World - UEFA Youth League",
     "etiket": "2.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "2-2"
    },
    {
     "tur": "ust25",
