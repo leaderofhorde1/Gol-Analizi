@@ -11779,5 +11779,241 @@
   ],
   "sonuc": "bekliyor",
   "tg": 2735
+ },
+ {
+  "tarih": "2026-12-09",
+  "id": "2026-12-09-gol-18",
+  "parti": 18,
+  "tur": "gol",
+  "baslik": "🎯 Gol kuponu (akşam)",
+  "oran": 2.11,
+  "p_piyasa": 0.417,
+  "bacaklar": [
+   {
+    "tur": "ust15",
+    "oran": 1.3,
+    "p": 0.7234042553191489,
+    "cizgi": 1.5,
+    "form_ev": [
+     9,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.85,
+    "h2h": [
+     2,
+     2
+    ],
+    "sira_puan": 0.3436,
+    "fixture_id": "1601647",
+    "saat": "22:00",
+    "ts": 1796842800,
+    "mac": "Catanzaro - Virtus Entella",
+    "ev": "Catanzaro",
+    "dep": "Virtus Entella",
+    "lig": "Italy - Serie B",
+    "etiket": "1.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "kg",
+    "oran": 1.62,
+    "p": 0.5759162303664922,
+    "cizgi": null,
+    "form_ev": [
+     7,
+     10
+    ],
+    "form_dep": [
+     7,
+     10
+    ],
+    "oran_form": 0.7,
+    "h2h": null,
+    "sira_puan": 0.2969,
+    "fixture_id": "1635610",
+    "saat": "23:00",
+    "ts": 1796846400,
+    "mac": "Arsenal - Real Madrid",
+    "ev": "Arsenal",
+    "dep": "Real Madrid",
+    "lig": "World - UEFA Champions League",
+    "etiket": "KG Var",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": 2745
+ },
+ {
+  "tarih": "2026-12-09",
+  "id": "2026-12-09-ust-18",
+  "parti": 18,
+  "tur": "ust",
+  "baslik": "⚽ Üst kuponu (akşam)",
+  "oran": 3.39,
+  "p_piyasa": 0.246,
+  "bacaklar": [
+   {
+    "tur": "ust25",
+    "oran": 1.57,
+    "p": 0.5994897959183673,
+    "cizgi": 2.5,
+    "form_ev": [
+     7,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.75,
+    "h2h": [
+     1,
+     1
+    ],
+    "sira_puan": 0.3304,
+    "fixture_id": "1648779",
+    "saat": "19:00",
+    "ts": 1796832000,
+    "mac": "Benfica U19 - Dinamo Zagreb U19",
+    "ev": "Benfica U19",
+    "dep": "Dinamo Zagreb U19",
+    "lig": "World - UEFA Youth League",
+    "etiket": "2.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust25",
+    "oran": 1.5,
+    "p": 0.625,
+    "cizgi": 2.5,
+    "form_ev": [
+     7,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.75,
+    "h2h": [
+     1,
+     1
+    ],
+    "sira_puan": 0.3125,
+    "fixture_id": "1627148",
+    "saat": "22:00",
+    "ts": 1796842800,
+    "mac": "Huddersfield Town U21 - Birmingham City U21",
+    "ev": "Huddersfield Town U21",
+    "dep": "Birmingham City U21",
+    "lig": "England - Premier League Cup",
+    "etiket": "2.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust25",
+    "oran": 1.44,
+    "p": 0.6563245823389022,
+    "cizgi": 2.5,
+    "form_ev": [
+     7,
+     10
+    ],
+    "form_dep": [
+     9,
+     10
+    ],
+    "oran_form": 0.8,
+    "h2h": [
+     1,
+     1
+    ],
+    "sira_puan": 0.3406,
+    "fixture_id": "1635676",
+    "saat": "23:00",
+    "ts": 1796846400,
+    "mac": "Lask Linz - Fenerbahçe",
+    "ev": "Lask Linz",
+    "dep": "Fenerbahçe",
+    "lig": "World - UEFA Champions League",
+    "etiket": "2.5 Üst",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": 2746
+ },
+ {
+  "tarih": "2026-12-09",
+  "id": "2026-12-09-karisik-18",
+  "parti": 18,
+  "tur": "karisik",
+  "baslik": "🎲 Karışık kupon (akşam)",
+  "oran": 2.97,
+  "p_piyasa": 0.301,
+  "bacaklar": [
+   {
+    "tur": "alt25",
+    "oran": 1.65,
+    "p": 0.5714285714285715,
+    "cizgi": 2.5,
+    "form_ev": [
+     6,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.7,
+    "h2h": [
+     1,
+     2
+    ],
+    "sira_puan": 0.3,
+    "fixture_id": "1614935",
+    "saat": "21:00",
+    "ts": 1796839200,
+    "mac": "Bembibre - Cultural Leonesa II",
+    "ev": "Bembibre",
+    "dep": "Cultural Leonesa II",
+    "lig": "Spain - Tercera División RFEF - Group 8",
+    "etiket": "2.5 Alt",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "korner",
+    "oran": 1.8,
+    "p": 0.5263157894736842,
+    "cizgi": 9.5,
+    "form_ev": [
+     7,
+     10
+    ],
+    "form_dep": [
+     7,
+     10
+    ],
+    "oran_form": 0.7,
+    "h2h": null,
+    "sira_puan": 0.3316,
+    "fixture_id": "1563320",
+    "saat": "22:45",
+    "ts": 1796845500,
+    "mac": "Lincoln - Stoke City",
+    "ev": "Lincoln",
+    "dep": "Stoke City",
+    "lig": "England - Championship",
+    "etiket": "Korner 9.5 Üst",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": 2747
  }
 ]
