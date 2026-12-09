@@ -11780,12 +11780,16 @@
     "dep": "Real Sociedad W",
     "lig": "Spain - Primera División Femenina",
     "etiket": "3.5 Alt",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "2-2",
+    "neden": "En fazla 3 gol olmalıydı, maçta 4 gol oldu (2-2). Gol dakikaları: 10' Deportivo de La Coruña W, 34' Deportivo de La Coruña W, 66' Real Sociedad W, 82' Real Sociedad W. Bahsi kaybettiren 4. gol 82. dakikada geldi."
    }
   ],
-  "sonuc": "bekliyor",
+  "sonuc": "ıska",
   "tg": 2735,
-  "yatti": true
+  "yatti": true,
+  "oran_gercek": 4.07,
+  "kar": -100
  },
  {
   "tarih": "2026-12-09",
