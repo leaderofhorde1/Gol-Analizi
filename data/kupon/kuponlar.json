@@ -12205,11 +12205,15 @@
     "dep": "Sturm Graz",
     "lig": "World - UEFA Europa League",
     "etiket": "KG Var",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "1-0",
+    "neden": "Sturm Graz gol atamadı (1-0). Şutlar 20-11, isabetli 7-4, xG 1.8-1.1."
    }
   ],
-  "sonuc": "bekliyor",
-  "tg": 2796
+  "sonuc": "ıska",
+  "tg": 2796,
+  "oran_gercek": 2.84,
+  "kar": -100
  },
  {
   "tarih": "2026-12-10",
@@ -12274,11 +12278,14 @@
     "dep": "Dinamo Zagreb",
     "lig": "World - UEFA Europa League",
     "etiket": "2.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "2-1"
    }
   ],
-  "sonuc": "bekliyor",
-  "tg": 2797
+  "sonuc": "isabet",
+  "tg": 2797,
+  "oran_gercek": 2.8,
+  "kar": 180
  },
  {
   "tarih": "2026-12-10",
@@ -12412,7 +12419,8 @@
     "dep": "CSKA Sofia",
     "lig": "World - UEFA Europa Conference League",
     "etiket": "Korner 9.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "0-1, 10 korner"
    },
    {
     "tur": "ust15",
@@ -12438,10 +12446,13 @@
     "dep": "FC Lugano",
     "lig": "World - UEFA Europa Conference League",
     "etiket": "1.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "1-1"
    }
   ],
-  "sonuc": "bekliyor",
-  "tg": 2804
+  "sonuc": "isabet",
+  "tg": 2804,
+  "oran_gercek": 2.29,
+  "kar": 129
  }
 ]
