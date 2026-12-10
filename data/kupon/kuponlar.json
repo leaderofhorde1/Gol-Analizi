@@ -12374,5 +12374,70 @@
   ],
   "sonuc": "bekliyor",
   "tg": 2798
+ },
+ {
+  "tarih": "2026-12-10",
+  "id": "2026-12-10-karisik-18",
+  "parti": 18,
+  "tur": "karisik",
+  "baslik": "🎲 Karışık kupon (akşam)",
+  "oran": 2.29,
+  "p_piyasa": 0.375,
+  "bacaklar": [
+   {
+    "tur": "korner",
+    "oran": 1.83,
+    "p": 0.5,
+    "cizgi": 9.5,
+    "form_ev": [
+     7,
+     9
+    ],
+    "form_dep": [
+     5,
+     7
+    ],
+    "oran_form": 0.75,
+    "h2h": null,
+    "sira_puan": 0.4,
+    "fixture_id": "1636441",
+    "saat": "20:45",
+    "ts": 1796924700,
+    "mac": "KuPS - CSKA Sofia",
+    "ev": "KuPS",
+    "dep": "CSKA Sofia",
+    "lig": "World - UEFA Europa Conference League",
+    "etiket": "Korner 9.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust15",
+    "oran": 1.25,
+    "p": 0.75,
+    "cizgi": 1.5,
+    "form_ev": [
+     8,
+     10
+    ],
+    "form_dep": [
+     10,
+     10
+    ],
+    "oran_form": 0.9,
+    "h2h": null,
+    "sira_puan": 0.375,
+    "fixture_id": "1636407",
+    "saat": "20:45",
+    "ts": 1796924700,
+    "mac": "FC Copenhagen - FC Lugano",
+    "ev": "FC Copenhagen",
+    "dep": "FC Lugano",
+    "lig": "World - UEFA Europa Conference League",
+    "etiket": "1.5 Üst",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": 2804
  }
 ]
