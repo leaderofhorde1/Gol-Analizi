@@ -1,6 +1,6 @@
-# Canlı model eğitimi – 2026-12-09T04:17+03:00
+# Canlı model eğitimi – 2026-12-10T04:34+03:00
 
-Toplam örnek: 100299
+Toplam örnek: 102843
 
 Log kayıp: düşük = daha iyi. Yeni model ancak testte piyasadan iyiyse kullanılır.
 
@@ -8,47 +8,47 @@ Log kayıp: düşük = daha iyi. Yeni model ancak testte piyasadan iyiyse kullan
 
 | | Değer |
 |---|---|
-| Örneklem / test | 58849 / 17655 |
-| Olay oranı | 0.252 |
-| Log kayıp: piyasa | 0.56456 |
-| Log kayıp: eski model | 0.58663 |
-| Log kayıp: piyasa + maç durumu (B) | 0.56094 |
-| Log kayıp: tam model (C) | 0.55923 |
-| Brier (piyasa / B / C) | 0.18816 / 0.18686 / 0.18649 |
-| Simüle sinyal (yeni − piyasa ≥ 5 puan) | 404 adet, isabet 0.292, piyasa ort. 0.206 |
+| Örneklem / test | 60614 / 18185 |
+| Olay oranı | 0.254 |
+| Log kayıp: piyasa | 0.56574 |
+| Log kayıp: eski model | 0.58856 |
+| Log kayıp: piyasa + maç durumu (B) | 0.56261 |
+| Log kayıp: tam model (C) | 0.56024 |
+| Brier (piyasa / B / C) | 0.18852 / 0.18748 / 0.1869 |
+| Simüle sinyal (yeni − piyasa ≥ 5 puan) | 442 adet, isabet 0.294, piyasa ort. 0.202 |
 | Kullanımda | evet |
 
-Ağırlıklar: sabit 0.837, logit(piyasa) 1.1923, model-piyasa farkı 0.8214, log toplam baskı -0.3212, log en yüksek baskı 0.0841, dakika -0.3011, skor eşit 0.1849, 1 gol fark 0.0298, kırmızı kart farkı -0.0464
+Ağırlıklar: sabit 0.8398, logit(piyasa) 1.1903, model-piyasa farkı 0.8423, log toplam baskı -0.3277, log en yüksek baskı 0.0829, dakika -0.2816, skor eşit 0.1948, 1 gol fark 0.0354, kırmızı kart farkı -0.0507
 
 ## korner
 
 | | Değer |
 |---|---|
-| Örneklem / test | 19764 / 5930 |
-| Olay oranı | 0.228 |
-| Log kayıp: piyasa | 0.79959 |
-| Log kayıp: eski model | 0.50106 |
-| Log kayıp: piyasa + maç durumu (B) | 0.52008 |
-| Log kayıp: tam model (C) | 0.4878 |
-| Brier (piyasa / B / C) | 0.25705 / 0.17224 / 0.16345 |
-| Simüle sinyal (yeni − piyasa ≥ 5 puan) | 835 adet, isabet 0.281, piyasa ort. 0.278 |
+| Örneklem / test | 20522 / 6157 |
+| Olay oranı | 0.226 |
+| Log kayıp: piyasa | 0.79729 |
+| Log kayıp: eski model | 0.49902 |
+| Log kayıp: piyasa + maç durumu (B) | 0.51748 |
+| Log kayıp: tam model (C) | 0.48504 |
+| Brier (piyasa / B / C) | 0.25637 / 0.17105 / 0.16242 |
+| Simüle sinyal (yeni − piyasa ≥ 5 puan) | 879 adet, isabet 0.28, piyasa ort. 0.279 |
 | Kullanımda | hayır (sinyal anlarında piyasayı geçmiyor) |
 
-Ağırlıklar: sabit -1.3905, logit(piyasa) 0.5057, model-piyasa farkı 0.6115, log toplam baskı 0.9243, log en yüksek baskı -0.1506, dakika 0.4443, skor eşit 0.1341, 1 gol fark 0.0194, kırmızı kart farkı 0.1992, log faul temposu -0.3762
+Ağırlıklar: sabit -1.4277, logit(piyasa) 0.4896, model-piyasa farkı 0.6045, log toplam baskı 0.8934, log en yüksek baskı -0.1236, dakika 0.4717, skor eşit 0.1269, 1 gol fark 0.0301, kırmızı kart farkı 0.1457, log faul temposu -0.3584
 
 ## kart
 
 | | Değer |
 |---|---|
-| Örneklem / test | 6124 / 1838 |
-| Olay oranı | 0.345 |
-| Log kayıp: piyasa | 0.66711 |
-| Log kayıp: eski model | 0.62977 |
-| Log kayıp: piyasa + maç durumu (B) | 0.62026 |
-| Log kayıp: tam model (C) | 0.6219 |
-| Brier (piyasa / B / C) | 0.23601 / 0.2152 / 0.216 |
-| Simüle sinyal (yeni − piyasa ≥ 5 puan) | 5 adet, isabet 0.2, piyasa ort. 0.27 |
+| Örneklem / test | 6445 / 1934 |
+| Olay oranı | 0.351 |
+| Log kayıp: piyasa | 0.66624 |
+| Log kayıp: eski model | 0.63852 |
+| Log kayıp: piyasa + maç durumu (B) | 0.62527 |
+| Log kayıp: tam model (C) | 0.6264 |
+| Brier (piyasa / B / C) | 0.23547 / 0.2175 / 0.21808 |
+| Simüle sinyal (yeni − piyasa ≥ 5 puan) | 8 adet, isabet 0.125, piyasa ort. 0.266 |
 | Kullanımda | hayır |
 
-Ağırlıklar: sabit -1.162, logit(piyasa) 0.5156, model-piyasa farkı -0.1351, log toplam baskı 0.1289, log en yüksek baskı -0.1307, dakika 0.8228, skor eşit -0.1803, 1 gol fark -0.144, kırmızı kart farkı -0.7827, log faul temposu 0.1945
+Ağırlıklar: sabit -1.1071, logit(piyasa) 0.5102, model-piyasa farkı -0.1051, log toplam baskı 0.0911, log en yüksek baskı -0.0977, dakika 0.8147, skor eşit -0.1675, 1 gol fark -0.1237, kırmızı kart farkı -0.7432, log faul temposu 0.1708
 
