@@ -1747,4 +1747,4 @@ tarih,fixture_id,lig,mac,dakika,skor,taraf,baski,baski_rakip,guven,ai_onay,ai_yo
 2026-12-09,1635650,World - UEFA Champions League,Borussia Dortmund - Inter,78,1-1,,Inter,,düşük,,,evet,isabet,90,0.497,0.455,baski,0.04332,0.05125,2.09,109,2780,uyarı,90,7/10,lehte,+3%,,,,,,0.04287,0.06383,,,,,,,,
 2026-12-09,1635676,World - UEFA Champions League,Lask Linz - Fenerbahçe,83,1-2,,4,,orta,,değer filtresi: fark 0.08 < 0.09,gölge,isabet,5,0.669,0.589,kart,,,1.57,57,,,4.5,7/20,,,,,,1.571,0.05,,,,,,,,,,
 2026-12-09,1635740,World - UEFA Champions League,VfB Stuttgart - Lille,87,0-1,,5,,orta,,,evet,ıska,5,0.598,0.5,kart,,,1.83,-100,2781,evet,5.5,6/20,,,,,,1.833,0.096,,,,Orta,1.0,1000,kapandi,0,,
-2026-12-10,1651624,World - Friendlies,Peru - Panama,61,3-0,,3-0,,yüksek,,,evet,bekliyor,,0.447,0.337,kg,0.03168,,,,2791,,,7/10,,,,,,2.75,0.229,0.03164,,,Güçlü,1.5,2500,acik,,,
+2026-12-10,1651624,World - Friendlies,Peru - Panama,61,3-0,,3-0,,yüksek,,,evet,bekliyor,,0.447,0.337,kg,0.03168,0.03261,,,2791,,,7/10,nötr,,,,,2.75,0.229,0.03164,0.0359,,Güçlü,1.5,2500,acik,,,
