@@ -12049,5 +12049,326 @@
   "tg": 2747,
   "oran_gercek": 2.97,
   "kar": 197
+ },
+ {
+  "tarih": "2026-12-10",
+  "id": "2026-12-10-alt",
+  "parti": 10,
+  "tur": "alt",
+  "baslik": "🧊 Alt kuponu",
+  "oran": 3.4,
+  "p_piyasa": 0.245,
+  "bacaklar": [
+   {
+    "tur": "alt25",
+    "oran": 1.53,
+    "p": 0.6086956521739131,
+    "cizgi": 2.5,
+    "form_ev": [
+     6,
+     10
+    ],
+    "form_dep": [
+     9,
+     10
+    ],
+    "oran_form": 0.75,
+    "h2h": null,
+    "sira_puan": 0.3239,
+    "fixture_id": "1628073",
+    "saat": "15:00",
+    "ts": 1796904000,
+    "mac": "Mosul - Ghaz Al Shamal",
+    "ev": "Mosul",
+    "dep": "Ghaz Al Shamal",
+    "lig": "Iraq - Iraqi League",
+    "etiket": "2.5 Alt",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "alt35",
+    "oran": 1.2,
+    "p": 0.783001808318264,
+    "cizgi": 3.5,
+    "form_ev": [
+     10,
+     10
+    ],
+    "form_dep": [
+     9,
+     10
+    ],
+    "oran_form": 0.95,
+    "h2h": [
+     2,
+     2
+    ],
+    "sira_puan": 0.4019,
+    "fixture_id": "1611423",
+    "saat": "22:00",
+    "ts": 1796929200,
+    "mac": "MC Alger - ES Setif",
+    "ev": "MC Alger",
+    "dep": "ES Setif",
+    "lig": "Algeria - Ligue 1",
+    "etiket": "3.5 Alt",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "alt25",
+    "oran": 1.85,
+    "p": 0.513157894736842,
+    "cizgi": 2.5,
+    "form_ev": [
+     8,
+     10
+    ],
+    "form_dep": [
+     6,
+     10
+    ],
+    "oran_form": 0.7,
+    "h2h": null,
+    "sira_puan": 0.3408,
+    "fixture_id": "1636451",
+    "saat": "23:00",
+    "ts": 1796932800,
+    "mac": "Mjallby AIF - Pafos",
+    "ev": "Mjallby AIF",
+    "dep": "Pafos",
+    "lig": "World - UEFA Europa Conference League",
+    "etiket": "2.5 Alt",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": 2795
+ },
+ {
+  "tarih": "2026-12-10",
+  "id": "2026-12-10-gol",
+  "parti": 10,
+  "tur": "gol",
+  "baslik": "🎯 Gol kuponu",
+  "oran": 2.84,
+  "p_piyasa": 0.305,
+  "bacaklar": [
+   {
+    "tur": "kg",
+    "oran": 1.67,
+    "p": 0.557029177718833,
+    "cizgi": null,
+    "form_ev": [
+     7,
+     10
+    ],
+    "form_dep": [
+     7,
+     10
+    ],
+    "oran_form": 0.7,
+    "h2h": null,
+    "sira_puan": 0.3101,
+    "fixture_id": "1603101",
+    "saat": "17:45",
+    "ts": 1796913900,
+    "mac": "Al-Faisaly FC - Al Khaleej Saihat",
+    "ev": "Al-Faisaly FC",
+    "dep": "Al Khaleej Saihat",
+    "lig": "Saudi-Arabia - Pro League",
+    "etiket": "KG Var",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "kg",
+    "oran": 1.7,
+    "p": 0.5466666666666666,
+    "cizgi": null,
+    "form_ev": [
+     7,
+     10
+    ],
+    "form_dep": [
+     7,
+     10
+    ],
+    "oran_form": 0.7,
+    "h2h": null,
+    "sira_puan": 0.3173,
+    "fixture_id": "1636221",
+    "saat": "20:45",
+    "ts": 1796924700,
+    "mac": "AZ Alkmaar - Sturm Graz",
+    "ev": "AZ Alkmaar",
+    "dep": "Sturm Graz",
+    "lig": "World - UEFA Europa League",
+    "etiket": "KG Var",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": null
+ },
+ {
+  "tarih": "2026-12-10",
+  "id": "2026-12-10-ust",
+  "parti": 10,
+  "tur": "ust",
+  "baslik": "⚽ Üst kuponu",
+  "oran": 2.8,
+  "p_piyasa": 0.32,
+  "bacaklar": [
+   {
+    "tur": "ust25",
+    "oran": 1.73,
+    "p": 0.5459317585301837,
+    "cizgi": 2.5,
+    "form_ev": [
+     7,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.75,
+    "h2h": [
+     1,
+     2
+    ],
+    "sira_puan": 0.3678,
+    "fixture_id": "1551239",
+    "saat": "14:30",
+    "ts": 1796902200,
+    "mac": "Home United - Persib Bandung",
+    "ev": "Home United",
+    "dep": "Persib Bandung",
+    "lig": "World - ASEAN Club Championship",
+    "etiket": "2.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust25",
+    "oran": 1.62,
+    "p": 0.586734693877551,
+    "cizgi": 2.5,
+    "form_ev": [
+     8,
+     10
+    ],
+    "form_dep": [
+     7,
+     10
+    ],
+    "oran_form": 0.75,
+    "h2h": null,
+    "sira_puan": 0.3393,
+    "fixture_id": "1636323",
+    "saat": "20:45",
+    "ts": 1796924700,
+    "mac": "Rennes - Dinamo Zagreb",
+    "ev": "Rennes",
+    "dep": "Dinamo Zagreb",
+    "lig": "World - UEFA Europa League",
+    "etiket": "2.5 Üst",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": null
+ },
+ {
+  "tarih": "2026-12-10",
+  "id": "2026-12-10-karisik",
+  "parti": 10,
+  "tur": "karisik",
+  "baslik": "🎲 Karışık kupon",
+  "oran": 4.56,
+  "p_piyasa": 0.183,
+  "bacaklar": [
+   {
+    "tur": "alt25",
+    "oran": 1.67,
+    "p": 0.5628272251308901,
+    "cizgi": 2.5,
+    "form_ev": [
+     7,
+     9
+    ],
+    "form_dep": [
+     5,
+     8
+    ],
+    "oran_form": 0.7058823529411765,
+    "h2h": null,
+    "sira_puan": 0.3119,
+    "fixture_id": "1642089",
+    "saat": "14:30",
+    "ts": 1796902200,
+    "mac": "Al Akhaa Al Ahli - Reyady Abaseya",
+    "ev": "Al Akhaa Al Ahli",
+    "dep": "Reyady Abaseya",
+    "lig": "Lebanon - Premier League",
+    "etiket": "2.5 Alt",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "alt25",
+    "oran": 1.5,
+    "p": 0.625,
+    "cizgi": 2.5,
+    "form_ev": [
+     6,
+     10
+    ],
+    "form_dep": [
+     9,
+     10
+    ],
+    "oran_form": 0.75,
+    "h2h": [
+     2,
+     2
+    ],
+    "sira_puan": 0.3125,
+    "fixture_id": "1635357",
+    "saat": "16:00",
+    "ts": 1796907600,
+    "mac": "Lugazi - UPDF",
+    "ev": "Lugazi",
+    "dep": "UPDF",
+    "lig": "Uganda - Premier League",
+    "etiket": "2.5 Alt",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "korner",
+    "oran": 1.82,
+    "p": 0.5210526315789473,
+    "cizgi": 8.5,
+    "form_ev": [
+     3,
+     5
+    ],
+    "form_dep": [
+     4,
+     5
+    ],
+    "oran_form": 0.7,
+    "h2h": null,
+    "sira_puan": 0.3353,
+    "fixture_id": "1612296",
+    "saat": "18:00",
+    "ts": 1796914800,
+    "mac": "Asyut Petrol - Masr",
+    "ev": "Asyut Petrol",
+    "dep": "Masr",
+    "lig": "Egypt - Premier League",
+    "etiket": "Korner 8.5 Üst",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": null
  }
 ]
