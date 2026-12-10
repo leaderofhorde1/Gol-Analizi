@@ -1754,4 +1754,5 @@ tarih,fixture_id,lig,mac,dakika,skor,taraf,baski,baski_rakip,guven,ai_onay,ai_yo
 2026-12-10,1654579,World - World Cup - U17,France U17 - Italy U17,62,0-1,,France U17,,düşük,,,evet,isabet,62,0.541,,baski,,,,,2806,uyarı,77,6/10,,,,,,,,,,,,,,,,,
 2026-12-10,1636433,World - UEFA Europa Conference League,Kairat Almaty - Universitatea Craiova,52,0-2,,0-2,,orta,,değer filtresi: fark 0.061 < 0.09,gölge,ıska,,0.503,0.442,kg,0.02644,0.02747,2.1,-100,,,,9/10,lehte,+4%,,,,2.1,0.056,0.02776,0.02924,0.02678,,,,,,,
 2026-12-10,1636313,World - UEFA Europa League,Omonia Nicosia - Celtic,10,0-0,,Omonia Nicosia,,düşük,,,evet,isabet,11,0.429,0.372,baski,0.03098,,2.55,155,2810,uyarı,25,8/10,,,,,,,,,,,,,,,,,
-2026-12-10,1636407,World - UEFA Europa Conference League,FC Copenhagen - FC Lugano,16,1-1,,FC Copenhagen,,düşük,,,evet,bekliyor,,0.413,0.363,baski,0.03004,,,,2811,,31,4/10,,+2%,,,,,,0.02949,,,,,,,,,
+2026-12-10,1636407,World - UEFA Europa Conference League,FC Copenhagen - FC Lugano,16,1-1,,FC Copenhagen,,düşük,,,evet,bekliyor,,0.413,0.363,baski,0.03004,0.02913,,,2811,,31,4/10,aleyhte,+2%,,,,,,0.02949,0.02936,,,,,,,,
+2026-12-10,1636477,World - UEFA Europa Conference League,Trabzonspor - FK Jablonec,19,0-0,,Trabzonspor,,düşük,,,evet,bekliyor,,0.428,0.406,baski,0.0347,0.03486,,,2812,,34,5/10,nötr,+1%,,,,,,0.03565,,,,,,,,,
