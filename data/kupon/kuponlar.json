@@ -12140,11 +12140,14 @@
     "dep": "Pafos",
     "lig": "World - UEFA Europa Conference League",
     "etiket": "2.5 Alt",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "0-1"
    }
   ],
-  "sonuc": "bekliyor",
-  "tg": 2795
+  "sonuc": "isabet",
+  "tg": 2795,
+  "oran_gercek": 3.4,
+  "kar": 240
  },
  {
   "tarih": "2026-12-10",
