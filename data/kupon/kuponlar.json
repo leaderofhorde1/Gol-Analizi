@@ -12370,11 +12370,14 @@
     "dep": "Masr",
     "lig": "Egypt - Premier League",
     "etiket": "Korner 8.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "0-2, 10 korner"
    }
   ],
-  "sonuc": "bekliyor",
-  "tg": 2798
+  "sonuc": "isabet",
+  "tg": 2798,
+  "oran_gercek": 4.56,
+  "kar": 356
  },
  {
   "tarih": "2026-12-10",
