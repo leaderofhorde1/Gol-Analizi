@@ -12789,7 +12789,9 @@
     "dep": "Persiraja Banda Aceh",
     "lig": "Indonesia - Liga 2",
     "etiket": "2.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "0-2",
+    "neden": "3 gol gerekiyordu, maçta 2 gol oldu (0-2)."
    },
    {
     "tur": "ust25",
@@ -12851,7 +12853,8 @@
    }
   ],
   "sonuc": "bekliyor",
-  "tg": 2869
+  "tg": 2869,
+  "yatti": true
  },
  {
   "tarih": "2026-12-11",
