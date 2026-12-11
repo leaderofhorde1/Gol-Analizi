@@ -12656,12 +12656,15 @@
     "dep": "Miedz Legnica",
     "lig": "Poland - I Liga",
     "etiket": "3.5 Alt",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "1-1"
    }
   ],
-  "sonuc": "bekliyor",
+  "sonuc": "ıska",
   "tg": 2867,
-  "yatti": true
+  "yatti": true,
+  "oran_gercek": 3.09,
+  "kar": -100
  },
  {
   "tarih": "2026-12-11",
@@ -12932,7 +12935,8 @@
     "dep": "Amed",
     "lig": "Turkey - Süper Lig",
     "etiket": "1.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "0-4"
    },
    {
     "tur": "ust15",
@@ -12958,11 +12962,14 @@
     "dep": "Manisa F.K.",
     "lig": "Turkey - 1. Lig",
     "etiket": "1.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "2-1"
    }
   ],
-  "sonuc": "bekliyor",
-  "tg": 2870
+  "sonuc": "isabet",
+  "tg": 2870,
+  "oran_gercek": 2.53,
+  "kar": 153
  },
  {
   "tarih": "2026-12-11",
@@ -13000,7 +13007,8 @@
     "dep": "MC Oran",
     "lig": "Algeria - Ligue 1",
     "etiket": "2.5 Alt",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "2-0"
    },
    {
     "tur": "alt35",
