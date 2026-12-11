@@ -767,7 +767,8 @@ class ProEngine:
         except FileNotFoundError:
             pass
         # Bugün önceki oturumlarda gönderilen sinyalleri hatırla: aynı maça aynı sinyal tekrar gitmesin
-        flags = {"alt": "alt_gonderildi", "iy": "iy_gonderildi", "kg": "kg_gonderildi", "baski": "alarm_gonderildi"}
+        flags = {"alt": "alt_gonderildi", "iy": "iy_gonderildi", "kg": "kg_gonderildi", "baski": "alarm_gonderildi",
+                 "iy_korner": "iy_korner_golge"}
         for r in self.all_rows + self.rows_today:
             if r.get("tarih") != self.today or not r.get("fixture_id"):
                 continue
@@ -1142,6 +1143,47 @@ class ProEngine:
         p_model = poisson_over(rate * rem * damp(f, rem), int(line - corners + 0.5))
         return p_model, p_mkt, line, f, corners
 
+    IY_KORNER_PAZAR = ("Corners Asian Handicap (1st Half)",)
+
+    def iy_corner(self, m: Match, pr: dict):
+        """Gölge deneme: ilk yarı korner Üst (devreye kadar kalan sürede korner hızı)."""
+        cur, base, span = pr["cur"]["stats"], pr["base"]["stats"], max(pr["span"], 6)
+        corners = int(cur["home"]["corners"] + cur["away"]["corners"])
+        d = lambda k: sum(max(0.0, cur[s][k] - base[s][k]) for s in ("home", "away"))
+        attack = (d("shots") + 0.5 * d("blocked") + 0.8 * d("corners")) * 10 / span
+        f = min(2.2, max(0.6, 0.6 + 0.4 * attack / TYPICAL_ATTACK_10))
+        rate = league_param(m.league_id, "korner", LEAGUE_CORNERS) / 94
+        if m.minute >= 15:
+            rate = 0.6 * rate + 0.4 * corners / m.minute
+        line, p_mkt = count_line_market(self.meta.get(m.id, {}).get("odds"), self.IY_KORNER_PAZAR, corners)
+        if line is None:
+            return None, None, None, f, corners
+        rem = max(1.0, 46.5 - m.minute)
+        p_model = poisson_over(rate * rem * damp(f, rem), int(line - corners + 0.5))
+        return p_model, p_mkt, line, f, corners
+
+    def iy_corner_shadow(self, m: Match, pr: dict, meta: dict):
+        if m.status != "1H" or not (12 <= m.minute <= 38) or meta.get("iy_korner_golge"):
+            return
+        p, p_m, line, f, now = self.iy_corner(m, pr)
+        if p is None or p_m is None or f < 1.4 or p - p_m < EDGE_CORNER:
+            return
+        meta["iy_korner_golge"] = True
+        row = self._row(m, "iy_korner", "", p, p_m, "orta", {"baski": now, "cizgi": line, "baglam": self.context_tag(m)})
+        row["gonderildi"], row["ai_yorum"] = "gölge", "deneme: ilk yarı korner"
+        try:
+            for mk in self.meta.get(m.id, {}).get("odds", {}).get("odds") or []:
+                if mk.get("name") in self.IY_KORNER_PAZAR:
+                    for v in mk.get("values") or []:
+                        if (v.get("value") or "").lower() == "over" and abs(float(v.get("handicap")) - line) < 1e-6:
+                            row["oran"] = float(v.get("odd"))
+        except (TypeError, ValueError):
+            pass
+        row["ev"] = round(p * row["oran"] - 1, 3) if row.get("oran") else ""
+        self.shadow_fields(m, row, "korner")
+        self.rows_today.append(row)
+        log(f"GÖLGE[iy_korner] {m.name} {m.minute}' {now} korner, çizgi {line} model={p:.2f} piyasa={p_m:.2f}")
+
     def card_total(self, m: Match, pr: dict):
         cur, base, span = pr["cur"]["stats"], pr["base"]["stats"], max(pr["span"], 6)
         cards = int(sum(cur[s]["yellow"] + cur[s]["red"] for s in ("home", "away")))
@@ -1359,6 +1401,10 @@ class ProEngine:
                 f"🚩 Şu an: {corners_now} korner",
                 f"📈 Son {int(pr['span'])} dk (iki takım):", *stat_bullets(d)], cizgi=c_line, form=fk_[1],
                 why=aciklama.build("korner", m, pcu, pcu_m, d=d, span=pr["span"], f=fcu, now=corners_now, line=c_line))
+        try:  # gölge deneme: ilk yarı korner (gönderilmez)
+            self.iy_corner_shadow(m, pr, meta)
+        except Exception as e:
+            log("İY korner gölge hatası:", repr(e))
         # ⏱ ilk yarı golü
         if ("iy" in SIGNALS_ON and not alt_acik() and not gol_bahis_acik() and piy is not None and piy_m is not None and 15 <= m.minute <= 40
                 and not meta.get("iy_gonderildi") and not pr.get("goal_in_window")
@@ -1460,6 +1506,24 @@ class ProEngine:
             o = None
         row["oran"] = "" if o is None else o
         row["ev"] = "" if o is None or p is None else round(p * o - 1, 3)
+        self.shadow_fields(m, row, tur)
+
+    def shadow_fields(self, m, row, tur):
+        """Gölge denemeleri (lig karnesi, maç öncesi oran hareketi, Claude taklidi): yalnız kayda yazılır."""
+        try:
+            import golge_ek
+            if not hasattr(self, "_lig"):
+                self._lig, self._taklit = golge_ek.LigKarne(), golge_ek.Taklit()
+            hist = self.all_rows + self.rows_today
+            self._lig.refresh(hist, self.today)
+            row.update(self._lig.fields(m.league))
+            row["on_hareket"] = golge_ek.on_hareket(self.book, m.id, tur)
+            if tur == "gol":
+                self._taklit.train(hist)
+                pr = self._taklit.prob(row)
+                row["taklit"] = "" if pr is None else round(pr, 3)
+        except Exception as e:
+            log("Gölge alanları hatası:", repr(e))
 
     def clv_start(self, m, row, tur, line):
         """Sinyal anındaki piyasa hızını kaydeder (sonra lehte/aleyhte dönüşü ölçmek için)."""
@@ -1972,6 +2036,21 @@ class ProEngine:
                     r["sonuc"], r["gol_dakikasi"] = "ıska", now
                 elif done and getattr(m, "finalized", False) and not getattr(m, "final", None):
                     r["sonuc"], r["gol_dakikasi"] = "bilinmiyor", "" if now is None else now
+            elif tur == "iy_korner":
+                now = self.current_count(m, "corners")
+                mt = self.meta.setdefault(m.id, {})
+                if m.status == "HT" and now is not None:
+                    mt["ht_korner"] = now
+                if m.status == "1H" and now is not None and now > line:
+                    r["sonuc"], r["gol_dakikasi"] = "isabet", now
+                elif m.status not in ("1H", "HT"):
+                    ht = mt.get("ht_korner")
+                    if ht is None and m.status == "2H" and m.minute <= 47:
+                        ht = now  # devre arası kaçırıldıysa ikinci yarının ilk dakikası
+                    if ht is None:
+                        r["sonuc"] = "bilinmiyor"
+                    else:
+                        r["sonuc"], r["gol_dakikasi"] = ("isabet" if ht > line else "ıska"), ht
             elif tur == "kart":
                 st_y, st_r = self.current_count(m, "yellow"), self.current_count(m, "red")
                 now = max(len(card_events(m)), (st_y or 0) + (st_r or 0))

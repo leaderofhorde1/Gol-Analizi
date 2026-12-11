@@ -18,7 +18,7 @@ MIN_KARAR = 30   # bir tür hakkında karar vermek için gereken en az sonuç
 MIN_LIG = 5      # lig tablosuna girmek için en az sonuç
 
 TUR_AD = {"gol": "⚽ Üst (gol)", "alt": "🧊 Alt", "korner": "🚩 Korner", "kart": "🟨 Kart",
-          "iy": "⏱ İlk yarı", "kg": "🤝 KG", "baski": "🔥 Baskı alarmı"}
+          "iy": "⏱ İlk yarı", "kg": "🤝 KG", "baski": "🔥 Baskı alarmı", "iy_korner": "🚩 İY korner (deneme)"}
 
 
 def _f(x):
@@ -395,6 +395,77 @@ def iddaa_block(rows, name) -> list[str]:
     return out + [""]
 
 
+def _roi(rows):
+    """Gerçek oranla 100 TL sabit bahis: (adet, isabet, kâr TL)."""
+    d = [r for r in rows if r.get("sonuc") in ("isabet", "ıska") and (_f(r.get("oran")) or 0) > 1.01]
+    k = sum((_f(r["oran"]) - 1) * 100 if r["sonuc"] == "isabet" else -100 for r in d)
+    return len(d), sum(r["sonuc"] == "isabet" for r in d), k
+
+
+def _rs(t):
+    n, w, k = t
+    return f"{w}/{n} tuttu, {k:+.0f} TL" + (f" (%{100 * k / (100 * n):+.0f})" if n else "")
+
+
+def denemeler(rows, today) -> list[str]:
+    """Gölge denemeleri: uygulansaydı ne olurdu. Gönderimi etkilemez."""
+    sent = [r for r in rows if r.get("gonderildi") == "evet" and (r.get("tur") or "gol") != "baski"]
+    L = ["## 🧪 Gölge denemeleri (uygulansaydı ne olurdu)", ""]
+    # 1) kötü lig filtresi
+    lr = [r for r in sent if r.get("lig_n") not in ("", None)]
+    if lr:
+        ban = [r for r in lr if r.get("lig_engel") == "evet"]
+        L.append(f"**Kötü lig filtresi** (son 45 günde ≥12 adayda %10'dan fazla zarar eden lig): "
+                 f"elenecek {len(ban)} sinyal → {_rs(_roi(ban))}; kalanlar → {_rs(_roi([r for r in lr if r not in ban]))}.")
+    # 2) maç öncesi oran hareketi
+    hr = [r for r in sent if _f(r.get("on_hareket")) is not None]
+    if hr:
+        ayni = [r for r in hr if _f(r["on_hareket"]) >= 0.02]
+        ters = [r for r in hr if _f(r["on_hareket"]) <= -0.02]
+        notr = [r for r in hr if -0.02 < _f(r["on_hareket"]) < 0.02]
+        L.append(f"**Maç öncesi oran hareketi**: piyasa sabahtan bizim yöne kaymış → {_rs(_roi(ayni))}; "
+                 f"ters yöne → {_rs(_roi(ters))}; belirgin hareket yok → {_rs(_roi(notr))}.")
+    # 3) Claude taklidi
+    tk = [r for r in rows if (r.get("tur") or "gol") == "gol" and _f(r.get("taklit")) is not None]
+    cev = [r for r in tk if r.get("ai_onay") in ("evet", "hayır") and "filtresi" not in (r.get("ai_yorum") or "")]
+    if cev:
+        ok = sum((_f(r["taklit"]) >= 0.5) == (r["ai_onay"] == "evet") for r in cev)
+        L.append(f"**Claude taklidi**: Claude'un yanıt verdiği {len(cev)} gol adayında taklit model {ok} kez "
+                 f"aynı kararı verdi (%{round(100 * ok / len(cev))}).")
+        yok = [r for r in tk if "yanıt vermedi" in (r.get("ai_yorum") or "") and _f(r["taklit"]) >= 0.5]
+        if yok:
+            L.append(f"Claude yanıt vermediğinde taklidin onaylayacağı {len(yok)} aday → {_rs(_roi(yok))}.")
+    # 4) ilk yarı korner
+    ik = [r for r in rows if r.get("tur") == "iy_korner"]
+    if ik:
+        n, w, k = _roi(ik)
+        pk = [_f(r.get("p_piyasa")) for r in ik if r.get("sonuc") in ("isabet", "ıska") and _f(r.get("p_piyasa"))]
+        L.append(f"**İlk yarı korner (deneme)**: {n} aday, {w} tuttu (piyasa ~{sum(pk):.1f} bekliyordu), "
+                 f"100 TL ile {k:+.0f} TL.")
+    if len(L) == 2:
+        return []
+    return L + ["", "Bir deneme 2–3 hafta boyunca kârlı kalırsa gerçek sinyallere eklenmesi önerilir.", ""]
+
+
+def kararlar(rows, today) -> list[str]:
+    """Haftalık karar önerisi: tür bazında son 7 ve 14 gün (gönderilen) + gölgedeki elenenler."""
+    d7, d14 = ((today - dt.timedelta(days=n)).isoformat() for n in (7, 14))
+    out = []
+    for tur in ("korner", "kart", "kg", "gol", "iy"):
+        s7 = _roi([r for r in rows if r.get("tur") == tur and r.get("gonderildi") == "evet" and r.get("tarih", "") > d7])
+        s14 = _roi([r for r in rows if r.get("tur") == tur and r.get("gonderildi") == "evet" and r.get("tarih", "") > d14])
+        if not s14[0]:
+            continue
+        if s14[0] >= 10 and s7[2] < 0 and s14[2] < -0.05 * 100 * s14[0]:
+            v = "⚠️ iki haftadır zararda → gölgeye almayı düşün"
+        elif s14[0] >= 10 and s14[2] > 0.05 * 100 * s14[0]:
+            v = "✅ iyi gidiyor"
+        else:
+            v = "➖ belirsiz, izlemeye devam"
+        out.append(f"{TUR_AD.get(tur, tur)}: 7 gün {_rs(s7)} • 14 gün {_rs(s14)} → {v}")
+    return out
+
+
 def build(days=7):
     rows = load()
     today = dt.datetime.now(TZ).date()
@@ -431,6 +502,10 @@ def build(days=7):
                 L.append("")
     except Exception as e:
         L += [f"(Oran düşüşü özeti alınamadı: {e})", ""]
+    kr = kararlar(rows, today)
+    if kr:
+        L += ["## 🗓 Haftalık karar önerisi (gönderilen sinyaller, 100 TL sabit)", "", *kr, ""]
+    L += denemeler(rows, today)
     text = "\n".join(L)
     RAPOR.mkdir(parents=True, exist_ok=True)
     (RAPOR / "karne.md").write_text(text, encoding="utf-8")
@@ -450,6 +525,12 @@ def short_summary(s, recent, days):
             t = summ(by[tur])
             if t["n"]:
                 lines.append(f"{TUR_AD[tur]}: {t['hit']}/{t['n']} ({fark(t)}) {karar(t)}")
+    try:
+        kr = kararlar(load(), dt.datetime.now(TZ).date())
+        if kr:
+            lines += ["", "🗓 Karar önerisi:", *kr]
+    except Exception:
+        pass
     return "\n".join(lines)
 
 
