@@ -925,10 +925,10 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-12-11,1654383,17:00,Algeria - Ligue 2,Sidi Benali - Tiaret,1x2:dep,Deplasman,5.0,3.8,0.24,0.18,0.237,ıska,1-0,-100
 2026-12-11,1654384,17:00,Algeria - Ligue 2,WA Tlemcen - Usm El Harrach,1x2:ev,Ev sahibi,3.6,2.45,0.319,0.25,0.367,ıska,1-2,-100
 2026-12-11,1654385,17:00,Algeria - Ligue 2,Blida - RC Kouba,1x2:ev,Ev sahibi,2.38,2.05,0.139,0.378,0.441,ıska,0-1,-100
-2026-12-11,1651268,18:00,Bahrain - Premier League,Al Najma - Al Ittifaq Maqaba,ou:alt,Alt 2.5,2.1,1.75,0.167,0.447,0.539,bekliyor,,
-2026-12-11,1651268,18:00,Bahrain - Premier League,Al Najma - Al Ittifaq Maqaba,kg:yok,KG Yok,2.1,1.83,0.129,0.443,0.5,bekliyor,,
+2026-12-11,1651268,18:00,Bahrain - Premier League,Al Najma - Al Ittifaq Maqaba,ou:alt,Alt 2.5,2.1,1.75,0.167,0.447,0.539,isabet,0-1,75
+2026-12-11,1651268,18:00,Bahrain - Premier League,Al Najma - Al Ittifaq Maqaba,kg:yok,KG Yok,2.1,1.83,0.129,0.443,0.5,isabet,0-1,83
 2026-12-11,1567980,20:30,Austria - 2. Liga,Admira Wacker - Floridsdorfer AC,kg:yok,KG Yok,2.2,1.91,0.132,0.424,0.485,bekliyor,,
-2026-12-11,1603103,17:50,Saudi-Arabia - Pro League,Al Kholood - Al-Hilal Saudi FC,ou:alt,Alt 2.5,3.1,2.7,0.129,0.305,0.348,bekliyor,,
+2026-12-11,1603103,17:50,Saudi-Arabia - Pro League,Al Kholood - Al-Hilal Saudi FC,ou:alt,Alt 2.5,3.1,2.7,0.129,0.305,0.348,ıska,2-2,-100
 2026-12-11,1611450,20:00,Algeria - Ligue 1,USM Alger - MC Oran,1x2:ev,Ev sahibi,1.85,1.57,0.151,0.486,0.572,bekliyor,,
 2026-12-11,1649639,19:00,Jordan - League,Al Wihdat - Al Salt,1x2:dep,Deplasman,3.8,3.2,0.158,0.235,0.28,bekliyor,,
 2026-12-11,1565334,21:00,Romania - Liga I,Universitatea Cluj - CFR 1907 Cluj,1x2:dep,Deplasman,5.5,4.33,0.213,0.166,0.205,bekliyor,,
