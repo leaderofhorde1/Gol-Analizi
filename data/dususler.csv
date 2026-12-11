@@ -918,8 +918,8 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-12-11,1603105,14:40,Saudi-Arabia - Pro League,Al-Qadisiyah FC - Al-Fateh,1x2:dep,Deplasman,9.5,7.5,0.211,0.096,0.122,ıska,2-1,-100
 2026-12-11,1628071,15:00,Iraq - Iraqi League,Al Karkh - Al Minaa Basra,ou:ust,Üst 2.5,2.5,2.08,0.168,0.375,0.454,ıska,0-2,-100
 2026-12-11,1637742,15:00,Indonesia - Liga 2,PSIS Semarang - Persiku Kudus,ou:alt,Alt 2.5,5.5,4.33,0.213,0.169,0.217,ıska,4-2,-100
-2026-12-11,1649638,16:00,Jordan - League,Al Buqa'a - Al Hussein,1x2:ev,Ev sahibi,8.5,6.5,0.235,0.105,0.137,bekliyor,,
-2026-12-11,1649638,16:00,Jordan - League,Al Buqa'a - Al Hussein,1x2:x,Beraberlik,4.75,3.8,0.2,0.189,0.235,bekliyor,,
+2026-12-11,1649638,16:00,Jordan - League,Al Buqa'a - Al Hussein,1x2:ev,Ev sahibi,8.5,6.5,0.235,0.105,0.137,ıska,1-1,-100
+2026-12-11,1649638,16:00,Jordan - League,Al Buqa'a - Al Hussein,1x2:x,Beraberlik,4.75,3.8,0.2,0.189,0.235,isabet,1-1,280
 2026-12-11,1628077,17:15,Iraq - Iraqi League,Duhok - Naft Maysan,1x2:dep,Deplasman,4.33,3.2,0.261,0.207,0.281,bekliyor,,
 2026-12-11,1654380,17:00,Algeria - Ligue 2,Hussein Dey - MC Saida,1x2:dep,Deplasman,4.5,3.9,0.133,0.2,0.23,bekliyor,,
 2026-12-11,1654383,17:00,Algeria - Ligue 2,Sidi Benali - Tiaret,1x2:dep,Deplasman,5.0,3.8,0.24,0.18,0.237,bekliyor,,
