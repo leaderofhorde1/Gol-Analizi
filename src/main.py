@@ -1121,32 +1121,22 @@ def run_basket():
 
 
 def run_iddaa():
-    """İddaa eşleşme testi: canlı API-Football maçlarını iddaa'da bulup gol/KG/İY oranlarını yazdırır."""
-    import iddaa
-    api0, idd = Api(API_KEY), iddaa.Iddaa()
-    live = api0.get("fixtures", live="all")
-    print("API-Football canlı:", len(live), "| iddaa canlı bülten:", len(idd.live_list()))
-    ok = 0
-    for fx in live[:60]:
-        m = Match(fx)
-        m.gh, m.ga = fx["goals"]["home"] or 0, fx["goals"]["away"] or 0
-        eid = idd.find(m)
-        if not eid:
-            continue
-        ok += 1
-        if ok > 15:
-            continue
-        e = next((x for x in idd.live_list() if x.get("i") == eid), {})
-        line = m.gh + m.ga + 0.5
-        res = {t: idd.lookup(m, t, line if t != "iy" else 0.5) for t in ("gol", "kg", "iy")}
-        print(f"{m.name}  <->  {e.get('hn')} - {e.get('an')} | {fx['fixture']['status']['elapsed']}' "
-              f"{m.gh}-{m.ga} | Üst{line}: {res['gol']} | KG: {res['kg']} | İY0.5: {res['iy']}")
-        if ok <= 2:
-            for mk in idd.event(eid).get("m") or []:
-                if mk.get("st") in (14, 63, 131, 203, 207, 737, 738):
-                    print("     st", mk.get("st"), "sov", mk.get("sov"), "s", mk.get("s"), mk.get("n") or mk.get("mn"),
-                          [(o.get("n"), o.get("odd")) for o in mk.get("o") or []])
-    print("EŞLEŞEN:", ok, "/", min(60, len(live)))
+    """Keşif: API-Football canlı oranlarında hangi korner pazarları var (adlar, çizgiler, örnekler)."""
+    from collections import Counter
+    api0 = Api(API_KEY)
+    live = api0.get("odds/live") or []
+    print("canlı oranlı maç:", len(live))
+    names, ex = Counter(), {}
+    for it in live:
+        for mk in it.get("odds") or []:
+            n = mk.get("name") or ""
+            names[n] += 1
+            if "orner" in n and n not in ex:
+                ex[n] = [(v.get("value"), v.get("handicap"), v.get("odd"), v.get("suspended")) for v in (mk.get("values") or [])[:8]]
+    for n, c in names.most_common():
+        print(f"{c:4d}  {n}")
+    for n, v in ex.items():
+        print("ÖRNEK", n, v)
     return 0
 
 
