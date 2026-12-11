@@ -13,6 +13,7 @@ on:
     - cron: "0 19 * * *"
     - cron: "10 0 * * *"
     - cron: "0 3 * * *"
+    - cron: "40 * * * *"   # yedek: oturum zinciri koparsa en geç ~1 saatte yeniden başlar (çalışan varken sırada bekler)
   workflow_dispatch:
     inputs:
       mod:
@@ -96,8 +97,9 @@ jobs:
           git add -A data; [ -d docs ] && git add -A docs || true
           if ! git diff --cached --quiet; then
             git commit -m "Veri: $(date -u +%F)"
-            for i in 1 2 3; do git pull --rebase -X theirs && git push && break; git rebase --abort 2>/dev/null; sleep 5; done
+            for i in 1 2 3 4 5 6; do git pull --rebase -X theirs && git push && break; git rebase --abort 2>/dev/null; sleep $((i * 15)); done
           fi
+          true  # GitHub tarafındaki geçici bir push hatası sonraki oturumun başlamasını engellemesin
 
       - name: Sonraki oturumu başlat
         if: always()
@@ -105,5 +107,8 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           if [ -f /tmp/zincir ]; then
-            gh workflow run gol-sinyali.yml --ref main -f mod=run && echo "Sonraki oturum başlatıldı"
+            for i in 1 2 3 4 5 6; do
+              gh workflow run gol-sinyali.yml --ref main -f mod=run && { echo "Sonraki oturum başlatıldı"; break; }
+              sleep $((i * 20))  # GitHub geçici hata (ör. HTTP 500) verirse yeniden dene
+            done
           fi
