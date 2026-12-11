@@ -13282,11 +13282,14 @@
     "dep": "FC BW Linz",
     "lig": "Austria - 2. Liga",
     "etiket": "2.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "2-1"
    }
   ],
-  "sonuc": "bekliyor",
+  "sonuc": "ıska",
   "tg": 2885,
-  "yatti": true
+  "yatti": true,
+  "oran_gercek": 4.27,
+  "kar": -100
  }
 ]
