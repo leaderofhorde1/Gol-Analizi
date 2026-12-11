@@ -921,10 +921,10 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-12-11,1649638,16:00,Jordan - League,Al Buqa'a - Al Hussein,1x2:ev,Ev sahibi,8.5,6.5,0.235,0.105,0.137,ıska,1-1,-100
 2026-12-11,1649638,16:00,Jordan - League,Al Buqa'a - Al Hussein,1x2:x,Beraberlik,4.75,3.8,0.2,0.189,0.235,isabet,1-1,280
 2026-12-11,1628077,17:15,Iraq - Iraqi League,Duhok - Naft Maysan,1x2:dep,Deplasman,4.33,3.2,0.261,0.207,0.281,bekliyor,,
-2026-12-11,1654380,17:00,Algeria - Ligue 2,Hussein Dey - MC Saida,1x2:dep,Deplasman,4.5,3.9,0.133,0.2,0.23,bekliyor,,
-2026-12-11,1654383,17:00,Algeria - Ligue 2,Sidi Benali - Tiaret,1x2:dep,Deplasman,5.0,3.8,0.24,0.18,0.237,bekliyor,,
-2026-12-11,1654384,17:00,Algeria - Ligue 2,WA Tlemcen - Usm El Harrach,1x2:ev,Ev sahibi,3.6,2.45,0.319,0.25,0.367,bekliyor,,
-2026-12-11,1654385,17:00,Algeria - Ligue 2,Blida - RC Kouba,1x2:ev,Ev sahibi,2.38,2.05,0.139,0.378,0.441,bekliyor,,
+2026-12-11,1654380,17:00,Algeria - Ligue 2,Hussein Dey - MC Saida,1x2:dep,Deplasman,4.5,3.9,0.133,0.2,0.23,ıska,2-2,-100
+2026-12-11,1654383,17:00,Algeria - Ligue 2,Sidi Benali - Tiaret,1x2:dep,Deplasman,5.0,3.8,0.24,0.18,0.237,ıska,1-0,-100
+2026-12-11,1654384,17:00,Algeria - Ligue 2,WA Tlemcen - Usm El Harrach,1x2:ev,Ev sahibi,3.6,2.45,0.319,0.25,0.367,ıska,1-2,-100
+2026-12-11,1654385,17:00,Algeria - Ligue 2,Blida - RC Kouba,1x2:ev,Ev sahibi,2.38,2.05,0.139,0.378,0.441,ıska,0-1,-100
 2026-12-11,1651268,18:00,Bahrain - Premier League,Al Najma - Al Ittifaq Maqaba,ou:alt,Alt 2.5,2.1,1.75,0.167,0.447,0.539,bekliyor,,
 2026-12-11,1651268,18:00,Bahrain - Premier League,Al Najma - Al Ittifaq Maqaba,kg:yok,KG Yok,2.1,1.83,0.129,0.443,0.5,bekliyor,,
 2026-12-11,1567980,20:30,Austria - 2. Liga,Admira Wacker - Floridsdorfer AC,kg:yok,KG Yok,2.2,1.91,0.132,0.424,0.485,bekliyor,,
