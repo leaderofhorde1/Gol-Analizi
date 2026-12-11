@@ -937,13 +937,13 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-12-11,1607745,22:00,England - FA WSL,Tottenham Hotspur W - Charlton Athletic W,1x2:dep,Deplasman,21.0,17.0,0.19,0.044,0.055,ıska,1-0,-100
 2026-12-11,1621105,22:00,England - Premier League 2 Division One,Middlesbrough U21 - Leicester City U21,1x2:ev,Ev sahibi,1.83,1.55,0.153,0.489,0.574,ıska,0-4,-100
 2026-12-11,1550236,22:45,Italy - Serie A,Udinese - Frosinone,ou:alt,Alt 2.5,2.62,2.3,0.122,0.364,0.413,bekliyor,,
-2026-12-11,1558701,22:45,Belgium - Jupiler Pro League,Genk - OH Leuven,ou:alt,Alt 2.5,2.6,2.25,0.135,0.363,0.419,bekliyor,,
+2026-12-11,1558701,22:45,Belgium - Jupiler Pro League,Genk - OH Leuven,ou:alt,Alt 2.5,2.6,2.25,0.135,0.363,0.419,isabet,0-2,125
 2026-12-11,1559224,22:00,Belgium - Challenger Pro League,Excelsior Virton - Liège,kg:yok,KG Yok,2.5,2.1,0.16,0.375,0.443,isabet,0-3,110
 2026-12-11,1563324,23:00,England - Championship,Bolton - Wrexham,ou:alt,Alt 2.5,1.91,1.67,0.126,0.5,0.568,bekliyor,,
 2026-12-11,1563324,23:00,England - Championship,Bolton - Wrexham,kg:yok,KG Yok,2.1,1.83,0.129,0.443,0.5,bekliyor,,
 2026-12-11,1571254,23:15,Spain - Primera División RFEF - Group 2,Sant Andreu - Alcorcon,1x2:dep,Deplasman,2.55,2.2,0.137,0.352,0.41,bekliyor,,
 2026-12-11,1596584,22:45,England - Non League Premier - Northern,Curzon Ashton - Cleethorpes Town,ou:alt,Alt 2.5,2.25,1.7,0.244,0.419,0.553,bekliyor,,
 2026-12-11,1596584,22:45,England - Non League Premier - Northern,Curzon Ashton - Cleethorpes Town,1x2:x,Beraberlik,3.7,3.25,0.122,0.242,0.276,bekliyor,,
-2026-12-11,1648815,22:45,Malta - Premier League,Birkirkara - Balzan FC,1x2:dep,Deplasman,3.4,2.8,0.176,0.262,0.318,bekliyor,,
+2026-12-11,1648815,22:45,Malta - Premier League,Birkirkara - Balzan FC,1x2:dep,Deplasman,3.4,2.8,0.176,0.262,0.318,ıska,1-0,-100
 2026-12-11,1650494,22:45,Wales - Welsh Cup,Cardiff MET - Trefelin,1x2:x,Beraberlik,5.75,5.0,0.13,0.156,0.179,bekliyor,,
 2026-12-11,1650494,22:45,Wales - Welsh Cup,Cardiff MET - Trefelin,1x2:dep,Deplasman,11.0,8.5,0.227,0.082,0.105,bekliyor,,

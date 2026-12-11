@@ -13052,7 +13052,8 @@
     "dep": "Linfield",
     "lig": "Northern-Ireland - Premiership",
     "etiket": "3.5 Alt",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "1-1"
    },
    {
     "tur": "alt25",
@@ -13081,11 +13082,14 @@
     "dep": "Balzan FC",
     "lig": "Malta - Premier League",
     "etiket": "2.5 Alt",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "1-0"
    }
   ],
-  "sonuc": "bekliyor",
-  "tg": 2883
+  "sonuc": "isabet",
+  "tg": 2883,
+  "oran_gercek": 3.45,
+  "kar": 245
  },
  {
   "tarih": "2026-12-11",
@@ -13153,7 +13157,8 @@
     "dep": "Odra Opole",
     "lig": "Poland - I Liga",
     "etiket": "KG Var",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "1-2"
    },
    {
     "tur": "ust15",
@@ -13182,11 +13187,14 @@
     "dep": "Pogon Szczecin",
     "lig": "Poland - Ekstraklasa",
     "etiket": "1.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "1-1"
    }
   ],
-  "sonuc": "bekliyor",
-  "tg": 2884
+  "sonuc": "isabet",
+  "tg": 2884,
+  "oran_gercek": 3.51,
+  "kar": 251
  },
  {
   "tarih": "2026-12-11",
