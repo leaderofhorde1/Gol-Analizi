@@ -12595,7 +12595,9 @@
     "dep": "Ironi Tiberias",
     "lig": "Israel - Ligat Ha'al",
     "etiket": "3.5 Alt",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "3-3",
+    "neden": "En fazla 3 gol olmalıydı, maçta 6 gol oldu (3-3). Gol dakikaları: 29' Hapoel Petah Tikva, 36' Hapoel Petah Tikva, 48' Hapoel Petah Tikva, 61' Ironi Tiberias, 73' Ironi Tiberias, 82' Ironi Tiberias. Bahsi kaybettiren 4. gol 61. dakikada geldi."
    },
    {
     "tur": "alt25",
@@ -12657,7 +12659,8 @@
    }
   ],
   "sonuc": "bekliyor",
-  "tg": 2867
+  "tg": 2867,
+  "yatti": true
  },
  {
   "tarih": "2026-12-11",
@@ -12851,12 +12854,16 @@
     "dep": "Maccabi Nujeidat Ahmed",
     "lig": "Israel - Liga Alef",
     "etiket": "2.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "0-0",
+    "neden": "3 gol gerekiyordu, maçta 0 gol oldu (0-0). Şutlar 0-0, isabetli 0-0."
    }
   ],
-  "sonuc": "bekliyor",
+  "sonuc": "ıska",
   "tg": 2869,
-  "yatti": true
+  "yatti": true,
+  "oran_gercek": 4.08,
+  "kar": -100
  },
  {
   "tarih": "2026-12-11",
