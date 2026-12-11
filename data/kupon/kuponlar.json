@@ -12729,7 +12729,9 @@
     "dep": "Fortuna Düsseldorf",
     "lig": "Germany - 3. Liga",
     "etiket": "KG Var",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "1-0",
+    "neden": "Fortuna Düsseldorf gol atamadı (1-0). Şutlar 16-8, isabetli 4-2."
    },
    {
     "tur": "ust15",
@@ -12759,7 +12761,8 @@
    }
   ],
   "sonuc": "bekliyor",
-  "tg": 2868
+  "tg": 2868,
+  "yatti": true
  },
  {
   "tarih": "2026-12-11",
