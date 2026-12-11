@@ -12495,7 +12495,9 @@
     "dep": "VVV Venlo",
     "lig": "Netherlands - Eerste Divisie",
     "etiket": "Korner 10.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "6-2, 7 korner",
+    "neden": "En az 11 korner gerekiyordu, 7 korner oldu (Almere City FC 5, VVV Venlo 2)."
    },
    {
     "tur": "korner",
@@ -12524,7 +12526,9 @@
     "dep": "FC Volendam",
     "lig": "Netherlands - Eerste Divisie",
     "etiket": "Korner 10.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "4-0, 9 korner",
+    "neden": "En az 11 korner gerekiyordu, 9 korner oldu (Heracles 5, FC Volendam 4)."
    },
    {
     "tur": "korner",
@@ -12557,7 +12561,8 @@
    }
   ],
   "sonuc": "bekliyor",
-  "tg": 2866
+  "tg": 2866,
+  "yatti": true
  },
  {
   "tarih": "2026-12-11",
@@ -12757,12 +12762,15 @@
     "dep": "Liège",
     "lig": "Belgium - Challenger Pro League",
     "etiket": "1.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "0-3"
    }
   ],
-  "sonuc": "bekliyor",
+  "sonuc": "ıska",
   "tg": 2868,
-  "yatti": true
+  "yatti": true,
+  "oran_gercek": 2.3,
+  "kar": -100
  },
  {
   "tarih": "2026-12-11",
@@ -13239,7 +13247,9 @@
     "dep": "Dijon",
     "lig": "France - Ligue 2",
     "etiket": "2.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "0-1",
+    "neden": "3 gol gerekiyordu, maçta 1 gol oldu (0-1). Şutlar 8-7, isabetli 3-3, xG 0.5-0.9."
    },
    {
     "tur": "ust25",
@@ -13272,6 +13282,7 @@
    }
   ],
   "sonuc": "bekliyor",
-  "tg": 2885
+  "tg": 2885,
+  "yatti": true
  }
 ]
