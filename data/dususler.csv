@@ -930,7 +930,7 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-12-11,1567980,20:30,Austria - 2. Liga,Admira Wacker - Floridsdorfer AC,kg:yok,KG Yok,2.2,1.91,0.132,0.424,0.485,bekliyor,,
 2026-12-11,1603103,17:50,Saudi-Arabia - Pro League,Al Kholood - Al-Hilal Saudi FC,ou:alt,Alt 2.5,3.1,2.7,0.129,0.305,0.348,ıska,2-2,-100
 2026-12-11,1611450,20:00,Algeria - Ligue 1,USM Alger - MC Oran,1x2:ev,Ev sahibi,1.85,1.57,0.151,0.486,0.572,bekliyor,,
-2026-12-11,1649639,19:00,Jordan - League,Al Wihdat - Al Salt,1x2:dep,Deplasman,3.8,3.2,0.158,0.235,0.28,bekliyor,,
+2026-12-11,1649639,19:00,Jordan - League,Al Wihdat - Al Salt,1x2:dep,Deplasman,3.8,3.2,0.158,0.235,0.28,isabet,0-1,220
 2026-12-11,1565334,21:00,Romania - Liga I,Universitatea Cluj - CFR 1907 Cluj,1x2:dep,Deplasman,5.5,4.33,0.213,0.166,0.205,bekliyor,,
 2026-12-11,1571252,21:00,Spain - Primera División RFEF - Group 2,Rayo Majadahonda - Huesca,1x2:ev,Ev sahibi,2.45,2.05,0.163,0.367,0.436,bekliyor,,
 2026-12-11,1552553,22:00,France - Ligue 2,Nancy - Clermont Foot,kg:yok,KG Yok,1.8,1.57,0.128,0.515,0.589,bekliyor,,
