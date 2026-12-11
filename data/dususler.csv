@@ -933,9 +933,9 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-12-11,1649639,19:00,Jordan - League,Al Wihdat - Al Salt,1x2:dep,Deplasman,3.8,3.2,0.158,0.235,0.28,isabet,0-1,220
 2026-12-11,1565334,21:00,Romania - Liga I,Universitatea Cluj - CFR 1907 Cluj,1x2:dep,Deplasman,5.5,4.33,0.213,0.166,0.205,ıska,2-0,-100
 2026-12-11,1571252,21:00,Spain - Primera División RFEF - Group 2,Rayo Majadahonda - Huesca,1x2:ev,Ev sahibi,2.45,2.05,0.163,0.367,0.436,isabet,2-0,105
-2026-12-11,1552553,22:00,France - Ligue 2,Nancy - Clermont Foot,kg:yok,KG Yok,1.8,1.57,0.128,0.515,0.589,bekliyor,,
+2026-12-11,1552553,22:00,France - Ligue 2,Nancy - Clermont Foot,kg:yok,KG Yok,1.8,1.57,0.128,0.515,0.589,ıska,1-1,-100
 2026-12-11,1607745,22:00,England - FA WSL,Tottenham Hotspur W - Charlton Athletic W,1x2:dep,Deplasman,21.0,17.0,0.19,0.044,0.055,ıska,1-0,-100
-2026-12-11,1621105,22:00,England - Premier League 2 Division One,Middlesbrough U21 - Leicester City U21,1x2:ev,Ev sahibi,1.83,1.55,0.153,0.489,0.574,bekliyor,,
+2026-12-11,1621105,22:00,England - Premier League 2 Division One,Middlesbrough U21 - Leicester City U21,1x2:ev,Ev sahibi,1.83,1.55,0.153,0.489,0.574,ıska,0-4,-100
 2026-12-11,1550236,22:45,Italy - Serie A,Udinese - Frosinone,ou:alt,Alt 2.5,2.62,2.3,0.122,0.364,0.413,bekliyor,,
 2026-12-11,1558701,22:45,Belgium - Jupiler Pro League,Genk - OH Leuven,ou:alt,Alt 2.5,2.6,2.25,0.135,0.363,0.419,bekliyor,,
 2026-12-11,1559224,22:00,Belgium - Challenger Pro League,Excelsior Virton - Liège,kg:yok,KG Yok,2.5,2.1,0.16,0.375,0.443,isabet,0-3,110

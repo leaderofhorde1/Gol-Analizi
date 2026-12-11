@@ -12557,12 +12557,16 @@
     "dep": "Waalwijk",
     "lig": "Netherlands - Eerste Divisie",
     "etiket": "Korner 9.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "1-2, 9 korner",
+    "neden": "En az 10 korner gerekiyordu, 9 korner oldu (Jong Utrecht 4, Waalwijk 5)."
    }
   ],
-  "sonuc": "bekliyor",
+  "sonuc": "ıska",
   "tg": 2866,
-  "yatti": true
+  "yatti": true,
+  "oran_gercek": 5.18,
+  "kar": -100
  },
  {
   "tarih": "2026-12-11",
