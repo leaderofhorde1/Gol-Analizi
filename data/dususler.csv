@@ -960,20 +960,20 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-12-12,1633958,14:00,Vietnam - V.League 1,Hai Phong - Bắc Ninh,1x2:dep,Deplasman,3.75,3.25,0.133,0.239,0.276,ıska,3-1,-100
 2026-12-12,1635040,14:00,Vietnam - V.League 2,Xuan Thien Phu Tho - Dong Thap,1x2:ev,Ev sahibi,2.45,2.15,0.122,0.368,0.42,isabet,2-0,115
 2026-12-12,1655907,14:00,World - Friendlies Clubs,Lahti - Reipas,1x2:dep,Deplasman,51.0,41.0,0.196,0.019,0.023,ıska,3-0,-100
-2026-12-12,1622872,15:00,Indonesia - Liga 1,Persija - Bali United,1x2:ev,Ev sahibi,1.6,1.38,0.138,0.558,0.642,bekliyor,,
-2026-12-12,1637747,15:00,Indonesia - Liga 2,Sumsel United - Bekasi City,ou:ust,Üst 2.5,2.0,1.75,0.125,0.474,0.539,bekliyor,,
-2026-12-12,1637747,15:00,Indonesia - Liga 2,Sumsel United - Bekasi City,1x2:ev,Ev sahibi,2.2,1.8,0.182,0.408,0.498,bekliyor,,
-2026-12-12,1637748,15:00,Indonesia - Liga 2,Tornado Pekanbaru - RANS Nusantara,1x2:ev,Ev sahibi,1.62,1.42,0.123,0.556,0.635,bekliyor,,
-2026-12-12,1648059,15:00,Georgia - David Kipiani Cup,Gagra - Dinamo Batumi,ou:alt,Alt 2.5,3.0,2.35,0.217,0.312,0.401,bekliyor,,
-2026-12-12,1648059,15:00,Georgia - David Kipiani Cup,Gagra - Dinamo Batumi,1x2:x,Beraberlik,4.75,4.0,0.158,0.194,0.227,bekliyor,,
-2026-12-12,1648059,15:00,Georgia - David Kipiani Cup,Gagra - Dinamo Batumi,kg:yok,KG Yok,2.5,2.1,0.16,0.375,0.443,bekliyor,,
+2026-12-12,1622872,15:00,Indonesia - Liga 1,Persija - Bali United,1x2:ev,Ev sahibi,1.6,1.38,0.138,0.558,0.642,isabet,3-0,38
+2026-12-12,1637747,15:00,Indonesia - Liga 2,Sumsel United - Bekasi City,ou:ust,Üst 2.5,2.0,1.75,0.125,0.474,0.539,ıska,2-0,-100
+2026-12-12,1637747,15:00,Indonesia - Liga 2,Sumsel United - Bekasi City,1x2:ev,Ev sahibi,2.2,1.8,0.182,0.408,0.498,isabet,2-0,80
+2026-12-12,1637748,15:00,Indonesia - Liga 2,Tornado Pekanbaru - RANS Nusantara,1x2:ev,Ev sahibi,1.62,1.42,0.123,0.556,0.635,isabet,4-2,42
+2026-12-12,1648059,15:00,Georgia - David Kipiani Cup,Gagra - Dinamo Batumi,ou:alt,Alt 2.5,3.0,2.35,0.217,0.312,0.401,ıska,1-3,-100
+2026-12-12,1648059,15:00,Georgia - David Kipiani Cup,Gagra - Dinamo Batumi,1x2:x,Beraberlik,4.75,4.0,0.158,0.194,0.227,ıska,1-3,-100
+2026-12-12,1648059,15:00,Georgia - David Kipiani Cup,Gagra - Dinamo Batumi,kg:yok,KG Yok,2.5,2.1,0.16,0.375,0.443,ıska,1-3,-100
 2026-12-12,1574805,16:45,France - Ligue 3,Bastia - Valenciennes,1x2:dep,Deplasman,2.9,2.5,0.138,0.31,0.359,bekliyor,,
 2026-12-12,1584111,16:00,Germany - 3. Liga,Havelse - Hoffenheim II,1x2:ev,Ev sahibi,5.5,4.5,0.182,0.166,0.202,bekliyor,,
 2026-12-12,1607484,16:00,Tunisia - Ligue 1,Club Africain - Jeunesse Sportive Omrane,1x2:x,Beraberlik,4.33,3.7,0.145,0.207,0.241,bekliyor,,
 2026-12-12,1607484,16:00,Tunisia - Ligue 1,Club Africain - Jeunesse Sportive Omrane,1x2:dep,Deplasman,12.0,10.0,0.167,0.075,0.089,bekliyor,,
 2026-12-12,1618530,16:30,Netherlands - Derde Divisie,Staphorst - Hoogeveen,1x2:ev,Ev sahibi,2.7,2.25,0.167,0.332,0.401,bekliyor,,
 2026-12-12,1642670,16:00,Greece - Gamma Ethniki - Group 9,Saronikos Anavyssou - Ilisiakos,1x2:dep,Deplasman,1.6,1.4,0.125,0.563,0.639,bekliyor,,
-2026-12-12,1653818,15:00,Kosovo - Superliga,Ballkani - Llapi,1x2:dep,Deplasman,4.75,4.1,0.137,0.189,0.22,bekliyor,,
+2026-12-12,1653818,15:00,Kosovo - Superliga,Ballkani - Llapi,1x2:dep,Deplasman,4.75,4.1,0.137,0.189,0.22,ıska,4-0,-100
 2026-12-12,1654390,16:00,Algeria - Ligue 2,NC Magra - Nrb Beni Oulbene,1x2:dep,Deplasman,12.0,6.5,0.458,0.075,0.137,bekliyor,,
 2026-12-12,1575250,17:30,Germany - Bundesliga,Borussia Dortmund - FC Augsburg,1x2:dep,Deplasman,5.25,4.33,0.175,0.181,0.22,bekliyor,,
 2026-12-12,1603100,17:25,Saudi-Arabia - Pro League,Al-Ettifaq - Al-Hazm,1x2:dep,Deplasman,3.6,3.0,0.167,0.253,0.303,bekliyor,,
@@ -1043,3 +1043,6 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-12-12,1613750,19:00,Spain - Tercera División RFEF - Group 4,Erandio - Durango,1x2:dep,Deplasman,2.9,2.25,0.224,0.307,0.396,bekliyor,,
 2026-12-12,1615896,19:00,Spain - Tercera División RFEF - Group 11,Platges Calvià - Porreres,ou:alt,Alt 2.5,1.85,1.6,0.135,0.513,0.59,bekliyor,,
 2026-12-12,1623184,19:00,Andorra - 1a Divisió,Ordino - Ranger's,1x2:ev,Ev sahibi,5.5,4.5,0.182,0.163,0.198,bekliyor,,
+2026-12-12,1600020,20:00,France - National 2 - Group C,Rumilly Vallières - Toulon,1x2:ev,Ev sahibi,1.75,1.5,0.143,0.512,0.595,bekliyor,,
+2026-12-12,1648816,19:30,Malta - Premier League,Birzebbuga - Zabbar St. Patrick,1x2:dep,Deplasman,2.05,1.8,0.122,0.438,0.501,bekliyor,,
+2026-12-12,1619367,18:20,Saudi-Arabia - Premier League Women,Al Ittihad W - Al Hilal W,1x2:dep,Deplasman,2.5,1.91,0.236,0.359,0.471,bekliyor,,
