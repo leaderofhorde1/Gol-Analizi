@@ -991,9 +991,9 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-12-12,1557833,18:00,Scotland - League Two,Stranraer - Forfar Athletic,ou:alt,Alt 2.5,2.3,2.0,0.13,0.41,0.474,iptal,,0
 2026-12-12,1564454,18:00,England - League One,Huddersfield - Leyton Orient,ou:alt,Alt 2.5,2.4,2.1,0.125,0.389,0.447,isabet,1-0,110
 2026-12-12,1564961,18:00,Northern-Ireland - Championship,Loughgall - H&W Welders,1x2:ev,Ev sahibi,2.6,2.1,0.192,0.345,0.426,bekliyor,,
-2026-12-12,1570492,18:15,Spain - La Liga,Villarreal - Rayo Vallecano,1x2:dep,Deplasman,5.25,4.5,0.143,0.18,0.209,bekliyor,,
+2026-12-12,1570492,18:15,Spain - La Liga,Villarreal - Rayo Vallecano,1x2:dep,Deplasman,5.25,4.5,0.143,0.18,0.209,ıska,2-0,-100
 2026-12-12,1570875,18:30,Spain - Primera División RFEF - Group 1,Zamora - Barakaldo,1x2:dep,Deplasman,6.25,4.5,0.28,0.143,0.198,iptal,,0
-2026-12-12,1572157,18:30,Spain - Segunda División RFEF - Group 1,Atlético Astorga - Coruxo,1x2:ev,Ev sahibi,3.0,2.62,0.127,0.3,0.341,bekliyor,,
+2026-12-12,1572157,18:30,Spain - Segunda División RFEF - Group 1,Atlético Astorga - Coruxo,1x2:ev,Ev sahibi,3.0,2.62,0.127,0.3,0.341,ıska,1-1,-100
 2026-12-12,1588467,18:00,England - National League - South,Hemel Hempstead Town - Braintree,1x2:ev,Ev sahibi,2.0,1.75,0.125,0.45,0.508,ıska,0-0,-100
 2026-12-12,1590115,18:00,Albania - Superliga,AF Elbasani - Skenderbeu Korce,1x2:dep,Deplasman,3.6,2.9,0.194,0.249,0.31,isabet,0-1,190
 2026-12-12,1596120,18:00,England - Non League Premier - Isthmian,Whitehawk - Enfield Town,ou:alt,Alt 2.5,3.0,2.62,0.127,0.312,0.355,isabet,0-1,162
@@ -1005,7 +1005,7 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-12-12,1650451,18:00,England - FA Trophy,Aldershot Town - Solihull Moors,1x2:dep,Deplasman,2.9,2.5,0.138,0.31,0.359,ıska,2-1,-100
 2026-12-12,1650453,18:00,England - FA Trophy,Barrow - Avro,1x2:dep,Deplasman,6.5,4.75,0.269,0.14,0.193,ıska,2-1,-100
 2026-12-12,1650454,18:00,England - FA Trophy,Boreham Wood - Salisbury,1x2:dep,Deplasman,7.0,5.5,0.214,0.128,0.164,ıska,5-1,-100
-2026-12-12,1650455,18:00,England - FA Trophy,Boston United - Marine,1x2:dep,Deplasman,4.0,3.3,0.175,0.224,0.27,bekliyor,,
+2026-12-12,1650455,18:00,England - FA Trophy,Boston United - Marine,1x2:dep,Deplasman,4.0,3.3,0.175,0.224,0.27,ıska,2-2,-100
 2026-12-12,1650456,18:00,England - FA Trophy,Bridlington Town - South Shields,ou:alt,Alt 2.5,3.25,2.75,0.154,0.29,0.337,ıska,2-1,-100
 2026-12-12,1650456,18:00,England - FA Trophy,Bridlington Town - South Shields,1x2:ev,Ev sahibi,9.0,6.5,0.278,0.101,0.139,isabet,2-1,550
 2026-12-12,1650456,18:00,England - FA Trophy,Bridlington Town - South Shields,1x2:x,Beraberlik,6.25,5.5,0.12,0.145,0.165,ıska,2-1,-100
@@ -1020,11 +1020,11 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-12-12,1650469,18:00,England - FA Trophy,Merthyr Town - Woking,1x2:ev,Ev sahibi,3.4,2.75,0.191,0.264,0.326,isabet,4-3,175
 2026-12-12,1650470,18:00,England - FA Trophy,Morecambe - Tamworth,1x2:ev,Ev sahibi,2.35,2.05,0.128,0.382,0.438,isabet,4-1,105
 2026-12-12,1650473,18:00,England - FA Trophy,Scunthorpe - Hebburn Town,1x2:dep,Deplasman,5.0,3.9,0.22,0.18,0.233,ıska,4-2,-100
-2026-12-12,1650474,18:00,England - FA Trophy,Slough Town - Billericay Town,1x2:dep,Deplasman,2.0,1.55,0.225,0.449,0.581,bekliyor,,
+2026-12-12,1650474,18:00,England - FA Trophy,Slough Town - Billericay Town,1x2:dep,Deplasman,2.0,1.55,0.225,0.449,0.581,ıska,2-2,-100
 2026-12-12,1650475,18:00,England - FA Trophy,Southend - Dartford,1x2:x,Beraberlik,7.0,6.0,0.143,0.131,0.153,ıska,1-0,-100
 2026-12-12,1650475,18:00,England - FA Trophy,Southend - Dartford,1x2:dep,Deplasman,8.5,7.0,0.176,0.108,0.131,ıska,1-0,-100
 2026-12-12,1650477,18:00,England - FA Trophy,Tonbridge Angels - Yeovil Town,1x2:ev,Ev sahibi,3.4,2.62,0.229,0.265,0.34,isabet,1-0,162
-2026-12-12,1650478,18:00,England - FA Trophy,Truro City - Walton & Hersham,1x2:dep,Deplasman,9.5,8.0,0.158,0.094,0.114,bekliyor,,
+2026-12-12,1650478,18:00,England - FA Trophy,Truro City - Walton & Hersham,1x2:dep,Deplasman,9.5,8.0,0.158,0.094,0.114,ıska,0-0,-100
 2026-12-12,1650479,18:00,England - FA Trophy,Weston-super-Mare - Ebbsfleet United,1x2:ev,Ev sahibi,4.1,2.35,0.427,0.22,0.383,ıska,0-1,-100
 2026-12-12,1650480,18:00,England - FA Trophy,Weymouth - Uxbridge,1x2:ev,Ev sahibi,2.9,2.0,0.31,0.309,0.448,isabet,3-1,100
 2026-12-12,1654389,16:00,Algeria - Ligue 2,JSM Skikda - JS Jijel,1x2:dep,Deplasman,7.5,6.25,0.167,0.12,0.144,ıska,0-0,-100
