@@ -451,6 +451,6 @@ Düşen oran o sonucun gerçekleşmesi demek; piyasa = uyarı anındaki adil iht
 **Kötü lig filtresi** (son 45 günde ≥12 adayda %10'dan fazla zarar eden lig): elenecek 8 sinyal → 3/8 tuttu, -209 TL (%-26); kalanlar → 20/35 tuttu, +168 TL (%+5).
 **Maç öncesi oran hareketi**: piyasa sabahtan bizim yöne kaymış → 1/3 tuttu, -133 TL (%-44); ters yöne → 0/1 tuttu, -100 TL (%-100); belirgin hareket yok → 7/17 tuttu, -437 TL (%-26).
 **Claude taklidi**: Claude'un yanıt verdiği 1 gol adayında taklit model 1 kez aynı kararı verdi (%100).
-**İlk yarı korner (deneme)**: 19 aday, 13 tuttu (piyasa ~9.6 bekliyordu), 100 TL ile +485 TL.
+**İlk yarı korner (deneme)**: 20 aday, 13 tuttu (piyasa ~10.1 bekliyordu), 100 TL ile +385 TL.
 
 Bir deneme 2–3 hafta boyunca kârlı kalırsa gerçek sinyallere eklenmesi önerilir.
