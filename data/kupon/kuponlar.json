@@ -13560,7 +13560,8 @@
     "dep": "Samsunspor",
     "lig": "Turkey - Süper Lig",
     "etiket": "2.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "1-2"
    },
    {
     "tur": "ust25",
@@ -13594,5 +13595,390 @@
   ],
   "sonuc": "bekliyor",
   "tg": 2950
+ },
+ {
+  "tarih": "2026-12-12",
+  "id": "2026-12-12-alt-18",
+  "parti": 18,
+  "tur": "alt",
+  "baslik": "🧊 Alt kuponu (akşam)",
+  "oran": 3.16,
+  "p_piyasa": 0.262,
+  "bacaklar": [
+   {
+    "tur": "alt25",
+    "oran": 1.65,
+    "p": 0.5714285714285715,
+    "cizgi": 2.5,
+    "form_ev": [
+     10,
+     10
+    ],
+    "form_dep": [
+     7,
+     10
+    ],
+    "oran_form": 0.85,
+    "h2h": [
+     2,
+     2
+    ],
+    "sira_puan": 0.45,
+    "fixture_id": "1632575",
+    "saat": "19:30",
+    "ts": 1797093000,
+    "mac": "AS Kigali - Rayon Sports",
+    "ev": "AS Kigali",
+    "dep": "Rayon Sports",
+    "lig": "Rwanda - National Soccer League",
+    "etiket": "2.5 Alt",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "alt35",
+    "oran": 1.33,
+    "p": 0.7096069868995633,
+    "cizgi": 3.5,
+    "form_ev": [
+     8,
+     10
+    ],
+    "form_dep": [
+     9,
+     10
+    ],
+    "oran_form": 0.85,
+    "h2h": null,
+    "sira_puan": 0.3533,
+    "fixture_id": "1570873",
+    "saat": "20:45",
+    "ts": 1797097500,
+    "mac": "Real Unión - Pontevedra",
+    "ev": "Real Unión",
+    "dep": "Pontevedra",
+    "lig": "Spain - Primera División RFEF - Group 1",
+    "etiket": "3.5 Alt",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "alt35",
+    "oran": 1.44,
+    "p": 0.645320197044335,
+    "cizgi": 3.5,
+    "form_ev": [
+     8,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.8,
+    "h2h": [
+     1,
+     1
+    ],
+    "sira_puan": 0.3483,
+    "fixture_id": "1565331",
+    "saat": "21:00",
+    "ts": 1797098400,
+    "mac": "FCSB - Sepsi OSK Sfantu Gheorghe",
+    "ev": "FCSB",
+    "dep": "Sepsi OSK Sfantu Gheorghe",
+    "lig": "Romania - Liga I",
+    "etiket": "3.5 Alt",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": 3005
+ },
+ {
+  "tarih": "2026-12-12",
+  "id": "2026-12-12-gol-18",
+  "parti": 18,
+  "tur": "gol",
+  "baslik": "🎯 Gol kuponu (akşam)",
+  "oran": 4.09,
+  "p_piyasa": 0.192,
+  "bacaklar": [
+   {
+    "tur": "ust15",
+    "oran": 1.22,
+    "p": 0.7662835249042146,
+    "cizgi": 1.5,
+    "form_ev": [
+     9,
+     10
+    ],
+    "form_dep": [
+     10,
+     10
+    ],
+    "oran_form": 0.95,
+    "h2h": [
+     2,
+     2
+    ],
+    "sira_puan": 0.4136,
+    "fixture_id": "1601654",
+    "saat": "19:15",
+    "ts": 1797092100,
+    "mac": "Cesena - Palermo",
+    "ev": "Cesena",
+    "dep": "Palermo",
+    "lig": "Italy - Serie B",
+    "etiket": "1.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "kg",
+    "oran": 1.83,
+    "p": 0.5,
+    "cizgi": null,
+    "form_ev": [
+     7,
+     8
+    ],
+    "form_dep": [
+     7,
+     9
+    ],
+    "oran_form": 0.8235294117647058,
+    "h2h": [
+     2,
+     2
+    ],
+    "sira_puan": 0.4735,
+    "fixture_id": "1651756",
+    "saat": "21:00",
+    "ts": 1797098400,
+    "mac": "Difaa EL Jadida - Hassania Agadir",
+    "ev": "Difaa EL Jadida",
+    "dep": "Hassania Agadir",
+    "lig": "Morocco - Botola Pro",
+    "etiket": "KG Var",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "kg",
+    "oran": 1.83,
+    "p": 0.5,
+    "cizgi": null,
+    "form_ev": [
+     7,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.75,
+    "h2h": null,
+    "sira_puan": 0.4,
+    "fixture_id": "1573664",
+    "saat": "22:30",
+    "ts": 1797103800,
+    "mac": "Deportivo Alavés W - Real Madrid W",
+    "ev": "Deportivo Alavés W",
+    "dep": "Real Madrid W",
+    "lig": "Spain - Primera División Femenina",
+    "etiket": "KG Var",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": null
+ },
+ {
+  "tarih": "2026-12-12",
+  "id": "2026-12-12-ust-18",
+  "parti": 18,
+  "tur": "ust",
+  "baslik": "⚽ Üst kuponu (akşam)",
+  "oran": 5.37,
+  "p_piyasa": 0.158,
+  "bacaklar": [
+   {
+    "tur": "ust25",
+    "oran": 1.85,
+    "p": 0.513157894736842,
+    "cizgi": 2.5,
+    "form_ev": [
+     9,
+     10
+    ],
+    "form_dep": [
+     7,
+     10
+    ],
+    "oran_form": 0.8,
+    "h2h": null,
+    "sira_puan": 0.4408,
+    "fixture_id": "1613751",
+    "saat": "19:00",
+    "ts": 1797091200,
+    "mac": "Leioa - Beasain",
+    "ev": "Leioa",
+    "dep": "Beasain",
+    "lig": "Spain - Tercera División RFEF - Group 4",
+    "etiket": "2.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust25",
+    "oran": 1.57,
+    "p": 0.5994897959183673,
+    "cizgi": 2.5,
+    "form_ev": [
+     10,
+     10
+    ],
+    "form_dep": [
+     7,
+     10
+    ],
+    "oran_form": 0.85,
+    "h2h": [
+     0,
+     1
+    ],
+    "sira_puan": 0.4304,
+    "fixture_id": "1656692",
+    "saat": "19:00",
+    "ts": 1797091200,
+    "mac": "Remo U20 - Paysandu PA U20",
+    "ev": "Remo U20",
+    "dep": "Paysandu PA U20",
+    "lig": "Brazil - Paraense U20",
+    "etiket": "2.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust25",
+    "oran": 1.85,
+    "p": 0.513157894736842,
+    "cizgi": 2.5,
+    "form_ev": [
+     9,
+     10
+    ],
+    "form_dep": [
+     6,
+     10
+    ],
+    "oran_form": 0.75,
+    "h2h": null,
+    "sira_puan": 0.3908,
+    "fixture_id": "1570067",
+    "saat": "20:30",
+    "ts": 1797096600,
+    "mac": "Oviedo - Real Sociedad II",
+    "ev": "Oviedo",
+    "dep": "Real Sociedad II",
+    "lig": "Spain - Segunda División",
+    "etiket": "2.5 Üst",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": null
+ },
+ {
+  "tarih": "2026-12-12",
+  "id": "2026-12-12-karisik-18",
+  "parti": 18,
+  "tur": "karisik",
+  "baslik": "🎲 Karışık kupon (akşam)",
+  "oran": 3.32,
+  "p_piyasa": 0.247,
+  "bacaklar": [
+   {
+    "tur": "ust15",
+    "oran": 1.28,
+    "p": 0.7322175732217574,
+    "cizgi": 1.5,
+    "form_ev": [
+     9,
+     10
+    ],
+    "form_dep": [
+     9,
+     10
+    ],
+    "oran_form": 0.9,
+    "h2h": [
+     4,
+     5
+    ],
+    "sira_puan": 0.3874,
+    "fixture_id": "1561989",
+    "saat": "19:00",
+    "ts": 1797091200,
+    "mac": "WSG Wattens - SCR Altach",
+    "ev": "WSG Wattens",
+    "dep": "SCR Altach",
+    "lig": "Austria - Bundesliga",
+    "etiket": "1.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "kg",
+    "oran": 1.8,
+    "p": 0.5148247978436657,
+    "cizgi": null,
+    "form_ev": [
+     8,
+     10
+    ],
+    "form_dep": [
+     7,
+     10
+    ],
+    "oran_form": 0.75,
+    "h2h": null,
+    "sira_puan": 0.3896,
+    "fixture_id": "1576562",
+    "saat": "21:00",
+    "ts": 1797098400,
+    "mac": "Lusitânia Lourosa - Tondela",
+    "ev": "Lusitânia Lourosa",
+    "dep": "Tondela",
+    "lig": "Portugal - Segunda Liga",
+    "etiket": "KG Var",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "alt35",
+    "oran": 1.44,
+    "p": 0.6563245823389022,
+    "cizgi": 3.5,
+    "form_ev": [
+     8,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.8,
+    "h2h": [
+     2,
+     2
+    ],
+    "sira_puan": 0.3406,
+    "fixture_id": "1550229",
+    "saat": "22:45",
+    "ts": 1797104700,
+    "mac": "Como - Bologna",
+    "ev": "Como",
+    "dep": "Bologna",
+    "lig": "Italy - Serie A",
+    "etiket": "3.5 Alt",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": null
  }
 ]

@@ -968,13 +968,13 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-12-12,1648059,15:00,Georgia - David Kipiani Cup,Gagra - Dinamo Batumi,1x2:x,Beraberlik,4.75,4.0,0.158,0.194,0.227,ıska,1-3,-100
 2026-12-12,1648059,15:00,Georgia - David Kipiani Cup,Gagra - Dinamo Batumi,kg:yok,KG Yok,2.5,2.1,0.16,0.375,0.443,ıska,1-3,-100
 2026-12-12,1574805,16:45,France - Ligue 3,Bastia - Valenciennes,1x2:dep,Deplasman,2.9,2.5,0.138,0.31,0.359,bekliyor,,
-2026-12-12,1584111,16:00,Germany - 3. Liga,Havelse - Hoffenheim II,1x2:ev,Ev sahibi,5.5,4.5,0.182,0.166,0.202,bekliyor,,
-2026-12-12,1607484,16:00,Tunisia - Ligue 1,Club Africain - Jeunesse Sportive Omrane,1x2:x,Beraberlik,4.33,3.7,0.145,0.207,0.241,bekliyor,,
-2026-12-12,1607484,16:00,Tunisia - Ligue 1,Club Africain - Jeunesse Sportive Omrane,1x2:dep,Deplasman,12.0,10.0,0.167,0.075,0.089,bekliyor,,
+2026-12-12,1584111,16:00,Germany - 3. Liga,Havelse - Hoffenheim II,1x2:ev,Ev sahibi,5.5,4.5,0.182,0.166,0.202,isabet,1-0,350
+2026-12-12,1607484,16:00,Tunisia - Ligue 1,Club Africain - Jeunesse Sportive Omrane,1x2:x,Beraberlik,4.33,3.7,0.145,0.207,0.241,ıska,2-0,-100
+2026-12-12,1607484,16:00,Tunisia - Ligue 1,Club Africain - Jeunesse Sportive Omrane,1x2:dep,Deplasman,12.0,10.0,0.167,0.075,0.089,ıska,2-0,-100
 2026-12-12,1618530,16:30,Netherlands - Derde Divisie,Staphorst - Hoogeveen,1x2:ev,Ev sahibi,2.7,2.25,0.167,0.332,0.401,bekliyor,,
 2026-12-12,1642670,16:00,Greece - Gamma Ethniki - Group 9,Saronikos Anavyssou - Ilisiakos,1x2:dep,Deplasman,1.6,1.4,0.125,0.563,0.639,bekliyor,,
 2026-12-12,1653818,15:00,Kosovo - Superliga,Ballkani - Llapi,1x2:dep,Deplasman,4.75,4.1,0.137,0.189,0.22,ıska,4-0,-100
-2026-12-12,1654390,16:00,Algeria - Ligue 2,NC Magra - Nrb Beni Oulbene,1x2:dep,Deplasman,12.0,6.5,0.458,0.075,0.137,bekliyor,,
+2026-12-12,1654390,16:00,Algeria - Ligue 2,NC Magra - Nrb Beni Oulbene,1x2:dep,Deplasman,12.0,6.5,0.458,0.075,0.137,ıska,1-1,-100
 2026-12-12,1575250,17:30,Germany - Bundesliga,Borussia Dortmund - FC Augsburg,1x2:dep,Deplasman,5.25,4.33,0.175,0.181,0.22,bekliyor,,
 2026-12-12,1603100,17:25,Saudi-Arabia - Pro League,Al-Ettifaq - Al-Hazm,1x2:dep,Deplasman,3.6,3.0,0.167,0.253,0.303,bekliyor,,
 2026-12-12,1622677,17:20,Kuwait - Premier League,Al Shabab - Al Arabi,ou:ust,Üst 2.5,1.67,1.44,0.138,0.563,0.645,bekliyor,,
@@ -986,7 +986,7 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-12-12,1648144,17:00,San-Marino - Campionato,Pennarossa - Virtus,1x2:ev,Ev sahibi,7.5,5.75,0.233,0.12,0.157,bekliyor,,
 2026-12-12,1648211,17:30,Bulgaria - Cup,Cherno More Varna - Lokomotiv Plovdiv,1x2:x,Beraberlik,6.5,5.25,0.192,0.143,0.177,bekliyor,,
 2026-12-12,1648211,17:30,Bulgaria - Cup,Cherno More Varna - Lokomotiv Plovdiv,1x2:dep,Deplasman,13.0,10.0,0.231,0.071,0.093,bekliyor,,
-2026-12-12,1649640,16:00,Jordan - League,Al Arabi - Al Ramtha,ou:alt,Alt 2.5,1.75,1.5,0.143,0.539,0.625,bekliyor,,
+2026-12-12,1649640,16:00,Jordan - League,Al Arabi - Al Ramtha,ou:alt,Alt 2.5,1.75,1.5,0.143,0.539,0.625,ıska,1-2,-100
 2026-12-12,1650492,17:00,Wales - Welsh Cup,Barry Town - GAP Connah S Quay FC,1x2:ev,Ev sahibi,3.75,3.25,0.133,0.239,0.277,bekliyor,,
 2026-12-12,1557833,18:00,Scotland - League Two,Stranraer - Forfar Athletic,ou:alt,Alt 2.5,2.3,2.0,0.13,0.41,0.474,iptal,,0
 2026-12-12,1564454,18:00,England - League One,Huddersfield - Leyton Orient,ou:alt,Alt 2.5,2.4,2.1,0.125,0.389,0.447,bekliyor,,
@@ -1027,7 +1027,7 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-12-12,1650478,18:00,England - FA Trophy,Truro City - Walton & Hersham,1x2:dep,Deplasman,9.5,8.0,0.158,0.094,0.114,bekliyor,,
 2026-12-12,1650479,18:00,England - FA Trophy,Weston-super-Mare - Ebbsfleet United,1x2:ev,Ev sahibi,4.1,2.35,0.427,0.22,0.383,bekliyor,,
 2026-12-12,1650480,18:00,England - FA Trophy,Weymouth - Uxbridge,1x2:ev,Ev sahibi,2.9,2.0,0.31,0.309,0.448,bekliyor,,
-2026-12-12,1654389,16:00,Algeria - Ligue 2,JSM Skikda - JS Jijel,1x2:dep,Deplasman,7.5,6.25,0.167,0.12,0.144,bekliyor,,
+2026-12-12,1654389,16:00,Algeria - Ligue 2,JSM Skikda - JS Jijel,1x2:dep,Deplasman,7.5,6.25,0.167,0.12,0.144,ıska,0-0,-100
 2026-12-12,1557094,18:00,Scotland - League One,Montrose - Airdrie United,1x2:dep,Deplasman,2.3,2.0,0.13,0.387,0.448,bekliyor,,
 2026-12-12,1557095,18:00,Scotland - League One,Peterhead - Hamilton Academical,1x2:ev,Ev sahibi,4.5,3.6,0.2,0.198,0.248,bekliyor,,
 2026-12-12,1557323,18:00,Belgium - Super League Women,Club Brugge W - RAAL La Louviere W,ou:alt,Alt 2.5,2.75,2.35,0.145,0.337,0.401,bekliyor,,
@@ -1046,3 +1046,14 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-12-12,1600020,20:00,France - National 2 - Group C,Rumilly Vallières - Toulon,1x2:ev,Ev sahibi,1.75,1.5,0.143,0.512,0.595,bekliyor,,
 2026-12-12,1648816,19:30,Malta - Premier League,Birzebbuga - Zabbar St. Patrick,1x2:dep,Deplasman,2.05,1.8,0.122,0.438,0.501,bekliyor,,
 2026-12-12,1619367,18:20,Saudi-Arabia - Premier League Women,Al Ittihad W - Al Hilal W,1x2:dep,Deplasman,2.5,1.91,0.236,0.359,0.471,bekliyor,,
+2026-12-12,1570067,20:30,Spain - Segunda División,Oviedo - Real Sociedad II,1x2:dep,Deplasman,4.1,3.4,0.171,0.229,0.276,bekliyor,,
+2026-12-12,1570489,20:30,Spain - La Liga,Malaga - Barcelona,1x2:ev,Ev sahibi,17.0,12.0,0.294,0.056,0.079,bekliyor,,
+2026-12-12,1570489,20:30,Spain - La Liga,Malaga - Barcelona,1x2:x,Beraberlik,9.5,8.0,0.158,0.1,0.118,bekliyor,,
+2026-12-12,1571246,20:45,Spain - Primera División RFEF - Group 2,Águilas - Villarreal II,ou:alt,Alt 2.5,1.95,1.62,0.169,0.487,0.581,bekliyor,,
+2026-12-12,1571246,20:45,Spain - Primera División RFEF - Group 2,Águilas - Villarreal II,kg:yok,KG Yok,2.1,1.8,0.143,0.443,0.515,bekliyor,,
+2026-12-12,1585861,19:00,Turkey - 1. Lig,Bodrum FK - Iğdır FK,1x2:dep,Deplasman,3.0,2.62,0.127,0.297,0.341,bekliyor,,
+2026-12-12,1603104,20:30,Saudi-Arabia - Pro League,Al-Nassr - Al Shabab,1x2:dep,Deplasman,5.5,4.33,0.213,0.166,0.21,bekliyor,,
+2026-12-12,1614061,20:30,Spain - Tercera División RFEF - Group 5,San Juan Atletico de Montcada - Europa II,ou:ust,Üst 2.5,1.8,1.57,0.128,0.526,0.599,bekliyor,,
+2026-12-12,1614061,20:30,Spain - Tercera División RFEF - Group 5,San Juan Atletico de Montcada - Europa II,1x2:dep,Deplasman,2.9,2.2,0.241,0.306,0.404,bekliyor,,
+2026-12-12,1617114,20:45,Spain - Tercera División RFEF - Group 15,Beti Onak - Doneztebe FT,1x2:dep,Deplasman,3.3,2.7,0.182,0.272,0.334,bekliyor,,
+2026-12-12,1632575,19:30,Rwanda - National Soccer League,AS Kigali - Rayon Sports,ou:ust,Üst 2.5,2.5,2.2,0.12,0.375,0.429,bekliyor,,

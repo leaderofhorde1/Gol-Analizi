@@ -1915,5 +1915,5 @@ tarih,fixture_id,lig,mac,dakika,skor,taraf,baski,baski_rakip,guven,ai_onay,ai_yo
 2026-12-12,1593187,Germany - Frauen Bundesliga,1899 Hoffenheim W - Hamburger SV W,76,4-0,,4,,orta,,değer filtresi: fark 0.074 < 0.09,gölge,bekliyor,,0.538,0.463,korner,0.08689,0.17982,,,,,5.5,16/16,lehte,,,,,2.0,0.075,0.08804,olay,,,,,,,,,1,-1.0,,0.0,
 2026-12-12,1570488,Spain - La Liga,Levante - Alaves,77,3-2,,1,,yüksek,,,evet,isabet,2,0.665,0.5,kart,0.04077,,1.83,83,2997,evet,1.5,16/20,,,,,,1.833,0.219,0.0415,,,Güçlü,2.0,1530,kapandi,2804,,,25,0.21,,,
 2026-12-12,1575254,Germany - Bundesliga,1. FC Köln - RB Leipzig,16,1-0,,3,,yüksek,,kötü lig: son 45 günde 23 adayda %-16,hayır,bekliyor,,0.747,0.474,iy_korner,,,,,,,6.5,,,,,,,2.0,0.494,,,,,,,,,,,23,-0.157,evet,,
-2026-12-12,1553261,Poland - Ekstraklasa,Wieczysta Kraków - Radomiak Radom,46,2-1,,Wieczysta Kraków,,orta,,,evet,bekliyor,,0.512,0.438,baski,0.03845,,,,3001,,61,6/10,,-4%,,,,,,0.04013,,,,,,,,,,14,0.217,,,
-2026-12-12,1575254,Germany - Bundesliga,1. FC Köln - RB Leipzig,25,1-0,,1-0,,orta,,,gölge,bekliyor,,0.93,0.854,kg,0.03978,,,,,,,10/10,,-1%,,,,1.111,0.033,,,,,,,,,,,23,-0.157,evet,0.025,
+2026-12-12,1553261,Poland - Ekstraklasa,Wieczysta Kraków - Radomiak Radom,46,2-1,,Wieczysta Kraków,,orta,,,evet,bekliyor,,0.512,0.438,baski,0.03845,0.04094,,,3001,,61,6/10,lehte,-4%,,,,,,0.04013,0.04131,,,,,,,,,14,0.217,,,
+2026-12-12,1575254,Germany - Bundesliga,1. FC Köln - RB Leipzig,25,1-0,,1-0,,orta,,,gölge,bekliyor,,0.93,0.854,kg,0.03978,0.04289,,,,,,10/10,lehte,-1%,,,,1.111,0.033,0.04097,,,,,,,,,,23,-0.157,evet,0.025,
