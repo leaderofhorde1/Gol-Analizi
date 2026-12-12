@@ -13333,7 +13333,8 @@
     "dep": "Southampton",
     "lig": "England - Championship",
     "etiket": "Korner 10.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "4-1, 19 korner"
    },
    {
     "tur": "korner",
@@ -13591,11 +13592,14 @@
     "dep": "Dundee",
     "lig": "Scotland - Premiership",
     "etiket": "2.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "3-1"
    }
   ],
-  "sonuc": "bekliyor",
-  "tg": 2950
+  "sonuc": "isabet",
+  "tg": 2950,
+  "oran_gercek": 5.34,
+  "kar": 434
  },
  {
   "tarih": "2026-12-12",
