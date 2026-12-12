@@ -2016,4 +2016,6 @@ tarih,fixture_id,lig,mac,dakika,skor,taraf,baski,baski_rakip,guven,ai_onay,ai_yo
 2026-12-12,1560301,Hungary - NB I,Vasas - Ujpest,28,0-2,,Ujpest,,düşük,,,evet,ıska,,0.575,,baski,,,,,3085,uyarı,43,5/10,,,,,,,,,,,,,,,,,,,16,-0.302,evet,,
 2026-12-12,1565331,Romania - Liga I,FCSB - Sepsi OSK Sfantu Gheorghe,46,3-0,,FCSB,,düşük,,,evet,ıska,,0.642,,baski,,,,,3086,uyarı,61,5/10,,,,,,,,,,,,,,,,,,,11,-0.512,,,
 2026-12-12,1576267,Germany - 2. Bundesliga,Dynamo Dresden - Energie Cottbus,10,1-0,,Dynamo Dresden,,düşük,,,evet,isabet,11,0.694,,baski,,,,,3087,uyarı,25,5/10,,,,,,,,,,,,,,,,,,,25,-0.213,evet,,
-2026-12-12,1561988,Austria - Bundesliga,Rapid Vienna - Ried,76,4-0,,Rapid Vienna,,düşük,,,evet,bekliyor,,0.737,,baski,,,,,3090,,90,9/10,,,,,,,,,,,,,,,,,,,10,0.092,,,
+2026-12-12,1561988,Austria - Bundesliga,Rapid Vienna - Ried,76,4-0,,Rapid Vienna,,düşük,,,evet,isabet,84,0.737,,baski,,,,,3090,uyarı,90,9/10,,,,,,,,,,,,,,,,,,,10,0.092,,,
+2026-12-12,1654204,Bolivia - Primera División,Gualberto Villarroel SJ - Independiente Petrolero,46,2-1,,Independiente Petrolero,,düşük,,,evet,isabet,51,0.822,,baski,,,,,3091,uyarı,61,6/10,,,,,,,,,,,,,,,,,,,17,-0.196,evet,,
+2026-12-12,1558706,Belgium - Jupiler Pro League,Zulte Waregem - Standard Liege,23,2-1,,Standard Liege,,düşük,,,evet,bekliyor,,0.404,,baski,,,,,3092,,38,4/10,,,,,,,,,,,,,,,,,,,18,0.309,,,

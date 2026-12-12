@@ -13776,7 +13776,9 @@
     "dep": "Hassania Agadir",
     "lig": "Morocco - Botola Pro",
     "etiket": "KG Var",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "2-0",
+    "neden": "Hassania Agadir gol atamadı (2-0). Şutlar 0-0, isabetli 0-0."
    },
    {
     "tur": "kg",
@@ -13968,7 +13970,9 @@
     "dep": "Tondela",
     "lig": "Portugal - Segunda Liga",
     "etiket": "KG Var",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "4-0",
+    "neden": "Tondela gol atamadı (4-0). Şutlar 10-14, isabetli 6-4."
    },
    {
     "tur": "alt35",
@@ -14001,6 +14005,7 @@
    }
   ],
   "sonuc": "bekliyor",
-  "tg": 3008
+  "tg": 3008,
+  "yatti": true
  }
 ]
