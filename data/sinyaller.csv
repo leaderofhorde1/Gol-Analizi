@@ -1869,3 +1869,7 @@ tarih,fixture_id,lig,mac,dakika,skor,taraf,baski,baski_rakip,guven,ai_onay,ai_yo
 2026-12-12,1593718,Australia - A-League,Melbourne Victory - Newcastle Jets,55,2-0,,Melbourne Victory,,orta,,,evet,ıska,,0.495,0.413,baski,0.03555,0.0378,2.3,-100,2956,uyarı,70,4/10,lehte,+2%,,,,,,0.03553,0.04012,0.04317,,,,,,,,11,-0.179,,,
 2026-12-12,1593718,Australia - A-League,Melbourne Victory - Newcastle Jets,78,2-1,,3,,orta,,değer filtresi: fark 0.073 < 0.09,gölge,isabet,4,0.718,0.645,kart,0.06475,,1.44,44,,,3.5,9/20,,,,,,1.444,0.037,0.07006,,,,,,,,,,11,-0.179,,,
 2026-12-12,1584495,Turkey - Süper Lig,Erzurumspor FK - Kasımpaşa,38,0-1,,0-1,,orta,,,evet,bekliyor,,0.744,0.645,kg,0.03296,0.03452,,,2958,,,7/10,lehte,+4%,,,,1.444,0.074,0.0326,,,Güçlü,1.5,4600,acik,,,,21,-0.02,,0.0,
+2026-12-12,1585866,Turkey - 1. Lig,Sivasspor - Fatih Karagümrük,57,0-2,,0-2,,orta,,değer filtresi: fark 0.075 < 0.09,gölge,bekliyor,,0.7,0.625,kg,0.03474,,,,,,,6/10,,,,,,1.5,0.05,,,,,,,,,,,13,0.066,,0.0,
+2026-12-12,1548581,Croatia - HNL,NK Slaven Belupo - Rudes,16,1-0,,1,,orta,,,evet,bekliyor,,0.652,0.558,korner,0.09038,,,,2960,,7.5,10/16,,,,,,1.666,0.087,,,,Güçlü,1.5,3450,acik,,,,4,0.488,,0.0,
+2026-12-12,1548581,Croatia - HNL,NK Slaven Belupo - Rudes,16,1-0,,NK Slaven Belupo,,düşük,,,evet,bekliyor,,0.379,0.336,baski,0.02726,,,,2961,,31,7/10,,+1%,,,,,,,,,,,,,,,,4,0.488,,,
+2026-12-12,1548581,Croatia - HNL,NK Slaven Belupo - Rudes,16,1-0,,1,,orta,,deneme: ilk yarı korner,gölge,bekliyor,,0.641,0.546,iy_korner,,,,,,,3.5,,,,,,,1.725,0.106,,,,,,,,,,,4,0.488,,0.0,
