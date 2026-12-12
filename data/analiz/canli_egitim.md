@@ -1,6 +1,6 @@
-# Canlı model eğitimi – 2026-12-11T04:31+03:00
+# Canlı model eğitimi – 2026-12-12T04:28+03:00
 
-Toplam örnek: 104582
+Toplam örnek: 107449
 
 Log kayıp: düşük = daha iyi. Yeni model ancak testte piyasadan iyiyse kullanılır.
 
@@ -8,47 +8,47 @@ Log kayıp: düşük = daha iyi. Yeni model ancak testte piyasadan iyiyse kullan
 
 | | Değer |
 |---|---|
-| Örneklem / test | 62053 / 18616 |
-| Olay oranı | 0.256 |
-| Log kayıp: piyasa | 0.5679 |
-| Log kayıp: eski model | 0.5906 |
-| Log kayıp: piyasa + maç durumu (B) | 0.56505 |
-| Log kayıp: tam model (C) | 0.5624 |
-| Brier (piyasa / B / C) | 0.18951 / 0.18858 / 0.18787 |
-| Simüle sinyal (yeni − piyasa ≥ 5 puan) | 446 adet, isabet 0.289, piyasa ort. 0.199 |
+| Örneklem / test | 64343 / 19303 |
+| Olay oranı | 0.257 |
+| Log kayıp: piyasa | 0.56828 |
+| Log kayıp: eski model | 0.59195 |
+| Log kayıp: piyasa + maç durumu (B) | 0.56556 |
+| Log kayıp: tam model (C) | 0.56303 |
+| Brier (piyasa / B / C) | 0.18973 / 0.18888 / 0.18822 |
+| Simüle sinyal (yeni − piyasa ≥ 5 puan) | 455 adet, isabet 0.29, piyasa ort. 0.189 |
 | Kullanımda | evet |
 
-Ağırlıklar: sabit 0.8582, logit(piyasa) 1.2002, model-piyasa farkı 0.8501, log toplam baskı -0.3171, log en yüksek baskı 0.0726, dakika -0.2914, skor eşit 0.1972, 1 gol fark 0.0331, kırmızı kart farkı -0.0557
+Ağırlıklar: sabit 0.8499, logit(piyasa) 1.198, model-piyasa farkı 0.8434, log toplam baskı -0.2993, log en yüksek baskı 0.0571, dakika -0.2888, skor eşit 0.1969, 1 gol fark 0.0341, kırmızı kart farkı -0.066
 
 ## korner
 
 | | Değer |
 |---|---|
-| Örneklem / test | 21287 / 6387 |
-| Olay oranı | 0.224 |
-| Log kayıp: piyasa | 0.7763 |
-| Log kayıp: eski model | 0.49601 |
-| Log kayıp: piyasa + maç durumu (B) | 0.51344 |
-| Log kayıp: tam model (C) | 0.48165 |
-| Brier (piyasa / B / C) | 0.25042 / 0.16916 / 0.16091 |
-| Simüle sinyal (yeni − piyasa ≥ 5 puan) | 929 adet, isabet 0.271, piyasa ort. 0.277 |
+| Örneklem / test | 22223 / 6667 |
+| Olay oranı | 0.215 |
+| Log kayıp: piyasa | 0.79036 |
+| Log kayıp: eski model | 0.48318 |
+| Log kayıp: piyasa + maç durumu (B) | 0.50059 |
+| Log kayıp: tam model (C) | 0.46807 |
+| Brier (piyasa / B / C) | 0.25361 / 0.16385 / 0.15574 |
+| Simüle sinyal (yeni − piyasa ≥ 5 puan) | 925 adet, isabet 0.267, piyasa ort. 0.276 |
 | Kullanımda | hayır (sinyal anlarında piyasayı geçmiyor) |
 
-Ağırlıklar: sabit -1.3876, logit(piyasa) 0.4898, model-piyasa farkı 0.6008, log toplam baskı 0.8873, log en yüksek baskı -0.1101, dakika 0.4054, skor eşit 0.1382, 1 gol fark 0.0308, kırmızı kart farkı 0.1177, log faul temposu -0.3472
+Ağırlıklar: sabit -1.3734, logit(piyasa) 0.4979, model-piyasa farkı 0.6068, log toplam baskı 0.8662, log en yüksek baskı -0.1028, dakika 0.4205, skor eşit 0.1291, 1 gol fark 0.0453, kırmızı kart farkı 0.1086, log faul temposu -0.347
 
 ## kart
 
 | | Değer |
 |---|---|
-| Örneklem / test | 6809 / 2043 |
-| Olay oranı | 0.348 |
-| Log kayıp: piyasa | 0.66432 |
-| Log kayıp: eski model | 0.63499 |
-| Log kayıp: piyasa + maç durumu (B) | 0.62475 |
-| Log kayıp: tam model (C) | 0.62551 |
-| Brier (piyasa / B / C) | 0.23466 / 0.21712 / 0.21752 |
-| Simüle sinyal (yeni − piyasa ≥ 5 puan) | 10 adet, isabet 0.2, piyasa ort. 0.272 |
+| Örneklem / test | 6995 / 2099 |
+| Olay oranı | 0.352 |
+| Log kayıp: piyasa | 0.65922 |
+| Log kayıp: eski model | 0.6324 |
+| Log kayıp: piyasa + maç durumu (B) | 0.62332 |
+| Log kayıp: tam model (C) | 0.62362 |
+| Brier (piyasa / B / C) | 0.23252 / 0.21657 / 0.21676 |
+| Simüle sinyal (yeni − piyasa ≥ 5 puan) | 9 adet, isabet 0.111, piyasa ort. 0.246 |
 | Kullanımda | hayır |
 
-Ağırlıklar: sabit -0.9292, logit(piyasa) 0.5872, model-piyasa farkı -0.0544, log toplam baskı 0.1533, log en yüksek baskı -0.1601, dakika 0.7209, skor eşit -0.2477, 1 gol fark -0.2048, kırmızı kart farkı -0.7732, log faul temposu 0.131
+Ağırlıklar: sabit -0.9254, logit(piyasa) 0.5744, model-piyasa farkı -0.0416, log toplam baskı 0.142, log en yüksek baskı -0.1513, dakika 0.7165, skor eşit -0.2243, 1 gol fark -0.1567, kırmızı kart farkı -0.7934, log faul temposu 0.1121
 
