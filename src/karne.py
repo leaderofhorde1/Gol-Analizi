@@ -368,7 +368,7 @@ def section(title, rows):
         gv[r.get("guven") or "-"].append(r)
     L += ["### 📶 Güven seviyesine göre", "",
           table(["Güven", "Sonuç", "İsabet", "Piyasa", "Sanal kâr"],
-                [[k, t["n"], pct(t["rate"]), pct(t["exp"]), kar_s(t)] for k in ("yüksek", "orta", "düşük")
+                [[k, t["n"], pct(t["rate"]), pct(t["exp"]), kar_s(t)] for k in ("çok yüksek", "yüksek", "orta", "düşük")
                  if k in gv for t in [summ(gv[k])]]), ""]
     return L
 

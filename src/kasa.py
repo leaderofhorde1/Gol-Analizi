@@ -78,15 +78,32 @@ def bet(row: dict) -> list[str]:
             topup = [f"♻️ Kasa bitmişti: {tl(YENIDEN)} sanal bakiye eklendi"]
             _notify_topup(st, cash)
             cash = st["nakit"]
-        stake = min(cash, max(MIN_BAHIS, round(cash * ORAN / 10) * 10))
+        pct, guv = pay_orani(row)
+        stake = min(cash, max(MIN_BAHIS, round(cash * pct / 10) * 10))
         st["nakit"] = cash - stake
         st["acik"] += stake
         st["bahis"] += 1
         d[day] = st
         _save(d)
     row["kasa_bahis"], row["kasa_durum"] = round(stake), "acik"
-    return [*topup, f"💼 Bu bahse {tl(stake)} basıldı (tutarsa {tl(stake * odd)} döner)",
+    row["kasa_yuzde"] = round(pct * 100)
+    return [*topup, f"💼 Güven {guv}: kasanın %{round(pct * 100)}'i → {tl(stake)} basıldı (tutarsa {tl(stake * odd)} döner)",
             f"💵 Cepte kalan para: {tl(st['nakit'])}"]
+
+
+# Güvene göre pay (model − piyasa farkı). Geçmişte: <0.12 zararda/başa baş, 0.12–0.15 +%13–17, ≥0.15 +%24–33.
+PAY_KADEME = [(0.18, 0.30, "çok yüksek"), (0.15, 0.25, "yüksek"), (0.12, 0.20, "orta"), (-1.0, 0.10, "düşük")]
+
+
+def pay_orani(row: dict) -> tuple[float, str]:
+    try:
+        gap = float(row.get("p_model")) - float(row.get("p_piyasa"))
+    except (TypeError, ValueError):
+        return PAY_KADEME[-1][1], PAY_KADEME[-1][2]
+    for esik, pct, ad in PAY_KADEME:
+        if gap >= esik:
+            return pct, ad
+    return PAY_KADEME[-1][1], PAY_KADEME[-1][2]
 
 
 def settle(row: dict) -> list[str]:

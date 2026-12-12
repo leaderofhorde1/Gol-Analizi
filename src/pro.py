@@ -645,7 +645,7 @@ def market_rate(m, odds, tur: str, line) -> tuple[float, int] | None:
 
 
 LINE = "━━━━━━━━━━━━━━"
-CONF_ICON = {"yüksek": "●●● Güçlü", "orta": "●●○ Orta", "düşük": "●○○ Zayıf"}
+CONF_ICON = {"çok yüksek": "●●●● Çok güçlü", "yüksek": "●●● Güçlü", "orta": "●●○ Orta", "düşük": "●○○ Zayıf"}
 
 
 def stat_bullets(d: dict) -> list[str]:
@@ -1754,7 +1754,7 @@ class ProEngine:
     def simple_signal(self, m, tur, p, p_mkt, count, q, lines, cizgi=None, form=None, why=""):
         ratio = p / p_mkt if p_mkt else None
         gap = (p - p_mkt) if p_mkt is not None else None
-        conf = "yüksek" if (gap and gap >= 0.10) else "orta" if (gap and gap >= 0.06) else "düşük"
+        conf = "çok yüksek" if (gap and gap >= 0.18) else "yüksek" if (gap and gap >= 0.15) else "orta" if (gap and gap >= 0.12) else "düşük"
         row = self._row(m, tur, "", p, p_mkt, conf, {"baski": "" if count is None else count,
                                                        "q_once": "" if q is None else round(q, 5),
                                                        "cizgi": "" if cizgi is None else cizgi,
@@ -1823,7 +1823,7 @@ class ProEngine:
         drop = self.book.over_drop(m.id)
         ratio = p_model / p_mkt if p_mkt else None
         gap = (p_model - p_mkt) if p_mkt is not None else None
-        conf = "yüksek" if (gap and gap >= 0.10) else "orta" if (gap and gap >= 0.06) else "düşük"
+        conf = "çok yüksek" if (gap and gap >= 0.18) else "yüksek" if (gap and gap >= 0.15) else "orta" if (gap and gap >= 0.12) else "düşük"
         ai = None
         deger_ok = gap is not None and gap >= VALUE_MIN and not self.lig_bad(m)  # değer + kötü lig filtresi
         if deger_ok and self.claude.available() and self.claude.calls < MAX_CLAUDE:
@@ -1906,7 +1906,7 @@ class ProEngine:
                        [f"🤖 {ai['yorum']}"] if ai and ai.get("yorum") else [], ["ℹ️ Bahis tavsiyesi değildir."])
         notify(f"⚽ GOL SİNYALİ: {m.name}", body,
                                  on_tg=lambda mid, r=row: r.__setitem__("tg_mesaj", mid),
-                                 priority=5 if conf == "yüksek" else 4, tags=["soccer"])
+                                 priority=5 if conf in ("yüksek", "çok yüksek") else 4, tags=["soccer"])
 
     # --- sonuçlar
     def count_after(self, m: Match, key: str, smin: int) -> int | None:

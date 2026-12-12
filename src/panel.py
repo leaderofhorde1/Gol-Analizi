@@ -118,7 +118,7 @@ def build():
     # güven düzeyine göre
     rows = []
     for tur in ("gol", "alt", "korner", "kart", "iy", "kg", "baski"):
-        for conf in ("yüksek", "orta", "düşük"):
+        for conf in ("çok yüksek", "yüksek", "orta", "düşük"):
             s = stats([r for r in sent if r["tur"] == tur and r.get("guven") == conf])
             if s["n"]:
                 rows.append([tur, conf, s["n"], pct(s["rate"]), pct(s["pk"]),
