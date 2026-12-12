@@ -13492,11 +13492,15 @@
     "dep": "Barcelona",
     "lig": "Spain - La Liga",
     "etiket": "KG Var",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "0-6",
+    "neden": "Malaga gol atamadı (0-6). Şutlar 7-21, isabetli 2-12, xG 1.1-4.5."
    }
   ],
-  "sonuc": "bekliyor",
-  "tg": 2949
+  "sonuc": "ıska",
+  "tg": 2949,
+  "oran_gercek": 3.13,
+  "kar": -100
  },
  {
   "tarih": "2026-12-12",
@@ -13890,7 +13894,8 @@
     "dep": "Real Sociedad II",
     "lig": "Spain - Segunda División",
     "etiket": "2.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "2-1"
    }
   ],
   "sonuc": "bekliyor",
