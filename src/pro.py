@@ -96,7 +96,7 @@ FORM_SADECE_KAYIT = {"gol", "alt"}
 FORM_MIN_RATIO = float(os.environ.get("FORM_TAKIM_ORAN", "0.5"))  # her takımın bu sezonki son maçlarının en az bu kadarı çizgiyi geçmeli
 FORM_H2H_TERS = float(os.environ.get("FORM_H2H_TERS", "0.2"))      # aralarındaki maçlarda bu orana kadar = ters (en az 3 maç)
 VALUE_MIN = float(os.environ.get("VALUE_MIN", "0.09"))  # değer filtresi: model − piyasa en az bu kadar olmalı
-VALUE_MIN_TUR = {"kart": 0.06}  # kartta 0.06–0.09 aralığı da geçmişte kârlıydı (+%5, 66 bahis)
+VALUE_MIN_TUR = {"kart": 0.06, "iy": 0.05}  # iy: geçmişte 0.05–0.09 aralığı kârlıydı  # kartta 0.06–0.09 aralığı da geçmişte kârlıydı (+%5, 66 bahis)
 GOLGE = {t.strip() for t in os.environ.get("GOLGE", "kg").split(",") if t.strip()}  # gruba gitmez, ölçülür
 STEAM_MIN = 5            # dk: oran akışı bu kadar öncesiyle karşılaştırılır
 STEAM_UP, STEAM_DOWN = 1.15, 0.87  # gol hızında %15 artış / %13 düşüş "akış" sayılır
@@ -1502,6 +1502,23 @@ class ProEngine:
         row["ev"] = "" if o is None or p is None else round(p * o - 1, 3)
         self.shadow_fields(m, row, tur)
 
+    def iy_option(self, m, pr) -> str | None:
+        """Gol sinyali ilk yarıdaysa: aynı baskı için İlk yarı Üst seçeneği (oran ve model ihtimali). Bilgi amaçlı."""
+        try:
+            if m.status != "1H" or m.minute > 40:
+                return None
+            ln = m.gh + m.ga + 0.5
+            o = offered_odd(self.meta.get(m.id, {}).get("odds"), "iy", ln)
+            if not o:
+                return None
+            piy, piy_m = self.iy_model(m, pr)
+            piy = calibrate("iy", piy, piy_m)
+            txt = f"⏱ Alternatif: İLK YARI {fmt_line(ln)} ÜST • Oran {o:.2f}"
+            return txt + (f" • Model %{round(piy * 100)}" if piy is not None else "")
+        except Exception as e:
+            log("İY seçeneği hatası:", repr(e))
+            return None
+
     def lig_bad(self, m) -> bool:
         try:
             import golge_ek
@@ -1877,6 +1894,9 @@ class ProEngine:
         team = m.home if side == "ev" else m.away if side == "deplasman" else "İki takım"
         ol, pl = odd_line(row, m.minute, m), prob_lines(p_model, p_mkt, conf)
         tahmin = [f"🎯 TAHMİN: MAÇ SONU {fmt_line(line)} ÜST", ((ol[0] + "  •  ") if ol else "") + pl[0]]
+        iy_alt = self.iy_option(m, pr)
+        if iy_alt:
+            tahmin.append(iy_alt)
         stats = [*([f"👉 Baskıyı kuran: {team}"] if side in ("ev", "deplasman") else []),
                  f"📈 Son {int(pr['span'])} dk ({team}):", *stat_bullets(d)]
         extra = [*(form["lines"] if form else []), *self.squad_lines(m),
