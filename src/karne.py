@@ -18,7 +18,7 @@ MIN_KARAR = 30   # bir tür hakkında karar vermek için gereken en az sonuç
 MIN_LIG = 5      # lig tablosuna girmek için en az sonuç
 
 TUR_AD = {"gol": "⚽ Üst (gol)", "alt": "🧊 Alt", "korner": "🚩 Korner", "kart": "🟨 Kart",
-          "iy": "⏱ İlk yarı", "kg": "🤝 KG", "baski": "🔥 Baskı alarmı", "iy_korner": "🚩 İY korner (deneme)"}
+          "iy": "⏱ İlk yarı", "kg": "🤝 KG", "baski": "🔥 Baskı alarmı", "iy_korner": "🚩 İY korner"}
 
 
 def _f(x):
@@ -451,7 +451,7 @@ def kararlar(rows, today) -> list[str]:
     """Haftalık karar önerisi: tür bazında son 7 ve 14 gün (gönderilen) + gölgedeki elenenler."""
     d7, d14 = ((today - dt.timedelta(days=n)).isoformat() for n in (7, 14))
     out = []
-    for tur in ("korner", "kart", "kg", "gol", "iy"):
+    for tur in ("korner", "kart", "kg", "gol", "iy", "iy_korner", "alt"):
         s7 = _roi([r for r in rows if r.get("tur") == tur and r.get("gonderildi") == "evet" and r.get("tarih", "") > d7])
         s14 = _roi([r for r in rows if r.get("tur") == tur and r.get("gonderildi") == "evet" and r.get("tarih", "") > d14])
         if not s14[0]:

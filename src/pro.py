@@ -96,7 +96,8 @@ FORM_SADECE_KAYIT = {"gol", "alt"}
 FORM_MIN_RATIO = float(os.environ.get("FORM_TAKIM_ORAN", "0.5"))  # her takımın bu sezonki son maçlarının en az bu kadarı çizgiyi geçmeli
 FORM_H2H_TERS = float(os.environ.get("FORM_H2H_TERS", "0.2"))      # aralarındaki maçlarda bu orana kadar = ters (en az 3 maç)
 VALUE_MIN = float(os.environ.get("VALUE_MIN", "0.09"))  # değer filtresi: model − piyasa en az bu kadar olmalı
-GOLGE = {t.strip() for t in os.environ.get("GOLGE", "alt").split(",") if t.strip()}  # gruba gitmez, ölçülür
+VALUE_MIN_TUR = {"kart": 0.06}  # kartta 0.06–0.09 aralığı da geçmişte kârlıydı (+%5, 66 bahis)
+GOLGE = {t.strip() for t in os.environ.get("GOLGE", "kg").split(",") if t.strip()}  # gruba gitmez, ölçülür
 STEAM_MIN = 5            # dk: oran akışı bu kadar öncesiyle karşılaştırılır
 STEAM_UP, STEAM_DOWN = 1.15, 0.87  # gol hızında %15 artış / %13 düşüş "akış" sayılır
 STEAM_EXTRA = float(os.environ.get("STEAM_EXTRA", "0.03"))
@@ -244,6 +245,8 @@ def offered_odd(odds: dict | None, tur: str, line) -> float | None:
         names, label, h = (lambda n: n in ("Total Corners", "Asian Corners")), "over", line
     elif tur == "kart":
         names, label, h = (lambda n: n == "Total Cards"), "over", line
+    elif tur == "iy_korner":
+        names, label, h = (lambda n: n == "Corners Asian Handicap (1st Half)"), "over", line
     else:
         return None
     for mk in odds.get("odds") or []:
@@ -1163,26 +1166,17 @@ class ProEngine:
         return p_model, p_mkt, line, f, corners
 
     def iy_corner_shadow(self, m: Match, pr: dict, meta: dict):
+        """İlk yarı korner Üst sinyali (korner modelinin devre arasına kadar olan hali)."""
         if m.status != "1H" or not (12 <= m.minute <= 38) or meta.get("iy_korner_golge"):
             return
         p, p_m, line, f, now = self.iy_corner(m, pr)
         if p is None or p_m is None or f < 1.4 or p - p_m < EDGE_CORNER:
             return
         meta["iy_korner_golge"] = True
-        row = self._row(m, "iy_korner", "", p, p_m, "orta", {"baski": now, "cizgi": line, "baglam": self.context_tag(m)})
-        row["gonderildi"], row["ai_yorum"] = "gölge", "deneme: ilk yarı korner"
-        try:
-            for mk in self.meta.get(m.id, {}).get("odds", {}).get("odds") or []:
-                if mk.get("name") in self.IY_KORNER_PAZAR:
-                    for v in mk.get("values") or []:
-                        if (v.get("value") or "").lower() == "over" and abs(float(v.get("handicap")) - line) < 1e-6:
-                            row["oran"] = float(v.get("odd"))
-        except (TypeError, ValueError):
-            pass
-        row["ev"] = round(p * row["oran"] - 1, 3) if row.get("oran") else ""
-        self.shadow_fields(m, row, "korner")
-        self.rows_today.append(row)
-        log(f"GÖLGE[iy_korner] {m.name} {m.minute}' {now} korner, çizgi {line} model={p:.2f} piyasa={p_m:.2f}")
+        lines = [f"🚩 İlk yarıda şu ana kadar {now} korner, devreye ~{max(1, 45 - m.minute)} dk var",
+                 f"📈 Hücum temposu normalin {f:.1f} katı"]
+        self.simple_signal(m, "iy_korner", p, p_m, now, None, lines, cizgi=line,
+                           why=f"İlk yarı korner {fmt_line(line)} üst: tempo yüksek, model %{round(p * 100)}, piyasa %{round(p_m * 100)}")
 
     def card_total(self, m: Match, pr: dict):
         cur, base, span = pr["cur"]["stats"], pr["base"]["stats"], max(pr["span"], 6)
@@ -1508,6 +1502,16 @@ class ProEngine:
         row["ev"] = "" if o is None or p is None else round(p * o - 1, 3)
         self.shadow_fields(m, row, tur)
 
+    def lig_bad(self, m) -> bool:
+        try:
+            import golge_ek
+            if not hasattr(self, "_lig"):
+                self._lig, self._taklit = golge_ek.LigKarne(), golge_ek.Taklit()
+            self._lig.refresh(self.all_rows + self.rows_today, self.today)
+            return self._lig.fields(m.league).get("lig_engel") == "evet"
+        except Exception:
+            return False
+
     def shadow_fields(self, m, row, tur):
         """Gölge denemeleri (lig karnesi, maç öncesi oran hareketi, Claude taklidi): yalnız kayda yazılır."""
         try:
@@ -1743,16 +1747,21 @@ class ProEngine:
         self.clv_start(m, row, tur, cizgi)
         self.price_fields(m, row, tur, cizgi, p)
         self.rows_today.append(row)
-        icon, label = {"korner": ("🚩", "KORNER SİNYALİ"), "kart": ("🟨", "KART SİNYALİ"),
+        icon, label = {"iy_korner": ("🚩", "İLK YARI KORNER SİNYALİ"), "korner": ("🚩", "KORNER SİNYALİ"), "kart": ("🟨", "KART SİNYALİ"),
                        "iy": ("⏱", "İLK YARI GOL SİNYALİ"), "kg": ("🤝", "KG SİNYALİ"),
                        "baski": ("🔥", "BASKI UYARISI"), "alt": ("🧊", "ALT SİNYALİ")}[tur]
         if tur in GOLGE:  # gölge mod: gruba gönderilmez, sonucu ölçülmeye devam eder
             row["gonderildi"] = "gölge"
             log(f"GÖLGE[{tur}] {m.name} {m.minute}' model={p:.2f} piyasa={p_mkt} çizgi={cizgi}")
             return
-        if tur != "baski" and (gap is None or gap < VALUE_MIN):  # değer filtresi: elenen gölgede ölçülür
-            row["gonderildi"], row["ai_yorum"] = "gölge", f"değer filtresi: fark {'yok' if gap is None else round(gap, 3)} < {VALUE_MIN}"
+        vmin = VALUE_MIN_TUR.get(tur, VALUE_MIN)
+        if tur != "baski" and (gap is None or gap < vmin):  # değer filtresi
+            row["gonderildi"], row["ai_yorum"] = "gölge", f"değer filtresi: fark {'yok' if gap is None else round(gap, 3)} < {vmin}"
             log(f"DEĞER[{tur}] {m.name} {m.minute}' model={p:.2f} piyasa={p_mkt} → gölge")
+            return
+        if tur != "baski" and row.get("lig_engel") == "evet":  # kötü lig filtresi
+            row["gonderildi"], row["ai_yorum"] = "hayır", f"kötü lig: son 45 günde {row.get('lig_n')} adayda %{round(100 * float(row.get('lig_roi') or 0))}"
+            log(f"  [lig] {m.name} {tur}: kötü lig → gönderilmedi")
             return
         engel = self.presend_check(m)
         if engel:
@@ -1761,7 +1770,8 @@ class ProEngine:
             return
         log(f"SİNYAL[{tur}] {m.name} {m.minute}' model={p:.2f} piyasa={p_mkt} çizgi={cizgi}")
         ln = fmt_line(cizgi) if cizgi is not None and tur != "baski" else ""
-        tahmin = {"korner": f"🎯 TAHMİN: MAÇ SONU KORNER {ln} ÜST",
+        tahmin = {"iy_korner": f"🎯 TAHMİN: İLK YARI KORNER {ln} ÜST",
+                  "korner": f"🎯 TAHMİN: MAÇ SONU KORNER {ln} ÜST",
                   "kart": f"🎯 TAHMİN: MAÇ SONU KART {ln} ÜST",
                   "alt": f"🎯 TAHMİN: MAÇ SONU {ln} ALT",
                   "iy": f"🎯 TAHMİN: İLK YARI {ln} ÜST (devreden önce gol)",
@@ -1788,7 +1798,7 @@ class ProEngine:
                            [f"💬 Neden: {why}"] if why else [], ["ℹ️ Bahis tavsiyesi değildir."])
         notify(f"{icon} {label}: {m.name}", body, priority=4,
                                  on_tg=lambda mid, r=row: r.__setitem__("tg_mesaj", mid),
-                                 tags=[{"korner": "triangular_flag_on_post", "kart": "yellow_square", "alt": "ice_cube",
+                                 tags=[{"iy_korner": "triangular_flag_on_post", "korner": "triangular_flag_on_post", "kart": "yellow_square", "alt": "ice_cube",
                                         "iy": "stopwatch", "kg": "handshake", "baski": "fire"}[tur]])
 
     def goal_signal(self, m, pr, side, p_model, p_mkt, q=None, line=None, form=None, why=""):
@@ -1798,7 +1808,7 @@ class ProEngine:
         gap = (p_model - p_mkt) if p_mkt is not None else None
         conf = "yüksek" if (gap and gap >= 0.10) else "orta" if (gap and gap >= 0.06) else "düşük"
         ai = None
-        deger_ok = gap is not None and gap >= VALUE_MIN  # değer filtresi: geçmeyen Claude'a sorulmaz, gölgede ölçülür
+        deger_ok = gap is not None and gap >= VALUE_MIN and not self.lig_bad(m)  # değer + kötü lig filtresi
         if deger_ok and self.claude.available() and self.claude.calls < MAX_CLAUDE:
             ctx = {"lig": m.league, "mac": m.name, "dakika": m.minute, "skor": f"{m.gh}-{m.ga}",
                    "pencere_dk": pr["span"], "ev_son_pencere": pr["d_home"], "dep_son_pencere": pr["d_away"],
@@ -2107,6 +2117,9 @@ class ProEngine:
         elif tur == "korner":
             text = (f"✅ TUTTU!\n🚩 Korner sayısı {dk} oldu, {ln} ÜST\n{skor}" if ok else
                     f"❌ TUTMADI\n🚩 Maç {dk} kornerle bitti, {ln} üst olmadı")
+        elif tur == "iy_korner":
+            text = (f"✅ TUTTU!\n🚩 İlk yarı korner sayısı {dk} oldu, {ln} ÜST\n{skor}" if ok else
+                    f"❌ TUTMADI\n🚩 İlk yarı {dk} kornerle bitti, {ln} üst olmadı")
         elif tur == "kart":
             text = (f"✅ TUTTU!\n🟨 Kart sayısı {dk} oldu, {ln} ÜST\n{skor}" if ok else
                     f"❌ TUTMADI\n🟨 Maç {dk} kartla bitti, {ln} üst olmadı")
@@ -2136,7 +2149,7 @@ class ProEngine:
         from main import telegram_reply
         # Sinyal mesajının numarası gönderim anında çözülür (asıl mesaj hâlâ sıradaysa da doğru alıntılanır);
         # numara hiç yoksa (oturum değişimi, gönderilemedi) sonuç ayrı mesaj olarak yazılır
-        names = {"gol": "MAÇ SONU ÜST", "alt": "MAÇ SONU ALT", "korner": "KORNER ÜST", "kart": "KART ÜST",
+        names = {"iy_korner": "İLK YARI KORNER ÜST", "gol": "MAÇ SONU ÜST", "alt": "MAÇ SONU ALT", "korner": "KORNER ÜST", "kart": "KART ÜST",
                  "iy": "İLK YARI GOL", "kg": "KG VAR", "baski": "BASKI ALARMI"}
         head, rest = text.split("\n", 1) if "\n" in text else (text, "")
         ln_txt = "" if tur == "baski" else f" {ln}"

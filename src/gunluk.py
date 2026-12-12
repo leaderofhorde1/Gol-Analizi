@@ -11,7 +11,7 @@ from main import DATA, TZ, log, notify
 STATE = DATA / "kontrol" / "gunluk_ozet.json"
 SAAT = int(os.environ.get("OZET_SAAT", "1"))
 KAR_GOSTER = os.environ.get("OZET_KAR", "1") == "1"
-AD = {"gol": "⚽ Üst", "alt": "🧊 Alt", "korner": "🚩 Korner", "kart": "🟨 Kart", "iy": "⏱ İlk yarı", "kg": "🤝 KG"}
+AD = {"gol": "⚽ Üst", "alt": "🧊 Alt", "korner": "🚩 Korner", "kart": "🟨 Kart", "iy": "⏱ İlk yarı", "kg": "🤝 KG", "iy_korner": "🚩 İY korner"}
 AYLAR = ["Ocak", "Şubat", "Mart", "Nisan", "Mayıs", "Haziran", "Temmuz", "Ağustos", "Eylül", "Ekim", "Kasım", "Aralık"]
 
 
