@@ -13670,7 +13670,8 @@
     "dep": "Pontevedra",
     "lig": "Spain - Primera División RFEF - Group 1",
     "etiket": "3.5 Alt",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "2-0"
    },
    {
     "tur": "alt35",
@@ -13699,11 +13700,14 @@
     "dep": "Sepsi OSK Sfantu Gheorghe",
     "lig": "Romania - Liga I",
     "etiket": "3.5 Alt",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "3-0"
    }
   ],
-  "sonuc": "bekliyor",
-  "tg": 3005
+  "sonuc": "isabet",
+  "tg": 3005,
+  "oran_gercek": 3.16,
+  "kar": 216
  },
  {
   "tarih": "2026-12-12",
