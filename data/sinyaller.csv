@@ -1884,3 +1884,6 @@ tarih,fixture_id,lig,mac,dakika,skor,taraf,baski,baski_rakip,guven,ai_onay,ai_yo
 2026-12-12,1576265,Germany - 2. Bundesliga,Holstein Kiel - Hannover 96,35,2-0,,2-0,,orta,,değer filtresi: fark 0.087 < 0.09,gölge,bekliyor,,0.732,0.645,kg,0.03384,veri yok,,,,,,7/10,veri yok,,,,,1.444,0.057,veri yok,,,,,,,,,,23,-0.224,evet,0.0,
 2026-12-12,1563329,England - Championship,Preston - Middlesbrough,37,0-1,,4,,orta,,değer filtresi: fark 0.079 < 0.09,gölge,bekliyor,,0.49,0.41,iy_korner,,,,,,,5.5,,,,,,,2.3,0.126,,,,,,,,,,,47,0.076,,,
 2026-12-12,1563332,England - Championship,Stoke City - West Brom,42,1-0,,1-0,,orta,,,gölge,bekliyor,,0.641,0.558,kg,0.02912,,,,,,,10/10,,+7%,,,,1.666,0.069,0.03028,,,,,,,,,,47,0.076,,-0.015,
+2026-12-12,1552555,France - Ligue 2,PAU - Saint Etienne,23,0-1,,Saint Etienne,,düşük,,,evet,bekliyor,,0.353,0.344,baski,0.02812,0.02797,,,2973,,38,5/10,nötr,+7%,,,,,,0.02789,,,,,,,,,,7,-0.432,,,
+2026-12-12,1584493,Turkey - Süper Lig,Alanyaspor - Samsunspor,30,0-0,,0-0,,orta,,,gölge,bekliyor,,0.484,0.423,kg,0.03007,,,,,,,14/20,,+4%,,,,2.2,0.066,,,,,,,,,,,22,-0.065,,0.04,
+2026-12-12,1570065,Spain - Segunda División,Leganes - AD Ceuta FC,30,0-1,,0-1,,orta,,,gölge,bekliyor,,0.848,0.75,kg,0.03007,,,,,,,7/10,,+8%,,,,1.25,0.06,,,,,,,,,,,35,-0.203,evet,0.0,
