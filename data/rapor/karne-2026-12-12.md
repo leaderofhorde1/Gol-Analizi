@@ -126,7 +126,7 @@ EV = model olasılığı × gerçek oran − 1. Negatif EV'li sinyal, model piya
 | ⚽ Üst (gol) | 6 | %33 | %44 | -11 puan | -135 TL | ⏳ veri az (6/30) |
 | 🟨 Kart | 23 | %70 | %49 | +21 puan | +807 TL | ⏳ veri az (23/30) |
 | ⏱ İlk yarı | 1 | %0 | %42 | -42 puan | -100 TL | ⏳ veri az (1/30) |
-| 🚩 İY korner (deneme) | 3 | %67 | %51 | +16 puan | +68 TL | ⏳ veri az (3/30) |
+| 🚩 İY korner | 4 | %75 | %51 | +24 puan | +148 TL | ⏳ veri az (4/30) |
 
 ### 📶 Güven seviyesine göre
 
@@ -354,7 +354,7 @@ EV = model olasılığı × gerçek oran − 1. Negatif EV'li sinyal, model piya
 | ⏱ İlk yarı | 6 | %67 | %49 | +18 puan | +100 TL | ⏳ veri az (6/30) |
 | 🟨 Kart | 41 | %59 | %50 | +9 puan | +422 TL | 🟢 umut verici |
 | ⚽ Üst (gol) | 14 | %43 | %48 | -5 puan | -224 TL | ⏳ veri az (14/30) |
-| 🚩 İY korner (deneme) | 3 | %67 | %51 | +16 puan | +68 TL | ⏳ veri az (3/30) |
+| 🚩 İY korner | 4 | %75 | %51 | +24 puan | +148 TL | ⏳ veri az (4/30) |
 
 ### 📶 Güven seviyesine göre
 
@@ -413,6 +413,6 @@ Düşen oran o sonucun gerçekleşmesi demek; piyasa = uyarı anındaki adil iht
 
 **Kötü lig filtresi** (son 45 günde ≥12 adayda %10'dan fazla zarar eden lig): elenecek 8 sinyal → 3/8 tuttu, -209 TL (%-26); kalanlar → 3/5 tuttu, +102 TL (%+20).
 **Maç öncesi oran hareketi**: piyasa sabahtan bizim yöne kaymış → 0/1 tuttu, -100 TL (%-100); ters yöne → 0/0 tuttu, +0 TL; belirgin hareket yok → 4/10 tuttu, -243 TL (%-24).
-**İlk yarı korner (deneme)**: 3 aday, 2 tuttu (piyasa ~1.5 bekliyordu), 100 TL ile +68 TL.
+**İlk yarı korner (deneme)**: 4 aday, 3 tuttu (piyasa ~2.1 bekliyordu), 100 TL ile +148 TL.
 
 Bir deneme 2–3 hafta boyunca kârlı kalırsa gerçek sinyallere eklenmesi önerilir.
