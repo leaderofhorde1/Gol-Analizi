@@ -949,8 +949,8 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-12-11,1650494,22:45,Wales - Welsh Cup,Cardiff MET - Trefelin,1x2:dep,Deplasman,11.0,8.5,0.227,0.082,0.105,ıska,2-2,-100
 2026-12-12,1607351,10:00,Hong-Kong - Premier League,North District - Eastern District,1x2:dep,Deplasman,4.33,3.75,0.134,0.207,0.239,ıska,3-3,-100
 2026-12-12,1635041,11:00,Vietnam - V.League 2,Bóng đá Huế - Lam Dong,ou:alt,Alt 2.5,2.1,1.75,0.167,0.447,0.539,isabet,1-0,75
-2026-12-12,1601174,11:45,Malaysia - Super League,Penang - Johor Darul Takzim FC,1x2:ev,Ev sahibi,41.0,34.0,0.171,0.023,0.028,bekliyor,,
-2026-12-12,1601174,11:45,Malaysia - Super League,Penang - Johor Darul Takzim FC,1x2:x,Beraberlik,19.0,15.0,0.211,0.05,0.062,bekliyor,,
+2026-12-12,1601174,11:45,Malaysia - Super League,Penang - Johor Darul Takzim FC,1x2:ev,Ev sahibi,41.0,34.0,0.171,0.023,0.028,ıska,0-1,-100
+2026-12-12,1601174,11:45,Malaysia - Super League,Penang - Johor Darul Takzim FC,1x2:x,Beraberlik,19.0,15.0,0.211,0.05,0.062,ıska,0-1,-100
 2026-12-12,1637743,11:30,Indonesia - Liga 2,PSPS - Semen Padang,1x2:ev,Ev sahibi,1.95,1.67,0.144,0.462,0.538,isabet,1-0,67
 2026-12-12,1623181,13:00,Andorra - 1a Divisió,Casa de Portugal - FC Santa Coloma,1x2:ev,Ev sahibi,15.0,13.0,0.133,0.061,0.07,bekliyor,,
 2026-12-12,1623181,13:00,Andorra - 1a Divisió,Casa de Portugal - FC Santa Coloma,1x2:x,Beraberlik,10.0,8.0,0.2,0.092,0.114,bekliyor,,
