@@ -990,7 +990,7 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-12-12,1650492,17:00,Wales - Welsh Cup,Barry Town - GAP Connah S Quay FC,1x2:ev,Ev sahibi,3.75,3.25,0.133,0.239,0.277,ıska,2-4,-100
 2026-12-12,1557833,18:00,Scotland - League Two,Stranraer - Forfar Athletic,ou:alt,Alt 2.5,2.3,2.0,0.13,0.41,0.474,iptal,,0
 2026-12-12,1564454,18:00,England - League One,Huddersfield - Leyton Orient,ou:alt,Alt 2.5,2.4,2.1,0.125,0.389,0.447,isabet,1-0,110
-2026-12-12,1564961,18:00,Northern-Ireland - Championship,Loughgall - H&W Welders,1x2:ev,Ev sahibi,2.6,2.1,0.192,0.345,0.426,bekliyor,,
+2026-12-12,1564961,18:00,Northern-Ireland - Championship,Loughgall - H&W Welders,1x2:ev,Ev sahibi,2.6,2.1,0.192,0.345,0.426,ıska,2-2,-100
 2026-12-12,1570492,18:15,Spain - La Liga,Villarreal - Rayo Vallecano,1x2:dep,Deplasman,5.25,4.5,0.143,0.18,0.209,ıska,2-0,-100
 2026-12-12,1570875,18:30,Spain - Primera División RFEF - Group 1,Zamora - Barakaldo,1x2:dep,Deplasman,6.25,4.5,0.28,0.143,0.198,iptal,,0
 2026-12-12,1572157,18:30,Spain - Segunda División RFEF - Group 1,Atlético Astorga - Coruxo,1x2:ev,Ev sahibi,3.0,2.62,0.127,0.3,0.341,ıska,1-1,-100
@@ -1033,17 +1033,17 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-12-12,1557323,18:00,Belgium - Super League Women,Club Brugge W - RAAL La Louviere W,ou:alt,Alt 2.5,2.75,2.35,0.145,0.337,0.401,ıska,4-1,-100
 2026-12-12,1557323,18:00,Belgium - Super League Women,Club Brugge W - RAAL La Louviere W,1x2:x,Beraberlik,5.0,4.33,0.134,0.18,0.208,ıska,4-1,-100
 2026-12-12,1557323,18:00,Belgium - Super League Women,Club Brugge W - RAAL La Louviere W,1x2:dep,Deplasman,7.0,6.0,0.143,0.128,0.15,ıska,4-1,-100
-2026-12-12,1564959,18:00,Northern-Ireland - Championship,Dundela - Newington Youth,ou:alt,Alt 2.5,3.0,2.62,0.127,0.312,0.355,bekliyor,,
-2026-12-12,1564959,18:00,Northern-Ireland - Championship,Dundela - Newington Youth,1x2:ev,Ev sahibi,3.8,3.1,0.184,0.237,0.29,bekliyor,,
+2026-12-12,1564959,18:00,Northern-Ireland - Championship,Dundela - Newington Youth,ou:alt,Alt 2.5,3.0,2.62,0.127,0.312,0.355,ıska,3-2,-100
+2026-12-12,1564959,18:00,Northern-Ireland - Championship,Dundela - Newington Youth,1x2:ev,Ev sahibi,3.8,3.1,0.184,0.237,0.29,isabet,3-2,210
 2026-12-12,1588508,18:00,England - National League - South,Farnborough - Maidstone Utd,kg:yok,KG Yok,2.62,2.25,0.141,0.355,0.411,ıska,2-2,-100
 2026-12-12,1596588,18:00,England - Non League Premier - Northern,Hyde United - Bamber Bridge,ou:alt,Alt 2.5,2.38,2.05,0.139,0.391,0.461,isabet,1-0,105
 2026-12-12,1596590,18:00,England - Non League Premier - Northern,Lancaster City - Guiseley AFC,ou:alt,Alt 2.5,2.35,2.05,0.128,0.401,0.461,isabet,1-1,105
-2026-12-12,1572770,19:00,Spain - Segunda División RFEF - Group 3,Intercity - Orihuela,1x2:dep,Deplasman,3.75,3.0,0.2,0.239,0.297,bekliyor,,
-2026-12-12,1613750,19:00,Spain - Tercera División RFEF - Group 4,Erandio - Durango,ou:alt,Alt 2.5,1.75,1.53,0.126,0.539,0.609,bekliyor,,
-2026-12-12,1613750,19:00,Spain - Tercera División RFEF - Group 4,Erandio - Durango,1x2:dep,Deplasman,2.9,2.25,0.224,0.307,0.396,bekliyor,,
-2026-12-12,1615896,19:00,Spain - Tercera División RFEF - Group 11,Platges Calvià - Porreres,ou:alt,Alt 2.5,1.85,1.6,0.135,0.513,0.59,bekliyor,,
-2026-12-12,1623184,19:00,Andorra - 1a Divisió,Ordino - Ranger's,1x2:ev,Ev sahibi,5.5,4.5,0.182,0.163,0.198,bekliyor,,
-2026-12-12,1600020,20:00,France - National 2 - Group C,Rumilly Vallières - Toulon,1x2:ev,Ev sahibi,1.75,1.5,0.143,0.512,0.595,bekliyor,,
+2026-12-12,1572770,19:00,Spain - Segunda División RFEF - Group 3,Intercity - Orihuela,1x2:dep,Deplasman,3.75,3.0,0.2,0.239,0.297,ıska,2-1,-100
+2026-12-12,1613750,19:00,Spain - Tercera División RFEF - Group 4,Erandio - Durango,ou:alt,Alt 2.5,1.75,1.53,0.126,0.539,0.609,ıska,1-2,-100
+2026-12-12,1613750,19:00,Spain - Tercera División RFEF - Group 4,Erandio - Durango,1x2:dep,Deplasman,2.9,2.25,0.224,0.307,0.396,isabet,1-2,125
+2026-12-12,1615896,19:00,Spain - Tercera División RFEF - Group 11,Platges Calvià - Porreres,ou:alt,Alt 2.5,1.85,1.6,0.135,0.513,0.59,isabet,0-1,60
+2026-12-12,1623184,19:00,Andorra - 1a Divisió,Ordino - Ranger's,1x2:ev,Ev sahibi,5.5,4.5,0.182,0.163,0.198,ıska,1-2,-100
+2026-12-12,1600020,20:00,France - National 2 - Group C,Rumilly Vallières - Toulon,1x2:ev,Ev sahibi,1.75,1.5,0.143,0.512,0.595,isabet,2-0,50
 2026-12-12,1648816,19:30,Malta - Premier League,Birzebbuga - Zabbar St. Patrick,1x2:dep,Deplasman,2.05,1.8,0.122,0.438,0.501,bekliyor,,
 2026-12-12,1619367,18:20,Saudi-Arabia - Premier League Women,Al Ittihad W - Al Hilal W,1x2:dep,Deplasman,2.5,1.91,0.236,0.359,0.471,bekliyor,,
 2026-12-12,1570067,20:30,Spain - Segunda División,Oviedo - Real Sociedad II,1x2:dep,Deplasman,4.1,3.4,0.171,0.229,0.276,bekliyor,,
@@ -1051,8 +1051,8 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-12-12,1570489,20:30,Spain - La Liga,Malaga - Barcelona,1x2:x,Beraberlik,9.5,8.0,0.158,0.1,0.118,bekliyor,,
 2026-12-12,1571246,20:45,Spain - Primera División RFEF - Group 2,Águilas - Villarreal II,ou:alt,Alt 2.5,1.95,1.62,0.169,0.487,0.581,bekliyor,,
 2026-12-12,1571246,20:45,Spain - Primera División RFEF - Group 2,Águilas - Villarreal II,kg:yok,KG Yok,2.1,1.8,0.143,0.443,0.515,bekliyor,,
-2026-12-12,1585861,19:00,Turkey - 1. Lig,Bodrum FK - Iğdır FK,1x2:dep,Deplasman,3.0,2.62,0.127,0.297,0.341,bekliyor,,
-2026-12-12,1603104,20:30,Saudi-Arabia - Pro League,Al-Nassr - Al Shabab,1x2:dep,Deplasman,5.5,4.33,0.213,0.166,0.21,bekliyor,,
+2026-12-12,1585861,19:00,Turkey - 1. Lig,Bodrum FK - Iğdır FK,1x2:dep,Deplasman,3.0,2.62,0.127,0.297,0.341,isabet,1-2,162
+2026-12-12,1603104,20:30,Saudi-Arabia - Pro League,Al-Nassr - Al Shabab,1x2:dep,Deplasman,5.5,4.33,0.213,0.166,0.21,ıska,2-1,-100
 2026-12-12,1614061,20:30,Spain - Tercera División RFEF - Group 5,San Juan Atletico de Montcada - Europa II,ou:ust,Üst 2.5,1.8,1.57,0.128,0.526,0.599,bekliyor,,
 2026-12-12,1614061,20:30,Spain - Tercera División RFEF - Group 5,San Juan Atletico de Montcada - Europa II,1x2:dep,Deplasman,2.9,2.2,0.241,0.306,0.404,bekliyor,,
 2026-12-12,1617114,20:45,Spain - Tercera División RFEF - Group 15,Beti Onak - Doneztebe FT,1x2:dep,Deplasman,3.3,2.7,0.182,0.272,0.334,bekliyor,,
