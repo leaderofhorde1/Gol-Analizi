@@ -954,10 +954,10 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-12-12,1637743,11:30,Indonesia - Liga 2,PSPS - Semen Padang,1x2:ev,Ev sahibi,1.95,1.67,0.144,0.462,0.538,isabet,1-0,67
 2026-12-12,1623181,13:00,Andorra - 1a Divisió,Casa de Portugal - FC Santa Coloma,1x2:ev,Ev sahibi,15.0,13.0,0.133,0.061,0.07,ıska,0-1,-100
 2026-12-12,1623181,13:00,Andorra - 1a Divisió,Casa de Portugal - FC Santa Coloma,1x2:x,Beraberlik,10.0,8.0,0.2,0.092,0.114,ıska,0-1,-100
-2026-12-12,1592090,14:00,Portugal - Júniores U19,Benfica U19 - Mafra U19,1x2:dep,Deplasman,12.0,10.0,0.167,0.076,0.092,bekliyor,,
+2026-12-12,1592090,14:00,Portugal - Júniores U19,Benfica U19 - Mafra U19,1x2:dep,Deplasman,12.0,10.0,0.167,0.076,0.092,isabet,2-3,900
 2026-12-12,1610678,14:00,Cambodia - C-League,Life Sihanoukville - Angkor Tiger,ou:alt,Alt 2.5,3.0,2.5,0.167,0.312,0.375,bekliyor,,
 2026-12-12,1623721,13:00,Italy - Campionato Primavera - 2,Sampdoria U19 - Venezia U19,1x2:dep,Deplasman,3.8,3.3,0.132,0.237,0.272,ıska,0-0,-100
-2026-12-12,1633958,14:00,Vietnam - V.League 1,Hai Phong - Bắc Ninh,1x2:dep,Deplasman,3.75,3.25,0.133,0.239,0.276,bekliyor,,
+2026-12-12,1633958,14:00,Vietnam - V.League 1,Hai Phong - Bắc Ninh,1x2:dep,Deplasman,3.75,3.25,0.133,0.239,0.276,ıska,3-1,-100
 2026-12-12,1635040,14:00,Vietnam - V.League 2,Xuan Thien Phu Tho - Dong Thap,1x2:ev,Ev sahibi,2.45,2.15,0.122,0.368,0.42,isabet,2-0,115
 2026-12-12,1655907,14:00,World - Friendlies Clubs,Lahti - Reipas,1x2:dep,Deplasman,51.0,41.0,0.196,0.019,0.023,ıska,3-0,-100
 2026-12-12,1622872,15:00,Indonesia - Liga 1,Persija - Bali United,1x2:ev,Ev sahibi,1.6,1.38,0.138,0.558,0.642,bekliyor,,
@@ -1038,3 +1038,8 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-12-12,1588508,18:00,England - National League - South,Farnborough - Maidstone Utd,kg:yok,KG Yok,2.62,2.25,0.141,0.355,0.411,bekliyor,,
 2026-12-12,1596588,18:00,England - Non League Premier - Northern,Hyde United - Bamber Bridge,ou:alt,Alt 2.5,2.38,2.05,0.139,0.391,0.461,bekliyor,,
 2026-12-12,1596590,18:00,England - Non League Premier - Northern,Lancaster City - Guiseley AFC,ou:alt,Alt 2.5,2.35,2.05,0.128,0.401,0.461,bekliyor,,
+2026-12-12,1572770,19:00,Spain - Segunda División RFEF - Group 3,Intercity - Orihuela,1x2:dep,Deplasman,3.75,3.0,0.2,0.239,0.297,bekliyor,,
+2026-12-12,1613750,19:00,Spain - Tercera División RFEF - Group 4,Erandio - Durango,ou:alt,Alt 2.5,1.75,1.53,0.126,0.539,0.609,bekliyor,,
+2026-12-12,1613750,19:00,Spain - Tercera División RFEF - Group 4,Erandio - Durango,1x2:dep,Deplasman,2.9,2.25,0.224,0.307,0.396,bekliyor,,
+2026-12-12,1615896,19:00,Spain - Tercera División RFEF - Group 11,Platges Calvià - Porreres,ou:alt,Alt 2.5,1.85,1.6,0.135,0.513,0.59,bekliyor,,
+2026-12-12,1623184,19:00,Andorra - 1a Divisió,Ordino - Ranger's,1x2:ev,Ev sahibi,5.5,4.5,0.182,0.163,0.198,bekliyor,,
