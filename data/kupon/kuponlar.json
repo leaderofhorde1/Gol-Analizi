@@ -13393,11 +13393,14 @@
     "dep": "Lens",
     "lig": "France - Ligue 1",
     "etiket": "Korner 9.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "1-2, 10 korner"
    }
   ],
-  "sonuc": "bekliyor",
-  "tg": 2948
+  "sonuc": "isabet",
+  "tg": 2948,
+  "oran_gercek": 5.47,
+  "kar": 447
  },
  {
   "tarih": "2026-12-12",
@@ -13804,12 +13807,15 @@
     "dep": "Real Madrid W",
     "lig": "Spain - Primera División Femenina",
     "etiket": "KG Var",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "2-3"
    }
   ],
-  "sonuc": "bekliyor",
+  "sonuc": "ıska",
   "tg": 3006,
-  "yatti": true
+  "yatti": true,
+  "oran_gercek": 4.09,
+  "kar": -100
  },
  {
   "tarih": "2026-12-12",
@@ -14001,11 +14007,14 @@
     "dep": "Bologna",
     "lig": "Italy - Serie A",
     "etiket": "3.5 Alt",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "2-1"
    }
   ],
-  "sonuc": "bekliyor",
+  "sonuc": "ıska",
   "tg": 3008,
-  "yatti": true
+  "yatti": true,
+  "oran_gercek": 3.32,
+  "kar": -100
  }
 ]
