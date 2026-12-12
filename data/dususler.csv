@@ -958,8 +958,8 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-12-12,1610678,14:00,Cambodia - C-League,Life Sihanoukville - Angkor Tiger,ou:alt,Alt 2.5,3.0,2.5,0.167,0.312,0.375,bekliyor,,
 2026-12-12,1623721,13:00,Italy - Campionato Primavera - 2,Sampdoria U19 - Venezia U19,1x2:dep,Deplasman,3.8,3.3,0.132,0.237,0.272,ıska,0-0,-100
 2026-12-12,1633958,14:00,Vietnam - V.League 1,Hai Phong - Bắc Ninh,1x2:dep,Deplasman,3.75,3.25,0.133,0.239,0.276,bekliyor,,
-2026-12-12,1635040,14:00,Vietnam - V.League 2,Xuan Thien Phu Tho - Dong Thap,1x2:ev,Ev sahibi,2.45,2.15,0.122,0.368,0.42,bekliyor,,
-2026-12-12,1655907,14:00,World - Friendlies Clubs,Lahti - Reipas,1x2:dep,Deplasman,51.0,41.0,0.196,0.019,0.023,bekliyor,,
+2026-12-12,1635040,14:00,Vietnam - V.League 2,Xuan Thien Phu Tho - Dong Thap,1x2:ev,Ev sahibi,2.45,2.15,0.122,0.368,0.42,isabet,2-0,115
+2026-12-12,1655907,14:00,World - Friendlies Clubs,Lahti - Reipas,1x2:dep,Deplasman,51.0,41.0,0.196,0.019,0.023,ıska,3-0,-100
 2026-12-12,1622872,15:00,Indonesia - Liga 1,Persija - Bali United,1x2:ev,Ev sahibi,1.6,1.38,0.138,0.558,0.642,bekliyor,,
 2026-12-12,1637747,15:00,Indonesia - Liga 2,Sumsel United - Bekasi City,ou:ust,Üst 2.5,2.0,1.75,0.125,0.474,0.539,bekliyor,,
 2026-12-12,1637747,15:00,Indonesia - Liga 2,Sumsel United - Bekasi City,1x2:ev,Ev sahibi,2.2,1.8,0.182,0.408,0.498,bekliyor,,
