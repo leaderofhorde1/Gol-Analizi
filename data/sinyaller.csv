@@ -1877,4 +1877,7 @@ tarih,fixture_id,lig,mac,dakika,skor,taraf,baski,baski_rakip,guven,ai_onay,ai_yo
 2026-12-12,1585866,Turkey - 1. Lig,Sivasspor - Fatih Karagümrük,77,1-2,,Sivasspor,,düşük,,,evet,ıska,,0.447,0.489,baski,0.04478,0.05143,1.94,-100,2963,uyarı,90,3/10,lehte,+11%,,,,,,0.04534,0.06187,,,,,,,,,13,0.066,,,
 2026-12-12,1598100,Thailand - Thai League 1,Lamphun Warrior - Prachuap,46,1-1,,Lamphun Warrior,,orta,,,evet,isabet,47,0.429,0.352,baski,0.02888,,2.7,170,2964,uyarı,61,7/10,,,,,,,,,,,,,,,,,,5,0.355,,,
 2026-12-12,1576264,Germany - 2. Bundesliga,Hertha BSC - SV Darmstadt 98,12,1-0,,Hertha BSC,,orta,,,evet,ıska,,0.505,0.42,baski,0.0363,0.03723,2.26,-100,2965,uyarı,27,6/10,nötr,+6%,,,,,,0.03584,0.03615,0.03642,,,,,,,,23,-0.224,evet,,
-2026-12-12,1598102,Thailand - Thai League 1,Port FC - Ratchaburi,25,0-0,,0-0,,orta,,,evet,bekliyor,,0.632,0.537,kg,0.03286,,,,2966,,,16/20,,-1%,,,,1.727,0.091,0.03384,,,Güçlü,1.5,2580,acik,,,,5,0.355,,0.0,
+2026-12-12,1598102,Thailand - Thai League 1,Port FC - Ratchaburi,25,0-0,,0-0,,orta,,,evet,bekliyor,,0.632,0.537,kg,0.03286,0.0345,,,2966,,,16/20,lehte,-1%,,,,1.727,0.091,0.03384,veri yok,,Güçlü,1.5,2580,acik,,,,5,0.355,,0.0,
+2026-12-12,1576265,Germany - 2. Bundesliga,Holstein Kiel - Hannover 96,35,2-0,,2-0,,orta,,değer filtresi: fark 0.087 < 0.09,gölge,bekliyor,,0.732,0.645,kg,0.03384,,,,,,,7/10,,,,,,1.444,0.057,,,,,,,,,,,23,-0.224,evet,0.0,
+2026-12-12,1601296,Italy - Serie A Women,AC Milan W - Fiorentina W,51,1-0,,AC Milan W,,orta,,,evet,bekliyor,,0.491,0.413,baski,0.03554,,,,2968,uyarı,66,5/10,,+12%,,,,,,0.03542,,,,,,,,,,0,,,,
+2026-12-12,1598100,Thailand - Thai League 1,Lamphun Warrior - Prachuap,77,2-2,,,,orta,,,gölge,bekliyor,,0.597,0.5,alt,0.04077,,,,,,4.5,10/19,,+6%,,,,1.9,0.134,0.04196,,,,,,,,,,5,0.355,,0.013,
