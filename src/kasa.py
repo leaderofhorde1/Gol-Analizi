@@ -48,7 +48,7 @@ def _notify_topup(st: dict, cash: float):
         notify("♻️ Kasa yenilendi", "\n".join([
             f"♻️ Kasada para kalmadı (nakit {tl(cash)}).",
             f"💼 Kasaya {tl(YENIDEN)} sanal bakiye eklendi.",
-            f"💵 Güncel nakit: {tl(st['nakit'])}" + (f" (açık bahislerde {tl(st['acik'])})" if st["acik"] else ""),
+            f"💵 Cepteki para: {tl(st['nakit'])}" + (f"  •  ⏳ Sonucu beklenen bahislerde: {tl(st['acik'])}" if st["acik"] else ""),
             f"📒 Bugün kasaya yatırılan toplam: {tl(st['baslangic'])}  •  Durum: {'+' if fark >= 0 else '−'}{tl(abs(fark))}"]),
             priority=3)
     except Exception as e:
@@ -85,8 +85,8 @@ def bet(row: dict) -> list[str]:
         d[day] = st
         _save(d)
     row["kasa_bahis"], row["kasa_durum"] = round(stake), "acik"
-    return [*topup, f"💼 Kasa: {tl(stake)} basıldı (olası dönüş {tl(stake * odd)})",
-            f"💵 Kalan nakit: {tl(st['nakit'])}"]
+    return [*topup, f"💼 Bu bahse {tl(stake)} basıldı (tutarsa {tl(stake * odd)} döner)",
+            f"💵 Cepte kalan para: {tl(st['nakit'])}"]
 
 
 def settle(row: dict) -> list[str]:
@@ -108,9 +108,13 @@ def settle(row: dict) -> list[str]:
     row["kasa_durum"], row["kasa_donus"] = "kapandi", round(ret)
     toplam = st["nakit"] + st["acik"]
     fark = toplam - st["baslangic"]
-    head = f"💼 +{tl(ret - stake)} kazanç" if ret else f"💼 −{tl(stake)}"
-    return [f"{head}  •  Nakit: {tl(st['nakit'])}" + (f" (açık bahislerde {tl(st['acik'])})" if st["acik"] else ""),
-            f"📒 Günün kasası: {tl(toplam)} ({'+' if fark >= 0 else '−'}{tl(abs(fark))})"]
+    head = f"💼 Bu bahis: +{tl(ret - stake)} kazandırdı" if ret else f"💼 Bu bahis: −{tl(stake)} kaybettirdi"
+    out = [head, f"💵 Cepteki para: {tl(st['nakit'])}"]
+    if st["acik"]:
+        out.append(f"⏳ Sonucu beklenen bahislerde: {tl(st['acik'])}")
+    out.append(f"📒 Toplam: {tl(toplam)} (bugün {tl(st['baslangic'])} ile başladı → "
+               f"{'+' if fark >= 0 else '−'}{tl(abs(fark))})")
+    return out
 
 
 def summary_lines(day: str) -> list[str]:
