@@ -13299,5 +13299,299 @@
   "yatti": true,
   "oran_gercek": 4.27,
   "kar": -100
+ },
+ {
+  "tarih": "2026-12-12",
+  "id": "2026-12-12-korner",
+  "parti": 10,
+  "tur": "korner",
+  "baslik": "🚩 Korner kuponu",
+  "oran": 5.47,
+  "p_piyasa": 0.153,
+  "bacaklar": [
+   {
+    "tur": "korner",
+    "oran": 1.82,
+    "p": 0.5210526315789473,
+    "cizgi": 10.5,
+    "form_ev": [
+     7,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.75,
+    "h2h": null,
+    "sira_puan": 0.3853,
+    "fixture_id": "1563325",
+    "saat": "18:00",
+    "ts": 1797087600,
+    "mac": "Cardiff - Southampton",
+    "ev": "Cardiff",
+    "dep": "Southampton",
+    "lig": "England - Championship",
+    "etiket": "Korner 10.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "korner",
+    "oran": 1.67,
+    "p": 0.557029177718833,
+    "cizgi": 8.5,
+    "form_ev": [
+     8,
+     10
+    ],
+    "form_dep": [
+     6,
+     8
+    ],
+    "oran_form": 0.7777777777777778,
+    "h2h": [
+     3,
+     3
+    ],
+    "sira_puan": 0.3879,
+    "fixture_id": "1593385",
+    "saat": "19:30",
+    "ts": 1797093000,
+    "mac": "Levadiakos - Asteras Tripolis",
+    "ev": "Levadiakos",
+    "dep": "Asteras Tripolis",
+    "lig": "Greece - Super League 1",
+    "etiket": "Korner 8.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "korner",
+    "oran": 1.8,
+    "p": 0.5263157894736842,
+    "cizgi": 9.5,
+    "form_ev": [
+     8,
+     10
+    ],
+    "form_dep": [
+     6,
+     10
+    ],
+    "oran_form": 0.7,
+    "h2h": [
+     2,
+     3
+    ],
+    "sira_puan": 0.3316,
+    "fixture_id": "1552851",
+    "saat": "22:45",
+    "ts": 1797104700,
+    "mac": "Nice - Lens",
+    "ev": "Nice",
+    "dep": "Lens",
+    "lig": "France - Ligue 1",
+    "etiket": "Korner 9.5 Üst",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": 2948
+ },
+ {
+  "tarih": "2026-12-12",
+  "id": "2026-12-12-gol",
+  "parti": 10,
+  "tur": "gol",
+  "baslik": "🎯 Gol kuponu",
+  "oran": 3.13,
+  "p_piyasa": 0.267,
+  "bacaklar": [
+   {
+    "tur": "ust15",
+    "oran": 1.28,
+    "p": 0.7455268389662029,
+    "cizgi": 1.5,
+    "form_ev": [
+     9,
+     10
+    ],
+    "form_dep": [
+     9,
+     10
+    ],
+    "oran_form": 0.9,
+    "h2h": [
+     2,
+     2
+    ],
+    "sira_puan": 0.3781,
+    "fixture_id": "1570488",
+    "saat": "16:00",
+    "ts": 1797080400,
+    "mac": "Levante - Alaves",
+    "ev": "Levante",
+    "dep": "Alaves",
+    "lig": "Spain - La Liga",
+    "etiket": "1.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust15",
+    "oran": 1.36,
+    "p": 0.6880733944954128,
+    "cizgi": 1.5,
+    "form_ev": [
+     9,
+     10
+    ],
+    "form_dep": [
+     9,
+     10
+    ],
+    "oran_form": 0.9,
+    "h2h": [
+     0,
+     1
+    ],
+    "sira_puan": 0.4183,
+    "fixture_id": "1593382",
+    "saat": "18:30",
+    "ts": 1797089400,
+    "mac": "Iraklis 1908 - Aris Thessalonikis",
+    "ev": "Iraklis 1908",
+    "dep": "Aris Thessalonikis",
+    "lig": "Greece - Super League 1",
+    "etiket": "1.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "kg",
+    "oran": 1.8,
+    "p": 0.5199999999999999,
+    "cizgi": null,
+    "form_ev": [
+     7,
+     10
+    ],
+    "form_dep": [
+     9,
+     10
+    ],
+    "oran_form": 0.8,
+    "h2h": null,
+    "sira_puan": 0.436,
+    "fixture_id": "1570489",
+    "saat": "20:30",
+    "ts": 1797096600,
+    "mac": "Malaga - Barcelona",
+    "ev": "Malaga",
+    "dep": "Barcelona",
+    "lig": "Spain - La Liga",
+    "etiket": "KG Var",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": 2949
+ },
+ {
+  "tarih": "2026-12-12",
+  "id": "2026-12-12-ust",
+  "parti": 10,
+  "tur": "ust",
+  "baslik": "⚽ Üst kuponu",
+  "oran": 5.34,
+  "p_piyasa": 0.159,
+  "bacaklar": [
+   {
+    "tur": "ust25",
+    "oran": 1.73,
+    "p": 0.5459317585301837,
+    "cizgi": 2.5,
+    "form_ev": [
+     8,
+     10
+    ],
+    "form_dep": [
+     7,
+     10
+    ],
+    "oran_form": 0.75,
+    "h2h": [
+     2,
+     4
+    ],
+    "sira_puan": 0.3678,
+    "fixture_id": "1637744",
+    "saat": "11:30",
+    "ts": 1797064200,
+    "mac": "Persipura Jayapura - Persela Lamongan",
+    "ev": "Persipura Jayapura",
+    "dep": "Persela Lamongan",
+    "lig": "Indonesia - Liga 2",
+    "etiket": "2.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust25",
+    "oran": 1.85,
+    "p": 0.513157894736842,
+    "cizgi": 2.5,
+    "form_ev": [
+     6,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.7,
+    "h2h": [
+     1,
+     2
+    ],
+    "sira_puan": 0.3408,
+    "fixture_id": "1584493",
+    "saat": "16:00",
+    "ts": 1797080400,
+    "mac": "Alanyaspor - Samsunspor",
+    "ev": "Alanyaspor",
+    "dep": "Samsunspor",
+    "lig": "Turkey - Süper Lig",
+    "etiket": "2.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust25",
+    "oran": 1.67,
+    "p": 0.5684754521963824,
+    "cizgi": 2.5,
+    "form_ev": [
+     8,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.8,
+    "h2h": [
+     5,
+     6
+    ],
+    "sira_puan": 0.4021,
+    "fixture_id": "1556734",
+    "saat": "18:00",
+    "ts": 1797087600,
+    "mac": "Kilmarnock - Dundee",
+    "ev": "Kilmarnock",
+    "dep": "Dundee",
+    "lig": "Scotland - Premiership",
+    "etiket": "2.5 Üst",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": 2950
  }
 ]
