@@ -13363,7 +13363,8 @@
     "dep": "Asteras Tripolis",
     "lig": "Greece - Super League 1",
     "etiket": "Korner 8.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "1-1, 15 korner"
    },
    {
     "tur": "korner",
@@ -13735,7 +13736,9 @@
     "dep": "Palermo",
     "lig": "Italy - Serie B",
     "etiket": "1.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "0-1",
+    "neden": "2 gol gerekiyordu, maçta 1 gol oldu (0-1). Şutlar 16-18, isabetli 4-6, xG 1.4-1.6. Takımlar pozisyona girdi ama golü bulamadı."
    },
    {
     "tur": "kg",
@@ -13794,7 +13797,8 @@
    }
   ],
   "sonuc": "bekliyor",
-  "tg": 3006
+  "tg": 3006,
+  "yatti": true
  },
  {
   "tarih": "2026-12-12",
