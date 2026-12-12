@@ -2013,5 +2013,5 @@ tarih,fixture_id,lig,mac,dakika,skor,taraf,baski,baski_rakip,guven,ai_onay,ai_yo
 2026-12-12,1570067,Spain - Segunda División,Oviedo - Real Sociedad II,28,0-0,,5,,çok yüksek,,kötü lig: son 45 günde 37 adayda %-17,hayır,isabet,7,0.864,0.562,iy_korner,,,1.68,68,,,6.5,,,,,,,1.675,0.448,,,,,,,,,,,,37,-0.173,evet,,
 2026-12-12,1570067,Spain - Segunda División,Oviedo - Real Sociedad II,32,0-0,,0,,düşük,,kötü lig: son 45 günde 37 adayda %-17,hayır,isabet,43,0.431,0.375,iy,0.03032,0.04476,2.5,150,,,0.5,17/20,lehte,+2%,,,,2.5,0.077,0.03482,0.08546,,,,,,,,,,37,-0.173,evet,0.0,
 2026-12-12,1557515,England - Premier League,Manchester City - Chelsea,33,0-1,,0-1,,düşük,,,gölge,isabet,52,0.883,0.792,kg,0.03842,0.04185,1.18,18,,,,9/10,lehte,+8%,,,,1.181,0.043,0.03972,0.04595,0.05094,,,,,,,,,33,0.157,,0.0,
-2026-12-12,1560301,Hungary - NB I,Vasas - Ujpest,28,0-2,,Ujpest,,düşük,,,evet,bekliyor,,0.575,,baski,,,,,3085,,43,5/10,,,,,,,,,,,,,,,,,,,16,-0.302,evet,,
-2026-12-12,1565331,Romania - Liga I,FCSB - Sepsi OSK Sfantu Gheorghe,46,3-0,,FCSB,,düşük,,,evet,bekliyor,,0.642,,baski,,,,,3086,,61,5/10,,,,,,,,,,,,,,,,,,,11,-0.512,,,
+2026-12-12,1560301,Hungary - NB I,Vasas - Ujpest,28,0-2,,Ujpest,,düşük,,,evet,ıska,,0.575,,baski,,,,,3085,uyarı,43,5/10,,,,,,,,,,,,,,,,,,,16,-0.302,evet,,
+2026-12-12,1565331,Romania - Liga I,FCSB - Sepsi OSK Sfantu Gheorghe,46,3-0,,FCSB,,düşük,,,evet,ıska,,0.642,,baski,,,,,3086,uyarı,61,5/10,,,,,,,,,,,,,,,,,,,11,-0.512,,,
