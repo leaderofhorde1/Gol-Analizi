@@ -2181,5 +2181,5 @@ tarih,fixture_id,lig,mac,dakika,skor,taraf,baski,baski_rakip,guven,ai_onay,ai_yo
 2026-12-13,1570068,Spain - Segunda División,Valladolid - Tenerife,80,2-1,,,,düşük,,değer filtresi: fark 0.06 < 0.09,gölge,isabet,,0.65,0.59,alt,,,1.62,62,,,3.5,9/20,,+12%,,,,1.625,0.056,,,,,,,,,,,,38,-0.142,evet,0.013,
 2026-12-13,1650874,World - Friendlies,USA - Jamaica,46,1-0,,USA,,düşük,,,evet,isabet,54,0.536,0.423,baski,0.03668,0.04094,2.25,125,3252,uyarı,61,6/10,lehte,-9%,,,,,,0.04013,,,,,,,,,,,1,-1.0,,,
 2026-12-13,1575567,Portugal - Primeira Liga,FC Porto - Estrela,55,2-1,,FC Porto,,düşük,,,evet,isabet,68,0.463,0.413,baski,0.03555,0.03867,2.3,130,3253,uyarı,70,6/10,lehte,-11%,,,,,,0.03747,0.03991,,,,,,,,,,7,0.36,,,
-2026-12-13,1639817,Ecuador - Liga Pro,Universidad Catolica - LDU de Quito,27,0-1,,Universidad Catolica,,düşük,,,evet,bekliyor,,0.481,,baski,,,,,3255,,42,5/10,,,,,,,,,,,,,,,,,,,11,0.43,,,
-2026-12-13,1575567,Portugal - Primeira Liga,FC Porto - Estrela,66,2-1,,7,,düşük,,değer filtresi: fark 0.082 < 0.09,gölge,bekliyor,,0.659,0.577,korner,0.10712,,,,,,9.5,9/16,,,,,,1.615,0.064,0.11214,,,,,,,,,,,7,0.36,,0.0,
+2026-12-13,1639817,Ecuador - Liga Pro,Universidad Catolica - LDU de Quito,27,0-1,,Universidad Catolica,,düşük,,,evet,isabet,37,0.481,,baski,,,,,3255,uyarı,42,5/10,,,,,,,,,,,,,,,,,,,11,0.43,,,
+2026-12-13,1575567,Portugal - Primeira Liga,FC Porto - Estrela,66,2-1,,7,,düşük,,değer filtresi: fark 0.082 < 0.09,gölge,bekliyor,,0.659,0.577,korner,0.10712,0.13041,,,,,9.5,9/16,lehte,,,,,1.615,0.064,0.11214,0.14856,,,,,,,,,,7,0.36,,0.0,
