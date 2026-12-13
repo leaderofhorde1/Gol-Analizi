@@ -1096,7 +1096,7 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-12-13,1635044,14:00,Vietnam - V.League 2,Pho Hien - Binh Dinh,ou:alt,Alt 2.5,2.35,1.95,0.17,0.401,0.487,ıska,2-1,-100
 2026-12-13,1635045,14:00,Vietnam - V.League 2,Thai Nguyen - Sanna Khanh Hoa,1x2:dep,Deplasman,4.5,3.8,0.156,0.199,0.235,ıska,5-1,-100
 2026-12-13,1642789,16:00,Greece - Gamma Ethniki - Group 10,Atsalenios - AE Neapolis,1x2:dep,Deplasman,7.0,5.5,0.214,0.129,0.164,bekliyor,,
-2026-12-13,1654349,16:00,Georgia - Erovnuli Liga,Spaeri - Samtredia,1x2:dep,Deplasman,4.2,3.5,0.167,0.214,0.257,bekliyor,,
+2026-12-13,1654349,16:00,Georgia - Erovnuli Liga,Spaeri - Samtredia,1x2:dep,Deplasman,4.2,3.5,0.167,0.214,0.257,isabet,0-1,250
 2026-12-13,1580046,17:00,Belgium - First Amateur Division,Harelbeke - Merelbeke,1x2:ev,Ev sahibi,3.8,3.2,0.158,0.236,0.278,bekliyor,,
 2026-12-13,1635126,17:00,Bosnia - Premijer Liga,Zeljeznicar Sarajevo - Radnik Bijeljina,1x2:dep,Deplasman,2.45,2.1,0.143,0.367,0.424,bekliyor,,
 2026-12-13,1648147,17:00,San-Marino - Campionato,Tre Penne - Libertas,1x2:dep,Deplasman,6.5,4.75,0.269,0.138,0.19,bekliyor,,
@@ -1105,7 +1105,7 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-12-13,1617725,18:00,Spain - Tercera División RFEF - Group 17,Almudévar - Caspe,1x2:ev,Ev sahibi,2.9,2.55,0.121,0.31,0.353,bekliyor,,
 2026-12-13,1618542,16:00,Netherlands - Derde Divisie,Blauw Geel - Gemert,1x2:dep,Deplasman,2.7,2.15,0.204,0.331,0.415,bekliyor,,
 2026-12-13,1628638,18:00,Nigeria - NPFL,Plateau United - Barau FC,1x2:dep,Deplasman,5.5,4.75,0.136,0.162,0.188,bekliyor,,
-2026-12-13,1643145,15:45,United-Arab-Emirates - Pro League U23,Al Sharjah U23 - Al Wasl U23,1x2:dep,Deplasman,3.1,2.7,0.129,0.29,0.333,bekliyor,,
+2026-12-13,1643145,15:45,United-Arab-Emirates - Pro League U23,Al Sharjah U23 - Al Wasl U23,1x2:dep,Deplasman,3.1,2.7,0.129,0.29,0.333,ıska,1-1,-100
 2026-12-13,1650447,16:00,England - FA Women's Cup,Sheffield United W - Burnley W,1x2:dep,Deplasman,3.0,2.62,0.127,0.3,0.343,bekliyor,,
 2026-12-13,1494828,19:00,Norway - Eliteserien,Bodo/Glimt - Sarpsborg 08 FF,ou:alt,Alt 2.5,5.5,4.5,0.182,0.172,0.208,bekliyor,,
 2026-12-13,1573381,19:00,Spain - Segunda División RFEF - Group 5,CF Talavera - Navalcarnero,1x2:dep,Deplasman,3.7,3.2,0.135,0.245,0.28,bekliyor,,
