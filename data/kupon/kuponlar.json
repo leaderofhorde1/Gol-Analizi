@@ -14313,11 +14313,14 @@
     "dep": "Panathinaikos",
     "lig": "Greece - Super League 1",
     "etiket": "1.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "1-2"
    }
   ],
-  "sonuc": "bekliyor",
-  "tg": 3122
+  "sonuc": "isabet",
+  "tg": 3122,
+  "oran_gercek": 1.83,
+  "kar": 83
  },
  {
   "tarih": "2026-12-13",
