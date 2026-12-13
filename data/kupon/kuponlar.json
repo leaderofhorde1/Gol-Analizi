@@ -14181,7 +14181,9 @@
     "dep": "Valencia",
     "lig": "Spain - La Liga",
     "etiket": "3.5 Alt",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "2-2",
+    "neden": "En fazla 3 gol olmalıydı, maçta 4 gol oldu (2-2). Gol dakikaları: 18' Atletico Madrid, 29' Valencia, 34' Atletico Madrid, 44' Valencia. Bahsi kaybettiren 4. gol 44. dakikada geldi."
    },
    {
     "tur": "alt35",
@@ -14214,7 +14216,8 @@
    }
   ],
   "sonuc": "bekliyor",
-  "tg": 3121
+  "tg": 3121,
+  "yatti": true
  },
  {
   "tarih": "2026-12-13",
@@ -14276,7 +14279,8 @@
     "dep": "Batman Petrolspor",
     "lig": "Turkey - 1. Lig",
     "etiket": "1.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "2-0"
    },
    {
     "tur": "ust15",
@@ -14414,5 +14418,396 @@
   "yatti": true,
   "oran_gercek": 4.62,
   "kar": -100
+ },
+ {
+  "tarih": "2026-12-13",
+  "id": "2026-12-13-alt-18",
+  "parti": 18,
+  "tur": "alt",
+  "baslik": "🧊 Alt kuponu (akşam)",
+  "oran": 4.51,
+  "p_piyasa": 0.184,
+  "bacaklar": [
+   {
+    "tur": "alt25",
+    "oran": 1.65,
+    "p": 0.5714285714285715,
+    "cizgi": 2.5,
+    "form_ev": [
+     8,
+     10
+    ],
+    "form_dep": [
+     7,
+     10
+    ],
+    "oran_form": 0.75,
+    "h2h": [
+     1,
+     1
+    ],
+    "sira_puan": 0.35,
+    "fixture_id": "1573383",
+    "saat": "19:00",
+    "ts": 1797177600,
+    "mac": "Gimnástica Segoviana - Real Madrid III",
+    "ev": "Gimnástica Segoviana",
+    "dep": "Real Madrid III",
+    "lig": "Spain - Segunda División RFEF - Group 5",
+    "etiket": "2.5 Alt",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "alt35",
+    "oran": 1.44,
+    "p": 0.645320197044335,
+    "cizgi": 3.5,
+    "form_ev": [
+     8,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.8,
+    "h2h": [
+     1,
+     1
+    ],
+    "sira_puan": 0.3483,
+    "fixture_id": "1553255",
+    "saat": "19:30",
+    "ts": 1797179400,
+    "mac": "GKS Katowice - Wisla Krakow",
+    "ev": "GKS Katowice",
+    "dep": "Wisla Krakow",
+    "lig": "Poland - Ekstraklasa",
+    "etiket": "3.5 Alt",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "alt25",
+    "oran": 1.9,
+    "p": 0.5,
+    "cizgi": 2.5,
+    "form_ev": [
+     7,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.75,
+    "h2h": [
+     3,
+     4
+    ],
+    "sira_puan": 0.4,
+    "fixture_id": "1565330",
+    "saat": "21:30",
+    "ts": 1797186600,
+    "mac": "Rapid - Uta Arad",
+    "ev": "Rapid",
+    "dep": "Uta Arad",
+    "lig": "Romania - Liga I",
+    "etiket": "2.5 Alt",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": 3177
+ },
+ {
+  "tarih": "2026-12-13",
+  "id": "2026-12-13-gol-18",
+  "parti": 18,
+  "tur": "gol",
+  "baslik": "🎯 Gol kuponu (akşam)",
+  "oran": 3.88,
+  "p_piyasa": 0.209,
+  "bacaklar": [
+   {
+    "tur": "ust15",
+    "oran": 1.28,
+    "p": 0.7322175732217574,
+    "cizgi": 1.5,
+    "form_ev": [
+     10,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.9,
+    "h2h": [
+     3,
+     3
+    ],
+    "sira_puan": 0.3874,
+    "fixture_id": "1651271",
+    "saat": "19:00",
+    "ts": 1797177600,
+    "mac": "Al Riffa - Muharraq",
+    "ev": "Al Riffa",
+    "dep": "Muharraq",
+    "lig": "Bahrain - Premier League",
+    "etiket": "1.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "kg",
+    "oran": 1.75,
+    "p": 0.5333333333333333,
+    "cizgi": null,
+    "form_ev": [
+     6,
+     10
+    ],
+    "form_dep": [
+     9,
+     10
+    ],
+    "oran_form": 0.75,
+    "h2h": [
+     2,
+     3
+    ],
+    "sira_puan": 0.3767,
+    "fixture_id": "1494832",
+    "saat": "19:00",
+    "ts": 1797177600,
+    "mac": "Rosenborg - KFUM Oslo",
+    "ev": "Rosenborg",
+    "dep": "KFUM Oslo",
+    "lig": "Norway - Eliteserien",
+    "etiket": "KG Var",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "kg",
+    "oran": 1.73,
+    "p": 0.5361930294906166,
+    "cizgi": null,
+    "form_ev": [
+     7,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.75,
+    "h2h": [
+     1,
+     2
+    ],
+    "sira_puan": 0.3747,
+    "fixture_id": "1573666",
+    "saat": "20:30",
+    "ts": 1797183000,
+    "mac": "Edf Logrono W - Deportivo de La Coruña W",
+    "ev": "Edf Logrono W",
+    "dep": "Deportivo de La Coruña W",
+    "lig": "Spain - Primera División Femenina",
+    "etiket": "KG Var",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": 3178
+ },
+ {
+  "tarih": "2026-12-13",
+  "id": "2026-12-13-ust-18",
+  "parti": 18,
+  "tur": "ust",
+  "baslik": "⚽ Üst kuponu (akşam)",
+  "oran": 2.98,
+  "p_piyasa": 0.273,
+  "bacaklar": [
+   {
+    "tur": "ust25",
+    "oran": 1.4,
+    "p": 0.6626506024096386,
+    "cizgi": 2.5,
+    "form_ev": [
+     9,
+     10
+    ],
+    "form_dep": [
+     10,
+     10
+    ],
+    "oran_form": 0.95,
+    "h2h": null,
+    "sira_puan": 0.4861,
+    "fixture_id": "1651699",
+    "saat": "19:00",
+    "ts": 1797177600,
+    "mac": "Mondercange - UN Kaerjeng 97",
+    "ev": "Mondercange",
+    "dep": "UN Kaerjeng 97",
+    "lig": "Luxembourg - Cup",
+    "etiket": "2.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust25",
+    "oran": 1.48,
+    "p": 0.6372549019607844,
+    "cizgi": 2.5,
+    "form_ev": [
+     8,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.8,
+    "h2h": [
+     1,
+     1
+    ],
+    "sira_puan": 0.3539,
+    "fixture_id": "1494834",
+    "saat": "19:00",
+    "ts": 1797177600,
+    "mac": "Start - Kristiansund BK",
+    "ev": "Start",
+    "dep": "Kristiansund BK",
+    "lig": "Norway - Eliteserien",
+    "etiket": "2.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust25",
+    "oran": 1.44,
+    "p": 0.645320197044335,
+    "cizgi": 2.5,
+    "form_ev": [
+     8,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.8,
+    "h2h": null,
+    "sira_puan": 0.3483,
+    "fixture_id": "1608787",
+    "saat": "19:30",
+    "ts": 1797179400,
+    "mac": "Ravenna - Grosseto",
+    "ev": "Ravenna",
+    "dep": "Grosseto",
+    "lig": "Italy - Serie C - Girone B",
+    "etiket": "2.5 Üst",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": 3179
+ },
+ {
+  "tarih": "2026-12-13",
+  "id": "2026-12-13-karisik-18",
+  "parti": 18,
+  "tur": "karisik",
+  "baslik": "🎲 Karışık kupon (akşam)",
+  "oran": 3.07,
+  "p_piyasa": 0.271,
+  "bacaklar": [
+   {
+    "tur": "ust15",
+    "oran": 1.36,
+    "p": 0.6880733944954128,
+    "cizgi": 1.5,
+    "form_ev": [
+     9,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.85,
+    "h2h": [
+     4,
+     6
+    ],
+    "sira_puan": 0.3683,
+    "fixture_id": "1648055",
+    "saat": "20:00",
+    "ts": 1797181200,
+    "mac": "FC Midtjylland - FC Copenhagen",
+    "ev": "FC Midtjylland",
+    "dep": "FC Copenhagen",
+    "lig": "Denmark - DBU Pokalen",
+    "etiket": "1.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "korner",
+    "oran": 1.85,
+    "p": 0.513157894736842,
+    "cizgi": 9.5,
+    "form_ev": [
+     5,
+     7
+    ],
+    "form_dep": [
+     6,
+     7
+    ],
+    "oran_form": 0.7857142857142857,
+    "h2h": null,
+    "sira_puan": 0.4265,
+    "fixture_id": "1570066",
+    "saat": "20:30",
+    "ts": 1797183000,
+    "mac": "Mallorca - Burgos",
+    "ev": "Mallorca",
+    "dep": "Burgos",
+    "lig": "Spain - Segunda División",
+    "etiket": "Korner 9.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust15",
+    "oran": 1.22,
+    "p": 0.7662835249042146,
+    "cizgi": 1.5,
+    "form_ev": [
+     9,
+     10
+    ],
+    "form_dep": [
+     9,
+     10
+    ],
+    "oran_form": 0.9,
+    "h2h": [
+     2,
+     2
+    ],
+    "sira_puan": 0.3636,
+    "fixture_id": "1601659",
+    "saat": "21:30",
+    "ts": 1797186600,
+    "mac": "Modena - Catanzaro",
+    "ev": "Modena",
+    "dep": "Catanzaro",
+    "lig": "Italy - Serie B",
+    "etiket": "1.5 Üst",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": 3180
  }
 ]
