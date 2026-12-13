@@ -1101,17 +1101,17 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-12-13,1635126,17:00,Bosnia - Premijer Liga,Zeljeznicar Sarajevo - Radnik Bijeljina,1x2:dep,Deplasman,2.45,2.1,0.143,0.367,0.424,ıska,1-0,-100
 2026-12-13,1648147,17:00,San-Marino - Campionato,Tre Penne - Libertas,1x2:dep,Deplasman,6.5,4.75,0.269,0.138,0.19,ıska,2-0,-100
 2026-12-13,1575570,18:30,Portugal - Primeira Liga,Moreirense - Famalicao,1x2:ev,Ev sahibi,3.3,2.9,0.121,0.284,0.322,bekliyor,,
-2026-12-13,1605629,18:00,Portugal - Campeonato de Portugal Prio - Group B,Ovarense - Sanjoanense,1x2:dep,Deplasman,6.5,4.5,0.308,0.136,0.199,bekliyor,,
+2026-12-13,1605629,18:00,Portugal - Campeonato de Portugal Prio - Group B,Ovarense - Sanjoanense,1x2:dep,Deplasman,6.5,4.5,0.308,0.136,0.199,ıska,2-1,-100
 2026-12-13,1617725,18:00,Spain - Tercera División RFEF - Group 17,Almudévar - Caspe,1x2:ev,Ev sahibi,2.9,2.55,0.121,0.31,0.353,ıska,1-1,-100
 2026-12-13,1618542,16:00,Netherlands - Derde Divisie,Blauw Geel - Gemert,1x2:dep,Deplasman,2.7,2.15,0.204,0.331,0.415,isabet,0-2,115
-2026-12-13,1628638,18:00,Nigeria - NPFL,Plateau United - Barau FC,1x2:dep,Deplasman,5.5,4.75,0.136,0.162,0.188,bekliyor,,
+2026-12-13,1628638,18:00,Nigeria - NPFL,Plateau United - Barau FC,1x2:dep,Deplasman,5.5,4.75,0.136,0.162,0.188,isabet,1-2,375
 2026-12-13,1643145,15:45,United-Arab-Emirates - Pro League U23,Al Sharjah U23 - Al Wasl U23,1x2:dep,Deplasman,3.1,2.7,0.129,0.29,0.333,ıska,1-1,-100
 2026-12-13,1650447,16:00,England - FA Women's Cup,Sheffield United W - Burnley W,1x2:dep,Deplasman,3.0,2.62,0.127,0.3,0.343,bekliyor,,
 2026-12-13,1494828,19:00,Norway - Eliteserien,Bodo/Glimt - Sarpsborg 08 FF,ou:alt,Alt 2.5,5.5,4.5,0.182,0.172,0.208,bekliyor,,
 2026-12-13,1573381,19:00,Spain - Segunda División RFEF - Group 5,CF Talavera - Navalcarnero,1x2:dep,Deplasman,3.7,3.2,0.135,0.245,0.28,bekliyor,,
 2026-12-13,1590119,18:00,Albania - Superliga,Vllaznia Shkodër - Egnatia Rrogozhinë,1x2:ev,Ev sahibi,3.8,3.2,0.158,0.236,0.281,ıska,2-2,-100
-2026-12-13,1605630,18:00,Portugal - Campeonato de Portugal Prio - Group B,Salgueiros - Alpendorada,1x2:dep,Deplasman,3.7,3.2,0.135,0.244,0.284,bekliyor,,
-2026-12-13,1605813,18:00,Portugal - Campeonato de Portugal Prio - Group C,Os Marialvas - AD Nogueirense,1x2:ev,Ev sahibi,1.65,1.42,0.139,0.544,0.632,bekliyor,,
+2026-12-13,1605630,18:00,Portugal - Campeonato de Portugal Prio - Group B,Salgueiros - Alpendorada,1x2:dep,Deplasman,3.7,3.2,0.135,0.244,0.284,ıska,1-1,-100
+2026-12-13,1605813,18:00,Portugal - Campeonato de Portugal Prio - Group C,Os Marialvas - AD Nogueirense,1x2:ev,Ev sahibi,1.65,1.42,0.139,0.544,0.632,isabet,2-0,42
 2026-12-13,1605814,18:00,Portugal - Campeonato de Portugal Prio - Group C,Sertanense - Benfica Castelo Branco,1x2:dep,Deplasman,3.3,2.45,0.258,0.27,0.363,ıska,1-1,-100
 2026-12-13,1615593,19:00,Spain - Tercera División RFEF - Group 10,Betis C - Ceuta II,1x2:dep,Deplasman,6.5,5.0,0.231,0.138,0.179,bekliyor,,
 2026-12-13,1615594,19:00,Spain - Tercera División RFEF - Group 10,Bollullos - Portuense,1x2:ev,Ev sahibi,3.5,3.0,0.143,0.256,0.297,bekliyor,,
