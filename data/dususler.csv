@@ -1076,8 +1076,8 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-12-13,1648217,13:00,Bulgaria - Cup,Spartak Varna - Dobrudzha,1x2:x,Beraberlik,8.0,7.0,0.125,0.117,0.134,ıska,5-0,-100
 2026-12-13,1551512,14:00,Macedonia - First League,Sileks - Aresimi,1x2:x,Beraberlik,5.5,4.75,0.136,0.163,0.188,ıska,0-3,-100
 2026-12-13,1551512,14:00,Macedonia - First League,Sileks - Aresimi,1x2:dep,Deplasman,6.5,5.5,0.154,0.138,0.163,isabet,0-3,450
-2026-12-13,1552256,14:15,Netherlands - Eredivisie,PSV Eindhoven - Telstar,1x2:x,Beraberlik,8.5,7.0,0.176,0.112,0.134,bekliyor,,
-2026-12-13,1552256,14:15,Netherlands - Eredivisie,PSV Eindhoven - Telstar,1x2:dep,Deplasman,17.0,13.0,0.235,0.056,0.072,bekliyor,,
+2026-12-13,1552256,14:15,Netherlands - Eredivisie,PSV Eindhoven - Telstar,1x2:x,Beraberlik,8.5,7.0,0.176,0.112,0.134,ıska,4-1,-100
+2026-12-13,1552256,14:15,Netherlands - Eredivisie,PSV Eindhoven - Telstar,1x2:dep,Deplasman,17.0,13.0,0.235,0.056,0.072,ıska,4-1,-100
 2026-12-13,1570866,14:00,Spain - Primera División RFEF - Group 1,Athletic Club II - UD Ourense,1x2:dep,Deplasman,8.0,7.0,0.125,0.113,0.129,ıska,2-0,-100
 2026-12-13,1591717,14:00,Turkey - 2. Lig,Karacabey Belediyespor - Ankara Demirspor,1x2:ev,Ev sahibi,3.1,2.7,0.129,0.29,0.333,isabet,3-0,170
 2026-12-13,1597845,14:00,Portugal - Liga 3,Varzim - Pacos Ferreira,1x2:ev,Ev sahibi,2.3,1.91,0.17,0.391,0.467,isabet,2-1,91
