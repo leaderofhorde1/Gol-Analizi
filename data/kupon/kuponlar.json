@@ -14016,5 +14016,393 @@
   "yatti": true,
   "oran_gercek": 3.32,
   "kar": -100
+ },
+ {
+  "tarih": "2026-12-13",
+  "id": "2026-12-13-korner",
+  "parti": 10,
+  "tur": "korner",
+  "baslik": "🚩 Korner kuponu",
+  "oran": 5.14,
+  "p_piyasa": 0.159,
+  "bacaklar": [
+   {
+    "tur": "korner",
+    "oran": 1.67,
+    "p": 0.557029177718833,
+    "cizgi": 8.5,
+    "form_ev": [
+     7,
+     9
+    ],
+    "form_dep": [
+     7,
+     10
+    ],
+    "oran_form": 0.7368421052631579,
+    "h2h": [
+     2,
+     2
+    ],
+    "sira_puan": 0.3469,
+    "fixture_id": "1550232",
+    "saat": "14:30",
+    "ts": 1797161400,
+    "mac": "Lazio - AS Roma",
+    "ev": "Lazio",
+    "dep": "AS Roma",
+    "lig": "Italy - Serie A",
+    "etiket": "Korner 8.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "korner",
+    "oran": 1.78,
+    "p": 0.531578947368421,
+    "cizgi": 9.5,
+    "form_ev": [
+     7,
+     9
+    ],
+    "form_dep": [
+     7,
+     10
+    ],
+    "oran_form": 0.7368421052631579,
+    "h2h": null,
+    "sira_puan": 0.3647,
+    "fixture_id": "1570485",
+    "saat": "18:15",
+    "ts": 1797174900,
+    "mac": "Deportivo La Coruna - Athletic Club",
+    "ev": "Deportivo La Coruna",
+    "dep": "Athletic Club",
+    "lig": "Spain - La Liga",
+    "etiket": "Korner 9.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "korner",
+    "oran": 1.73,
+    "p": 0.5361930294906166,
+    "cizgi": 9.5,
+    "form_ev": [
+     6,
+     8
+    ],
+    "form_dep": [
+     7,
+     9
+    ],
+    "oran_form": 0.7647058823529411,
+    "h2h": [
+     1,
+     2
+    ],
+    "sira_puan": 0.3894,
+    "fixture_id": "1575565",
+    "saat": "18:30",
+    "ts": 1797175800,
+    "mac": "Casa Pia - Nacional",
+    "ev": "Casa Pia",
+    "dep": "Nacional",
+    "lig": "Portugal - Primeira Liga",
+    "etiket": "Korner 9.5 Üst",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": 3120
+ },
+ {
+  "tarih": "2026-12-13",
+  "id": "2026-12-13-alt",
+  "parti": 10,
+  "tur": "alt",
+  "baslik": "🧊 Alt kuponu",
+  "oran": 2.9,
+  "p_piyasa": 0.285,
+  "bacaklar": [
+   {
+    "tur": "alt35",
+    "oran": 1.4,
+    "p": 0.6626506024096386,
+    "cizgi": 3.5,
+    "form_ev": [
+     9,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.85,
+    "h2h": [
+     1,
+     2
+    ],
+    "sira_puan": 0.3861,
+    "fixture_id": "1570871",
+    "saat": "14:00",
+    "ts": 1797159600,
+    "mac": "Racing Ferrol - Cacereño",
+    "ev": "Racing Ferrol",
+    "dep": "Cacereño",
+    "lig": "Spain - Primera División RFEF - Group 1",
+    "etiket": "3.5 Alt",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "alt35",
+    "oran": 1.44,
+    "p": 0.6563245823389022,
+    "cizgi": 3.5,
+    "form_ev": [
+     8,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.8,
+    "h2h": [
+     2,
+     2
+    ],
+    "sira_puan": 0.3406,
+    "fixture_id": "1570483",
+    "saat": "16:00",
+    "ts": 1797166800,
+    "mac": "Atletico Madrid - Valencia",
+    "ev": "Atletico Madrid",
+    "dep": "Valencia",
+    "lig": "Spain - La Liga",
+    "etiket": "3.5 Alt",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "alt35",
+    "oran": 1.44,
+    "p": 0.6563245823389022,
+    "cizgi": 3.5,
+    "form_ev": [
+     8,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.8,
+    "h2h": [
+     1,
+     2
+    ],
+    "sira_puan": 0.3406,
+    "fixture_id": "1552854",
+    "saat": "22:45",
+    "ts": 1797191100,
+    "mac": "Lyon - Marseille",
+    "ev": "Lyon",
+    "dep": "Marseille",
+    "lig": "France - Ligue 1",
+    "etiket": "3.5 Alt",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": 3121
+ },
+ {
+  "tarih": "2026-12-13",
+  "id": "2026-12-13-gol",
+  "parti": 10,
+  "tur": "gol",
+  "baslik": "🎯 Gol kuponu",
+  "oran": 1.83,
+  "p_piyasa": 0.45,
+  "bacaklar": [
+   {
+    "tur": "ust15",
+    "oran": 1.2,
+    "p": 0.783001808318264,
+    "cizgi": 1.5,
+    "form_ev": [
+     9,
+     10
+    ],
+    "form_dep": [
+     10,
+     10
+    ],
+    "oran_form": 0.95,
+    "h2h": null,
+    "sira_puan": 0.4019,
+    "fixture_id": "1585860",
+    "saat": "13:30",
+    "ts": 1797157800,
+    "mac": "Bandırmaspor - Kayserispor",
+    "ev": "Bandırmaspor",
+    "dep": "Kayserispor",
+    "lig": "Turkey - 1. Lig",
+    "etiket": "1.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust15",
+    "oran": 1.25,
+    "p": 0.75,
+    "cizgi": 1.5,
+    "form_ev": [
+     9,
+     10
+    ],
+    "form_dep": [
+     10,
+     10
+    ],
+    "oran_form": 0.95,
+    "h2h": null,
+    "sira_puan": 0.425,
+    "fixture_id": "1585867",
+    "saat": "16:00",
+    "ts": 1797166800,
+    "mac": "Ümraniyespor - Batman Petrolspor",
+    "ev": "Ümraniyespor",
+    "dep": "Batman Petrolspor",
+    "lig": "Turkey - 1. Lig",
+    "etiket": "1.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust15",
+    "oran": 1.22,
+    "p": 0.7662835249042146,
+    "cizgi": 1.5,
+    "form_ev": [
+     10,
+     10
+    ],
+    "form_dep": [
+     10,
+     10
+    ],
+    "oran_form": 1.0,
+    "h2h": [
+     5,
+     7
+    ],
+    "sira_puan": 0.4636,
+    "fixture_id": "1593386",
+    "saat": "20:30",
+    "ts": 1797183000,
+    "mac": "PAOK - Panathinaikos",
+    "ev": "PAOK",
+    "dep": "Panathinaikos",
+    "lig": "Greece - Super League 1",
+    "etiket": "1.5 Üst",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": 3122
+ },
+ {
+  "tarih": "2026-12-13",
+  "id": "2026-12-13-ust",
+  "parti": 10,
+  "tur": "ust",
+  "baslik": "⚽ Üst kuponu",
+  "oran": 4.62,
+  "p_piyasa": 0.181,
+  "bacaklar": [
+   {
+    "tur": "ust25",
+    "oran": 1.57,
+    "p": 0.5994897959183673,
+    "cizgi": 2.5,
+    "form_ev": [
+     9,
+     10
+    ],
+    "form_dep": [
+     9,
+     10
+    ],
+    "oran_form": 0.9,
+    "h2h": [
+     2,
+     4
+    ],
+    "sira_puan": 0.4804,
+    "fixture_id": "1607354",
+    "saat": "11:30",
+    "ts": 1797150600,
+    "mac": "Hong Kong FC - Kowloon City",
+    "ev": "Hong Kong FC",
+    "dep": "Kowloon City",
+    "lig": "Hong-Kong - Premier League",
+    "etiket": "2.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust25",
+    "oran": 1.73,
+    "p": 0.5459317585301837,
+    "cizgi": 2.5,
+    "form_ev": [
+     9,
+     10
+    ],
+    "form_dep": [
+     7,
+     10
+    ],
+    "oran_form": 0.8,
+    "h2h": [
+     1,
+     1
+    ],
+    "sira_puan": 0.4178,
+    "fixture_id": "1654422",
+    "saat": "13:00",
+    "ts": 1797156000,
+    "mac": "FC Iberia 1999 II - Kolkheti Poti",
+    "ev": "FC Iberia 1999 II",
+    "dep": "Kolkheti Poti",
+    "lig": "Georgia - Erovnuli Liga 2",
+    "etiket": "2.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust25",
+    "oran": 1.7,
+    "p": 0.5526315789473685,
+    "cizgi": 2.5,
+    "form_ev": [
+     9,
+     10
+    ],
+    "form_dep": [
+     7,
+     10
+    ],
+    "oran_form": 0.8,
+    "h2h": null,
+    "sira_puan": 0.4132,
+    "fixture_id": "1591715",
+    "saat": "13:30",
+    "ts": 1797157800,
+    "mac": "Fethiyespor - 24 Erzincanspor",
+    "ev": "Fethiyespor",
+    "dep": "24 Erzincanspor",
+    "lig": "Turkey - 2. Lig",
+    "etiket": "2.5 Üst",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": 3123
  }
 ]
