@@ -1066,12 +1066,12 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-12-12,1580961,23:00,France - Feminine Division 1,Nantes W - Lyon W,kg:yok,KG Yok,1.8,1.57,0.128,0.515,0.589,isabet,0-6,57
 2026-12-13,1610680,11:30,Cambodia - C-League,Kirivong Sok Sen Chey - Boeung Ket,1x2:ev,Ev sahibi,6.0,4.5,0.25,0.149,0.198,isabet,1-0,350
 2026-12-13,1610680,11:30,Cambodia - C-League,Kirivong Sok Sen Chey - Boeung Ket,1x2:x,Beraberlik,5.0,4.33,0.134,0.179,0.206,ıska,1-0,-100
-2026-12-13,1591423,13:00,Turkey - 2. Lig,Çorluspor 1947 - Aliağa FAŞ,1x2:ev,Ev sahibi,2.88,2.1,0.271,0.316,0.435,bekliyor,,
-2026-12-13,1591425,13:00,Turkey - 2. Lig,Erbaaspor - 68 Aksaray Belediyespor,1x2:dep,Deplasman,3.75,2.88,0.232,0.238,0.311,bekliyor,,
-2026-12-13,1591427,13:00,Turkey - 2. Lig,Isparta 32 Spor - Ankaraspor,1x2:dep,Deplasman,2.7,2.25,0.167,0.33,0.4,bekliyor,,
-2026-12-13,1591430,13:00,Turkey - 2. Lig,Şanlıurfaspor - İnegöl Kafkas Gençlik,1x2:dep,Deplasman,6.25,4.75,0.24,0.143,0.189,bekliyor,,
+2026-12-13,1591423,13:00,Turkey - 2. Lig,Çorluspor 1947 - Aliağa FAŞ,1x2:ev,Ev sahibi,2.88,2.1,0.271,0.316,0.435,isabet,2-1,110
+2026-12-13,1591425,13:00,Turkey - 2. Lig,Erbaaspor - 68 Aksaray Belediyespor,1x2:dep,Deplasman,3.75,2.88,0.232,0.238,0.311,isabet,2-3,188
+2026-12-13,1591427,13:00,Turkey - 2. Lig,Isparta 32 Spor - Ankaraspor,1x2:dep,Deplasman,2.7,2.25,0.167,0.33,0.4,isabet,1-4,125
+2026-12-13,1591430,13:00,Turkey - 2. Lig,Şanlıurfaspor - İnegöl Kafkas Gençlik,1x2:dep,Deplasman,6.25,4.75,0.24,0.143,0.189,ıska,3-1,-100
 2026-12-13,1616505,13:30,Spain - Tercera División RFEF - Group 13,SFC Minerva - Algar,1x2:dep,Deplasman,5.25,4.5,0.143,0.17,0.199,bekliyor,,
-2026-12-13,1635042,13:00,Vietnam - V.League 2,Ho Chi Minh - Long An,1x2:dep,Deplasman,4.75,3.8,0.2,0.189,0.236,bekliyor,,
+2026-12-13,1635042,13:00,Vietnam - V.League 2,Ho Chi Minh - Long An,1x2:dep,Deplasman,4.75,3.8,0.2,0.189,0.236,ıska,2-1,-100
 2026-12-13,1639403,13:30,Chinese-Taipei - Taiwan Football Premier League,Tainan City - Tatung,1x2:dep,Deplasman,4.33,3.75,0.134,0.207,0.241,bekliyor,,
 2026-12-13,1648217,13:00,Bulgaria - Cup,Spartak Varna - Dobrudzha,1x2:x,Beraberlik,8.0,7.0,0.125,0.117,0.134,ıska,5-0,-100
 2026-12-13,1551512,14:00,Macedonia - First League,Sileks - Aresimi,1x2:x,Beraberlik,5.5,4.75,0.136,0.163,0.188,bekliyor,,
