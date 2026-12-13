@@ -1100,7 +1100,7 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-12-13,1580046,17:00,Belgium - First Amateur Division,Harelbeke - Merelbeke,1x2:ev,Ev sahibi,3.8,3.2,0.158,0.236,0.278,ıska,2-2,-100
 2026-12-13,1635126,17:00,Bosnia - Premijer Liga,Zeljeznicar Sarajevo - Radnik Bijeljina,1x2:dep,Deplasman,2.45,2.1,0.143,0.367,0.424,ıska,1-0,-100
 2026-12-13,1648147,17:00,San-Marino - Campionato,Tre Penne - Libertas,1x2:dep,Deplasman,6.5,4.75,0.269,0.138,0.19,ıska,2-0,-100
-2026-12-13,1575570,18:30,Portugal - Primeira Liga,Moreirense - Famalicao,1x2:ev,Ev sahibi,3.3,2.9,0.121,0.284,0.322,bekliyor,,
+2026-12-13,1575570,18:30,Portugal - Primeira Liga,Moreirense - Famalicao,1x2:ev,Ev sahibi,3.3,2.9,0.121,0.284,0.322,ıska,2-2,-100
 2026-12-13,1605629,18:00,Portugal - Campeonato de Portugal Prio - Group B,Ovarense - Sanjoanense,1x2:dep,Deplasman,6.5,4.5,0.308,0.136,0.199,ıska,2-1,-100
 2026-12-13,1617725,18:00,Spain - Tercera División RFEF - Group 17,Almudévar - Caspe,1x2:ev,Ev sahibi,2.9,2.55,0.121,0.31,0.353,ıska,1-1,-100
 2026-12-13,1618542,16:00,Netherlands - Derde Divisie,Blauw Geel - Gemert,1x2:dep,Deplasman,2.7,2.15,0.204,0.331,0.415,isabet,0-2,115
@@ -1132,3 +1132,8 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-12-13,1572163,19:00,Spain - Segunda División RFEF - Group 1,Ourense CF - Deportivo Alavés II,ou:alt,Alt 2.5,1.73,1.5,0.133,0.546,0.625,bekliyor,,
 2026-12-13,1605448,19:00,Portugal - Campeonato de Portugal Prio - Group A,Maria da Fonte - Vila Meã,1x2:dep,Deplasman,2.5,2.2,0.12,0.358,0.408,bekliyor,,
 2026-12-13,1653512,20:00,Costa-Rica - Primera División,CS Cartagines - Sporting San Jose,1x2:x,Beraberlik,3.4,2.9,0.147,0.262,0.309,bekliyor,,
+2026-12-13,1653508,23:00,Argentina - Torneo Federal A,Cipolletti - Olimpo Bahia Blanca,1x2:x,Beraberlik,3.5,2.9,0.171,0.256,0.309,bekliyor,,
+2026-12-13,1653508,23:00,Argentina - Torneo Federal A,Cipolletti - Olimpo Bahia Blanca,1x2:dep,Deplasman,9.5,5.75,0.395,0.094,0.156,bekliyor,,
+2026-12-13,1654207,23:00,Bolivia - Primera División,San Antonio Bulo Bulo - Bolívar,ou:alt,Alt 2.5,4.0,3.5,0.125,0.238,0.271,bekliyor,,
+2026-12-13,1655338,23:00,Peru - Segunda División,Deportiva Agropecuaria - Carlos A. Mannucci,1x2:ev,Ev sahibi,2.25,1.91,0.151,0.395,0.463,bekliyor,,
+2026-12-13,1655355,23:00,Jamaica - Premier League,Tivoli Gardens - Portmore United,1x2:ev,Ev sahibi,4.75,4.1,0.137,0.189,0.22,bekliyor,,

@@ -14110,11 +14110,14 @@
     "dep": "Nacional",
     "lig": "Portugal - Primeira Liga",
     "etiket": "Korner 9.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "0-1, 11 korner"
    }
   ],
-  "sonuc": "bekliyor",
-  "tg": 3120
+  "sonuc": "isabet",
+  "tg": 3120,
+  "oran_gercek": 5.14,
+  "kar": 414
  },
  {
   "tarih": "2026-12-13",
