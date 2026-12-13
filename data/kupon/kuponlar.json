@@ -14490,7 +14490,9 @@
     "dep": "Wisla Krakow",
     "lig": "Poland - Ekstraklasa",
     "etiket": "3.5 Alt",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "5-3",
+    "neden": "En fazla 3 gol olmalıydı, maçta 8 gol oldu (5-3). Gol dakikaları: 16' GKS Katowice, 42' GKS Katowice, 63' GKS Katowice, 65' GKS Katowice, 69' GKS Katowice, 78' Wisla Krakow, 86' Wisla Krakow, 90' Wisla Krakow. Bahsi kaybettiren 4. gol 65. dakikada geldi."
    },
    {
     "tur": "alt25",
@@ -14718,11 +14720,14 @@
     "dep": "Grosseto",
     "lig": "Italy - Serie C - Girone B",
     "etiket": "2.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "5-0"
    }
   ],
-  "sonuc": "bekliyor",
-  "tg": 3179
+  "sonuc": "isabet",
+  "tg": 3179,
+  "oran_gercek": 2.98,
+  "kar": 198
  },
  {
   "tarih": "2026-12-13",
