@@ -1129,3 +1129,6 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-12-13,1603636,20:00,Cyprus - 1. Division,Apollon Limassol - Aris,1x2:dep,Deplasman,2.9,2.45,0.155,0.319,0.377,bekliyor,,
 2026-12-13,1648055,20:00,Denmark - DBU Pokalen,FC Midtjylland - FC Copenhagen,ou:alt,Alt 2.5,1.95,1.65,0.154,0.487,0.571,bekliyor,,
 2026-12-13,1653512,20:00,Costa-Rica - Primera División,CS Cartagines - Sporting San Jose,1x2:dep,Deplasman,5.5,3.6,0.345,0.162,0.247,bekliyor,,
+2026-12-13,1572163,19:00,Spain - Segunda División RFEF - Group 1,Ourense CF - Deportivo Alavés II,ou:alt,Alt 2.5,1.73,1.5,0.133,0.546,0.625,bekliyor,,
+2026-12-13,1605448,19:00,Portugal - Campeonato de Portugal Prio - Group A,Maria da Fonte - Vila Meã,1x2:dep,Deplasman,2.5,2.2,0.12,0.358,0.408,bekliyor,,
+2026-12-13,1653512,20:00,Costa-Rica - Primera División,CS Cartagines - Sporting San Jose,1x2:x,Beraberlik,3.4,2.9,0.147,0.262,0.309,bekliyor,,
