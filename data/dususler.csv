@@ -1064,8 +1064,8 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-12-12,1558699,22:45,Belgium - Jupiler Pro League,SK Beveren - Cercle Brugge,1x2:dep,Deplasman,2.9,2.5,0.138,0.321,0.368,ıska,3-0,-100
 2026-12-12,1558706,22:45,Belgium - Jupiler Pro League,Zulte Waregem - Standard Liege,ou:alt,Alt 2.5,2.1,1.75,0.167,0.447,0.539,ıska,4-2,-100
 2026-12-12,1580961,23:00,France - Feminine Division 1,Nantes W - Lyon W,kg:yok,KG Yok,1.8,1.57,0.128,0.515,0.589,isabet,0-6,57
-2026-12-13,1610680,11:30,Cambodia - C-League,Kirivong Sok Sen Chey - Boeung Ket,1x2:ev,Ev sahibi,6.0,4.5,0.25,0.149,0.198,bekliyor,,
-2026-12-13,1610680,11:30,Cambodia - C-League,Kirivong Sok Sen Chey - Boeung Ket,1x2:x,Beraberlik,5.0,4.33,0.134,0.179,0.206,bekliyor,,
+2026-12-13,1610680,11:30,Cambodia - C-League,Kirivong Sok Sen Chey - Boeung Ket,1x2:ev,Ev sahibi,6.0,4.5,0.25,0.149,0.198,isabet,1-0,350
+2026-12-13,1610680,11:30,Cambodia - C-League,Kirivong Sok Sen Chey - Boeung Ket,1x2:x,Beraberlik,5.0,4.33,0.134,0.179,0.206,ıska,1-0,-100
 2026-12-13,1591423,13:00,Turkey - 2. Lig,Çorluspor 1947 - Aliağa FAŞ,1x2:ev,Ev sahibi,2.88,2.1,0.271,0.316,0.435,bekliyor,,
 2026-12-13,1591425,13:00,Turkey - 2. Lig,Erbaaspor - 68 Aksaray Belediyespor,1x2:dep,Deplasman,3.75,2.88,0.232,0.238,0.311,bekliyor,,
 2026-12-13,1591427,13:00,Turkey - 2. Lig,Isparta 32 Spor - Ankaraspor,1x2:dep,Deplasman,2.7,2.25,0.167,0.33,0.4,bekliyor,,
