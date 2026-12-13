@@ -14524,12 +14524,16 @@
     "dep": "Uta Arad",
     "lig": "Romania - Liga I",
     "etiket": "2.5 Alt",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "2-2",
+    "neden": "En fazla 2 gol olmalıydı, maçta 4 gol oldu (2-2). Gol dakikaları: 27' Uta Arad, 45' Uta Arad, 58' Rapid, 60' Rapid. Bahsi kaybettiren 3. gol 58. dakikada geldi."
    }
   ],
-  "sonuc": "bekliyor",
+  "sonuc": "ıska",
   "tg": 3177,
-  "yatti": true
+  "yatti": true,
+  "oran_gercek": 4.51,
+  "kar": -100
  },
  {
   "tarih": "2026-12-13",
@@ -14828,10 +14832,14 @@
     "dep": "Catanzaro",
     "lig": "Italy - Serie B",
     "etiket": "1.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "1-0",
+    "neden": "2 gol gerekiyordu, maçta 1 gol oldu (1-0). Şutlar 15-17, isabetli 2-5, xG 1.8-1.4."
    }
   ],
-  "sonuc": "bekliyor",
-  "tg": 3180
+  "sonuc": "ıska",
+  "tg": 3180,
+  "oran_gercek": 3.07,
+  "kar": -100
  }
 ]
