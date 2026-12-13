@@ -2168,4 +2168,5 @@ tarih,fixture_id,lig,mac,dakika,skor,taraf,baski,baski_rakip,guven,ai_onay,ai_yo
 2026-12-13,1570060,Spain - Segunda División,Cordoba - Castellón,70,1-2,,6,,orta,,kötü lig: son 45 günde 38 adayda %-14,hayır,ıska,6,0.636,0.5,kart,0.06993,veri yok,1.83,-100,,,7.5,6/20,veri yok,,,,,1.833,0.166,veri yok,veri yok,veri yok,,,,,,,,,38,-0.142,evet,,
 2026-12-13,1552252,Netherlands - Eredivisie,Ajax - Cambuur,12,0-0,,1,,düşük,,değer filtresi: fark 0.087 < 0.09,gölge,ıska,3,0.497,0.41,iy_korner,,,2.3,-100,,,5.5,,,,,,,2.3,0.143,,,,,,,,,,,,17,0.315,,,
 2026-12-13,1559223,Belgium - Challenger Pro League,Lokeren-Temse - Club Brugge II,69,1-0,,Lokeren-Temse,,düşük,,,evet,ıska,,0.488,0.457,baski,0.04065,0.04455,2.08,-100,3235,uyarı,84,7/10,lehte,+191%,,,,,,0.04264,0.04709,0.0513,,,,,,,,,14,0.454,,,
-2026-12-13,1565330,Romania - Liga I,Rapid - Uta Arad,67,2-2,,Rapid,,düşük,,,evet,bekliyor,,0.519,0.411,baski,0.03525,0.0395,,,3237,,82,4/10,lehte,+2%,,,,,,0.03652,,,,,,,,,,,11,-0.512,,,
+2026-12-13,1565330,Romania - Liga I,Rapid - Uta Arad,67,2-2,,Rapid,,düşük,,,evet,ıska,,0.519,0.411,baski,0.03525,0.0395,2.31,-100,3237,uyarı,82,4/10,lehte,+2%,,,,,,0.03652,0.03925,0.04993,,,,,,,,,11,-0.512,,,
+2026-12-13,1552252,Netherlands - Eredivisie,Ajax - Cambuur,53,1-1,,Cambuur,,düşük,,,evet,bekliyor,,0.561,0.491,baski,0.04502,,,,3238,,68,9/10,,-8%,,,,,,0.04733,,,,,,,,,,,17,0.315,,,
