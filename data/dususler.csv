@@ -1108,7 +1108,7 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-12-13,1643145,15:45,United-Arab-Emirates - Pro League U23,Al Sharjah U23 - Al Wasl U23,1x2:dep,Deplasman,3.1,2.7,0.129,0.29,0.333,ıska,1-1,-100
 2026-12-13,1650447,16:00,England - FA Women's Cup,Sheffield United W - Burnley W,1x2:dep,Deplasman,3.0,2.62,0.127,0.3,0.343,bekliyor,,
 2026-12-13,1494828,19:00,Norway - Eliteserien,Bodo/Glimt - Sarpsborg 08 FF,ou:alt,Alt 2.5,5.5,4.5,0.182,0.172,0.208,isabet,1-0,350
-2026-12-13,1573381,19:00,Spain - Segunda División RFEF - Group 5,CF Talavera - Navalcarnero,1x2:dep,Deplasman,3.7,3.2,0.135,0.245,0.28,bekliyor,,
+2026-12-13,1573381,19:00,Spain - Segunda División RFEF - Group 5,CF Talavera - Navalcarnero,1x2:dep,Deplasman,3.7,3.2,0.135,0.245,0.28,ıska,3-2,-100
 2026-12-13,1590119,18:00,Albania - Superliga,Vllaznia Shkodër - Egnatia Rrogozhinë,1x2:ev,Ev sahibi,3.8,3.2,0.158,0.236,0.281,ıska,2-2,-100
 2026-12-13,1605630,18:00,Portugal - Campeonato de Portugal Prio - Group B,Salgueiros - Alpendorada,1x2:dep,Deplasman,3.7,3.2,0.135,0.244,0.284,ıska,1-1,-100
 2026-12-13,1605813,18:00,Portugal - Campeonato de Portugal Prio - Group C,Os Marialvas - AD Nogueirense,1x2:ev,Ev sahibi,1.65,1.42,0.139,0.544,0.632,isabet,2-0,42
@@ -1129,8 +1129,8 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-12-13,1603636,20:00,Cyprus - 1. Division,Apollon Limassol - Aris,1x2:dep,Deplasman,2.9,2.45,0.155,0.319,0.377,bekliyor,,
 2026-12-13,1648055,20:00,Denmark - DBU Pokalen,FC Midtjylland - FC Copenhagen,ou:alt,Alt 2.5,1.95,1.65,0.154,0.487,0.571,bekliyor,,
 2026-12-13,1653512,20:00,Costa-Rica - Primera División,CS Cartagines - Sporting San Jose,1x2:dep,Deplasman,5.5,3.6,0.345,0.162,0.247,bekliyor,,
-2026-12-13,1572163,19:00,Spain - Segunda División RFEF - Group 1,Ourense CF - Deportivo Alavés II,ou:alt,Alt 2.5,1.73,1.5,0.133,0.546,0.625,bekliyor,,
-2026-12-13,1605448,19:00,Portugal - Campeonato de Portugal Prio - Group A,Maria da Fonte - Vila Meã,1x2:dep,Deplasman,2.5,2.2,0.12,0.358,0.408,bekliyor,,
+2026-12-13,1572163,19:00,Spain - Segunda División RFEF - Group 1,Ourense CF - Deportivo Alavés II,ou:alt,Alt 2.5,1.73,1.5,0.133,0.546,0.625,ıska,1-2,-100
+2026-12-13,1605448,19:00,Portugal - Campeonato de Portugal Prio - Group A,Maria da Fonte - Vila Meã,1x2:dep,Deplasman,2.5,2.2,0.12,0.358,0.408,ıska,1-1,-100
 2026-12-13,1653512,20:00,Costa-Rica - Primera División,CS Cartagines - Sporting San Jose,1x2:x,Beraberlik,3.4,2.9,0.147,0.262,0.309,bekliyor,,
 2026-12-13,1653508,23:00,Argentina - Torneo Federal A,Cipolletti - Olimpo Bahia Blanca,1x2:x,Beraberlik,3.5,2.9,0.171,0.256,0.309,bekliyor,,
 2026-12-13,1653508,23:00,Argentina - Torneo Federal A,Cipolletti - Olimpo Bahia Blanca,1x2:dep,Deplasman,9.5,5.75,0.395,0.094,0.156,bekliyor,,
