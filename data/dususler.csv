@@ -1122,7 +1122,7 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-12-13,1648053,17:00,Denmark - DBU Pokalen,Aarhus - Brabrand,1x2:dep,Deplasman,15.0,9.5,0.367,0.063,0.099,ıska,4-0,-100
 2026-12-13,1648215,19:00,Bulgaria - Cup,Lokomotiv G. Oryahovitsa - Botev Plovdiv,1x2:ev,Ev sahibi,7.5,6.0,0.2,0.125,0.155,bekliyor,,
 2026-12-13,1656433,19:30,Senegal - Ligue 1,AJEL - Teungueth,1x2:dep,Deplasman,5.0,3.3,0.34,0.18,0.271,bekliyor,,
-2026-12-13,1648548,18:30,Burkina-Faso - Ligue 1,ASFB - Sporting Cascades,1x2:dep,Deplasman,3.5,2.88,0.177,0.258,0.314,bekliyor,,
+2026-12-13,1648548,18:30,Burkina-Faso - Ligue 1,ASFB - Sporting Cascades,1x2:dep,Deplasman,3.5,2.88,0.177,0.258,0.314,isabet,0-3,188
 2026-12-13,1550235,20:00,Italy - Serie A,Parma - Fiorentina,1x2:ev,Ev sahibi,5.75,5.0,0.13,0.165,0.19,bekliyor,,
 2026-12-13,1570872,20:15,Spain - Primera División RFEF - Group 1,Real Avilés - Mérida AD,1x2:dep,Deplasman,3.0,2.45,0.183,0.3,0.367,bekliyor,,
 2026-12-13,1593380,20:00,Greece - Super League 1,AEK Athens FC - Volos NFC,1x2:x,Beraberlik,8.5,7.0,0.176,0.11,0.135,bekliyor,,
