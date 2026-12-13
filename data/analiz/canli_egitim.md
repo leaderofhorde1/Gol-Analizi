@@ -1,6 +1,6 @@
-# Canlı model eğitimi – 2026-12-12T04:28+03:00
+# Canlı model eğitimi – 2026-12-13T04:38+03:00
 
-Toplam örnek: 107449
+Toplam örnek: 117470
 
 Log kayıp: düşük = daha iyi. Yeni model ancak testte piyasadan iyiyse kullanılır.
 
@@ -8,47 +8,47 @@ Log kayıp: düşük = daha iyi. Yeni model ancak testte piyasadan iyiyse kullan
 
 | | Değer |
 |---|---|
-| Örneklem / test | 64343 / 19303 |
-| Olay oranı | 0.257 |
-| Log kayıp: piyasa | 0.56828 |
-| Log kayıp: eski model | 0.59195 |
-| Log kayıp: piyasa + maç durumu (B) | 0.56556 |
-| Log kayıp: tam model (C) | 0.56303 |
-| Brier (piyasa / B / C) | 0.18973 / 0.18888 / 0.18822 |
-| Simüle sinyal (yeni − piyasa ≥ 5 puan) | 455 adet, isabet 0.29, piyasa ort. 0.189 |
+| Örneklem / test | 70316 / 21095 |
+| Olay oranı | 0.254 |
+| Log kayıp: piyasa | 0.5652 |
+| Log kayıp: eski model | 0.58711 |
+| Log kayıp: piyasa + maç durumu (B) | 0.5619 |
+| Log kayıp: tam model (C) | 0.55834 |
+| Brier (piyasa / B / C) | 0.1884 / 0.18731 / 0.18621 |
+| Simüle sinyal (yeni − piyasa ≥ 5 puan) | 695 adet, isabet 0.262, piyasa ort. 0.18 |
 | Kullanımda | evet |
 
-Ağırlıklar: sabit 0.8499, logit(piyasa) 1.198, model-piyasa farkı 0.8434, log toplam baskı -0.2993, log en yüksek baskı 0.0571, dakika -0.2888, skor eşit 0.1969, 1 gol fark 0.0341, kırmızı kart farkı -0.066
+Ağırlıklar: sabit 0.8446, logit(piyasa) 1.1843, model-piyasa farkı 0.8611, log toplam baskı -0.3101, log en yüksek baskı 0.0621, dakika -0.2706, skor eşit 0.1884, 1 gol fark 0.0318, kırmızı kart farkı -0.0536
 
 ## korner
 
 | | Değer |
 |---|---|
-| Örneklem / test | 22223 / 6667 |
-| Olay oranı | 0.215 |
-| Log kayıp: piyasa | 0.79036 |
-| Log kayıp: eski model | 0.48318 |
-| Log kayıp: piyasa + maç durumu (B) | 0.50059 |
-| Log kayıp: tam model (C) | 0.46807 |
-| Brier (piyasa / B / C) | 0.25361 / 0.16385 / 0.15574 |
-| Simüle sinyal (yeni − piyasa ≥ 5 puan) | 925 adet, isabet 0.267, piyasa ort. 0.276 |
+| Örneklem / test | 24514 / 7355 |
+| Olay oranı | 0.221 |
+| Log kayıp: piyasa | 0.80186 |
+| Log kayıp: eski model | 0.49281 |
+| Log kayıp: piyasa + maç durumu (B) | 0.51088 |
+| Log kayıp: tam model (C) | 0.48083 |
+| Brier (piyasa / B / C) | 0.25697 / 0.16834 / 0.16076 |
+| Simüle sinyal (yeni − piyasa ≥ 5 puan) | 1052 adet, isabet 0.26, piyasa ort. 0.275 |
 | Kullanımda | hayır (sinyal anlarında piyasayı geçmiyor) |
 
-Ağırlıklar: sabit -1.3734, logit(piyasa) 0.4979, model-piyasa farkı 0.6068, log toplam baskı 0.8662, log en yüksek baskı -0.1028, dakika 0.4205, skor eşit 0.1291, 1 gol fark 0.0453, kırmızı kart farkı 0.1086, log faul temposu -0.347
+Ağırlıklar: sabit -1.3901, logit(piyasa) 0.4844, model-piyasa farkı 0.6056, log toplam baskı 0.8812, log en yüksek baskı -0.1056, dakika 0.4219, skor eşit 0.1351, 1 gol fark 0.0412, kırmızı kart farkı 0.098, log faul temposu -0.3583
 
 ## kart
 
 | | Değer |
 |---|---|
-| Örneklem / test | 6995 / 2099 |
-| Olay oranı | 0.352 |
-| Log kayıp: piyasa | 0.65922 |
-| Log kayıp: eski model | 0.6324 |
-| Log kayıp: piyasa + maç durumu (B) | 0.62332 |
-| Log kayıp: tam model (C) | 0.62362 |
-| Brier (piyasa / B / C) | 0.23252 / 0.21657 / 0.21676 |
-| Simüle sinyal (yeni − piyasa ≥ 5 puan) | 9 adet, isabet 0.111, piyasa ort. 0.246 |
+| Örneklem / test | 7597 / 2280 |
+| Olay oranı | 0.353 |
+| Log kayıp: piyasa | 0.6586 |
+| Log kayıp: eski model | 0.62808 |
+| Log kayıp: piyasa + maç durumu (B) | 0.62134 |
+| Log kayıp: tam model (C) | 0.62129 |
+| Brier (piyasa / B / C) | 0.23152 / 0.2157 / 0.21572 |
+| Simüle sinyal (yeni − piyasa ≥ 5 puan) | 6 adet, isabet 0.0, piyasa ort. 0.253 |
 | Kullanımda | hayır |
 
-Ağırlıklar: sabit -0.9254, logit(piyasa) 0.5744, model-piyasa farkı -0.0416, log toplam baskı 0.142, log en yüksek baskı -0.1513, dakika 0.7165, skor eşit -0.2243, 1 gol fark -0.1567, kırmızı kart farkı -0.7934, log faul temposu 0.1121
+Ağırlıklar: sabit -0.794, logit(piyasa) 0.6096, model-piyasa farkı -0.0309, log toplam baskı 0.1314, log en yüksek baskı -0.1479, dakika 0.6303, skor eşit -0.2587, 1 gol fark -0.1859, kırmızı kart farkı -0.7982, log faul temposu 0.0775
 
