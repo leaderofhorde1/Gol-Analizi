@@ -14216,12 +14216,15 @@
     "dep": "Marseille",
     "lig": "France - Ligue 1",
     "etiket": "3.5 Alt",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "1-2"
    }
   ],
-  "sonuc": "bekliyor",
+  "sonuc": "ıska",
   "tg": 3121,
-  "yatti": true
+  "yatti": true,
+  "oran_gercek": 2.9,
+  "kar": -100
  },
  {
   "tarih": "2026-12-13",
