@@ -1093,8 +1093,8 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-12-13,1620570,16:00,Greece - Gamma Ethniki - Group 6,Panachaiki FC - Panagriniakos,1x2:dep,Deplasman,13.0,10.0,0.231,0.07,0.09,bekliyor,,
 2026-12-13,1624894,16:30,Italy - Serie D - Girone C,Sandona - Mestre,1x2:dep,Deplasman,2.0,1.75,0.125,0.444,0.505,bekliyor,,
 2026-12-13,1625693,16:30,Italy - Serie D - Girone E,Flaminia - Ternana,1x2:ev,Ev sahibi,5.25,4.2,0.2,0.171,0.212,bekliyor,,
-2026-12-13,1635044,14:00,Vietnam - V.League 2,Pho Hien - Binh Dinh,ou:alt,Alt 2.5,2.35,1.95,0.17,0.401,0.487,bekliyor,,
-2026-12-13,1635045,14:00,Vietnam - V.League 2,Thai Nguyen - Sanna Khanh Hoa,1x2:dep,Deplasman,4.5,3.8,0.156,0.199,0.235,bekliyor,,
+2026-12-13,1635044,14:00,Vietnam - V.League 2,Pho Hien - Binh Dinh,ou:alt,Alt 2.5,2.35,1.95,0.17,0.401,0.487,ıska,2-1,-100
+2026-12-13,1635045,14:00,Vietnam - V.League 2,Thai Nguyen - Sanna Khanh Hoa,1x2:dep,Deplasman,4.5,3.8,0.156,0.199,0.235,ıska,5-1,-100
 2026-12-13,1642789,16:00,Greece - Gamma Ethniki - Group 10,Atsalenios - AE Neapolis,1x2:dep,Deplasman,7.0,5.5,0.214,0.129,0.164,bekliyor,,
 2026-12-13,1654349,16:00,Georgia - Erovnuli Liga,Spaeri - Samtredia,1x2:dep,Deplasman,4.2,3.5,0.167,0.214,0.257,bekliyor,,
 2026-12-13,1580046,17:00,Belgium - First Amateur Division,Harelbeke - Merelbeke,1x2:ev,Ev sahibi,3.8,3.2,0.158,0.236,0.278,bekliyor,,
