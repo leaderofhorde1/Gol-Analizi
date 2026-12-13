@@ -14624,11 +14624,14 @@
     "dep": "Deportivo de La Coruña W",
     "lig": "Spain - Primera División Femenina",
     "etiket": "KG Var",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "2-2"
    }
   ],
-  "sonuc": "bekliyor",
-  "tg": 3178
+  "sonuc": "isabet",
+  "tg": 3178,
+  "oran_gercek": 3.88,
+  "kar": 288
  },
  {
   "tarih": "2026-12-13",
@@ -14792,7 +14795,8 @@
     "dep": "Burgos",
     "lig": "Spain - Segunda División",
     "etiket": "Korner 9.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "1-0, 10 korner"
    },
    {
     "tur": "ust15",
