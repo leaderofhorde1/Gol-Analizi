@@ -1097,9 +1097,9 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-12-13,1635045,14:00,Vietnam - V.League 2,Thai Nguyen - Sanna Khanh Hoa,1x2:dep,Deplasman,4.5,3.8,0.156,0.199,0.235,ıska,5-1,-100
 2026-12-13,1642789,16:00,Greece - Gamma Ethniki - Group 10,Atsalenios - AE Neapolis,1x2:dep,Deplasman,7.0,5.5,0.214,0.129,0.164,ıska,1-0,-100
 2026-12-13,1654349,16:00,Georgia - Erovnuli Liga,Spaeri - Samtredia,1x2:dep,Deplasman,4.2,3.5,0.167,0.214,0.257,isabet,0-1,250
-2026-12-13,1580046,17:00,Belgium - First Amateur Division,Harelbeke - Merelbeke,1x2:ev,Ev sahibi,3.8,3.2,0.158,0.236,0.278,bekliyor,,
+2026-12-13,1580046,17:00,Belgium - First Amateur Division,Harelbeke - Merelbeke,1x2:ev,Ev sahibi,3.8,3.2,0.158,0.236,0.278,ıska,2-2,-100
 2026-12-13,1635126,17:00,Bosnia - Premijer Liga,Zeljeznicar Sarajevo - Radnik Bijeljina,1x2:dep,Deplasman,2.45,2.1,0.143,0.367,0.424,bekliyor,,
-2026-12-13,1648147,17:00,San-Marino - Campionato,Tre Penne - Libertas,1x2:dep,Deplasman,6.5,4.75,0.269,0.138,0.19,bekliyor,,
+2026-12-13,1648147,17:00,San-Marino - Campionato,Tre Penne - Libertas,1x2:dep,Deplasman,6.5,4.75,0.269,0.138,0.19,ıska,2-0,-100
 2026-12-13,1575570,18:30,Portugal - Primeira Liga,Moreirense - Famalicao,1x2:ev,Ev sahibi,3.3,2.9,0.121,0.284,0.322,bekliyor,,
 2026-12-13,1605629,18:00,Portugal - Campeonato de Portugal Prio - Group B,Ovarense - Sanjoanense,1x2:dep,Deplasman,6.5,4.5,0.308,0.136,0.199,bekliyor,,
 2026-12-13,1617725,18:00,Spain - Tercera División RFEF - Group 17,Almudévar - Caspe,1x2:ev,Ev sahibi,2.9,2.55,0.121,0.31,0.353,bekliyor,,
@@ -1118,8 +1118,8 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-12-13,1617119,19:00,Spain - Tercera División RFEF - Group 15,Txantrea - Huarte,1x2:dep,Deplasman,4.2,3.4,0.19,0.212,0.261,bekliyor,,
 2026-12-13,1628075,19:30,Iraq - Iraqi League,Al Zawra'a - Newroz,1x2:dep,Deplasman,3.9,3.0,0.231,0.229,0.297,ıska,2-1,-100
 2026-12-13,1645904,17:30,Cameroon - Elite One,Cotonsport - Aigle Royal,1x2:ev,Ev sahibi,1.9,1.57,0.174,0.476,0.572,bekliyor,,
-2026-12-13,1648053,17:00,Denmark - DBU Pokalen,Aarhus - Brabrand,1x2:x,Beraberlik,7.5,5.5,0.267,0.126,0.17,bekliyor,,
-2026-12-13,1648053,17:00,Denmark - DBU Pokalen,Aarhus - Brabrand,1x2:dep,Deplasman,15.0,9.5,0.367,0.063,0.099,bekliyor,,
+2026-12-13,1648053,17:00,Denmark - DBU Pokalen,Aarhus - Brabrand,1x2:x,Beraberlik,7.5,5.5,0.267,0.126,0.17,ıska,4-0,-100
+2026-12-13,1648053,17:00,Denmark - DBU Pokalen,Aarhus - Brabrand,1x2:dep,Deplasman,15.0,9.5,0.367,0.063,0.099,ıska,4-0,-100
 2026-12-13,1648215,19:00,Bulgaria - Cup,Lokomotiv G. Oryahovitsa - Botev Plovdiv,1x2:ev,Ev sahibi,7.5,6.0,0.2,0.125,0.155,bekliyor,,
 2026-12-13,1656433,19:30,Senegal - Ligue 1,AJEL - Teungueth,1x2:dep,Deplasman,5.0,3.3,0.34,0.18,0.271,bekliyor,,
 2026-12-13,1648548,18:30,Burkina-Faso - Ligue 1,ASFB - Sporting Cascades,1x2:dep,Deplasman,3.5,2.88,0.177,0.258,0.314,bekliyor,,
