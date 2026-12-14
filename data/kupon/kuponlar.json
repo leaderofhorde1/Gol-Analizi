@@ -15037,12 +15037,15 @@
     "dep": "Monza",
     "lig": "Italy - Serie A",
     "etiket": "1.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "1-2"
    }
   ],
-  "sonuc": "bekliyor",
+  "sonuc": "ıska",
   "tg": 3262,
-  "yatti": true
+  "yatti": true,
+  "oran_gercek": 2.55,
+  "kar": -100
  },
  {
   "tarih": "2026-12-14",
@@ -15239,12 +15242,16 @@
     "dep": "Livorno",
     "lig": "Italy - Serie C - Girone B",
     "etiket": "2.5 Alt",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "3-0",
+    "neden": "En fazla 2 gol olmalıydı, maçta 3 gol oldu (3-0). Gol dakikaları: 9' Latina, 45' Latina, 72' Latina. Bahsi kaybettiren 3. gol 72. dakikada geldi."
    }
   ],
-  "sonuc": "bekliyor",
+  "sonuc": "ıska",
   "tg": 3264,
-  "yatti": true
+  "yatti": true,
+  "oran_gercek": 4.21,
+  "kar": -100
  },
  {
   "tarih": "2026-12-14",
