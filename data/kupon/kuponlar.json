@@ -14844,5 +14844,390 @@
   "tg": 3180,
   "oran_gercek": 3.07,
   "kar": -100
+ },
+ {
+  "tarih": "2026-12-14",
+  "id": "2026-12-14-alt",
+  "parti": 10,
+  "tur": "alt",
+  "baslik": "🧊 Alt kuponu",
+  "oran": 5.4,
+  "p_piyasa": 0.158,
+  "bacaklar": [
+   {
+    "tur": "alt25",
+    "oran": 1.57,
+    "p": 0.5994897959183673,
+    "cizgi": 2.5,
+    "form_ev": [
+     9,
+     10
+    ],
+    "form_dep": [
+     7,
+     10
+    ],
+    "oran_form": 0.8,
+    "h2h": [
+     2,
+     2
+    ],
+    "sira_puan": 0.3804,
+    "fixture_id": "1632578",
+    "saat": "16:00",
+    "ts": 1797253200,
+    "mac": "Police - Gasogi United",
+    "ev": "Police",
+    "dep": "Gasogi United",
+    "lig": "Rwanda - National Soccer League",
+    "etiket": "2.5 Alt",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "alt25",
+    "oran": 1.8,
+    "p": 0.5263157894736842,
+    "cizgi": 2.5,
+    "form_ev": [
+     7,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.75,
+    "h2h": [
+     1,
+     2
+    ],
+    "sira_puan": 0.3816,
+    "fixture_id": "1631027",
+    "saat": "18:00",
+    "ts": 1797260400,
+    "mac": "Inter Allies - WAFA",
+    "ev": "Inter Allies",
+    "dep": "WAFA",
+    "lig": "Ghana - Division One League",
+    "etiket": "2.5 Alt",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "alt25",
+    "oran": 1.91,
+    "p": 0.5,
+    "cizgi": 2.5,
+    "form_ev": [
+     6,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.7,
+    "h2h": null,
+    "sira_puan": 0.35,
+    "fixture_id": "1557512",
+    "saat": "23:00",
+    "ts": 1797278400,
+    "mac": "Hull City - Tottenham",
+    "ev": "Hull City",
+    "dep": "Tottenham",
+    "lig": "England - Premier League",
+    "etiket": "2.5 Alt",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": null
+ },
+ {
+  "tarih": "2026-12-14",
+  "id": "2026-12-14-gol",
+  "parti": 10,
+  "tur": "gol",
+  "baslik": "🎯 Gol kuponu",
+  "oran": 2.55,
+  "p_piyasa": 0.326,
+  "bacaklar": [
+   {
+    "tur": "kg",
+    "oran": 1.67,
+    "p": 0.557029177718833,
+    "cizgi": null,
+    "form_ev": [
+     8,
+     10
+    ],
+    "form_dep": [
+     7,
+     10
+    ],
+    "oran_form": 0.75,
+    "h2h": [
+     1,
+     1
+    ],
+    "sira_puan": 0.3601,
+    "fixture_id": "1555227",
+    "saat": "20:00",
+    "ts": 1797267600,
+    "mac": "Bnei Yehuda - Maccabi Bnei Raina",
+    "ev": "Bnei Yehuda",
+    "dep": "Maccabi Bnei Raina",
+    "lig": "Israel - Liga Leumit",
+    "etiket": "KG Var",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust15",
+    "oran": 1.25,
+    "p": 0.75,
+    "cizgi": 1.5,
+    "form_ev": [
+     9,
+     10
+    ],
+    "form_dep": [
+     10,
+     10
+    ],
+    "oran_form": 0.95,
+    "h2h": [
+     1,
+     2
+    ],
+    "sira_puan": 0.425,
+    "fixture_id": "1612300",
+    "saat": "21:00",
+    "ts": 1797271200,
+    "mac": "Pyramids FC - National Bank of Egypt",
+    "ev": "Pyramids FC",
+    "dep": "National Bank of Egypt",
+    "lig": "Egypt - Premier League",
+    "etiket": "1.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust15",
+    "oran": 1.22,
+    "p": 0.7801801801801801,
+    "cizgi": 1.5,
+    "form_ev": [
+     10,
+     10
+    ],
+    "form_dep": [
+     9,
+     10
+    ],
+    "oran_form": 0.95,
+    "h2h": null,
+    "sira_puan": 0.4039,
+    "fixture_id": "1550231",
+    "saat": "22:45",
+    "ts": 1797277500,
+    "mac": "Juventus - Monza",
+    "ev": "Juventus",
+    "dep": "Monza",
+    "lig": "Italy - Serie A",
+    "etiket": "1.5 Üst",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": null
+ },
+ {
+  "tarih": "2026-12-14",
+  "id": "2026-12-14-ust",
+  "parti": 10,
+  "tur": "ust",
+  "baslik": "⚽ Üst kuponu",
+  "oran": 4.0,
+  "p_piyasa": 0.207,
+  "bacaklar": [
+   {
+    "tur": "ust25",
+    "oran": 1.65,
+    "p": 0.5714285714285715,
+    "cizgi": 2.5,
+    "form_ev": [
+     7,
+     10
+    ],
+    "form_dep": [
+     9,
+     10
+    ],
+    "oran_form": 0.8,
+    "h2h": [
+     1,
+     2
+    ],
+    "sira_puan": 0.4,
+    "fixture_id": "1622877",
+    "saat": "11:30",
+    "ts": 1797237000,
+    "mac": "PSIM Yogyakarta - Arema FC",
+    "ev": "PSIM Yogyakarta",
+    "dep": "Arema FC",
+    "lig": "Indonesia - Liga 1",
+    "etiket": "2.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust25",
+    "oran": 1.4,
+    "p": 0.6626506024096386,
+    "cizgi": 2.5,
+    "form_ev": [
+     9,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.85,
+    "h2h": null,
+    "sira_puan": 0.3861,
+    "fixture_id": "1622878",
+    "saat": "15:00",
+    "ts": 1797249600,
+    "mac": "Persib Bandung - PSS Sleman",
+    "ev": "Persib Bandung",
+    "dep": "PSS Sleman",
+    "lig": "Indonesia - Liga 1",
+    "etiket": "2.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust25",
+    "oran": 1.73,
+    "p": 0.5459317585301837,
+    "cizgi": 2.5,
+    "form_ev": [
+     8,
+     10
+    ],
+    "form_dep": [
+     7,
+     10
+    ],
+    "oran_form": 0.75,
+    "h2h": null,
+    "sira_puan": 0.3678,
+    "fixture_id": "1635362",
+    "saat": "16:00",
+    "ts": 1797253200,
+    "mac": "Kataka - Ntugasaze",
+    "ev": "Kataka",
+    "dep": "Ntugasaze",
+    "lig": "Uganda - Premier League",
+    "etiket": "2.5 Üst",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": null
+ },
+ {
+  "tarih": "2026-12-14",
+  "id": "2026-12-14-karisik",
+  "parti": 10,
+  "tur": "karisik",
+  "baslik": "🎲 Karışık kupon",
+  "oran": 4.21,
+  "p_piyasa": 0.196,
+  "bacaklar": [
+   {
+    "tur": "ust25",
+    "oran": 1.44,
+    "p": 0.645320197044335,
+    "cizgi": 2.5,
+    "form_ev": [
+     8,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.8,
+    "h2h": [
+     1,
+     2
+    ],
+    "sira_puan": 0.3483,
+    "fixture_id": "1643150",
+    "saat": "15:45",
+    "ts": 1797252300,
+    "mac": "Al Nasr U23 - Al Dhafra U23",
+    "ev": "Al Nasr U23",
+    "dep": "Al Dhafra U23",
+    "lig": "United-Arab-Emirates - Pro League U23",
+    "etiket": "2.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust25",
+    "oran": 1.67,
+    "p": 0.5628272251308901,
+    "cizgi": 2.5,
+    "form_ev": [
+     7,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.75,
+    "h2h": [
+     0,
+     1
+    ],
+    "sira_puan": 0.356,
+    "fixture_id": "1555232",
+    "saat": "20:00",
+    "ts": 1797267600,
+    "mac": "Maccabi Ahi Nazareth - Hapoel Ra'anana",
+    "ev": "Maccabi Ahi Nazareth",
+    "dep": "Hapoel Ra'anana",
+    "lig": "Israel - Liga Leumit",
+    "etiket": "2.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "alt25",
+    "oran": 1.75,
+    "p": 0.5394736842105263,
+    "cizgi": 2.5,
+    "form_ev": [
+     8,
+     10
+    ],
+    "form_dep": [
+     6,
+     10
+    ],
+    "oran_form": 0.7,
+    "h2h": null,
+    "sira_puan": 0.3224,
+    "fixture_id": "1608784",
+    "saat": "22:45",
+    "ts": 1797277500,
+    "mac": "Latina - Livorno",
+    "ev": "Latina",
+    "dep": "Livorno",
+    "lig": "Italy - Serie C - Girone B",
+    "etiket": "2.5 Alt",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": null
  }
 ]
