@@ -1157,3 +1157,7 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-12-14,1560297,21:30,Hungary - NB I,Ferencvarosi TC - Puskas Academy,kg:yok,KG Yok,2.5,2.1,0.16,0.375,0.443,bekliyor,,
 2026-12-14,1634799,19:35,Kuwait - Premier League,Al Sahel - Al Jahra,ou:alt,Alt 2.5,1.85,1.6,0.135,0.513,0.59,bekliyor,,
 2026-12-14,1648693,21:00,Denmark - DBU Pokalen,FC Nordsjaelland - Lyngby,1x2:dep,Deplasman,9.0,7.5,0.167,0.105,0.125,bekliyor,,
+2026-12-14,1621111,22:00,England - Premier League 2 Division One,Birmingham City U21 - Manchester City U21,ou:alt,Alt 2.5,4.5,3.75,0.167,0.206,0.25,bekliyor,,
+2026-12-14,1621111,22:00,England - Premier League 2 Division One,Birmingham City U21 - Manchester City U21,1x2:ev,Ev sahibi,8.5,7.0,0.176,0.107,0.13,bekliyor,,
+2026-12-14,1621111,22:00,England - Premier League 2 Division One,Birmingham City U21 - Manchester City U21,1x2:x,Beraberlik,7.5,6.0,0.2,0.121,0.152,bekliyor,,
+2026-12-14,1621114,22:00,England - Premier League 2 Division One,Crystal Palace U21 - Burnley U21,1x2:ev,Ev sahibi,1.73,1.5,0.133,0.52,0.598,bekliyor,,
