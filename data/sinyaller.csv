@@ -2186,4 +2186,4 @@ tarih,fixture_id,lig,mac,dakika,skor,taraf,baski,baski_rakip,guven,ai_onay,ai_yo
 2026-12-13,1639816,Ecuador - Liga Pro,Macara - Aucas,51,0-2,,Aucas,,düşük,,,evet,isabet,51,0.589,,baski,,,,,3258,uyarı,66,5/10,,,,,,,,,,,,,,,,,,,11,0.43,,,
 2026-12-13,1639817,Ecuador - Liga Pro,Universidad Catolica - LDU de Quito,65,0-2,ev,32.2,14.0,düşük,,değer filtresi: fark 0.056 < 0.09,gölge,isabet,76,0.664,0.608,gol,0.03227,0.03582,1.53,53,,,2.5,11/19,lehte,,,,0,1.533,0.017,0.03292,0.03933,,,,,,,,,,11,0.43,,,0.919
 2026-12-14,1612299,Egypt - Premier League,Smouha SC - Zamalek SC,19,0-0,,Zamalek SC,,düşük,,,evet,ıska,,0.286,0.286,baski,0.02243,0.02258,3.32,-100,3274,uyarı,34,6/10,nötr,+7%,,,,,,0.02166,0.02351,0.02191,,,,,,,,,8,0.297,,,
-2026-12-14,1612301,Egypt - Premier League,Masr - Petrojet,46,1-1,,Masr,,düşük,,,evet,bekliyor,,0.364,0.304,baski,0.02411,,,,3276,,61,6/10,,-3%,,,,,,,,,,,,,,,,,8,0.297,,,
+2026-12-14,1612301,Egypt - Premier League,Masr - Petrojet,46,1-1,,Masr,,düşük,,,evet,isabet,52,0.364,0.304,baski,0.02411,0.02582,3.12,212,3276,uyarı,61,6/10,lehte,-3%,,,,,,0.02414,,,,,,,,,,,8,0.297,,,
