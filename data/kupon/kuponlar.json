@@ -14979,7 +14979,9 @@
     "dep": "Maccabi Bnei Raina",
     "lig": "Israel - Liga Leumit",
     "etiket": "KG Var",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "4-0",
+    "neden": "Maccabi Bnei Raina gol atamadı (4-0). Şutlar 0-0, isabetli 0-0."
    },
    {
     "tur": "ust15",
@@ -15038,7 +15040,8 @@
    }
   ],
   "sonuc": "bekliyor",
-  "tg": 3262
+  "tg": 3262,
+  "yatti": true
  },
  {
   "tarih": "2026-12-14",
@@ -15207,7 +15210,9 @@
     "dep": "Hapoel Ra'anana",
     "lig": "Israel - Liga Leumit",
     "etiket": "2.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "0-2",
+    "neden": "3 gol gerekiyordu, maçta 2 gol oldu (0-2). Şutlar 0-0, isabetli 0-0."
    },
    {
     "tur": "alt25",
@@ -15237,7 +15242,8 @@
    }
   ],
   "sonuc": "bekliyor",
-  "tg": 3264
+  "tg": 3264,
+  "yatti": true
  },
  {
   "tarih": "2026-12-14",

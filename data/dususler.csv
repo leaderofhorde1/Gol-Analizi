@@ -1150,9 +1150,9 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-12-14,1628639,18:00,Nigeria - NPFL,Shooting Stars - Niger Tornadoes,1x2:x,Beraberlik,3.8,3.25,0.145,0.236,0.275,ıska,1-0,-100
 2026-12-14,1628639,18:00,Nigeria - NPFL,Shooting Stars - Niger Tornadoes,1x2:dep,Deplasman,6.25,3.9,0.376,0.144,0.229,ıska,1-0,-100
 2026-12-14,1634799,19:35,Kuwait - Premier League,Al Sahel - Al Jahra,kg:yok,KG Yok,2.0,1.73,0.135,0.464,0.536,isabet,2-0,73
-2026-12-14,1593184,20:00,Germany - Frauen Bundesliga,Bayer Leverkusen W - FC Koln W,1x2:dep,Deplasman,4.0,3.5,0.125,0.224,0.257,bekliyor,,
-2026-12-14,1603640,20:00,Cyprus - 1. Division,Pafos - Karmiotissa,1x2:x,Beraberlik,7.5,5.75,0.233,0.122,0.16,bekliyor,,
-2026-12-14,1603640,20:00,Cyprus - 1. Division,Pafos - Karmiotissa,1x2:dep,Deplasman,15.0,11.0,0.267,0.061,0.084,bekliyor,,
+2026-12-14,1593184,20:00,Germany - Frauen Bundesliga,Bayer Leverkusen W - FC Koln W,1x2:dep,Deplasman,4.0,3.5,0.125,0.224,0.257,ıska,1-1,-100
+2026-12-14,1603640,20:00,Cyprus - 1. Division,Pafos - Karmiotissa,1x2:x,Beraberlik,7.5,5.75,0.233,0.122,0.16,ıska,7-1,-100
+2026-12-14,1603640,20:00,Cyprus - 1. Division,Pafos - Karmiotissa,1x2:dep,Deplasman,15.0,11.0,0.267,0.061,0.084,ıska,7-1,-100
 2026-12-14,1560297,21:30,Hungary - NB I,Ferencvarosi TC - Puskas Academy,ou:alt,Alt 2.5,2.88,2.5,0.132,0.327,0.375,bekliyor,,
 2026-12-14,1560297,21:30,Hungary - NB I,Ferencvarosi TC - Puskas Academy,kg:yok,KG Yok,2.5,2.1,0.16,0.375,0.443,bekliyor,,
 2026-12-14,1634799,19:35,Kuwait - Premier League,Al Sahel - Al Jahra,ou:alt,Alt 2.5,1.85,1.6,0.135,0.513,0.59,isabet,2-0,60
