@@ -1153,8 +1153,8 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-12-14,1593184,20:00,Germany - Frauen Bundesliga,Bayer Leverkusen W - FC Koln W,1x2:dep,Deplasman,4.0,3.5,0.125,0.224,0.257,ıska,1-1,-100
 2026-12-14,1603640,20:00,Cyprus - 1. Division,Pafos - Karmiotissa,1x2:x,Beraberlik,7.5,5.75,0.233,0.122,0.16,ıska,7-1,-100
 2026-12-14,1603640,20:00,Cyprus - 1. Division,Pafos - Karmiotissa,1x2:dep,Deplasman,15.0,11.0,0.267,0.061,0.084,ıska,7-1,-100
-2026-12-14,1560297,21:30,Hungary - NB I,Ferencvarosi TC - Puskas Academy,ou:alt,Alt 2.5,2.88,2.5,0.132,0.327,0.375,bekliyor,,
-2026-12-14,1560297,21:30,Hungary - NB I,Ferencvarosi TC - Puskas Academy,kg:yok,KG Yok,2.5,2.1,0.16,0.375,0.443,bekliyor,,
+2026-12-14,1560297,21:30,Hungary - NB I,Ferencvarosi TC - Puskas Academy,ou:alt,Alt 2.5,2.88,2.5,0.132,0.327,0.375,isabet,1-0,150
+2026-12-14,1560297,21:30,Hungary - NB I,Ferencvarosi TC - Puskas Academy,kg:yok,KG Yok,2.5,2.1,0.16,0.375,0.443,isabet,1-0,110
 2026-12-14,1634799,19:35,Kuwait - Premier League,Al Sahel - Al Jahra,ou:alt,Alt 2.5,1.85,1.6,0.135,0.513,0.59,isabet,2-0,60
 2026-12-14,1648693,21:00,Denmark - DBU Pokalen,FC Nordsjaelland - Lyngby,1x2:dep,Deplasman,9.0,7.5,0.167,0.105,0.125,isabet,2-3,650
 2026-12-14,1621111,22:00,England - Premier League 2 Division One,Birmingham City U21 - Manchester City U21,ou:alt,Alt 2.5,4.5,3.75,0.167,0.206,0.25,bekliyor,,

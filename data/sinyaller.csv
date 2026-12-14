@@ -2203,3 +2203,4 @@ tarih,fixture_id,lig,mac,dakika,skor,taraf,baski,baski_rakip,guven,ai_onay,ai_yo
 2026-12-14,1555570,Israel - Ligat Ha'al,Beitar Jerusalem - Hapoel Tel Aviv,70,0-0,,Beitar Jerusalem,,düşük,,,evet,isabet,72,0.43,0.426,baski,0.03703,,2.23,123,3292,uyarı,85,5/10,,+15%,,,,,,,,,,,,,,,,,13,-0.127,evet,,
 2026-12-14,1551905,Netherlands - Eerste Divisie,FC Volendam - FC Eindhoven,57,2-0,,FC Volendam,,orta,,,evet,isabet,58,0.596,0.462,baski,0.04131,,2.06,106,3293,uyarı,72,5/10,,+10%,,,,,,,,,,,,,,,,,40,-0.104,evet,,
 2026-12-14,1557512,England - Premier League,Hull City - Tottenham,25,2-0,,3,,orta,,,evet,bekliyor,,0.658,0.526,iy_korner,,,,,3294,,5.5,,,,,,,1.8,0.185,,,,Güçlü,2.0,2740,acik,,20,,,37,0.189,,,
+2026-12-14,1551905,Netherlands - Eerste Divisie,FC Volendam - FC Eindhoven,78,3-0,,8,,düşük,,değer filtresi: fark 0.085 < 0.09,gölge,bekliyor,,0.622,0.537,korner,0.11239,olay,,,,,9.5,15/20,olay,,,,,1.727,0.074,olay,,,,,,,,,,,40,-0.104,evet,0.0,
