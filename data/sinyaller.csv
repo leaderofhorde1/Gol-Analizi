@@ -2205,4 +2205,4 @@ tarih,fixture_id,lig,mac,dakika,skor,taraf,baski,baski_rakip,guven,ai_onay,ai_yo
 2026-12-14,1557512,England - Premier League,Hull City - Tottenham,25,2-0,,3,,orta,,,evet,ıska,4,0.658,0.526,iy_korner,,,1.8,-100,3294,evet,5.5,,,,,,,1.8,0.185,,,,Güçlü,2.0,2740,kapandi,0,20,,,37,0.189,,,
 2026-12-14,1551905,Netherlands - Eerste Divisie,FC Volendam - FC Eindhoven,78,3-0,,8,,düşük,,değer filtresi: fark 0.085 < 0.09,gölge,isabet,10,0.622,0.537,korner,0.11239,olay,1.73,73,,,9.5,15/20,olay,,,,,1.727,0.074,olay,,,,,,,,,,,40,-0.104,evet,0.0,
 2026-12-14,1570062,Spain - Segunda División,Eldense - FC Andorra,65,1-2,,Eldense,,düşük,,,evet,ıska,,0.385,0.398,baski,0.03382,0.03582,2.39,-100,3295,uyarı,80,4/10,lehte,+6%,,,,,,0.03292,0.03648,0.04172,,,,,,,,,39,-0.122,evet,,
-2026-12-14,1557512,England - Premier League,Hull City - Tottenham,81,2-0,,Tottenham,,düşük,,,evet,bekliyor,,0.409,0.398,baski,,,,,3297,,90,8/10,,+11%,,,,,,,,,,,,,,,,,37,0.189,,,
+2026-12-14,1557512,England - Premier League,Hull City - Tottenham,81,2-0,,Tottenham,,düşük,,,evet,ıska,,0.409,0.398,baski,,,2.39,-100,3297,uyarı,90,8/10,,+11%,,,,,,,,,,,,,,,,,37,0.189,,,
