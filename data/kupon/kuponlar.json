@@ -15075,7 +15075,9 @@
     "dep": "Arema FC",
     "lig": "Indonesia - Liga 1",
     "etiket": "2.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "2-0",
+    "neden": "3 gol gerekiyordu, maçta 2 gol oldu (2-0)."
    },
    {
     "tur": "ust25",
@@ -15131,7 +15133,8 @@
    }
   ],
   "sonuc": "bekliyor",
-  "tg": 3263
+  "tg": 3263,
+  "yatti": true
  },
  {
   "tarih": "2026-12-14",
