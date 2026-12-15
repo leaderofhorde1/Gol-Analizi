@@ -15643,11 +15643,15 @@
     "dep": "Palermo",
     "lig": "Italy - Coppa Italia",
     "etiket": "2.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "1-1",
+    "neden": "3 gol gerekiyordu, maçta 2 gol oldu (1-1). Şutlar 15-15, isabetli 5-6, xG 1.5-2.7. Takımlar pozisyona girdi ama golü bulamadı."
    }
   ],
-  "sonuc": "bekliyor",
+  "sonuc": "ıska",
   "tg": 3318,
-  "yatti": true
+  "yatti": true,
+  "oran_gercek": 5.18,
+  "kar": -100
  }
 ]
