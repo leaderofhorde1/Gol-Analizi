@@ -15265,5 +15265,267 @@
   "bacaklar": [],
   "sonuc": "yok",
   "tg": null
+ },
+ {
+  "tarih": "2026-12-15",
+  "id": "2026-12-15-alt",
+  "parti": 10,
+  "tur": "alt",
+  "baslik": "🧊 Alt kuponu",
+  "oran": 3.39,
+  "p_piyasa": 0.246,
+  "bacaklar": [
+   {
+    "tur": "alt25",
+    "oran": 1.85,
+    "p": 0.513157894736842,
+    "cizgi": 2.5,
+    "form_ev": [
+     7,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.75,
+    "h2h": null,
+    "sira_puan": 0.3908,
+    "fixture_id": "1642095",
+    "saat": "15:15",
+    "ts": 1797336900,
+    "mac": "Shabab Al Sahel - Al Akhaa Al Ahli",
+    "ev": "Shabab Al Sahel",
+    "dep": "Al Akhaa Al Ahli",
+    "lig": "Lebanon - Premier League",
+    "etiket": "2.5 Alt",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "alt35",
+    "oran": 1.22,
+    "p": 0.7662835249042146,
+    "cizgi": 3.5,
+    "form_ev": [
+     9,
+     10
+    ],
+    "form_dep": [
+     9,
+     10
+    ],
+    "oran_form": 0.9,
+    "h2h": [
+     3,
+     3
+    ],
+    "sira_puan": 0.3636,
+    "fixture_id": "1600395",
+    "saat": "20:30",
+    "ts": 1797355800,
+    "mac": "Kaizer Chiefs - TS Galaxy",
+    "ev": "Kaizer Chiefs",
+    "dep": "TS Galaxy",
+    "lig": "South-Africa - Premier Soccer League",
+    "etiket": "3.5 Alt",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "alt25",
+    "oran": 1.5,
+    "p": 0.625,
+    "cizgi": 2.5,
+    "form_ev": [
+     7,
+     10
+    ],
+    "form_dep": [
+     9,
+     10
+    ],
+    "oran_form": 0.8,
+    "h2h": [
+     1,
+     2
+    ],
+    "sira_puan": 0.3625,
+    "fixture_id": "1611482",
+    "saat": "22:00",
+    "ts": 1797361200,
+    "mac": "USM Alger - ASO Chlef",
+    "ev": "USM Alger",
+    "dep": "ASO Chlef",
+    "lig": "Algeria - Ligue 1",
+    "etiket": "2.5 Alt",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": null
+ },
+ {
+  "tarih": "2026-12-15",
+  "id": "2026-12-15-gol",
+  "parti": 10,
+  "tur": "gol",
+  "baslik": "🎯 Gol kuponu",
+  "oran": 2.08,
+  "p_piyasa": 0.42,
+  "bacaklar": [
+   {
+    "tur": "kg",
+    "oran": 1.73,
+    "p": 0.5361930294906166,
+    "cizgi": null,
+    "form_ev": [
+     9,
+     10
+    ],
+    "form_dep": [
+     7,
+     10
+    ],
+    "oran_form": 0.8,
+    "h2h": null,
+    "sira_puan": 0.4247,
+    "fixture_id": "1652991",
+    "saat": "22:45",
+    "ts": 1797363900,
+    "mac": "Queen's University - Cliftonville FC",
+    "ev": "Queen's University",
+    "dep": "Cliftonville FC",
+    "lig": "Northern-Ireland - League Cup",
+    "etiket": "KG Var",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust15",
+    "oran": 1.2,
+    "p": 0.783001808318264,
+    "cizgi": 1.5,
+    "form_ev": [
+     10,
+     10
+    ],
+    "form_dep": [
+     9,
+     10
+    ],
+    "oran_form": 0.95,
+    "h2h": null,
+    "sira_puan": 0.4019,
+    "fixture_id": "1564321",
+    "saat": "22:45",
+    "ts": 1797363900,
+    "mac": "Doncaster - Oxford United",
+    "ev": "Doncaster",
+    "dep": "Oxford United",
+    "lig": "England - League One",
+    "etiket": "1.5 Üst",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": null
+ },
+ {
+  "tarih": "2026-12-15",
+  "id": "2026-12-15-ust",
+  "parti": 10,
+  "tur": "ust",
+  "baslik": "⚽ Üst kuponu",
+  "oran": 4.48,
+  "p_piyasa": 0.187,
+  "bacaklar": [
+   {
+    "tur": "ust25",
+    "oran": 1.73,
+    "p": 0.5459317585301837,
+    "cizgi": 2.5,
+    "form_ev": [
+     7,
+     10
+    ],
+    "form_dep": [
+     10,
+     10
+    ],
+    "oran_form": 0.85,
+    "h2h": [
+     2,
+     2
+    ],
+    "sira_puan": 0.4678,
+    "fixture_id": "1621422",
+    "saat": "15:00",
+    "ts": 1797336000,
+    "mac": "Maccabi Nujeidat Ahmed - Ironi Baka El Garbiya",
+    "ev": "Maccabi Nujeidat Ahmed",
+    "dep": "Ironi Baka El Garbiya",
+    "lig": "Israel - Liga Alef",
+    "etiket": "2.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust25",
+    "oran": 1.65,
+    "p": 0.5714285714285715,
+    "cizgi": 2.5,
+    "form_ev": [
+     9,
+     10
+    ],
+    "form_dep": [
+     7,
+     10
+    ],
+    "oran_form": 0.8,
+    "h2h": [
+     2,
+     2
+    ],
+    "sira_puan": 0.4,
+    "fixture_id": "1596566",
+    "saat": "22:45",
+    "ts": 1797363900,
+    "mac": "Gainsborough Trinity - Alfreton Town",
+    "ev": "Gainsborough Trinity",
+    "dep": "Alfreton Town",
+    "lig": "England - Non League Premier - Northern",
+    "etiket": "2.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust25",
+    "oran": 1.57,
+    "p": 0.5994897959183673,
+    "cizgi": 2.5,
+    "form_ev": [
+     8,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.8,
+    "h2h": [
+     1,
+     1
+    ],
+    "sira_puan": 0.3804,
+    "fixture_id": "1596956",
+    "saat": "22:45",
+    "ts": 1797363900,
+    "mac": "Stourbridge - Anstey Nomads",
+    "ev": "Stourbridge",
+    "dep": "Anstey Nomads",
+    "lig": "England - Non League Premier - Southern Central",
+    "etiket": "2.5 Üst",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": null
  }
 ]
