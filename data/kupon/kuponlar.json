@@ -15432,11 +15432,15 @@
     "dep": "Oxford United",
     "lig": "England - League One",
     "etiket": "1.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "1-0",
+    "neden": "2 gol gerekiyordu, maçta 1 gol oldu (1-0). Şutlar 16-16, isabetli 4-5, xG 1.2-2.1. Takımlar pozisyona girdi ama golü bulamadı."
    }
   ],
-  "sonuc": "bekliyor",
-  "tg": 3305
+  "sonuc": "ıska",
+  "tg": 3305,
+  "oran_gercek": 2.08,
+  "kar": -100
  },
  {
   "tarih": "2026-12-15",
@@ -15504,7 +15508,9 @@
     "dep": "Alfreton Town",
     "lig": "England - Non League Premier - Northern",
     "etiket": "2.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "2-0",
+    "neden": "3 gol gerekiyordu, maçta 2 gol oldu (2-0). Şutlar 0-0, isabetli 0-0."
    },
    {
     "tur": "ust25",
@@ -15533,11 +15539,14 @@
     "dep": "Anstey Nomads",
     "lig": "England - Non League Premier - Southern Central",
     "etiket": "2.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "3-1"
    }
   ],
-  "sonuc": "bekliyor",
-  "tg": 3306
+  "sonuc": "ıska",
+  "tg": 3306,
+  "oran_gercek": 4.48,
+  "kar": -100
  },
  {
   "tarih": "2026-12-15",
