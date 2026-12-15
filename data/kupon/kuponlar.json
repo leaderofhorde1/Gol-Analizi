@@ -15532,5 +15532,102 @@
   ],
   "sonuc": "bekliyor",
   "tg": 3306
+ },
+ {
+  "tarih": "2026-12-15",
+  "id": "2026-12-15-ust-18",
+  "parti": 18,
+  "tur": "ust",
+  "baslik": "⚽ Üst kuponu (akşam)",
+  "oran": 5.18,
+  "p_piyasa": 0.163,
+  "bacaklar": [
+   {
+    "tur": "ust25",
+    "oran": 1.6,
+    "p": 0.5897435897435896,
+    "cizgi": 2.5,
+    "form_ev": [
+     9,
+     10
+    ],
+    "form_dep": [
+     6,
+     10
+    ],
+    "oran_form": 0.75,
+    "h2h": [
+     3,
+     4
+    ],
+    "sira_puan": 0.3372,
+    "fixture_id": "1602587",
+    "saat": "20:00",
+    "ts": 1797354000,
+    "mac": "Concordia - CSA Steaua Bucureşti",
+    "ev": "Concordia",
+    "dep": "CSA Steaua Bucureşti",
+    "lig": "Romania - Liga II",
+    "etiket": "2.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust25",
+    "oran": 1.8,
+    "p": 0.5263157894736842,
+    "cizgi": 2.5,
+    "form_ev": [
+     8,
+     10
+    ],
+    "form_dep": [
+     6,
+     10
+    ],
+    "oran_form": 0.7,
+    "h2h": [
+     4,
+     6
+    ],
+    "sira_puan": 0.3316,
+    "fixture_id": "1652988",
+    "saat": "22:45",
+    "ts": 1797363900,
+    "mac": "Ballymena United - Linfield",
+    "ev": "Ballymena United",
+    "dep": "Linfield",
+    "lig": "Northern-Ireland - League Cup",
+    "etiket": "2.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust25",
+    "oran": 1.8,
+    "p": 0.5263157894736842,
+    "cizgi": 2.5,
+    "form_ev": [
+     6,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.7,
+    "h2h": null,
+    "sira_puan": 0.3316,
+    "fixture_id": "1638207",
+    "saat": "23:00",
+    "ts": 1797364800,
+    "mac": "Bologna - Palermo",
+    "ev": "Bologna",
+    "dep": "Palermo",
+    "lig": "Italy - Coppa Italia",
+    "etiket": "2.5 Üst",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": 3318
  }
 ]
