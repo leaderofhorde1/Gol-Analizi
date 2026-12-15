@@ -1189,12 +1189,12 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-12-15,1628393,18:00,Albania - 1st Division,Flamurtari - Besa Kavajë,ou:alt,Alt 2.5,1.85,1.62,0.124,0.513,0.581,ıska,2-3,-100
 2026-12-15,1638251,19:00,Rwanda - National Soccer League,Rayon Sports - Al Merreikh,1x2:ev,Ev sahibi,2.35,2.05,0.128,0.38,0.435,isabet,1-0,105
 2026-12-15,1600393,20:30,South-Africa - Premier Soccer League,Chippa United - Amazulu,ou:alt,Alt 2.5,1.67,1.44,0.138,0.563,0.645,bekliyor,,
-2026-12-15,1603107,20:00,Saudi-Arabia - Pro League,Al-Ahli Jeddah - Al-Ettifaq,ou:alt,Alt 2.5,2.7,2.35,0.13,0.348,0.401,bekliyor,,
-2026-12-15,1603107,20:00,Saudi-Arabia - Pro League,Al-Ahli Jeddah - Al-Ettifaq,1x2:x,Beraberlik,4.75,4.0,0.158,0.192,0.227,bekliyor,,
-2026-12-15,1603107,20:00,Saudi-Arabia - Pro League,Al-Ahli Jeddah - Al-Ettifaq,1x2:dep,Deplasman,8.5,6.25,0.265,0.107,0.146,bekliyor,,
+2026-12-15,1603107,20:00,Saudi-Arabia - Pro League,Al-Ahli Jeddah - Al-Ettifaq,ou:alt,Alt 2.5,2.7,2.35,0.13,0.348,0.401,ıska,3-1,-100
+2026-12-15,1603107,20:00,Saudi-Arabia - Pro League,Al-Ahli Jeddah - Al-Ettifaq,1x2:x,Beraberlik,4.75,4.0,0.158,0.192,0.227,ıska,3-1,-100
+2026-12-15,1603107,20:00,Saudi-Arabia - Pro League,Al-Ahli Jeddah - Al-Ettifaq,1x2:dep,Deplasman,8.5,6.25,0.265,0.107,0.146,ıska,3-1,-100
 2026-12-15,1557317,22:00,Belgium - Super League Women,Anderlecht W - Club Brugge W,1x2:dep,Deplasman,3.4,2.7,0.206,0.263,0.33,bekliyor,,
 2026-12-15,1600393,20:30,South-Africa - Premier Soccer League,Chippa United - Amazulu,1x2:ev,Ev sahibi,3.6,3.1,0.139,0.253,0.29,bekliyor,,
-2026-12-15,1602587,20:00,Romania - Liga II,Concordia - CSA Steaua Bucureşti,1x2:dep,Deplasman,3.7,3.1,0.162,0.242,0.295,bekliyor,,
+2026-12-15,1602587,20:00,Romania - Liga II,Concordia - CSA Steaua Bucureşti,1x2:dep,Deplasman,3.7,3.1,0.162,0.242,0.295,ıska,1-1,-100
 2026-12-15,1627146,22:00,England - Premier League Cup,Exeter U21 - Bristol City U21,1x2:dep,Deplasman,2.2,1.67,0.241,0.409,0.538,bekliyor,,
 2026-12-15,1623298,22:00,World - Premier League International Cup,Aston Villa U21 - Borussia Dortmund II,ou:alt,Alt 2.5,3.4,2.75,0.191,0.277,0.337,bekliyor,,
 2026-12-15,1596007,22:45,England - Non League Premier - Isthmian,St Albans City - Brentwood Town,1x2:dep,Deplasman,3.3,2.7,0.182,0.27,0.332,bekliyor,,
