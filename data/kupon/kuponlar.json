@@ -13880,7 +13880,8 @@
     "dep": "Paysandu PA U20",
     "lig": "Brazil - Paraense U20",
     "etiket": "2.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "iptal",
+    "skor": ""
    },
    {
     "tur": "ust25",
@@ -13910,8 +13911,10 @@
     "skor": "2-1"
    }
   ],
-  "sonuc": "bekliyor",
-  "tg": 3007
+  "sonuc": "isabet",
+  "tg": 3007,
+  "oran_gercek": 3.42,
+  "kar": 242
  },
  {
   "tarih": "2026-12-12",
