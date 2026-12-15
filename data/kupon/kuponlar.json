@@ -14911,7 +14911,8 @@
     "dep": "WAFA",
     "lig": "Ghana - Division One League",
     "etiket": "2.5 Alt",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "1-1"
    },
    {
     "tur": "alt25",
@@ -14941,8 +14942,10 @@
     "skor": "2-0"
    }
   ],
-  "sonuc": "bekliyor",
-  "tg": 3261
+  "sonuc": "isabet",
+  "tg": 3261,
+  "oran_gercek": 5.4,
+  "kar": 440
  },
  {
   "tarih": "2026-12-14",
