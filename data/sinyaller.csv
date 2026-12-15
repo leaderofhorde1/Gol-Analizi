@@ -2207,3 +2207,4 @@ tarih,fixture_id,lig,mac,dakika,skor,taraf,baski,baski_rakip,guven,ai_onay,ai_yo
 2026-12-14,1570062,Spain - Segunda División,Eldense - FC Andorra,65,1-2,,Eldense,,düşük,,,evet,ıska,,0.385,0.398,baski,0.03382,0.03582,2.39,-100,3295,uyarı,80,4/10,lehte,+6%,,,,,,0.03292,0.03648,0.04172,,,,,,,,,39,-0.122,evet,,
 2026-12-14,1557512,England - Premier League,Hull City - Tottenham,81,2-0,,Tottenham,,düşük,,,evet,ıska,,0.409,0.398,baski,,,2.39,-100,3297,uyarı,90,8/10,,+11%,,,,,,,,,,,,,,,,,37,0.189,,,
 2026-12-15,1656691,Chile - Primera División,U. Catolica - Everton de Vina,72,0-1,,,,düşük,,değer filtresi: fark 0.071 < 0.09,gölge,ıska,78,0.422,0.352,alt,0.04752,0.04984,2.67,-100,,,1.5,6/19,nötr,+8%,,,,2.675,0.13,0.04759,,,,,,,,,,,10,-0.152,,-0.0,
+2026-12-15,1593685,Australia - A-League,Adelaide United - Brisbane Roar,15,0-1,,2,,orta,,,evet,bekliyor,,0.65,0.5,iy_korner,,,,,3308,,5.5,,,,,,,1.9,0.234,,,,Güçlü,2.0,2500,acik,,25,,,13,-0.066,,,
