@@ -1181,8 +1181,8 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-12-15,1621417,15:00,Israel - Liga Alef,Hapoel Ironi Arraba - Tzeirey Tamra,1x2:ev,Ev sahibi,4.75,4.0,0.158,0.188,0.223,ıska,0-0,-100
 2026-12-15,1629172,15:00,Kenya - FKF Premier League,KCB - Kenya Police,1x2:dep,Deplasman,4.33,3.4,0.215,0.207,0.263,ıska,2-2,-100
 2026-12-15,1634492,14:55,Saudi-Arabia - Division 2,Al Najoom - Al Sharq,1x2:dep,Deplasman,2.4,2.1,0.125,0.376,0.429,ıska,1-1,-100
-2026-12-15,1621702,17:45,Israel - Liga Alef,Hapoel Hadera - FC Jerusalem,1x2:ev,Ev sahibi,2.2,1.9,0.136,0.406,0.472,bekliyor,,
-2026-12-15,1603110,17:50,Saudi-Arabia - Pro League,Al-Hazm - Al-Qadisiyah FC,1x2:ev,Ev sahibi,6.5,5.25,0.192,0.141,0.176,bekliyor,,
+2026-12-15,1621702,17:45,Israel - Liga Alef,Hapoel Hadera - FC Jerusalem,1x2:ev,Ev sahibi,2.2,1.9,0.136,0.406,0.472,isabet,2-1,90
+2026-12-15,1603110,17:50,Saudi-Arabia - Pro League,Al-Hazm - Al-Qadisiyah FC,1x2:ev,Ev sahibi,6.5,5.25,0.192,0.141,0.176,ıska,1-6,-100
 2026-12-15,1621420,19:00,Israel - Liga Alef,Ironi Nesher - Hapoel Umm al-Fahm,1x2:dep,Deplasman,3.3,2.7,0.182,0.274,0.333,bekliyor,,
 2026-12-15,1621421,19:00,Israel - Liga Alef,Maccabi Neve Sha'anan - Hapoel Tirat HaCarmel,1x2:ev,Ev sahibi,1.8,1.57,0.128,0.496,0.566,bekliyor,,
 2026-12-15,1621708,19:00,Israel - Liga Alef,Nordia Jerusalem - Maccabi Kiryat Malachi,1x2:ev,Ev sahibi,7.0,5.75,0.179,0.128,0.157,bekliyor,,
@@ -1192,3 +1192,8 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-12-15,1603107,20:00,Saudi-Arabia - Pro League,Al-Ahli Jeddah - Al-Ettifaq,ou:alt,Alt 2.5,2.7,2.35,0.13,0.348,0.401,bekliyor,,
 2026-12-15,1603107,20:00,Saudi-Arabia - Pro League,Al-Ahli Jeddah - Al-Ettifaq,1x2:x,Beraberlik,4.75,4.0,0.158,0.192,0.227,bekliyor,,
 2026-12-15,1603107,20:00,Saudi-Arabia - Pro League,Al-Ahli Jeddah - Al-Ettifaq,1x2:dep,Deplasman,8.5,6.25,0.265,0.107,0.146,bekliyor,,
+2026-12-15,1557317,22:00,Belgium - Super League Women,Anderlecht W - Club Brugge W,1x2:dep,Deplasman,3.4,2.7,0.206,0.263,0.33,bekliyor,,
+2026-12-15,1600393,20:30,South-Africa - Premier Soccer League,Chippa United - Amazulu,1x2:ev,Ev sahibi,3.6,3.1,0.139,0.253,0.29,bekliyor,,
+2026-12-15,1602587,20:00,Romania - Liga II,Concordia - CSA Steaua Bucureşti,1x2:dep,Deplasman,3.7,3.1,0.162,0.242,0.295,bekliyor,,
+2026-12-15,1627146,22:00,England - Premier League Cup,Exeter U21 - Bristol City U21,1x2:dep,Deplasman,2.2,1.67,0.241,0.409,0.538,bekliyor,,
+2026-12-15,1623298,22:00,World - Premier League International Cup,Aston Villa U21 - Borussia Dortmund II,ou:alt,Alt 2.5,3.4,2.75,0.191,0.277,0.337,bekliyor,,
