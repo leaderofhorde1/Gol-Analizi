@@ -1169,3 +1169,7 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-12-14,1621116,22:00,England - Premier League 2 Division One,Leeds United U21 - Brentford U21,1x2:ev,Ev sahibi,2.05,1.8,0.122,0.436,0.5,ıska,2-2,-100
 2026-12-15,1655319,04:00,Mexico - Liga MX Femenil,América W - Pumas UNAM W,1x2:x,Beraberlik,6.25,5.5,0.12,0.147,0.169,ıska,4-0,-100
 2026-12-15,1655319,04:00,Mexico - Liga MX Femenil,América W - Pumas UNAM W,1x2:dep,Deplasman,8.0,7.0,0.125,0.115,0.133,ıska,4-0,-100
+2026-12-15,1621422,15:00,Israel - Liga Alef,Maccabi Nujeidat Ahmed - Ironi Baka El Garbiya,1x2:dep,Deplasman,2.5,2.2,0.12,0.357,0.406,bekliyor,,
+2026-12-15,1634490,14:50,Saudi-Arabia - Division 2,Al Hada - Jerash,1x2:dep,Deplasman,2.9,2.45,0.155,0.31,0.363,bekliyor,,
+2026-12-15,1648224,15:00,Thailand - FA Cup,Chiangrai United - Mahasarakham United,1x2:x,Beraberlik,19.0,13.0,0.316,0.05,0.07,bekliyor,,
+2026-12-15,1648224,15:00,Thailand - FA Cup,Chiangrai United - Mahasarakham United,1x2:dep,Deplasman,34.0,23.0,0.324,0.028,0.039,bekliyor,,
