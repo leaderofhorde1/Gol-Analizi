@@ -16182,7 +16182,9 @@
     "dep": "Feyenoord",
     "lig": "Netherlands - KNVB Beker",
     "etiket": "KG Var",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "0-3",
+    "neden": "GVVV Veenendaal gol atamadı (0-3). Şutlar 7-22, isabetli 2-9, xG 0.5-2.6."
    },
    {
     "tur": "kg",
@@ -16241,7 +16243,8 @@
    }
   ],
   "sonuc": "bekliyor",
-  "tg": 3361
+  "tg": 3361,
+  "yatti": true
  },
  {
   "tarih": "2026-12-16",
