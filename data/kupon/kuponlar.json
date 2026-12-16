@@ -15944,12 +15944,15 @@
     "dep": "Real Sociedad",
     "lig": "Spain - Copa del Rey",
     "etiket": "KG Var",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "1-2"
    }
   ],
-  "sonuc": "bekliyor",
+  "sonuc": "ıska",
   "tg": 3345,
-  "yatti": true
+  "yatti": true,
+  "oran_gercek": 4.86,
+  "kar": -100
  },
  {
   "tarih": "2026-12-16",
