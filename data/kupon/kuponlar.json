@@ -16138,5 +16138,193 @@
   "sonuc": "bekliyor",
   "tg": 3347,
   "yatti": true
+ },
+ {
+  "tarih": "2026-12-16",
+  "id": "2026-12-16-gol-18",
+  "parti": 18,
+  "tur": "gol",
+  "baslik": "🎯 Gol kuponu (akşam)",
+  "oran": 4.38,
+  "p_piyasa": 0.185,
+  "bacaklar": [
+   {
+    "tur": "kg",
+    "oran": 1.67,
+    "p": 0.557029177718833,
+    "cizgi": null,
+    "form_ev": [
+     7,
+     10
+    ],
+    "form_dep": [
+     7,
+     10
+    ],
+    "oran_form": 0.7,
+    "h2h": null,
+    "sira_puan": 0.3101,
+    "fixture_id": "1648194",
+    "saat": "20:45",
+    "ts": 1797443100,
+    "mac": "GVVV Veenendaal - Feyenoord",
+    "ev": "GVVV Veenendaal",
+    "dep": "Feyenoord",
+    "lig": "Netherlands - KNVB Beker",
+    "etiket": "KG Var",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "kg",
+    "oran": 1.62,
+    "p": 0.5759162303664922,
+    "cizgi": null,
+    "form_ev": [
+     6,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.7,
+    "h2h": [
+     1,
+     1
+    ],
+    "sira_puan": 0.2969,
+    "fixture_id": "1638290",
+    "saat": "23:00",
+    "ts": 1797451200,
+    "mac": "Roma W - Real Madrid W",
+    "ev": "Roma W",
+    "dep": "Real Madrid W",
+    "lig": "World - UEFA Champions League Women",
+    "etiket": "KG Var",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "kg",
+    "oran": 1.62,
+    "p": 0.5759162303664922,
+    "cizgi": null,
+    "form_ev": [
+     7,
+     10
+    ],
+    "form_dep": [
+     7,
+     10
+    ],
+    "oran_form": 0.7,
+    "h2h": null,
+    "sira_puan": 0.2969,
+    "fixture_id": "1638336",
+    "saat": "23:00",
+    "ts": 1797451200,
+    "mac": "Servette Chênois W - Paris FC W",
+    "ev": "Servette Chênois W",
+    "dep": "Paris FC W",
+    "lig": "World - UEFA Champions League Women",
+    "etiket": "KG Var",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": 3361
+ },
+ {
+  "tarih": "2026-12-16",
+  "id": "2026-12-16-ust-18",
+  "parti": 18,
+  "tur": "ust",
+  "baslik": "⚽ Üst kuponu (akşam)",
+  "oran": 3.67,
+  "p_piyasa": 0.223,
+  "bacaklar": [
+   {
+    "tur": "ust25",
+    "oran": 1.7,
+    "p": 0.5526315789473685,
+    "cizgi": 2.5,
+    "form_ev": [
+     8,
+     10
+    ],
+    "form_dep": [
+     6,
+     10
+    ],
+    "oran_form": 0.7,
+    "h2h": [
+     2,
+     2
+    ],
+    "sira_puan": 0.3132,
+    "fixture_id": "1593331",
+    "saat": "20:00",
+    "ts": 1797440400,
+    "mac": "Atromitos - AEK Athens FC",
+    "ev": "Atromitos",
+    "dep": "AEK Athens FC",
+    "lig": "Greece - Super League 1",
+    "etiket": "2.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust25",
+    "oran": 1.44,
+    "p": 0.645320197044335,
+    "cizgi": 2.5,
+    "form_ev": [
+     8,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.8,
+    "h2h": null,
+    "sira_puan": 0.3483,
+    "fixture_id": "1623300",
+    "saat": "22:00",
+    "ts": 1797447600,
+    "mac": "Tottenham Hotspur U21 - Milan II",
+    "ev": "Tottenham Hotspur U21",
+    "dep": "Milan II",
+    "lig": "World - Premier League International Cup",
+    "etiket": "2.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust25",
+    "oran": 1.5,
+    "p": 0.625,
+    "cizgi": 2.5,
+    "form_ev": [
+     8,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.8,
+    "h2h": null,
+    "sira_puan": 0.3625,
+    "fixture_id": "1638314",
+    "saat": "23:00",
+    "ts": 1797451200,
+    "mac": "Køge W - SL Benfica W",
+    "ev": "Køge W",
+    "dep": "SL Benfica W",
+    "lig": "World - UEFA Champions League Women",
+    "etiket": "2.5 Üst",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": 3362
  }
 ]
