@@ -16027,7 +16027,8 @@
     "dep": "Wolverhampton W",
     "lig": "England - WSL Cup",
     "etiket": "2.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "3-1"
    },
    {
     "tur": "ust25",
@@ -16060,8 +16061,10 @@
     "skor": "4-0"
    }
   ],
-  "sonuc": "bekliyor",
-  "tg": 3346
+  "sonuc": "isabet",
+  "tg": 3346,
+  "oran_gercek": 3.3,
+  "kar": 230
  },
  {
   "tarih": "2026-12-16",
@@ -16127,7 +16130,8 @@
     "dep": "West Ham W",
     "lig": "England - WSL Cup",
     "etiket": "2.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "0-7"
    },
    {
     "tur": "alt25",
@@ -16160,9 +16164,11 @@
     "skor": "1-0"
    }
   ],
-  "sonuc": "bekliyor",
+  "sonuc": "ıska",
   "tg": 3347,
-  "yatti": true
+  "yatti": true,
+  "oran_gercek": 3.39,
+  "kar": -100
  },
  {
   "tarih": "2026-12-16",
