@@ -15718,7 +15718,8 @@
     "dep": "Arsenal W",
     "lig": "World - UEFA Champions League Women",
     "etiket": "Korner 9.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "1-6, 12 korner"
    },
    {
     "tur": "korner",
@@ -15744,12 +15745,15 @@
     "dep": "Juventus W",
     "lig": "World - UEFA Champions League Women",
     "etiket": "Korner 9.0 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "1-0, 10 korner"
    }
   ],
-  "sonuc": "bekliyor",
+  "sonuc": "ıska",
   "tg": 3343,
-  "yatti": true
+  "yatti": true,
+  "oran_gercek": 5.93,
+  "kar": -100
  },
  {
   "tarih": "2026-12-16",
@@ -15845,12 +15849,15 @@
     "dep": "Osasuna",
     "lig": "Spain - Copa del Rey",
     "etiket": "3.5 Alt",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "2-1"
    }
   ],
-  "sonuc": "bekliyor",
+  "sonuc": "ıska",
   "tg": 3344,
-  "yatti": true
+  "yatti": true,
+  "oran_gercek": 2.57,
+  "kar": -100
  },
  {
   "tarih": "2026-12-16",
@@ -16221,7 +16228,8 @@
     "dep": "Real Madrid W",
     "lig": "World - UEFA Champions League Women",
     "etiket": "KG Var",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "1-6"
    },
    {
     "tur": "kg",
@@ -16247,12 +16255,16 @@
     "dep": "Paris FC W",
     "lig": "World - UEFA Champions League Women",
     "etiket": "KG Var",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "0-1",
+    "neden": "Servette Chênois W gol atamadı (0-1). Şutlar 3-19, isabetli 1-6."
    }
   ],
-  "sonuc": "bekliyor",
+  "sonuc": "ıska",
   "tg": 3361,
-  "yatti": true
+  "yatti": true,
+  "oran_gercek": 4.38,
+  "kar": -100
  },
  {
   "tarih": "2026-12-16",
@@ -16344,10 +16356,13 @@
     "dep": "SL Benfica W",
     "lig": "World - UEFA Champions League Women",
     "etiket": "2.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "3-3"
    }
   ],
-  "sonuc": "bekliyor",
-  "tg": 3362
+  "sonuc": "isabet",
+  "tg": 3362,
+  "oran_gercek": 2.55,
+  "kar": 155
  }
 ]
