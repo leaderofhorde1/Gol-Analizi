@@ -2225,3 +2225,5 @@ tarih,fixture_id,lig,mac,dakika,skor,taraf,baski,baski_rakip,guven,ai_onay,ai_yo
 2026-12-15,1654364,Spain - Copa del Rey,FC Cartagena - Sevilla,48,0-1,,Sevilla,,orta,,,evet,ıska,,0.546,0.419,baski,0.03621,0.03542,2.27,-100,3334,uyarı,63,7/10,nötr,+5%,,,,,,0.0357,0.03851,0.03848,,,,,,,,,5,-1.0,,,
 2026-12-15,1654363,Spain - Copa del Rey,Antequera - Villarreal,67,1-1,,4,,düşük,,değer filtresi: fark 0.087 < 0.09,gölge,isabet,8,0.676,0.589,korner,0.11312,veri yok,1.57,57,,,6.5,9/11,veri yok,,,,,1.571,0.062,veri yok,veri yok,veri yok,,,,,,,,,5,-1.0,,0.0,
 2026-12-15,1654363,Spain - Copa del Rey,Antequera - Villarreal,67,1-1,,Villarreal,,orta,,,evet,ıska,,0.586,0.45,baski,0.03981,0.04458,2.11,-100,3335,uyarı,82,6/10,lehte,+7%,,,,,,0.043,0.04798,0.04867,,,,,,,,,5,-1.0,,,
+2026-12-16,1556159,Japan - J1 League,Kashima - Machida Zelvia,18,0-0,,Machida Zelvia,,düşük,,,evet,bekliyor,,0.349,0.326,baski,0.02627,0.0271,,,3350,,33,3/10,nötr,+0%,,,,,,0.02698,,,,,,,,,,,35,0.181,,,
+2026-12-16,1556159,Japan - J1 League,Kashima - Machida Zelvia,19,0-0,,5,,çok yüksek,,,evet,bekliyor,,0.975,0.52,iy_korner,,,,,3351,,7.5,,,,,,,1.825,0.779,,,,Güçlü,2.0,3000,acik,,30,,,35,0.181,,,
