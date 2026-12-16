@@ -15690,7 +15690,9 @@
     "dep": "Future FC",
     "lig": "Egypt - Premier League",
     "etiket": "Korner 9.0 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "1-3, 8 korner",
+    "neden": "En az 9 korner gerekiyordu, 8 korner oldu (El Mokawloon 2, Future FC 6)."
    },
    {
     "tur": "korner",
@@ -15746,7 +15748,8 @@
    }
   ],
   "sonuc": "bekliyor",
-  "tg": 3343
+  "tg": 3343,
+  "yatti": true
  },
  {
   "tarih": "2026-12-16",
