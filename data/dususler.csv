@@ -1208,3 +1208,7 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-12-15,1654365,23:00,Spain - Copa del Rey,Zaragoza - Barcelona,1x2:ev,Ev sahibi,21.0,17.0,0.19,0.045,0.056,ıska,0-3,-100
 2026-12-16,1622880,11:30,Indonesia - Liga 1,Persija - Persepam Madura Utd,1x2:dep,Deplasman,7.5,6.5,0.133,0.122,0.14,bekliyor,,
 2026-12-16,1650756,11:00,Indonesia - Liga Nusantara,Persibangga Purbalingga - Persegres Gresik United,1x2:ev,Ev sahibi,7.5,6.5,0.133,0.121,0.138,bekliyor,,
+2026-12-16,1554067,14:00,World - ASEAN Club Championship,Ho Chi Minh - Kuching FA,1x2:dep,Deplasman,5.75,4.33,0.247,0.157,0.207,bekliyor,,
+2026-12-16,1633963,14:00,Vietnam - V.League 1,Nam Dinh - Bắc Ninh,1x2:dep,Deplasman,9.0,6.5,0.278,0.1,0.141,bekliyor,,
+2026-12-16,1633963,14:00,Vietnam - V.League 1,Nam Dinh - Bắc Ninh,kg:var,KG Var,2.38,1.83,0.231,0.391,0.5,bekliyor,,
+2026-12-16,1639361,14:00,World - ASEAN Club Championship,Manila Digger - Buriram United,1x2:dep,Deplasman,1.57,1.38,0.121,0.571,0.652,bekliyor,,
