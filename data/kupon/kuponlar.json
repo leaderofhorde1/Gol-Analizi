@@ -15653,5 +15653,487 @@
   "yatti": true,
   "oran_gercek": 5.18,
   "kar": -100
+ },
+ {
+  "tarih": "2026-12-16",
+  "id": "2026-12-16-korner",
+  "parti": 10,
+  "tur": "korner",
+  "baslik": "🚩 Korner kuponu",
+  "oran": 5.93,
+  "p_piyasa": 0.139,
+  "bacaklar": [
+   {
+    "tur": "korner",
+    "oran": 1.8,
+    "p": 0.5263157894736842,
+    "cizgi": 9.0,
+    "form_ev": [
+     4,
+     5
+    ],
+    "form_dep": [
+     6,
+     6
+    ],
+    "oran_form": 0.9090909090909091,
+    "h2h": [
+     2,
+     2
+    ],
+    "sira_puan": 0.5407,
+    "fixture_id": "1612306",
+    "saat": "18:00",
+    "ts": 1797433200,
+    "mac": "El Mokawloon - Future FC",
+    "ev": "El Mokawloon",
+    "dep": "Future FC",
+    "lig": "Egypt - Premier League",
+    "etiket": "Korner 9.0 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "korner",
+    "oran": 1.83,
+    "p": 0.5,
+    "cizgi": 9.5,
+    "form_ev": [
+     7,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.75,
+    "h2h": null,
+    "sira_puan": 0.4,
+    "fixture_id": "1638307",
+    "saat": "23:00",
+    "ts": 1797451200,
+    "mac": "Inter Milano W - Arsenal W",
+    "ev": "Inter Milano W",
+    "dep": "Arsenal W",
+    "lig": "World - UEFA Champions League Women",
+    "etiket": "Korner 9.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "korner",
+    "oran": 1.8,
+    "p": 0.5263157894736842,
+    "cizgi": 9.0,
+    "form_ev": [
+     7,
+     10
+    ],
+    "form_dep": [
+     7,
+     10
+    ],
+    "oran_form": 0.7,
+    "h2h": null,
+    "sira_puan": 0.3316,
+    "fixture_id": "1638329",
+    "saat": "23:00",
+    "ts": 1797451200,
+    "mac": "Paris Saint Germain W - Juventus W",
+    "ev": "Paris Saint Germain W",
+    "dep": "Juventus W",
+    "lig": "World - UEFA Champions League Women",
+    "etiket": "Korner 9.0 Üst",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": 3343
+ },
+ {
+  "tarih": "2026-12-16",
+  "id": "2026-12-16-alt",
+  "parti": 10,
+  "tur": "alt",
+  "baslik": "🧊 Alt kuponu",
+  "oran": 2.57,
+  "p_piyasa": 0.316,
+  "bacaklar": [
+   {
+    "tur": "alt25",
+    "oran": 1.53,
+    "p": 0.6086956521739131,
+    "cizgi": 2.5,
+    "form_ev": [
+     6,
+     7
+    ],
+    "form_dep": [
+     7,
+     9
+    ],
+    "oran_form": 0.8125,
+    "h2h": [
+     1,
+     2
+    ],
+    "sira_puan": 0.3864,
+    "fixture_id": "1656698",
+    "saat": "20:00",
+    "ts": 1797440400,
+    "mac": "Nouakchott Academie - Nouakchott King's",
+    "ev": "Nouakchott Academie",
+    "dep": "Nouakchott King's",
+    "lig": "Mauritania - Premier League",
+    "etiket": "2.5 Alt",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "alt35",
+    "oran": 1.2,
+    "p": 0.783001808318264,
+    "cizgi": 3.5,
+    "form_ev": [
+     10,
+     10
+    ],
+    "form_dep": [
+     9,
+     10
+    ],
+    "oran_form": 0.95,
+    "h2h": [
+     1,
+     1
+    ],
+    "sira_puan": 0.4019,
+    "fixture_id": "1612307",
+    "saat": "21:00",
+    "ts": 1797444000,
+    "mac": "AL Masry - Ghazl El Mehalla",
+    "ev": "AL Masry",
+    "dep": "Ghazl El Mehalla",
+    "lig": "Egypt - Premier League",
+    "etiket": "3.5 Alt",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "alt35",
+    "oran": 1.4,
+    "p": 0.6626506024096386,
+    "cizgi": 3.5,
+    "form_ev": [
+     9,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.85,
+    "h2h": null,
+    "sira_puan": 0.3861,
+    "fixture_id": "1654372",
+    "saat": "23:00",
+    "ts": 1797451200,
+    "mac": "Rayo Majadahonda - Osasuna",
+    "ev": "Rayo Majadahonda",
+    "dep": "Osasuna",
+    "lig": "Spain - Copa del Rey",
+    "etiket": "3.5 Alt",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": null
+ },
+ {
+  "tarih": "2026-12-16",
+  "id": "2026-12-16-gol",
+  "parti": 10,
+  "tur": "gol",
+  "baslik": "🎯 Gol kuponu",
+  "oran": 4.86,
+  "p_piyasa": 0.167,
+  "bacaklar": [
+   {
+    "tur": "kg",
+    "oran": 1.5,
+    "p": 0.625,
+    "cizgi": null,
+    "form_ev": [
+     5,
+     6
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.8125,
+    "h2h": [
+     1,
+     1
+    ],
+    "sira_puan": 0.375,
+    "fixture_id": "1642221",
+    "saat": "17:00",
+    "ts": 1797429600,
+    "mac": "Odisha - SC Delhi",
+    "ev": "Odisha",
+    "dep": "SC Delhi",
+    "lig": "India - Indian Super League",
+    "etiket": "KG Var",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "kg",
+    "oran": 1.8,
+    "p": 0.5148247978436657,
+    "cizgi": null,
+    "form_ev": [
+     6,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.7,
+    "h2h": null,
+    "sira_puan": 0.3396,
+    "fixture_id": "1651285",
+    "saat": "17:00",
+    "ts": 1797429600,
+    "mac": "Vianense - Mafra",
+    "ev": "Vianense",
+    "dep": "Mafra",
+    "lig": "Portugal - Taça de Portugal",
+    "etiket": "KG Var",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "kg",
+    "oran": 1.8,
+    "p": 0.5199999999999999,
+    "cizgi": null,
+    "form_ev": [
+     8,
+     10
+    ],
+    "form_dep": [
+     7,
+     10
+    ],
+    "oran_form": 0.75,
+    "h2h": [
+     0,
+     1
+    ],
+    "sira_puan": 0.386,
+    "fixture_id": "1654368",
+    "saat": "21:00",
+    "ts": 1797444000,
+    "mac": "Reddis - Real Sociedad",
+    "ev": "Reddis",
+    "dep": "Real Sociedad",
+    "lig": "Spain - Copa del Rey",
+    "etiket": "KG Var",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": null
+ },
+ {
+  "tarih": "2026-12-16",
+  "id": "2026-12-16-ust",
+  "parti": 10,
+  "tur": "ust",
+  "baslik": "⚽ Üst kuponu",
+  "oran": 3.3,
+  "p_piyasa": 0.252,
+  "bacaklar": [
+   {
+    "tur": "ust25",
+    "oran": 1.57,
+    "p": 0.5994897959183673,
+    "cizgi": 2.5,
+    "form_ev": [
+     8,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.8,
+    "h2h": [
+     1,
+     2
+    ],
+    "sira_puan": 0.3804,
+    "fixture_id": "1603108",
+    "saat": "17:30",
+    "ts": 1797431400,
+    "mac": "Al-Fateh - Al Kholood",
+    "ev": "Al-Fateh",
+    "dep": "Al Kholood",
+    "lig": "Saudi-Arabia - Pro League",
+    "etiket": "2.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust25",
+    "oran": 1.5,
+    "p": 0.625,
+    "cizgi": 2.5,
+    "form_ev": [
+     7,
+     10
+    ],
+    "form_dep": [
+     10,
+     10
+    ],
+    "oran_form": 0.85,
+    "h2h": null,
+    "sira_puan": 0.4125,
+    "fixture_id": "1612693",
+    "saat": "22:00",
+    "ts": 1797447600,
+    "mac": "Crystal Palace W - Wolverhampton W",
+    "ev": "Crystal Palace W",
+    "dep": "Wolverhampton W",
+    "lig": "England - WSL Cup",
+    "etiket": "2.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust25",
+    "oran": 1.4,
+    "p": 0.6728971962616822,
+    "cizgi": 2.5,
+    "form_ev": [
+     10,
+     10
+    ],
+    "form_dep": [
+     7,
+     10
+    ],
+    "oran_form": 0.85,
+    "h2h": [
+     2,
+     2
+    ],
+    "sira_puan": 0.379,
+    "fixture_id": "1559212",
+    "saat": "22:00",
+    "ts": 1797447600,
+    "mac": "Beerschot VA - Club Brugge II",
+    "ev": "Beerschot VA",
+    "dep": "Club Brugge II",
+    "lig": "Belgium - Challenger Pro League",
+    "etiket": "2.5 Üst",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": null
+ },
+ {
+  "tarih": "2026-12-16",
+  "id": "2026-12-16-karisik",
+  "parti": 10,
+  "tur": "karisik",
+  "baslik": "🎲 Karışık kupon",
+  "oran": 3.39,
+  "p_piyasa": 0.242,
+  "bacaklar": [
+   {
+    "tur": "alt25",
+    "oran": 1.57,
+    "p": 0.5994897959183673,
+    "cizgi": 2.5,
+    "form_ev": [
+     8,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.8,
+    "h2h": [
+     2,
+     3
+    ],
+    "sira_puan": 0.3804,
+    "fixture_id": "1633964",
+    "saat": "14:00",
+    "ts": 1797418800,
+    "mac": "Song Lam Nghe An - Da Nang",
+    "ev": "Song Lam Nghe An",
+    "dep": "Da Nang",
+    "lig": "Vietnam - V.League 1",
+    "etiket": "2.5 Alt",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust25",
+    "oran": 1.44,
+    "p": 0.645320197044335,
+    "cizgi": 2.5,
+    "form_ev": [
+     9,
+     10
+    ],
+    "form_dep": [
+     7,
+     10
+    ],
+    "oran_form": 0.8,
+    "h2h": null,
+    "sira_puan": 0.3483,
+    "fixture_id": "1612700",
+    "saat": "22:00",
+    "ts": 1797447600,
+    "mac": "Watford W - West Ham W",
+    "ev": "Watford W",
+    "dep": "West Ham W",
+    "lig": "England - WSL Cup",
+    "etiket": "2.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "alt25",
+    "oran": 1.5,
+    "p": 0.625,
+    "cizgi": 2.5,
+    "form_ev": [
+     6,
+     8
+    ],
+    "form_dep": [
+     7,
+     8
+    ],
+    "oran_form": 0.8125,
+    "h2h": [
+     2,
+     2
+    ],
+    "sira_puan": 0.375,
+    "fixture_id": "1656699",
+    "saat": "22:50",
+    "ts": 1797450600,
+    "mac": "Chemal - Tevragh-Zeïne",
+    "ev": "Chemal",
+    "dep": "Tevragh-Zeïne",
+    "lig": "Mauritania - Premier League",
+    "etiket": "2.5 Alt",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": null
  }
 ]
