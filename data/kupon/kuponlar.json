@@ -15817,7 +15817,9 @@
     "dep": "Ghazl El Mehalla",
     "lig": "Egypt - Premier League",
     "etiket": "3.5 Alt",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "2-2",
+    "neden": "En fazla 3 gol olmalıydı, maçta 4 gol oldu (2-2). Gol dakikaları: 23' Ghazl El Mehalla, 45'+4 Ghazl El Mehalla, 58' AL Masry, 90'+5 AL Masry. Bahsi kaybettiren 4. gol 90'+5. dakikada geldi."
    },
    {
     "tur": "alt35",
@@ -15847,7 +15849,8 @@
    }
   ],
   "sonuc": "bekliyor",
-  "tg": 3344
+  "tg": 3344,
+  "yatti": true
  },
  {
   "tarih": "2026-12-16",
