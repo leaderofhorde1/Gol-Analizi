@@ -15881,7 +15881,9 @@
     "dep": "SC Delhi",
     "lig": "India - Indian Super League",
     "etiket": "KG Var",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "0-1",
+    "neden": "Odisha gol atamadı (0-1). Şutlar 0-0, isabetli 0-0."
    },
    {
     "tur": "kg",
@@ -15940,7 +15942,8 @@
    }
   ],
   "sonuc": "bekliyor",
-  "tg": 3345
+  "tg": 3345,
+  "yatti": true
  },
  {
   "tarih": "2026-12-16",
