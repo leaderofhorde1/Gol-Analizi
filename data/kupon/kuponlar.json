@@ -16075,7 +16075,9 @@
     "dep": "Da Nang",
     "lig": "Vietnam - V.League 1",
     "etiket": "2.5 Alt",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "3-1",
+    "neden": "En fazla 2 gol olmalıydı, maçta 4 gol oldu (3-1). Gol dakikaları: 19' Song Lam Nghe An, 58' Song Lam Nghe An, 77' Da Nang, 90'+4 Song Lam Nghe An. Bahsi kaybettiren 3. gol 77. dakikada geldi."
    },
    {
     "tur": "ust25",
@@ -16134,6 +16136,7 @@
    }
   ],
   "sonuc": "bekliyor",
-  "tg": 3347
+  "tg": 3347,
+  "yatti": true
  }
 ]
