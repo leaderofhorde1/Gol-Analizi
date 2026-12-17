@@ -16541,7 +16541,9 @@
     "dep": "Sumqayıt",
     "lig": "Azerbaijan - Premyer Liqa",
     "etiket": "KG Var",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "5-0",
+    "neden": "Sumqayıt gol atamadı (5-0). Şutlar 0-0, isabetli 0-0."
    },
    {
     "tur": "kg",
@@ -16574,7 +16576,8 @@
    }
   ],
   "sonuc": "bekliyor",
-  "tg": 3447
+  "tg": 3447,
+  "yatti": true
  },
  {
   "tarih": "2026-12-17",
