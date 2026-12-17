@@ -233,5 +233,14 @@
   "ekler": [
    "otomatik-1"
   ]
+ },
+ "2026-12-17": {
+  "baslangic": 10000.0,
+  "nakit": 12100.0,
+  "acik": 0.0,
+  "bahis": 1,
+  "kazanan": 1,
+  "kaybeden": 0,
+  "atlanan": 0
  }
 }
