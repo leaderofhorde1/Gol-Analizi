@@ -16469,12 +16469,16 @@
     "dep": "ATK Mohun Bagan",
     "lig": "India - Indian Super League",
     "etiket": "3.5 Alt",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "2-2",
+    "neden": "En fazla 3 gol olmalıydı, maçta 4 gol oldu (2-2). Gol dakikaları: 7' ATK Mohun Bagan, 9' Mumbai City, 24' Mumbai City, 61' ATK Mohun Bagan. Bahsi kaybettiren 4. gol 61. dakikada geldi."
    }
   ],
-  "sonuc": "bekliyor",
+  "sonuc": "ıska",
   "tg": 3446,
-  "yatti": true
+  "yatti": true,
+  "oran_gercek": 3.53,
+  "kar": -100
  },
  {
   "tarih": "2026-12-17",
