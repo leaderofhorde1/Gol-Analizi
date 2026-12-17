@@ -16407,7 +16407,9 @@
     "dep": "Putra Sang Fajar",
     "lig": "Indonesia - Liga Nusantara",
     "etiket": "2.5 Alt",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "2-1",
+    "neden": "En fazla 2 gol olmalıydı, maçta 3 gol oldu (2-1). Gol dakikaları: 40' Putra Sang Fajar, 62' Persibo, 68' Persibo. Bahsi kaybettiren 3. gol 68. dakikada geldi."
    },
    {
     "tur": "alt35",
@@ -16469,7 +16471,8 @@
    }
   ],
   "sonuc": "bekliyor",
-  "tg": 3446
+  "tg": 3446,
+  "yatti": true
  },
  {
   "tarih": "2026-12-17",
