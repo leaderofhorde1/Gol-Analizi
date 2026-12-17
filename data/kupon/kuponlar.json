@@ -16578,12 +16578,15 @@
     "dep": "Salford City",
     "lig": "England - League Two",
     "etiket": "KG Var",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "1-1"
    }
   ],
-  "sonuc": "bekliyor",
+  "sonuc": "ıska",
   "tg": 3447,
-  "yatti": true
+  "yatti": true,
+  "oran_gercek": 5.17,
+  "kar": -100
  },
  {
   "tarih": "2026-12-17",
@@ -16648,11 +16651,14 @@
     "dep": "FC Thun",
     "lig": "World - UEFA Europa Conference League",
     "etiket": "2.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "4-1"
    }
   ],
-  "sonuc": "bekliyor",
-  "tg": 3448
+  "sonuc": "isabet",
+  "tg": 3448,
+  "oran_gercek": 2.68,
+  "kar": 168
  },
  {
   "tarih": "2026-12-17",
@@ -16687,7 +16693,8 @@
     "dep": "FC Iberia 1999",
     "lig": "World - UEFA Europa Conference League",
     "etiket": "3.5 Alt",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "1-0"
    },
    {
     "tur": "alt35",
@@ -16713,10 +16720,13 @@
     "dep": "Brighton",
     "lig": "World - UEFA Europa Conference League",
     "etiket": "3.5 Alt",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "1-1"
    }
   ],
-  "sonuc": "bekliyor",
-  "tg": 3460
+  "sonuc": "isabet",
+  "tg": 3460,
+  "oran_gercek": 2.02,
+  "kar": 102
  }
 ]
