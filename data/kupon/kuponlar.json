@@ -16652,5 +16652,70 @@
   ],
   "sonuc": "bekliyor",
   "tg": 3448
+ },
+ {
+  "tarih": "2026-12-17",
+  "id": "2026-12-17-alt-18",
+  "parti": 18,
+  "tur": "alt",
+  "baslik": "🧊 Alt kuponu (akşam)",
+  "oran": 2.02,
+  "p_piyasa": 0.428,
+  "bacaklar": [
+   {
+    "tur": "alt35",
+    "oran": 1.44,
+    "p": 0.645320197044335,
+    "cizgi": 3.5,
+    "form_ev": [
+     8,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.8,
+    "h2h": null,
+    "sira_puan": 0.3483,
+    "fixture_id": "1636432",
+    "saat": "23:00",
+    "ts": 1797537600,
+    "mac": "FK Jablonec - FC Iberia 1999",
+    "ev": "FK Jablonec",
+    "dep": "FC Iberia 1999",
+    "lig": "World - UEFA Europa Conference League",
+    "etiket": "3.5 Alt",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "alt35",
+    "oran": 1.4,
+    "p": 0.6626506024096386,
+    "cizgi": 3.5,
+    "form_ev": [
+     8,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.8,
+    "h2h": null,
+    "sira_puan": 0.3361,
+    "fixture_id": "1636463",
+    "saat": "23:00",
+    "ts": 1797537600,
+    "mac": "Panathinaikos - Brighton",
+    "ev": "Panathinaikos",
+    "dep": "Brighton",
+    "lig": "World - UEFA Europa Conference League",
+    "etiket": "3.5 Alt",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": 3460
  }
 ]
