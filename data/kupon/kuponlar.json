@@ -16370,5 +16370,273 @@
   "tg": 3362,
   "oran_gercek": 2.55,
   "kar": 155
+ },
+ {
+  "tarih": "2026-12-17",
+  "id": "2026-12-17-alt",
+  "parti": 10,
+  "tur": "alt",
+  "baslik": "🧊 Alt kuponu",
+  "oran": 3.53,
+  "p_piyasa": 0.231,
+  "bacaklar": [
+   {
+    "tur": "alt25",
+    "oran": 1.8,
+    "p": 0.5263157894736842,
+    "cizgi": 2.5,
+    "form_ev": [
+     6,
+     8
+    ],
+    "form_dep": [
+     6,
+     8
+    ],
+    "oran_form": 0.75,
+    "h2h": [
+     1,
+     1
+    ],
+    "sira_puan": 0.3816,
+    "fixture_id": "1650759",
+    "saat": "11:30",
+    "ts": 1797496200,
+    "mac": "Persibo - Putra Sang Fajar",
+    "ev": "Persibo",
+    "dep": "Putra Sang Fajar",
+    "lig": "Indonesia - Liga Nusantara",
+    "etiket": "2.5 Alt",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "alt35",
+    "oran": 1.4,
+    "p": 0.6626506024096386,
+    "cizgi": 3.5,
+    "form_ev": [
+     9,
+     10
+    ],
+    "form_dep": [
+     9,
+     10
+    ],
+    "oran_form": 0.9,
+    "h2h": [
+     2,
+     2
+    ],
+    "sira_puan": 0.4361,
+    "fixture_id": "1633965",
+    "saat": "13:00",
+    "ts": 1797501600,
+    "mac": "Thanh Hóa - Ha Noi",
+    "ev": "Thanh Hóa",
+    "dep": "Ha Noi",
+    "lig": "Vietnam - V.League 1",
+    "etiket": "3.5 Alt",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "alt35",
+    "oran": 1.4,
+    "p": 0.6626506024096386,
+    "cizgi": 3.5,
+    "form_ev": [
+     9,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.85,
+    "h2h": [
+     1,
+     1
+    ],
+    "sira_puan": 0.3861,
+    "fixture_id": "1642222",
+    "saat": "14:30",
+    "ts": 1797507000,
+    "mac": "Mumbai City - ATK Mohun Bagan",
+    "ev": "Mumbai City",
+    "dep": "ATK Mohun Bagan",
+    "lig": "India - Indian Super League",
+    "etiket": "3.5 Alt",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": 3446
+ },
+ {
+  "tarih": "2026-12-17",
+  "id": "2026-12-17-gol",
+  "parti": 10,
+  "tur": "gol",
+  "baslik": "🎯 Gol kuponu",
+  "oran": 5.17,
+  "p_piyasa": 0.152,
+  "bacaklar": [
+   {
+    "tur": "kg",
+    "oran": 1.83,
+    "p": 0.5,
+    "cizgi": null,
+    "form_ev": [
+     9,
+     10
+    ],
+    "form_dep": [
+     6,
+     10
+    ],
+    "oran_form": 0.75,
+    "h2h": [
+     1,
+     2
+    ],
+    "sira_puan": 0.4,
+    "fixture_id": "1633966",
+    "saat": "14:00",
+    "ts": 1797505200,
+    "mac": "Hồng Lĩnh Hà Tĩnh - Phu Dong",
+    "ev": "Hồng Lĩnh Hà Tĩnh",
+    "dep": "Phu Dong",
+    "lig": "Vietnam - V.League 1",
+    "etiket": "KG Var",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "kg",
+    "oran": 1.8,
+    "p": 0.5148247978436657,
+    "cizgi": null,
+    "form_ev": [
+     7,
+     10
+    ],
+    "form_dep": [
+     7,
+     10
+    ],
+    "oran_form": 0.7,
+    "h2h": [
+     4,
+     4
+    ],
+    "sira_puan": 0.3396,
+    "fixture_id": "1601876",
+    "saat": "14:00",
+    "ts": 1797505200,
+    "mac": "Sabah FA - Sumqayıt",
+    "ev": "Sabah FA",
+    "dep": "Sumqayıt",
+    "lig": "Azerbaijan - Premyer Liqa",
+    "etiket": "KG Var",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "kg",
+    "oran": 1.57,
+    "p": 0.5890052356020942,
+    "cizgi": null,
+    "form_ev": [
+     9,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.85,
+    "h2h": [
+     1,
+     2
+    ],
+    "sira_puan": 0.4377,
+    "fixture_id": "1563913",
+    "saat": "23:00",
+    "ts": 1797537600,
+    "mac": "Crewe - Salford City",
+    "ev": "Crewe",
+    "dep": "Salford City",
+    "lig": "England - League Two",
+    "etiket": "KG Var",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": null
+ },
+ {
+  "tarih": "2026-12-17",
+  "id": "2026-12-17-ust",
+  "parti": 10,
+  "tur": "ust",
+  "baslik": "⚽ Üst kuponu",
+  "oran": 2.68,
+  "p_piyasa": 0.329,
+  "bacaklar": [
+   {
+    "tur": "ust25",
+    "oran": 1.75,
+    "p": 0.5394736842105263,
+    "cizgi": 2.5,
+    "form_ev": [
+     7,
+     8
+    ],
+    "form_dep": [
+     7,
+     9
+    ],
+    "oran_form": 0.8235294117647058,
+    "h2h": [
+     1,
+     2
+    ],
+    "sira_puan": 0.4459,
+    "fixture_id": "1645912",
+    "saat": "17:30",
+    "ts": 1797517800,
+    "mac": "Gazelle - Aigle Royal",
+    "ev": "Gazelle",
+    "dep": "Aigle Royal",
+    "lig": "Cameroon - Elite One",
+    "etiket": "2.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust25",
+    "oran": 1.53,
+    "p": 0.6106870229007634,
+    "cizgi": 2.5,
+    "form_ev": [
+     6,
+     10
+    ],
+    "form_dep": [
+     9,
+     10
+    ],
+    "oran_form": 0.75,
+    "h2h": null,
+    "sira_puan": 0.3225,
+    "fixture_id": "1636400",
+    "saat": "23:00",
+    "ts": 1797537600,
+    "mac": "CSKA Sofia - FC Thun",
+    "ev": "CSKA Sofia",
+    "dep": "FC Thun",
+    "lig": "World - UEFA Europa Conference League",
+    "etiket": "2.5 Üst",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": null
  }
 ]
