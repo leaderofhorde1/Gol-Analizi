@@ -1275,7 +1275,7 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-12-18,1648554,18:30,Burkina-Faso - Ligue 1,Douanes - CFFEB,1x2:dep,Deplasman,5.25,3.2,0.39,0.17,0.28,isabet,0-3,220
 2026-12-18,1649111,19:00,Iceland - Reykjavik Cup,Throttur Reykjavik - Vikingur Reykjavik,1x2:ev,Ev sahibi,5.75,4.33,0.247,0.156,0.208,ıska,0-2,-100
 2026-12-18,1653778,19:00,Jordan - Cup,Al Salt - Al Faisaly,1x2:ev,Ev sahibi,7.5,5.75,0.233,0.119,0.155,ıska,1-1,-100
-2026-12-18,1593192,20:30,Germany - Frauen Bundesliga,Eintracht Frankfurt W - SC Freiburg W,1x2:dep,Deplasman,8.0,7.0,0.125,0.113,0.13,bekliyor,,
+2026-12-18,1593192,20:30,Germany - Frauen Bundesliga,Eintracht Frankfurt W - SC Freiburg W,1x2:dep,Deplasman,8.0,7.0,0.125,0.113,0.13,ıska,3-0,-100
 2026-12-18,1647692,19:00,World - CAF Champions League,Pyramids FC - Al Hilal Omdurman,1x2:dep,Deplasman,9.0,7.5,0.167,0.101,0.12,ıska,1-1,-100
 2026-12-18,1653769,22:00,World - CAF Confederation Cup,CR Belouizdad - Maniema Union,1x2:x,Beraberlik,5.25,4.5,0.143,0.174,0.202,bekliyor,,
 2026-12-18,1653769,22:00,World - CAF Confederation Cup,CR Belouizdad - Maniema Union,1x2:dep,Deplasman,9.5,8.0,0.158,0.096,0.114,bekliyor,,
@@ -1293,3 +1293,4 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-12-18,1647690,22:00,World - CAF Champions League,ES Tunis - Petro de Luanda,1x2:dep,Deplasman,7.0,6.0,0.143,0.129,0.15,bekliyor,,
 2026-12-18,1653666,23:00,France - Coupe de France,Pontarlier - Saint Etienne,1x2:ev,Ev sahibi,10.0,7.5,0.25,0.089,0.121,bekliyor,,
 2026-12-18,1653666,23:00,France - Coupe de France,Pontarlier - Saint Etienne,kg:var,KG Var,2.38,1.91,0.197,0.391,0.485,bekliyor,,
+2026-12-18,1651647,22:30,Malta - FA Trophy,Mosta - Santa Lucía,1x2:dep,Deplasman,5.0,4.33,0.134,0.179,0.206,bekliyor,,

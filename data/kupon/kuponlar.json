@@ -16762,7 +16762,9 @@
     "dep": "Lazio",
     "lig": "Italy - Serie A",
     "etiket": "Korner 10.0 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "2-6, 9 korner",
+    "neden": "En az 10 korner gerekiyordu, 9 korner oldu (Frosinone 5, Lazio 4)."
    },
    {
     "tur": "korner",
@@ -16795,7 +16797,8 @@
    }
   ],
   "sonuc": "bekliyor",
-  "tg": 3491
+  "tg": 3491,
+  "yatti": true
  },
  {
   "tarih": "2026-12-18",
