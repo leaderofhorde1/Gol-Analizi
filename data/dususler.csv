@@ -1266,9 +1266,9 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-12-18,1621717,13:10,Israel - Liga Alef,FC Jerusalem - Holon Yermiyahu,1x2:dep,Deplasman,3.0,2.35,0.217,0.298,0.38,ıska,2-0,-100
 2026-12-18,1621714,14:00,Israel - Liga Alef,Maccabi Kiryat Malachi - Maccabi Yavne,ou:alt,Alt 2.5,1.95,1.7,0.128,0.487,0.553,ıska,2-1,-100
 2026-12-18,1621123,16:00,England - Premier League 2 Division One,Norwich City U21 - Ipswich Town U21,1x2:dep,Deplasman,3.4,2.9,0.147,0.262,0.305,bekliyor,,
-2026-12-18,1653777,16:00,Jordan - Cup,Hay Al Amir - Al Ramtha,1x2:ev,Ev sahibi,34.0,23.0,0.324,0.028,0.041,bekliyor,,
-2026-12-18,1653777,16:00,Jordan - Cup,Hay Al Amir - Al Ramtha,1x2:x,Beraberlik,12.0,9.0,0.25,0.079,0.104,bekliyor,,
-2026-12-18,1635372,16:00,Uganda - Premier League,NEC - Entebbe UPPC,1x2:dep,Deplasman,4.0,3.4,0.15,0.225,0.264,bekliyor,,
+2026-12-18,1653777,16:00,Jordan - Cup,Hay Al Amir - Al Ramtha,1x2:ev,Ev sahibi,34.0,23.0,0.324,0.028,0.041,ıska,1-5,-100
+2026-12-18,1653777,16:00,Jordan - Cup,Hay Al Amir - Al Ramtha,1x2:x,Beraberlik,12.0,9.0,0.25,0.079,0.104,ıska,1-5,-100
+2026-12-18,1635372,16:00,Uganda - Premier League,NEC - Entebbe UPPC,1x2:dep,Deplasman,4.0,3.4,0.15,0.225,0.264,isabet,1-2,240
 2026-12-18,1651288,18:00,Bahrain - King's Cup,Sitra - Bahrain SC,1x2:dep,Deplasman,4.33,3.8,0.122,0.206,0.235,bekliyor,,
 2026-12-18,1656988,17:00,Algeria - Ligue 2,Azazga - USM Annaba,1x2:ev,Ev sahibi,2.05,1.75,0.146,0.436,0.512,bekliyor,,
 2026-12-18,1648554,18:30,Burkina-Faso - Ligue 1,Douanes - CFFEB,1x2:x,Beraberlik,3.3,2.88,0.127,0.271,0.312,bekliyor,,

@@ -16833,7 +16833,9 @@
     "dep": "Mbarara City",
     "lig": "Uganda - Premier League",
     "etiket": "2.5 Alt",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "4-2",
+    "neden": "En fazla 2 gol olmalıydı, maçta 6 gol oldu (4-2). Gol dakikaları: 28' URA, 37' URA, 41' Mbarara City, 49' URA, 71' URA, 89' Mbarara City. Bahsi kaybettiren 3. gol 41. dakikada geldi."
    },
    {
     "tur": "alt35",
@@ -16866,7 +16868,8 @@
    }
   ],
   "sonuc": "bekliyor",
-  "tg": 3492
+  "tg": 3492,
+  "yatti": true
  },
  {
   "tarih": "2026-12-18",
@@ -17025,7 +17028,8 @@
     "dep": "Kigezi HomeBoyz",
     "lig": "Uganda - Premier League",
     "etiket": "2.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "1-2"
    },
    {
     "tur": "ust25",
