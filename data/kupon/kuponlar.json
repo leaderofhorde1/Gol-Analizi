@@ -17063,5 +17063,196 @@
   ],
   "sonuc": "bekliyor",
   "tg": 3494
+ },
+ {
+  "tarih": "2026-12-18",
+  "id": "2026-12-18-gol-18",
+  "parti": 18,
+  "tur": "gol",
+  "baslik": "🎯 Gol kuponu (akşam)",
+  "oran": 3.63,
+  "p_piyasa": 0.226,
+  "bacaklar": [
+   {
+    "tur": "kg",
+    "oran": 1.7,
+    "p": 0.5466666666666666,
+    "cizgi": null,
+    "form_ev": [
+     8,
+     10
+    ],
+    "form_dep": [
+     7,
+     10
+    ],
+    "oran_form": 0.75,
+    "h2h": null,
+    "sira_puan": 0.3673,
+    "fixture_id": "1552268",
+    "saat": "22:00",
+    "ts": 1797620400,
+    "mac": "Telstar - Willem II",
+    "ev": "Telstar",
+    "dep": "Willem II",
+    "lig": "Netherlands - Eredivisie",
+    "etiket": "KG Var",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "kg",
+    "oran": 1.57,
+    "p": 0.5890052356020942,
+    "cizgi": null,
+    "form_ev": [
+     6,
+     10
+    ],
+    "form_dep": [
+     9,
+     10
+    ],
+    "oran_form": 0.75,
+    "h2h": [
+     1,
+     1
+    ],
+    "sira_puan": 0.3377,
+    "fixture_id": "1609179",
+    "saat": "22:30",
+    "ts": 1797622200,
+    "mac": "Scafatese - Savoia",
+    "ev": "Scafatese",
+    "dep": "Savoia",
+    "lig": "Italy - Serie C - Girone C",
+    "etiket": "KG Var",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust15",
+    "oran": 1.36,
+    "p": 0.7017543859649122,
+    "cizgi": 1.5,
+    "form_ev": [
+     8,
+     10
+    ],
+    "form_dep": [
+     9,
+     10
+    ],
+    "oran_form": 0.85,
+    "h2h": [
+     2,
+     2
+    ],
+    "sira_puan": 0.3588,
+    "fixture_id": "1563345",
+    "saat": "23:00",
+    "ts": 1797624000,
+    "mac": "West Brom - Sheffield Utd",
+    "ev": "West Brom",
+    "dep": "Sheffield Utd",
+    "lig": "England - Championship",
+    "etiket": "1.5 Üst",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": 3507
+ },
+ {
+  "tarih": "2026-12-18",
+  "id": "2026-12-18-ust-18",
+  "parti": 18,
+  "tur": "ust",
+  "baslik": "⚽ Üst kuponu (akşam)",
+  "oran": 2.9,
+  "p_piyasa": 0.28,
+  "bacaklar": [
+   {
+    "tur": "ust25",
+    "oran": 1.4,
+    "p": 0.6728971962616822,
+    "cizgi": 2.5,
+    "form_ev": [
+     9,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.85,
+    "h2h": [
+     2,
+     3
+    ],
+    "sira_puan": 0.379,
+    "fixture_id": "1551931",
+    "saat": "22:00",
+    "ts": 1797620400,
+    "mac": "Helmond Sport - Jong AZ",
+    "ev": "Helmond Sport",
+    "dep": "Jong AZ",
+    "lig": "Netherlands - Eerste Divisie",
+    "etiket": "2.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust25",
+    "oran": 1.44,
+    "p": 0.645320197044335,
+    "cizgi": 2.5,
+    "form_ev": [
+     9,
+     10
+    ],
+    "form_dep": [
+     9,
+     10
+    ],
+    "oran_form": 0.9,
+    "h2h": null,
+    "sira_puan": 0.4483,
+    "fixture_id": "1596597",
+    "saat": "22:45",
+    "ts": 1797623100,
+    "mac": "Avro - Rylands",
+    "ev": "Avro",
+    "dep": "Rylands",
+    "lig": "England - Non League Premier - Northern",
+    "etiket": "2.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust25",
+    "oran": 1.44,
+    "p": 0.645320197044335,
+    "cizgi": 2.5,
+    "form_ev": [
+     8,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.8,
+    "h2h": null,
+    "sira_puan": 0.3483,
+    "fixture_id": "1597520",
+    "saat": "22:45",
+    "ts": 1797623100,
+    "mac": "Berkhamsted - Malvern Town",
+    "ev": "Berkhamsted",
+    "dep": "Malvern Town",
+    "lig": "England - Non League Premier - Southern South",
+    "etiket": "2.5 Üst",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": 3508
  }
 ]
