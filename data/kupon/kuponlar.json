@@ -16871,12 +16871,15 @@
     "dep": "Real Unión",
     "lig": "Spain - Primera División RFEF - Group 1",
     "etiket": "3.5 Alt",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "3-0"
    }
   ],
-  "sonuc": "bekliyor",
+  "sonuc": "ıska",
   "tg": 3492,
-  "yatti": true
+  "yatti": true,
+  "oran_gercek": 2.59,
+  "kar": -100
  },
  {
   "tarih": "2026-12-18",
@@ -16971,11 +16974,14 @@
     "dep": "Raith Rovers",
     "lig": "Scotland - Championship",
     "etiket": "1.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "1-1"
    }
   ],
-  "sonuc": "bekliyor",
-  "tg": 3493
+  "sonuc": "isabet",
+  "tg": 3493,
+  "oran_gercek": 1.96,
+  "kar": 96
  },
  {
   "tarih": "2026-12-18",
@@ -17067,11 +17073,14 @@
     "dep": "Ynyshir Albions",
     "lig": "Wales - FAW Championship",
     "etiket": "2.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "2-2"
    }
   ],
-  "sonuc": "bekliyor",
-  "tg": 3494
+  "sonuc": "isabet",
+  "tg": 3494,
+  "oran_gercek": 4.36,
+  "kar": 336
  },
  {
   "tarih": "2026-12-18",
@@ -17137,7 +17146,8 @@
     "dep": "Savoia",
     "lig": "Italy - Serie C - Girone C",
     "etiket": "KG Var",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "1-1"
    },
    {
     "tur": "ust15",
