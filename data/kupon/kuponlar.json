@@ -17176,12 +17176,15 @@
     "dep": "Sheffield Utd",
     "lig": "England - Championship",
     "etiket": "1.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "2-0"
    }
   ],
-  "sonuc": "bekliyor",
+  "sonuc": "ıska",
   "tg": 3507,
-  "yatti": true
+  "yatti": true,
+  "oran_gercek": 3.63,
+  "kar": -100
  },
  {
   "tarih": "2026-12-18",
