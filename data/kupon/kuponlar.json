@@ -17247,7 +17247,9 @@
     "dep": "Rylands",
     "lig": "England - Non League Premier - Northern",
     "etiket": "2.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "1-1",
+    "neden": "3 gol gerekiyordu, maçta 2 gol oldu (1-1). Şutlar 0-0, isabetli 0-0."
    },
    {
     "tur": "ust25",
@@ -17277,8 +17279,10 @@
     "skor": ""
    }
   ],
-  "sonuc": "bekliyor",
+  "sonuc": "ıska",
   "tg": 3508,
-  "yatti": true
+  "yatti": true,
+  "oran_gercek": 2.02,
+  "kar": -100
  }
 ]

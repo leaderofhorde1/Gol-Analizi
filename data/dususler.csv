@@ -1281,11 +1281,11 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-12-18,1653769,22:00,World - CAF Confederation Cup,CR Belouizdad - Maniema Union,1x2:dep,Deplasman,9.5,8.0,0.158,0.096,0.114,ıska,2-0,-100
 2026-12-18,1551934,22:00,Netherlands - Eerste Divisie,Waalwijk - Jong Ajax,ou:alt,Alt 2.5,3.6,3.1,0.139,0.262,0.305,ıska,6-1,-100
 2026-12-18,1563345,23:00,England - Championship,West Brom - Sheffield Utd,1x2:dep,Deplasman,4.1,3.6,0.122,0.232,0.262,bekliyor,,
-2026-12-18,1576043,22:45,Wales - Premier League,Penybont - Holywell,1x2:dep,Deplasman,15.0,13.0,0.133,0.062,0.071,bekliyor,,
-2026-12-18,1580586,22:45,Wales - FAW Championship,Ruthin Town - Brickfield Rangers,1x2:ev,Ev sahibi,4.5,3.9,0.133,0.198,0.229,bekliyor,,
-2026-12-18,1653649,22:45,France - Coupe de France,Bayonne - Angers,1x2:ev,Ev sahibi,5.25,3.75,0.286,0.171,0.241,bekliyor,,
-2026-12-18,1550243,22:45,Italy - Serie A,Lecce - Inter,ou:alt,Alt 2.5,3.0,2.62,0.127,0.318,0.364,bekliyor,,
-2026-12-18,1550243,22:45,Italy - Serie A,Lecce - Inter,kg:yok,KG Yok,2.05,1.8,0.122,0.453,0.52,bekliyor,,
+2026-12-18,1576043,22:45,Wales - Premier League,Penybont - Holywell,1x2:dep,Deplasman,15.0,13.0,0.133,0.062,0.071,ıska,3-2,-100
+2026-12-18,1580586,22:45,Wales - FAW Championship,Ruthin Town - Brickfield Rangers,1x2:ev,Ev sahibi,4.5,3.9,0.133,0.198,0.229,isabet,2-1,290
+2026-12-18,1653649,22:45,France - Coupe de France,Bayonne - Angers,1x2:ev,Ev sahibi,5.25,3.75,0.286,0.171,0.241,isabet,3-0,275
+2026-12-18,1550243,22:45,Italy - Serie A,Lecce - Inter,ou:alt,Alt 2.5,3.0,2.62,0.127,0.318,0.364,ıska,1-5,-100
+2026-12-18,1550243,22:45,Italy - Serie A,Lecce - Inter,kg:yok,KG Yok,2.05,1.8,0.122,0.453,0.52,ıska,1-5,-100
 2026-12-18,1551929,22:00,Netherlands - Eerste Divisie,Dordrecht - Den Bosch,kg:yok,KG Yok,2.75,2.38,0.135,0.337,0.391,ıska,2-2,-100
 2026-12-18,1551930,22:00,Netherlands - Eerste Divisie,FC Volendam - Emmen,1x2:ev,Ev sahibi,1.95,1.65,0.154,0.481,0.572,ıska,1-1,-100
 2026-12-18,1555105,21:30,Switzerland - Challenge League,Stade Nyonnais - Yverdon Sport,1x2:ev,Ev sahibi,5.5,4.5,0.182,0.166,0.202,ıska,2-6,-100
