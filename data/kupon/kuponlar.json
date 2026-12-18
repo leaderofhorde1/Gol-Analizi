@@ -16728,5 +16728,335 @@
   "tg": 3460,
   "oran_gercek": 2.02,
   "kar": 102
+ },
+ {
+  "tarih": "2026-12-18",
+  "id": "2026-12-18-korner",
+  "parti": 10,
+  "tur": "korner",
+  "baslik": "🚩 Korner kuponu",
+  "oran": 2.97,
+  "p_piyasa": 0.296,
+  "bacaklar": [
+   {
+    "tur": "korner",
+    "oran": 1.78,
+    "p": 0.531578947368421,
+    "cizgi": 10.0,
+    "form_ev": [
+     8,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.8,
+    "h2h": null,
+    "sira_puan": 0.4279,
+    "fixture_id": "1550241",
+    "saat": "20:30",
+    "ts": 1797615000,
+    "mac": "Frosinone - Lazio",
+    "ev": "Frosinone",
+    "dep": "Lazio",
+    "lig": "Italy - Serie A",
+    "etiket": "Korner 10.0 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "korner",
+    "oran": 1.67,
+    "p": 0.557029177718833,
+    "cizgi": 10.5,
+    "form_ev": [
+     8,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.8,
+    "h2h": [
+     0,
+     1
+    ],
+    "sira_puan": 0.4101,
+    "fixture_id": "1551930",
+    "saat": "22:00",
+    "ts": 1797620400,
+    "mac": "FC Volendam - Emmen",
+    "ev": "FC Volendam",
+    "dep": "Emmen",
+    "lig": "Netherlands - Eerste Divisie",
+    "etiket": "Korner 10.5 Üst",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": null
+ },
+ {
+  "tarih": "2026-12-18",
+  "id": "2026-12-18-alt",
+  "parti": 10,
+  "tur": "alt",
+  "baslik": "🧊 Alt kuponu",
+  "oran": 2.59,
+  "p_piyasa": 0.34,
+  "bacaklar": [
+   {
+    "tur": "alt25",
+    "oran": 1.8,
+    "p": 0.5263157894736842,
+    "cizgi": 2.5,
+    "form_ev": [
+     7,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.75,
+    "h2h": [
+     2,
+     2
+    ],
+    "sira_puan": 0.3816,
+    "fixture_id": "1635373",
+    "saat": "16:00",
+    "ts": 1797598800,
+    "mac": "URA - Mbarara City",
+    "ev": "URA",
+    "dep": "Mbarara City",
+    "lig": "Uganda - Premier League",
+    "etiket": "2.5 Alt",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "alt35",
+    "oran": 1.44,
+    "p": 0.645320197044335,
+    "cizgi": 3.5,
+    "form_ev": [
+     8,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.8,
+    "h2h": [
+     1,
+     2
+    ],
+    "sira_puan": 0.3483,
+    "fixture_id": "1570884",
+    "saat": "22:30",
+    "ts": 1797622200,
+    "mac": "UD Logroñés - Real Unión",
+    "ev": "UD Logroñés",
+    "dep": "Real Unión",
+    "lig": "Spain - Primera División RFEF - Group 1",
+    "etiket": "3.5 Alt",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": null
+ },
+ {
+  "tarih": "2026-12-18",
+  "id": "2026-12-18-gol",
+  "parti": 10,
+  "tur": "gol",
+  "baslik": "🎯 Gol kuponu",
+  "oran": 1.96,
+  "p_piyasa": 0.418,
+  "bacaklar": [
+   {
+    "tur": "ust15",
+    "oran": 1.18,
+    "p": 0.7922535211267606,
+    "cizgi": 1.5,
+    "form_ev": [
+     10,
+     10
+    ],
+    "form_dep": [
+     9,
+     10
+    ],
+    "oran_form": 0.95,
+    "h2h": null,
+    "sira_puan": 0.3954,
+    "fixture_id": "1585870",
+    "saat": "20:00",
+    "ts": 1797613200,
+    "mac": "Bursaspor - Ümraniyespor",
+    "ev": "Bursaspor",
+    "dep": "Ümraniyespor",
+    "lig": "Turkey - 1. Lig",
+    "etiket": "1.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust15",
+    "oran": 1.22,
+    "p": 0.7662835249042146,
+    "cizgi": 1.5,
+    "form_ev": [
+     10,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.9,
+    "h2h": [
+     3,
+     3
+    ],
+    "sira_puan": 0.3636,
+    "fixture_id": "1551932",
+    "saat": "22:00",
+    "ts": 1797620400,
+    "mac": "MVV - FC OSS",
+    "ev": "MVV",
+    "dep": "FC OSS",
+    "lig": "Netherlands - Eerste Divisie",
+    "etiket": "1.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust15",
+    "oran": 1.36,
+    "p": 0.6880733944954128,
+    "cizgi": 1.5,
+    "form_ev": [
+     8,
+     10
+    ],
+    "form_dep": [
+     9,
+     10
+    ],
+    "oran_form": 0.85,
+    "h2h": [
+     7,
+     7
+    ],
+    "sira_puan": 0.3683,
+    "fixture_id": "1556919",
+    "saat": "22:30",
+    "ts": 1797622200,
+    "mac": "Queen's Park - Raith Rovers",
+    "ev": "Queen's Park",
+    "dep": "Raith Rovers",
+    "lig": "Scotland - Championship",
+    "etiket": "1.5 Üst",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": null
+ },
+ {
+  "tarih": "2026-12-18",
+  "id": "2026-12-18-ust",
+  "parti": 10,
+  "tur": "ust",
+  "baslik": "⚽ Üst kuponu",
+  "oran": 4.36,
+  "p_piyasa": 0.19,
+  "bacaklar": [
+   {
+    "tur": "ust25",
+    "oran": 1.73,
+    "p": 0.5459317585301837,
+    "cizgi": 2.5,
+    "form_ev": [
+     8,
+     10
+    ],
+    "form_dep": [
+     6,
+     10
+    ],
+    "oran_form": 0.7,
+    "h2h": null,
+    "sira_puan": 0.3178,
+    "fixture_id": "1622884",
+    "saat": "11:30",
+    "ts": 1797582600,
+    "mac": "PSS Sleman - Persijap",
+    "ev": "PSS Sleman",
+    "dep": "Persijap",
+    "lig": "Indonesia - Liga 1",
+    "etiket": "2.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust25",
+    "oran": 1.8,
+    "p": 0.5263157894736842,
+    "cizgi": 2.5,
+    "form_ev": [
+     8,
+     10
+    ],
+    "form_dep": [
+     7,
+     10
+    ],
+    "oran_form": 0.75,
+    "h2h": null,
+    "sira_puan": 0.3816,
+    "fixture_id": "1635371",
+    "saat": "16:00",
+    "ts": 1797598800,
+    "mac": "Kataka - Kigezi HomeBoyz",
+    "ev": "Kataka",
+    "dep": "Kigezi HomeBoyz",
+    "lig": "Uganda - Premier League",
+    "etiket": "2.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust25",
+    "oran": 1.4,
+    "p": 0.6626506024096386,
+    "cizgi": 2.5,
+    "form_ev": [
+     8,
+     10
+    ],
+    "form_dep": [
+     9,
+     10
+    ],
+    "oran_form": 0.85,
+    "h2h": [
+     2,
+     2
+    ],
+    "sira_puan": 0.3861,
+    "fixture_id": "1580827",
+    "saat": "22:30",
+    "ts": 1797622200,
+    "mac": "Pontypridd Town - Ynyshir Albions",
+    "ev": "Pontypridd Town",
+    "dep": "Ynyshir Albions",
+    "lig": "Wales - FAW Championship",
+    "etiket": "2.5 Üst",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": null
  }
 ]
