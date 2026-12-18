@@ -16793,12 +16793,16 @@
     "dep": "Emmen",
     "lig": "Netherlands - Eerste Divisie",
     "etiket": "Korner 10.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "1-1, 10 korner",
+    "neden": "En az 11 korner gerekiyordu, 10 korner oldu (FC Volendam 6, Emmen 4)."
    }
   ],
-  "sonuc": "bekliyor",
+  "sonuc": "ıska",
   "tg": 3491,
-  "yatti": true
+  "yatti": true,
+  "oran_gercek": 2.97,
+  "kar": -100
  },
  {
   "tarih": "2026-12-18",
@@ -17101,7 +17105,9 @@
     "dep": "Willem II",
     "lig": "Netherlands - Eredivisie",
     "etiket": "KG Var",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "2-0",
+    "neden": "Willem II gol atamadı (2-0). Şutlar 10-15, isabetli 2-4, xG 1.3-1.6."
    },
    {
     "tur": "kg",
@@ -17163,7 +17169,8 @@
    }
   ],
   "sonuc": "bekliyor",
-  "tg": 3507
+  "tg": 3507,
+  "yatti": true
  },
  {
   "tarih": "2026-12-18",
@@ -17201,7 +17208,9 @@
     "dep": "Jong AZ",
     "lig": "Netherlands - Eerste Divisie",
     "etiket": "2.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "1-0",
+    "neden": "3 gol gerekiyordu, maçta 1 gol oldu (1-0). Şutlar 11-15, isabetli 4-2, xG 1.4-0.9."
    },
    {
     "tur": "ust25",
@@ -17258,6 +17267,7 @@
    }
   ],
   "sonuc": "bekliyor",
-  "tg": 3508
+  "tg": 3508,
+  "yatti": true
  }
 ]
