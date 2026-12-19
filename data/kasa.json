@@ -255,10 +255,10 @@
  "2026-12-19": {
   "baslangic": 20000.0,
   "nakit": 9382.0,
-  "acik": 5570.0,
+  "acik": 4080.0,
   "bahis": 15,
   "kazanan": 5,
-  "kaybeden": 5,
+  "kaybeden": 6,
   "atlanan": 0,
   "ekler": [
    "otomatik-1"
