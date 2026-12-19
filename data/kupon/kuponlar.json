@@ -17561,7 +17561,8 @@
     "dep": "Zulte Waregem",
     "lig": "Belgium - Jupiler Pro League",
     "etiket": "2.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "3-3"
    },
    {
     "tur": "ust25",
@@ -17832,7 +17833,9 @@
     "dep": "Auxerre",
     "lig": "France - Coupe de France",
     "etiket": "KG Var",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "0-0",
+    "neden": "İki takım da gol atamadı (0-0). Şutlar 6-10, isabetli 2-2."
    },
    {
     "tur": "ust15",
@@ -17894,7 +17897,8 @@
    }
   ],
   "sonuc": "bekliyor",
-  "tg": 3633
+  "tg": 3633,
+  "yatti": true
  },
  {
   "tarih": "2026-12-19",
