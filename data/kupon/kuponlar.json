@@ -17354,7 +17354,8 @@
     "dep": "Fulham",
     "lig": "England - Premier League",
     "etiket": "3.5 Alt",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "3-0"
    },
    {
     "tur": "alt35",
@@ -17387,8 +17388,10 @@
     "skor": "1-0"
    }
   ],
-  "sonuc": "bekliyor",
-  "tg": 3573
+  "sonuc": "isabet",
+  "tg": 3573,
+  "oran_gercek": 2.22,
+  "kar": 122
  },
  {
   "tarih": "2026-12-19",
