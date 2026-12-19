@@ -17383,7 +17383,8 @@
     "dep": "Portsmouth",
     "lig": "England - Championship",
     "etiket": "3.5 Alt",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "1-0"
    }
   ],
   "sonuc": "bekliyor",
@@ -17482,11 +17483,14 @@
     "dep": "ST Johnstone",
     "lig": "Scotland - Premiership",
     "etiket": "1.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "2-2"
    }
   ],
-  "sonuc": "bekliyor",
-  "tg": 3574
+  "sonuc": "isabet",
+  "tg": 3574,
+  "oran_gercek": 1.8,
+  "kar": 80
  },
  {
   "tarih": "2026-12-19",
