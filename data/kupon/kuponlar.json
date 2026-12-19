@@ -18032,7 +18032,9 @@
     "dep": "Gateshead",
     "lig": "England - National League",
     "etiket": "KG Var",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "1-0",
+    "neden": "Gateshead gol atamadı (1-0). Şutlar 0-0, isabetli 0-0."
    },
    {
     "tur": "korner",
@@ -18058,7 +18060,9 @@
     "dep": "Girona",
     "lig": "Spain - Segunda División",
     "etiket": "Korner 8.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "3-1, 4 korner",
+    "neden": "En az 9 korner gerekiyordu, 4 korner oldu (Burgos 1, Girona 3)."
    },
    {
     "tur": "ust15",
@@ -18091,6 +18095,7 @@
    }
   ],
   "sonuc": "bekliyor",
-  "tg": 3635
+  "tg": 3635,
+  "yatti": true
  }
 ]
