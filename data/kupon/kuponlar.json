@@ -17758,7 +17758,9 @@
     "dep": "Platges Calvià",
     "lig": "Spain - Tercera División RFEF - Group 11",
     "etiket": "2.5 Alt",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "1-2",
+    "neden": "En fazla 2 gol olmalıydı, maçta 3 gol oldu (1-2). Gol dakikaları: 24' Platges Calvià, 26' Platges Calvià, 55' Llosetense. Bahsi kaybettiren 3. gol 55. dakikada geldi."
    },
    {
     "tur": "alt25",
@@ -17791,7 +17793,8 @@
    }
   ],
   "sonuc": "bekliyor",
-  "tg": 3632
+  "tg": 3632,
+  "yatti": true
  },
  {
   "tarih": "2026-12-19",
