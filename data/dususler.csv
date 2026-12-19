@@ -1363,7 +1363,7 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-12-19,1588511,18:00,England - National League - South,Dorking Wanderers - Maidenhead,1x2:dep,Deplasman,5.0,3.9,0.22,0.178,0.231,bekliyor,,
 2026-12-19,1596129,18:00,England - Non League Premier - Isthmian,Maldon & Tiptree - Cheshunt,1x2:dep,Deplasman,3.1,2.62,0.155,0.29,0.345,bekliyor,,
 2026-12-19,1597063,18:00,England - Non League Premier - Southern Central,Kettering Town - Bury Town,ou:ust,Üst 2.5,1.57,1.33,0.153,0.599,0.71,bekliyor,,
-2026-12-19,1613451,19:00,Spain - Tercera División RFEF - Group 3,Bezana - Castro,ou:ust,Üst 2.5,1.85,1.62,0.124,0.513,0.581,bekliyor,,
+2026-12-19,1613451,19:00,Spain - Tercera División RFEF - Group 3,Bezana - Castro,ou:ust,Üst 2.5,1.85,1.62,0.124,0.513,0.581,iptal,,0
 2026-12-19,1653656,20:00,France - Coupe de France,Lannion - Le Mans,ou:alt,Alt 2.5,6.0,4.33,0.278,0.157,0.217,bekliyor,,
 2026-12-19,1653656,20:00,France - Coupe de France,Lannion - Le Mans,1x2:x,Beraberlik,17.0,13.0,0.235,0.056,0.073,bekliyor,,
 2026-12-19,1654176,18:30,Malta - FA Trophy,Fgura United - Kercem Ajax,1x2:dep,Deplasman,3.3,2.75,0.167,0.272,0.328,bekliyor,,
