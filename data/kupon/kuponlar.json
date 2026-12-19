@@ -17591,11 +17591,14 @@
     "dep": "Juventus",
     "lig": "Italy - Serie A",
     "etiket": "2.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "0-3"
    }
   ],
-  "sonuc": "bekliyor",
-  "tg": 3575
+  "sonuc": "isabet",
+  "tg": 3575,
+  "oran_gercek": 4.7,
+  "kar": 370
  },
  {
   "tarih": "2026-12-19",
@@ -17894,12 +17897,15 @@
     "dep": "Hartlepool",
     "lig": "England - National League",
     "etiket": "1.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "1-1"
    }
   ],
-  "sonuc": "bekliyor",
+  "sonuc": "ıska",
   "tg": 3633,
-  "yatti": true
+  "yatti": true,
+  "oran_gercek": 2.64,
+  "kar": -100
  },
  {
   "tarih": "2026-12-19",

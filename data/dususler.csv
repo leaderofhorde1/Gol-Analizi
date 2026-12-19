@@ -1373,7 +1373,7 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-12-19,1572173,20:00,Spain - Segunda División RFEF - Group 1,Sestao River - Portugalete,1x2:ev,Ev sahibi,1.8,1.5,0.167,0.499,0.596,isabet,2-0,50
 2026-12-19,1555583,20:30,Israel - Ligat Ha'al,Maccabi Netanya - Beitar Jerusalem,1x2:dep,Deplasman,2.45,2.15,0.122,0.373,0.423,ıska,3-1,-100
 2026-12-19,1647735,22:00,World - CAF Confederation Cup,FAR Rabat - Azam,1x2:dep,Deplasman,9.5,7.5,0.211,0.094,0.119,ıska,1-0,-100
-2026-12-19,1550238,22:45,Italy - Serie A,AS Roma - Juventus,1x2:dep,Deplasman,3.9,3.4,0.128,0.242,0.279,bekliyor,,
+2026-12-19,1550238,22:45,Italy - Serie A,AS Roma - Juventus,1x2:dep,Deplasman,3.9,3.4,0.128,0.242,0.279,isabet,0-3,240
 2026-12-19,1552269,23:00,Netherlands - Eredivisie,Utrecht - Heerenveen,ou:alt,Alt 2.5,2.6,2.25,0.135,0.363,0.419,bekliyor,,
 2026-12-19,1570495,23:00,Spain - La Liga,Barcelona - Real Sociedad,1x2:dep,Deplasman,15.0,13.0,0.133,0.064,0.073,bekliyor,,
 2026-12-19,1570880,23:00,Spain - Primera División RFEF - Group 1,Lugo - Barakaldo,1x2:ev,Ev sahibi,1.85,1.57,0.151,0.481,0.563,bekliyor,,
