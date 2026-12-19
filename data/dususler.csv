@@ -1374,10 +1374,10 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-12-19,1555583,20:30,Israel - Ligat Ha'al,Maccabi Netanya - Beitar Jerusalem,1x2:dep,Deplasman,2.45,2.15,0.122,0.373,0.423,ıska,3-1,-100
 2026-12-19,1647735,22:00,World - CAF Confederation Cup,FAR Rabat - Azam,1x2:dep,Deplasman,9.5,7.5,0.211,0.094,0.119,ıska,1-0,-100
 2026-12-19,1550238,22:45,Italy - Serie A,AS Roma - Juventus,1x2:dep,Deplasman,3.9,3.4,0.128,0.242,0.279,isabet,0-3,240
-2026-12-19,1552269,23:00,Netherlands - Eredivisie,Utrecht - Heerenveen,ou:alt,Alt 2.5,2.6,2.25,0.135,0.363,0.419,bekliyor,,
-2026-12-19,1570495,23:00,Spain - La Liga,Barcelona - Real Sociedad,1x2:dep,Deplasman,15.0,13.0,0.133,0.064,0.073,bekliyor,,
-2026-12-19,1570880,23:00,Spain - Primera División RFEF - Group 1,Lugo - Barakaldo,1x2:ev,Ev sahibi,1.85,1.57,0.151,0.481,0.563,bekliyor,,
-2026-12-19,1653661,23:00,France - Coupe de France,Saint-Pierre Milizac - Paris Saint Germain,1x2:ev,Ev sahibi,51.0,41.0,0.196,0.019,0.023,bekliyor,,
-2026-12-19,1653661,23:00,France - Coupe de France,Saint-Pierre Milizac - Paris Saint Germain,kg:var,KG Var,3.5,2.5,0.286,0.268,0.375,bekliyor,,
+2026-12-19,1552269,23:00,Netherlands - Eredivisie,Utrecht - Heerenveen,ou:alt,Alt 2.5,2.6,2.25,0.135,0.363,0.419,isabet,0-0,125
+2026-12-19,1570495,23:00,Spain - La Liga,Barcelona - Real Sociedad,1x2:dep,Deplasman,15.0,13.0,0.133,0.064,0.073,ıska,3-0,-100
+2026-12-19,1570880,23:00,Spain - Primera División RFEF - Group 1,Lugo - Barakaldo,1x2:ev,Ev sahibi,1.85,1.57,0.151,0.481,0.563,isabet,3-2,57
+2026-12-19,1653661,23:00,France - Coupe de France,Saint-Pierre Milizac - Paris Saint Germain,1x2:ev,Ev sahibi,51.0,41.0,0.196,0.019,0.023,ıska,0-6,-100
+2026-12-19,1653661,23:00,France - Coupe de France,Saint-Pierre Milizac - Paris Saint Germain,kg:var,KG Var,3.5,2.5,0.286,0.268,0.375,ıska,0-6,-100
 2026-12-19,1575573,23:30,Portugal - Primeira Liga,Arouca - Casa Pia,1x2:dep,Deplasman,4.5,3.7,0.178,0.209,0.252,bekliyor,,
 2026-12-19,1647687,22:00,World - CAF Champions League,Renaissance Berkane - Simba,1x2:x,Beraberlik,4.0,3.3,0.175,0.224,0.26,ıska,1-0,-100
