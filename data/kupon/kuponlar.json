@@ -17789,12 +17789,15 @@
     "dep": "Saint-Malo W",
     "lig": "France - Feminine Division 1",
     "etiket": "2.5 Alt",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "2-0"
    }
   ],
-  "sonuc": "bekliyor",
+  "sonuc": "ıska",
   "tg": 3632,
-  "yatti": true
+  "yatti": true,
+  "oran_gercek": 4.5,
+  "kar": -100
  },
  {
   "tarih": "2026-12-19",
