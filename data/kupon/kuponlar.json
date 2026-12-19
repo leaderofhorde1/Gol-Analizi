@@ -18091,11 +18091,14 @@
     "dep": "Atromitos",
     "lig": "Greece - Super League 1",
     "etiket": "1.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "2-1"
    }
   ],
-  "sonuc": "bekliyor",
+  "sonuc": "ıska",
   "tg": 3635,
-  "yatti": true
+  "yatti": true,
+  "oran_gercek": 3.64,
+  "kar": -100
  }
 ]
