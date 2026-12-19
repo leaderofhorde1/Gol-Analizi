@@ -1294,8 +1294,8 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-12-18,1653666,23:00,France - Coupe de France,Pontarlier - Saint Etienne,1x2:ev,Ev sahibi,10.0,7.5,0.25,0.089,0.121,ıska,1-2,-100
 2026-12-18,1653666,23:00,France - Coupe de France,Pontarlier - Saint Etienne,kg:var,KG Var,2.38,1.91,0.197,0.391,0.485,isabet,1-2,91
 2026-12-18,1651647,22:30,Malta - FA Trophy,Mosta - Santa Lucía,1x2:dep,Deplasman,5.0,4.33,0.134,0.179,0.206,ıska,5-0,-100
-2026-12-19,1590518,13:00,Turkey - 3. Lig - Group 1,Küçükçekmece Sinopspor - Orduspor 1967,1x2:dep,Deplasman,4.33,3.7,0.145,0.207,0.241,bekliyor,,
-2026-12-19,1591437,13:00,Turkey - 2. Lig,Muş Sport Klübü - Şanlıurfaspor,1x2:ev,Ev sahibi,2.0,1.57,0.215,0.442,0.57,bekliyor,,
+2026-12-19,1590518,13:00,Turkey - 3. Lig - Group 1,Küçükçekmece Sinopspor - Orduspor 1967,1x2:dep,Deplasman,4.33,3.7,0.145,0.207,0.241,ıska,1-1,-100
+2026-12-19,1591437,13:00,Turkey - 2. Lig,Muş Sport Klübü - Şanlıurfaspor,1x2:ev,Ev sahibi,2.0,1.57,0.215,0.442,0.57,ıska,0-0,-100
 2026-12-19,1623738,13:30,Italy - Campionato Primavera - 2,Salernitana U19 - Ascoli U19,1x2:ev,Ev sahibi,4.0,3.4,0.15,0.225,0.264,bekliyor,,
 2026-12-19,1637752,11:30,Indonesia - Liga 2,Dejan - Persela Lamongan,1x2:dep,Deplasman,3.0,2.6,0.133,0.297,0.345,ıska,0-0,-100
 2026-12-19,1593194,14:00,Germany - Frauen Bundesliga,FC Koln W - Stuttgart W,1x2:dep,Deplasman,5.0,4.33,0.134,0.18,0.207,bekliyor,,
@@ -1308,7 +1308,7 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-12-19,1601957,13:00,Azerbaijan - Premyer Liqa,Araz - Şamaxı FK,1x2:ev,Ev sahibi,2.9,2.38,0.179,0.31,0.377,ıska,1-1,-100
 2026-12-19,1610684,14:00,Cambodia - C-League,NagaWorld - Phnom Penh Crown,1x2:ev,Ev sahibi,2.9,2.5,0.138,0.309,0.36,bekliyor,,
 2026-12-19,1616207,15:00,Spain - Tercera División RFEF - Group 12,Panadería Pulido - Villa Santa Brígida,1x2:dep,Deplasman,5.75,4.75,0.174,0.156,0.189,bekliyor,,
-2026-12-19,1629524,13:00,Turkey - U19 league,Konyaspor U19 - Eyupspor U19,1x2:ev,Ev sahibi,1.85,1.62,0.124,0.482,0.546,bekliyor,,
+2026-12-19,1629524,13:00,Turkey - U19 league,Konyaspor U19 - Eyupspor U19,1x2:ev,Ev sahibi,1.85,1.62,0.124,0.482,0.546,isabet,2-1,62
 2026-12-19,1637753,15:00,Indonesia - Liga 2,Deltras - Tornado Pekanbaru,1x2:dep,Deplasman,1.9,1.57,0.174,0.473,0.574,bekliyor,,
 2026-12-19,1637754,15:00,Indonesia - Liga 2,Persiku Kudus - Persikad Depok FC,1x2:ev,Ev sahibi,7.5,4.75,0.367,0.12,0.188,bekliyor,,
 2026-12-19,1637754,15:00,Indonesia - Liga 2,Persiku Kudus - Persikad Depok FC,1x2:x,Beraberlik,5.5,4.5,0.182,0.163,0.198,bekliyor,,
