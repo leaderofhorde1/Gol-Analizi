@@ -1338,15 +1338,15 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-12-19,1597849,18:00,Portugal - Liga 3,AD Marco 09 - São João Ver,1x2:ev,Ev sahibi,1.62,1.4,0.136,0.553,0.636,isabet,2-0,40
 2026-12-19,1607750,15:45,England - FA WSL,Aston Villa W - London City Lionesses W,1x2:ev,Ev sahibi,7.0,6.0,0.143,0.131,0.152,ıska,0-1,-100
 2026-12-19,1612843,17:45,Spain - Tercera División RFEF - Group 1,Villalbés - Antela,1x2:dep,Deplasman,6.5,4.75,0.269,0.138,0.191,isabet,0-1,375
-2026-12-19,1613761,18:30,Spain - Tercera División RFEF - Group 4,Pasaia KE - Deportivo Alavés III,ou:ust,Üst 2.5,1.8,1.57,0.128,0.526,0.599,bekliyor,,
+2026-12-19,1613761,18:30,Spain - Tercera División RFEF - Group 4,Pasaia KE - Deportivo Alavés III,ou:ust,Üst 2.5,1.8,1.57,0.128,0.526,0.599,isabet,1-3,57
 2026-12-19,1614679,18:00,Spain - Tercera División RFEF - Group 7,Rayo Vallecano II - Real Aranjuez,1x2:ev,Ev sahibi,1.8,1.57,0.128,0.5,0.566,isabet,8-0,57
 2026-12-19,1617129,17:45,Spain - Tercera División RFEF - Group 15,Valle Egüés - Izarra,ou:ust,Üst 2.5,1.73,1.5,0.133,0.546,0.625,ıska,0-0,-100
-2026-12-19,1618042,18:30,Spain - Tercera División RFEF - Group 18,La Solana - Villacañas,1x2:ev,Ev sahibi,3.3,2.7,0.182,0.272,0.333,bekliyor,,
+2026-12-19,1618042,18:30,Spain - Tercera División RFEF - Group 18,La Solana - Villacañas,1x2:ev,Ev sahibi,3.3,2.7,0.182,0.272,0.333,isabet,2-0,170
 2026-12-19,1651289,18:00,Bahrain - King's Cup,Al-Hidd - Malkiya,ou:ust,Üst 2.5,2.05,1.8,0.122,0.461,0.526,isabet,4-0,80
 2026-12-19,1651289,18:00,Bahrain - King's Cup,Al-Hidd - Malkiya,1x2:dep,Deplasman,7.0,5.5,0.214,0.128,0.161,ıska,4-0,-100
 2026-12-19,1651290,18:00,Bahrain - King's Cup,Al Shabab - Al Hala,ou:alt,Alt 2.5,1.95,1.67,0.144,0.487,0.563,isabet,1-0,67
 2026-12-19,1651290,18:00,Bahrain - King's Cup,Al Shabab - Al Hala,1x2:dep,Deplasman,3.6,3.1,0.139,0.248,0.289,ıska,1-0,-100
-2026-12-19,1651643,18:30,Malta - FA Trophy,Floriana - Sirens,1x2:ev,Ev sahibi,1.42,1.25,0.12,0.632,0.717,bekliyor,,
+2026-12-19,1651643,18:30,Malta - FA Trophy,Floriana - Sirens,1x2:ev,Ev sahibi,1.42,1.25,0.12,0.632,0.717,isabet,5-0,25
 2026-12-19,1596123,18:00,England - Non League Premier - Isthmian,Burgess Hill Town - Lewes,1x2:ev,Ev sahibi,2.05,1.8,0.122,0.435,0.499,ıska,2-2,-100
 2026-12-19,1614369,18:00,Spain - Tercera División RFEF - Group 6,Atzeneta - Jove Español,1x2:ev,Ev sahibi,2.35,2.05,0.128,0.382,0.434,ıska,1-1,-100
 2026-12-19,1632579,16:00,Rwanda - National Soccer League,Bugesera - Gorilla,1x2:ev,Ev sahibi,2.5,2.2,0.12,0.357,0.404,isabet,1-0,120
@@ -1366,7 +1366,7 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-12-19,1613451,19:00,Spain - Tercera División RFEF - Group 3,Bezana - Castro,ou:ust,Üst 2.5,1.85,1.62,0.124,0.513,0.581,iptal,,0
 2026-12-19,1653656,20:00,France - Coupe de France,Lannion - Le Mans,ou:alt,Alt 2.5,6.0,4.33,0.278,0.157,0.217,bekliyor,,
 2026-12-19,1653656,20:00,France - Coupe de France,Lannion - Le Mans,1x2:x,Beraberlik,17.0,13.0,0.235,0.056,0.073,bekliyor,,
-2026-12-19,1654176,18:30,Malta - FA Trophy,Fgura United - Kercem Ajax,1x2:dep,Deplasman,3.3,2.75,0.167,0.272,0.328,bekliyor,,
+2026-12-19,1654176,18:30,Malta - FA Trophy,Fgura United - Kercem Ajax,1x2:dep,Deplasman,3.3,2.75,0.167,0.272,0.328,isabet,1-4,175
 2026-12-19,1658934,19:00,Jordan - Cup,Al Hussein - Al Buqa'a,1x2:x,Beraberlik,6.0,5.25,0.125,0.15,0.175,bekliyor,,
 2026-12-19,1571261,20:45,Spain - Primera División RFEF - Group 2,Real Jaén - Juventud Torremolinos,ou:alt,Alt 2.5,2.35,1.95,0.17,0.401,0.487,bekliyor,,
 2026-12-19,1572168,19:00,Spain - Segunda División RFEF - Group 1,Gernika - Compostela,1x2:dep,Deplasman,3.1,2.6,0.161,0.288,0.345,bekliyor,,
