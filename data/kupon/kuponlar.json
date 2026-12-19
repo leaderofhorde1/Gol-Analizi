@@ -17728,7 +17728,8 @@
     "dep": "Ironi Kiryat Shmona",
     "lig": "Israel - Ligat Ha'al",
     "etiket": "3.5 Alt",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "0-2"
    },
    {
     "tur": "alt25",
@@ -17922,7 +17923,8 @@
     "dep": "Bodrum FK",
     "lig": "Turkey - 1. Lig",
     "etiket": "2.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "1-2"
    },
    {
     "tur": "ust25",
@@ -17948,7 +17950,8 @@
     "dep": "Guadalajara",
     "lig": "Spain - Segunda División RFEF - Group 5",
     "etiket": "2.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "1-2"
    },
    {
     "tur": "ust25",
@@ -17974,11 +17977,14 @@
     "dep": "La Nucía",
     "lig": "Spain - Segunda División RFEF - Group 3",
     "etiket": "2.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "0-3"
    }
   ],
-  "sonuc": "bekliyor",
-  "tg": 3634
+  "sonuc": "isabet",
+  "tg": 3634,
+  "oran_gercek": 5.83,
+  "kar": 483
  },
  {
   "tarih": "2026-12-19",
