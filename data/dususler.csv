@@ -1303,7 +1303,7 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-12-19,1635051,14:00,Vietnam - V.League 2,Than Quang Ninh - Bóng đá Huế,1x2:dep,Deplasman,8.0,6.0,0.25,0.112,0.15,ıska,2-2,-100
 2026-12-19,1635052,14:00,Vietnam - V.League 2,Hung Yen - Ho Chi Minh,1x2:x,Beraberlik,4.5,3.9,0.133,0.199,0.23,ıska,2-0,-100
 2026-12-19,1635052,14:00,Vietnam - V.League 2,Hung Yen - Ho Chi Minh,1x2:dep,Deplasman,7.0,5.25,0.25,0.128,0.171,ıska,2-0,-100
-2026-12-19,1585403,15:30,England - National League,AFC Hornchurch - Harrogate Town,1x2:ev,Ev sahibi,4.1,3.5,0.146,0.223,0.261,bekliyor,,
+2026-12-19,1585403,15:30,England - National League,AFC Hornchurch - Harrogate Town,1x2:ev,Ev sahibi,4.1,3.5,0.146,0.223,0.261,ıska,2-2,-100
 2026-12-19,1591435,15:00,Turkey - 2. Lig,Güzide Gebzespor - Çorluspor 1947,ou:alt,Alt 2.5,2.5,2.08,0.168,0.375,0.454,ıska,3-0,-100
 2026-12-19,1601957,13:00,Azerbaijan - Premyer Liqa,Araz - Şamaxı FK,1x2:ev,Ev sahibi,2.9,2.38,0.179,0.31,0.377,ıska,1-1,-100
 2026-12-19,1610684,14:00,Cambodia - C-League,NagaWorld - Phnom Penh Crown,1x2:ev,Ev sahibi,2.9,2.5,0.138,0.309,0.36,ıska,0-0,-100
@@ -1336,7 +1336,7 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-12-19,1596604,18:00,England - Non League Premier - Northern,Warrington Town - Stockton Town,ou:ust,Üst 2.5,1.9,1.67,0.121,0.5,0.563,bekliyor,,
 2026-12-19,1597067,18:00,England - Non League Premier - Southern Central,Real Bedford - Anstey Nomads,1x2:dep,Deplasman,3.7,3.0,0.189,0.243,0.3,bekliyor,,
 2026-12-19,1597849,18:00,Portugal - Liga 3,AD Marco 09 - São João Ver,1x2:ev,Ev sahibi,1.62,1.4,0.136,0.553,0.636,bekliyor,,
-2026-12-19,1607750,15:45,England - FA WSL,Aston Villa W - London City Lionesses W,1x2:ev,Ev sahibi,7.0,6.0,0.143,0.131,0.152,bekliyor,,
+2026-12-19,1607750,15:45,England - FA WSL,Aston Villa W - London City Lionesses W,1x2:ev,Ev sahibi,7.0,6.0,0.143,0.131,0.152,ıska,0-1,-100
 2026-12-19,1612843,17:45,Spain - Tercera División RFEF - Group 1,Villalbés - Antela,1x2:dep,Deplasman,6.5,4.75,0.269,0.138,0.191,bekliyor,,
 2026-12-19,1613761,18:30,Spain - Tercera División RFEF - Group 4,Pasaia KE - Deportivo Alavés III,ou:ust,Üst 2.5,1.8,1.57,0.128,0.526,0.599,bekliyor,,
 2026-12-19,1614679,18:00,Spain - Tercera División RFEF - Group 7,Rayo Vallecano II - Real Aranjuez,1x2:ev,Ev sahibi,1.8,1.57,0.128,0.5,0.566,bekliyor,,
@@ -1356,3 +1356,15 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-12-19,1596126,18:00,England - Non League Premier - Isthmian,Dulwich Hamlet - Ramsgate,1x2:dep,Deplasman,2.15,1.8,0.163,0.414,0.494,bekliyor,,
 2026-12-19,1617430,19:00,Spain - Tercera División RFEF - Group 16,La Calzada - Haro Deportivo,1x2:ev,Ev sahibi,2.8,2.4,0.143,0.32,0.375,bekliyor,,
 2026-12-19,1658934,19:00,Jordan - Cup,Al Hussein - Al Buqa'a,kg:yok,KG Yok,1.53,1.3,0.15,0.609,0.723,bekliyor,,
+2026-12-19,1555103,20:00,Switzerland - Challenge League,SC Kriens - Neuchatel Xamax FC,ou:alt,Alt 2.5,2.62,2.05,0.218,0.355,0.461,bekliyor,,
+2026-12-19,1555103,20:00,Switzerland - Challenge League,SC Kriens - Neuchatel Xamax FC,kg:yok,KG Yok,2.75,2.2,0.2,0.337,0.424,bekliyor,,
+2026-12-19,1557837,18:00,Scotland - League Two,Kelty Hearts - Clyde,1x2:dep,Deplasman,2.3,1.95,0.152,0.388,0.457,bekliyor,,
+2026-12-19,1587966,18:00,England - National League - North,Oxford City - Spalding United,1x2:dep,Deplasman,4.0,3.5,0.125,0.226,0.257,bekliyor,,
+2026-12-19,1588511,18:00,England - National League - South,Dorking Wanderers - Maidenhead,1x2:dep,Deplasman,5.0,3.9,0.22,0.178,0.231,bekliyor,,
+2026-12-19,1596129,18:00,England - Non League Premier - Isthmian,Maldon & Tiptree - Cheshunt,1x2:dep,Deplasman,3.1,2.62,0.155,0.29,0.345,bekliyor,,
+2026-12-19,1597063,18:00,England - Non League Premier - Southern Central,Kettering Town - Bury Town,ou:ust,Üst 2.5,1.57,1.33,0.153,0.599,0.71,bekliyor,,
+2026-12-19,1613451,19:00,Spain - Tercera División RFEF - Group 3,Bezana - Castro,ou:ust,Üst 2.5,1.85,1.62,0.124,0.513,0.581,bekliyor,,
+2026-12-19,1653656,20:00,France - Coupe de France,Lannion - Le Mans,ou:alt,Alt 2.5,6.0,4.33,0.278,0.157,0.217,bekliyor,,
+2026-12-19,1653656,20:00,France - Coupe de France,Lannion - Le Mans,1x2:x,Beraberlik,17.0,13.0,0.235,0.056,0.073,bekliyor,,
+2026-12-19,1654176,18:30,Malta - FA Trophy,Fgura United - Kercem Ajax,1x2:dep,Deplasman,3.3,2.75,0.167,0.272,0.328,bekliyor,,
+2026-12-19,1658934,19:00,Jordan - Cup,Al Hussein - Al Buqa'a,1x2:x,Beraberlik,6.0,5.25,0.125,0.15,0.175,bekliyor,,
