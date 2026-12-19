@@ -17676,10 +17676,13 @@
     "dep": "Luton",
     "lig": "England - League One",
     "etiket": "1.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "1-1"
    }
   ],
-  "sonuc": "bekliyor",
-  "tg": 3576
+  "sonuc": "isabet",
+  "tg": 3576,
+  "oran_gercek": 2.81,
+  "kar": 181
  }
 ]
