@@ -254,11 +254,11 @@
  },
  "2026-12-19": {
   "baslangic": 20000.0,
-  "nakit": 9382.0,
-  "acik": 4080.0,
+  "nakit": 11150.0,
+  "acik": 2040.0,
   "bahis": 15,
-  "kazanan": 5,
-  "kaybeden": 6,
+  "kazanan": 6,
+  "kaybeden": 7,
   "atlanan": 0,
   "ekler": [
    "otomatik-1"

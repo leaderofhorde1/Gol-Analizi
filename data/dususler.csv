@@ -1316,11 +1316,11 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-12-19,1601178,15:15,Malaysia - Super League,Kuala Lumpur FA - Terengganu,1x2:dep,Deplasman,2.3,2.0,0.13,0.391,0.453,isabet,1-2,100
 2026-12-19,1623727,16:30,Italy - Campionato Primavera - 2,Brescia U19 - Pro Vercelli U19,1x2:dep,Deplasman,3.25,2.45,0.246,0.273,0.364,bekliyor,,
 2026-12-19,1630687,16:00,Zambia - Super League,Mufulira Wanderers - ZESCO United,ou:ust,Üst 2.5,3.0,2.62,0.127,0.312,0.355,bekliyor,,
-2026-12-19,1639150,16:00,Qatar - QSL Cup,Al-Duhail SC - Al-Markhiya,1x2:dep,Deplasman,4.75,3.3,0.305,0.189,0.27,bekliyor,,
-2026-12-19,1651646,16:00,Malta - FA Trophy,Mgarr United - Attard,1x2:ev,Ev sahibi,1.8,1.5,0.167,0.499,0.599,bekliyor,,
-2026-12-19,1656993,16:00,Algeria - Ligue 2,RC Arba - Blida,1x2:ev,Ev sahibi,4.5,3.4,0.244,0.199,0.263,bekliyor,,
-2026-12-19,1656994,16:00,Algeria - Ligue 2,ASM Oran - Koléa,1x2:dep,Deplasman,7.5,5.5,0.267,0.12,0.165,bekliyor,,
-2026-12-19,1656998,16:00,Algeria - Ligue 2,MO Constantine - NC Magra,1x2:ev,Ev sahibi,3.3,2.55,0.227,0.274,0.354,bekliyor,,
+2026-12-19,1639150,16:00,Qatar - QSL Cup,Al-Duhail SC - Al-Markhiya,1x2:dep,Deplasman,4.75,3.3,0.305,0.189,0.27,ıska,1-1,-100
+2026-12-19,1651646,16:00,Malta - FA Trophy,Mgarr United - Attard,1x2:ev,Ev sahibi,1.8,1.5,0.167,0.499,0.599,isabet,1-0,50
+2026-12-19,1656993,16:00,Algeria - Ligue 2,RC Arba - Blida,1x2:ev,Ev sahibi,4.5,3.4,0.244,0.199,0.263,ıska,0-2,-100
+2026-12-19,1656994,16:00,Algeria - Ligue 2,ASM Oran - Koléa,1x2:dep,Deplasman,7.5,5.5,0.267,0.12,0.165,ıska,2-1,-100
+2026-12-19,1656998,16:00,Algeria - Ligue 2,MO Constantine - NC Magra,1x2:ev,Ev sahibi,3.3,2.55,0.227,0.274,0.354,isabet,2-0,155
 2026-12-19,1637755,16:30,Indonesia - Liga 2,Persiraja Banda Aceh - PSMS Medan,1x2:ev,Ev sahibi,5.0,3.8,0.24,0.179,0.237,bekliyor,,
 2026-12-19,1621122,15:00,England - Premier League 2 Division One,Liverpool U21 - Aston Villa U21,1x2:dep,Deplasman,5.5,4.33,0.213,0.164,0.207,isabet,0-1,333
 2026-12-19,1641257,17:30,Morocco - Botola 2,Olympique Khouribga - Yacoub El Mansour,ou:ust,Üst 2.5,2.5,2.15,0.14,0.375,0.437,bekliyor,,
