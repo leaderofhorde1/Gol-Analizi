@@ -1384,3 +1384,8 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-12-20,1655381,04:00,Nicaragua - Primera Division,Managua - Real Estelí,1x2:x,Beraberlik,3.3,2.9,0.121,0.269,0.301,ıska,1-2,-100
 2026-12-20,1629525,12:00,Turkey - U19 league,Samsunspor U19 - Gaziantep U19,1x2:dep,Deplasman,5.0,4.2,0.16,0.18,0.213,bekliyor,,
 2026-12-20,1591431,13:00,Turkey - 2. Lig,Adana Demirspor - Arnavutköy Belediyespor,ou:alt,Alt 2.5,4.0,3.4,0.15,0.234,0.277,bekliyor,,
+2026-12-20,1575109,14:15,Netherlands - Eredivisie Women,PSV/Eindhoven W - Feyenoord W,1x2:dep,Deplasman,11.0,9.5,0.136,0.083,0.095,bekliyor,,
+2026-12-20,1576574,14:00,Portugal - Segunda Liga,Vizela - Penafiel,1x2:ev,Ev sahibi,2.45,2.05,0.163,0.372,0.442,bekliyor,,
+2026-12-20,1613146,14:15,Spain - Tercera División RFEF - Group 2,Astur - Avilés Stadium,1x2:ev,Ev sahibi,2.9,2.38,0.179,0.31,0.377,bekliyor,,
+2026-12-20,1615900,14:45,Spain - Tercera División RFEF - Group 11,Constància - Formentera,1x2:ev,Ev sahibi,2.05,1.7,0.171,0.438,0.525,bekliyor,,
+2026-12-20,1616824,14:00,Spain - Tercera División RFEF - Group 14,Villafranca - Montijo,ou:ust,Üst 2.5,2.08,1.75,0.159,0.454,0.539,bekliyor,,
