@@ -18107,5 +18107,341 @@
   "yatti": true,
   "oran_gercek": 3.64,
   "kar": -100
+ },
+ {
+  "tarih": "2026-12-20",
+  "id": "2026-12-20-korner",
+  "parti": 10,
+  "tur": "korner",
+  "baslik": "🚩 Korner kuponu",
+  "oran": 2.99,
+  "p_piyasa": 0.288,
+  "bacaklar": [
+   {
+    "tur": "korner",
+    "oran": 1.73,
+    "p": 0.5361930294906166,
+    "cizgi": 9.5,
+    "form_ev": [
+     8,
+     9
+    ],
+    "form_dep": [
+     7,
+     10
+    ],
+    "oran_form": 0.7894736842105263,
+    "h2h": null,
+    "sira_puan": 0.4141,
+    "fixture_id": "1570497",
+    "saat": "23:00",
+    "ts": 1797796800,
+    "mac": "Deportivo La Coruna - Real Madrid",
+    "ev": "Deportivo La Coruna",
+    "dep": "Real Madrid",
+    "lig": "Spain - La Liga",
+    "etiket": "Korner 9.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "korner",
+    "oran": 1.73,
+    "p": 0.5361930294906166,
+    "cizgi": 8.5,
+    "form_ev": [
+     6,
+     8
+    ],
+    "form_dep": [
+     5,
+     7
+    ],
+    "oran_form": 0.7333333333333333,
+    "h2h": [
+     1,
+     2
+    ],
+    "sira_puan": 0.358,
+    "fixture_id": "1575579",
+    "saat": "23:30",
+    "ts": 1797798600,
+    "mac": "Santa Clara - Vitória SC",
+    "ev": "Santa Clara",
+    "dep": "Vitória SC",
+    "lig": "Portugal - Primeira Liga",
+    "etiket": "Korner 8.5 Üst",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": 3740
+ },
+ {
+  "tarih": "2026-12-20",
+  "id": "2026-12-20-alt",
+  "parti": 10,
+  "tur": "alt",
+  "baslik": "🧊 Alt kuponu",
+  "oran": 2.27,
+  "p_piyasa": 0.387,
+  "bacaklar": [
+   {
+    "tur": "alt25",
+    "oran": 1.67,
+    "p": 0.5628272251308901,
+    "cizgi": 2.5,
+    "form_ev": [
+     7,
+     10
+    ],
+    "form_dep": [
+     7,
+     10
+    ],
+    "oran_form": 0.7,
+    "h2h": [
+     2,
+     2
+    ],
+    "sira_puan": 0.306,
+    "fixture_id": "1570883",
+    "saat": "14:00",
+    "ts": 1797764400,
+    "mac": "Racing Ferrol - Zamora",
+    "ev": "Racing Ferrol",
+    "dep": "Zamora",
+    "lig": "Spain - Primera División RFEF - Group 1",
+    "etiket": "2.5 Alt",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "alt35",
+    "oran": 1.36,
+    "p": 0.6880733944954128,
+    "cizgi": 3.5,
+    "form_ev": [
+     9,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.85,
+    "h2h": [
+     2,
+     2
+    ],
+    "sira_puan": 0.3683,
+    "fixture_id": "1585872",
+    "saat": "16:00",
+    "ts": 1797771600,
+    "mac": "Iğdır FK - Vanspor FK",
+    "ev": "Iğdır FK",
+    "dep": "Vanspor FK",
+    "lig": "Turkey - 1. Lig",
+    "etiket": "3.5 Alt",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": 3741
+ },
+ {
+  "tarih": "2026-12-20",
+  "id": "2026-12-20-gol",
+  "parti": 10,
+  "tur": "gol",
+  "baslik": "🎯 Gol kuponu",
+  "oran": 2.71,
+  "p_piyasa": 0.307,
+  "bacaklar": [
+   {
+    "tur": "kg",
+    "oran": 1.67,
+    "p": 0.557029177718833,
+    "cizgi": null,
+    "form_ev": [
+     7,
+     10
+    ],
+    "form_dep": [
+     9,
+     10
+    ],
+    "oran_form": 0.8,
+    "h2h": [
+     1,
+     2
+    ],
+    "sira_puan": 0.4101,
+    "fixture_id": "1598113",
+    "saat": "14:00",
+    "ts": 1797764400,
+    "mac": "Chonburi FC - Ayutthaya FC",
+    "ev": "Chonburi FC",
+    "dep": "Ayutthaya FC",
+    "lig": "Thailand - Thai League 1",
+    "etiket": "KG Var",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust15",
+    "oran": 1.22,
+    "p": 0.7662835249042146,
+    "cizgi": 1.5,
+    "form_ev": [
+     9,
+     10
+    ],
+    "form_dep": [
+     9,
+     10
+    ],
+    "oran_form": 0.9,
+    "h2h": [
+     1,
+     2
+    ],
+    "sira_puan": 0.3636,
+    "fixture_id": "1584509",
+    "saat": "16:00",
+    "ts": 1797771600,
+    "mac": "Samsunspor - Gaziantep FK",
+    "ev": "Samsunspor",
+    "dep": "Gaziantep FK",
+    "lig": "Turkey - Süper Lig",
+    "etiket": "1.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust15",
+    "oran": 1.33,
+    "p": 0.7188160676532769,
+    "cizgi": 1.5,
+    "form_ev": [
+     8,
+     10
+    ],
+    "form_dep": [
+     10,
+     10
+    ],
+    "oran_form": 0.9,
+    "h2h": [
+     1,
+     2
+    ],
+    "sira_puan": 0.3968,
+    "fixture_id": "1570496",
+    "saat": "18:15",
+    "ts": 1797779700,
+    "mac": "Celta Vigo - Atletico Madrid",
+    "ev": "Celta Vigo",
+    "dep": "Atletico Madrid",
+    "lig": "Spain - La Liga",
+    "etiket": "1.5 Üst",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": 3742
+ },
+ {
+  "tarih": "2026-12-20",
+  "id": "2026-12-20-ust",
+  "parti": 10,
+  "tur": "ust",
+  "baslik": "⚽ Üst kuponu",
+  "oran": 4.95,
+  "p_piyasa": 0.172,
+  "bacaklar": [
+   {
+    "tur": "ust25",
+    "oran": 1.85,
+    "p": 0.513157894736842,
+    "cizgi": 2.5,
+    "form_ev": [
+     6,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.7,
+    "h2h": null,
+    "sira_puan": 0.3408,
+    "fixture_id": "1584506",
+    "saat": "13:30",
+    "ts": 1797762600,
+    "mac": "Gençlerbirliği S.K. - Çorum FK",
+    "ev": "Gençlerbirliği S.K.",
+    "dep": "Çorum FK",
+    "lig": "Turkey - Süper Lig",
+    "etiket": "2.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust25",
+    "oran": 1.75,
+    "p": 0.5394736842105263,
+    "cizgi": 2.5,
+    "form_ev": [
+     9,
+     10
+    ],
+    "form_dep": [
+     6,
+     10
+    ],
+    "oran_form": 0.75,
+    "h2h": [
+     2,
+     2
+    ],
+    "sira_puan": 0.3724,
+    "fixture_id": "1614675",
+    "saat": "13:45",
+    "ts": 1797763500,
+    "mac": "Móstoles - Las Rozas",
+    "ev": "Móstoles",
+    "dep": "Las Rozas",
+    "lig": "Spain - Tercera División RFEF - Group 7",
+    "etiket": "2.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust25",
+    "oran": 1.53,
+    "p": 0.6203473945409429,
+    "cizgi": 2.5,
+    "form_ev": [
+     8,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.8,
+    "h2h": [
+     4,
+     5
+    ],
+    "sira_puan": 0.3658,
+    "fixture_id": "1556740",
+    "saat": "17:30",
+    "ts": 1797777000,
+    "mac": "Rangers - Heart Of Midlothian",
+    "ev": "Rangers",
+    "dep": "Heart Of Midlothian",
+    "lig": "Scotland - Premiership",
+    "etiket": "2.5 Üst",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": 3743
  }
 ]
