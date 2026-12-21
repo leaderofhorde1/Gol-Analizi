@@ -266,10 +266,10 @@
  },
  "2026-12-21": {
   "baslangic": 10000.0,
-  "nakit": 7000.0,
-  "acik": 3000.0,
+  "nakit": 13150.0,
+  "acik": 0.0,
   "bahis": 1,
-  "kazanan": 0,
+  "kazanan": 1,
   "kaybeden": 0,
   "atlanan": 0
  }
