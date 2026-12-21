@@ -1,4 +1,4 @@
-# Model analizi – 2026-12-14T05:50+03:00
+# Model analizi – 2026-12-21T05:09+03:00
 
 Geçmiş maç sayısı: **39289**, hakem: **2706**
 
