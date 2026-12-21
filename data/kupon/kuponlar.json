@@ -18141,7 +18141,8 @@
     "dep": "Real Madrid",
     "lig": "Spain - La Liga",
     "etiket": "Korner 9.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "0-3, 10 korner"
    },
    {
     "tur": "korner",
@@ -18170,11 +18171,14 @@
     "dep": "Vitória SC",
     "lig": "Portugal - Primeira Liga",
     "etiket": "Korner 8.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "1-1, 17 korner"
    }
   ],
-  "sonuc": "bekliyor",
-  "tg": 3740
+  "sonuc": "isabet",
+  "tg": 3740,
+  "oran_gercek": 2.99,
+  "kar": 199
  },
  {
   "tarih": "2026-12-20",
@@ -18212,7 +18216,8 @@
     "dep": "Zamora",
     "lig": "Spain - Primera División RFEF - Group 1",
     "etiket": "2.5 Alt",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "1-0"
    },
    {
     "tur": "alt35",
@@ -18241,11 +18246,14 @@
     "dep": "Vanspor FK",
     "lig": "Turkey - 1. Lig",
     "etiket": "3.5 Alt",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "2-0"
    }
   ],
-  "sonuc": "bekliyor",
-  "tg": 3741
+  "sonuc": "isabet",
+  "tg": 3741,
+  "oran_gercek": 2.27,
+  "kar": 127
  },
  {
   "tarih": "2026-12-20",
@@ -18283,7 +18291,8 @@
     "dep": "Ayutthaya FC",
     "lig": "Thailand - Thai League 1",
     "etiket": "KG Var",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "1-1"
    },
    {
     "tur": "ust15",
@@ -18312,7 +18321,8 @@
     "dep": "Gaziantep FK",
     "lig": "Turkey - Süper Lig",
     "etiket": "1.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "1-1"
    },
    {
     "tur": "ust15",
@@ -18341,11 +18351,14 @@
     "dep": "Atletico Madrid",
     "lig": "Spain - La Liga",
     "etiket": "1.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "0-2"
    }
   ],
-  "sonuc": "bekliyor",
-  "tg": 3742
+  "sonuc": "isabet",
+  "tg": 3742,
+  "oran_gercek": 2.71,
+  "kar": 171
  },
  {
   "tarih": "2026-12-20",
@@ -18380,7 +18393,8 @@
     "dep": "Çorum FK",
     "lig": "Turkey - Süper Lig",
     "etiket": "2.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "2-1"
    },
    {
     "tur": "ust25",
@@ -18409,7 +18423,9 @@
     "dep": "Las Rozas",
     "lig": "Spain - Tercera División RFEF - Group 7",
     "etiket": "2.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "0-2",
+    "neden": "3 gol gerekiyordu, maçta 2 gol oldu (0-2). Şutlar 0-0, isabetli 0-0."
    },
    {
     "tur": "ust25",
@@ -18438,10 +18454,22 @@
     "dep": "Heart Of Midlothian",
     "lig": "Scotland - Premiership",
     "etiket": "2.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "4-1"
    }
   ],
-  "sonuc": "bekliyor",
-  "tg": 3743
+  "sonuc": "ıska",
+  "tg": 3743,
+  "oran_gercek": 4.95,
+  "kar": -100
+ },
+ {
+  "tarih": "2026-12-21",
+  "id": "2026-12-21-yok-18",
+  "parti": 18,
+  "tur": "yok",
+  "bacaklar": [],
+  "sonuc": "yok",
+  "tg": null
  }
 ]
