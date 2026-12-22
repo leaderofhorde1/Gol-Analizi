@@ -18471,5 +18471,352 @@
   "bacaklar": [],
   "sonuc": "yok",
   "tg": null
+ },
+ {
+  "tarih": "2026-12-22",
+  "id": "2026-12-22-alt",
+  "parti": 10,
+  "tur": "alt",
+  "baslik": "🧊 Alt kuponu",
+  "oran": 1.92,
+  "p_piyasa": 0.458,
+  "bacaklar": [
+   {
+    "tur": "alt25",
+    "oran": 1.5,
+    "p": 0.625,
+    "cizgi": 2.5,
+    "form_ev": [
+     8,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.8,
+    "h2h": null,
+    "sira_puan": 0.3625,
+    "fixture_id": "1612309",
+    "saat": "18:00",
+    "ts": 1797951600,
+    "mac": "Abu Qair Semad - Wadi Degla",
+    "ev": "Abu Qair Semad",
+    "dep": "Wadi Degla",
+    "lig": "Egypt - Premier League",
+    "etiket": "2.5 Alt",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "alt35",
+    "oran": 1.28,
+    "p": 0.7322175732217574,
+    "cizgi": 3.5,
+    "form_ev": [
+     9,
+     10
+    ],
+    "form_dep": [
+     9,
+     10
+    ],
+    "oran_form": 0.9,
+    "h2h": [
+     2,
+     2
+    ],
+    "sira_puan": 0.3874,
+    "fixture_id": "1604105",
+    "saat": "18:25",
+    "ts": 1797953100,
+    "mac": "Jeddah Club - Al Anwar",
+    "ev": "Jeddah Club",
+    "dep": "Al Anwar",
+    "lig": "Saudi-Arabia - Division 1",
+    "etiket": "3.5 Alt",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": null
+ },
+ {
+  "tarih": "2026-12-22",
+  "id": "2026-12-22-gol",
+  "parti": 10,
+  "tur": "gol",
+  "baslik": "🎯 Gol kuponu",
+  "oran": 3.53,
+  "p_piyasa": 0.228,
+  "bacaklar": [
+   {
+    "tur": "kg",
+    "oran": 1.73,
+    "p": 0.5361930294906166,
+    "cizgi": null,
+    "form_ev": [
+     6,
+     10
+    ],
+    "form_dep": [
+     9,
+     10
+    ],
+    "oran_form": 0.75,
+    "h2h": null,
+    "sira_puan": 0.3747,
+    "fixture_id": "1598783",
+    "saat": "14:00",
+    "ts": 1797937200,
+    "mac": "Sporting Braga U23 - Estrela U23",
+    "ev": "Sporting Braga U23",
+    "dep": "Estrela U23",
+    "lig": "Portugal - Liga Revelação U23",
+    "etiket": "KG Var",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "kg",
+    "oran": 1.73,
+    "p": 0.5361930294906166,
+    "cizgi": null,
+    "form_ev": [
+     9,
+     10
+    ],
+    "form_dep": [
+     6,
+     10
+    ],
+    "oran_form": 0.75,
+    "h2h": null,
+    "sira_puan": 0.3747,
+    "fixture_id": "1598792",
+    "saat": "18:00",
+    "ts": 1797951600,
+    "mac": "Torreense U23 - Marítimo U23",
+    "ev": "Torreense U23",
+    "dep": "Marítimo U23",
+    "lig": "Portugal - Liga Revelação U23",
+    "etiket": "KG Var",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust15",
+    "oran": 1.18,
+    "p": 0.7922535211267606,
+    "cizgi": 1.5,
+    "form_ev": [
+     9,
+     10
+    ],
+    "form_dep": [
+     10,
+     10
+    ],
+    "oran_form": 0.95,
+    "h2h": null,
+    "sira_puan": 0.3954,
+    "fixture_id": "1654398",
+    "saat": "18:30",
+    "ts": 1797953400,
+    "mac": "Başakşehir - Bursaspor",
+    "ev": "Başakşehir",
+    "dep": "Bursaspor",
+    "lig": "Turkey - Türkiye Kupası",
+    "etiket": "1.5 Üst",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": null
+ },
+ {
+  "tarih": "2026-12-22",
+  "id": "2026-12-22-ust",
+  "parti": 10,
+  "tur": "ust",
+  "baslik": "⚽ Üst kuponu",
+  "oran": 3.92,
+  "p_piyasa": 0.21,
+  "bacaklar": [
+   {
+    "tur": "ust25",
+    "oran": 1.7,
+    "p": 0.5526315789473685,
+    "cizgi": 2.5,
+    "form_ev": [
+     9,
+     10
+    ],
+    "form_dep": [
+     6,
+     10
+    ],
+    "oran_form": 0.75,
+    "h2h": [
+     0,
+     1
+    ],
+    "sira_puan": 0.3632,
+    "fixture_id": "1598116",
+    "saat": "14:00",
+    "ts": 1797937200,
+    "mac": "Rayong FC - Sisaket United",
+    "ev": "Rayong FC",
+    "dep": "Sisaket United",
+    "lig": "Thailand - Thai League 1",
+    "etiket": "2.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust25",
+    "oran": 1.6,
+    "p": 0.5897435897435896,
+    "cizgi": 2.5,
+    "form_ev": [
+     7,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.75,
+    "h2h": null,
+    "sira_puan": 0.3372,
+    "fixture_id": "1598789",
+    "saat": "14:00",
+    "ts": 1797937200,
+    "mac": "Portimonense U23 - Leixões U23",
+    "ev": "Portimonense U23",
+    "dep": "Leixões U23",
+    "lig": "Portugal - Liga Revelação U23",
+    "etiket": "2.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust25",
+    "oran": 1.44,
+    "p": 0.645320197044335,
+    "cizgi": 2.5,
+    "form_ev": [
+     9,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.85,
+    "h2h": [
+     0,
+     1
+    ],
+    "sira_puan": 0.3983,
+    "fixture_id": "1627143",
+    "saat": "22:00",
+    "ts": 1797966000,
+    "mac": "West Ham United U21 - Millwall U21",
+    "ev": "West Ham United U21",
+    "dep": "Millwall U21",
+    "lig": "England - Premier League Cup",
+    "etiket": "2.5 Üst",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": null
+ },
+ {
+  "tarih": "2026-12-22",
+  "id": "2026-12-22-karisik",
+  "parti": 10,
+  "tur": "karisik",
+  "baslik": "🎲 Karışık kupon",
+  "oran": 2.57,
+  "p_piyasa": 0.315,
+  "bacaklar": [
+   {
+    "tur": "ust15",
+    "oran": 1.22,
+    "p": 0.7662835249042146,
+    "cizgi": 1.5,
+    "form_ev": [
+     9,
+     10
+    ],
+    "form_dep": [
+     9,
+     10
+    ],
+    "oran_form": 0.9,
+    "h2h": null,
+    "sira_puan": 0.3636,
+    "fixture_id": "1622892",
+    "saat": "11:30",
+    "ts": 1797928200,
+    "mac": "PSIM Yogyakarta - Garudayaksa",
+    "ev": "PSIM Yogyakarta",
+    "dep": "Garudayaksa",
+    "lig": "Indonesia - Liga 1",
+    "etiket": "1.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust15",
+    "oran": 1.22,
+    "p": 0.7662835249042146,
+    "cizgi": 1.5,
+    "form_ev": [
+     9,
+     10
+    ],
+    "form_dep": [
+     9,
+     10
+    ],
+    "oran_form": 0.9,
+    "h2h": null,
+    "sira_puan": 0.3636,
+    "fixture_id": "1598786",
+    "saat": "18:00",
+    "ts": 1797951600,
+    "mac": "Felgueiras U23 - Sporting CP U23",
+    "ev": "Felgueiras U23",
+    "dep": "Sporting CP U23",
+    "lig": "Portugal - Liga Revelação U23",
+    "etiket": "1.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "korner",
+    "oran": 1.73,
+    "p": 0.5361930294906166,
+    "cizgi": 8.5,
+    "form_ev": [
+     7,
+     9
+    ],
+    "form_dep": [
+     5,
+     8
+    ],
+    "oran_form": 0.7058823529411765,
+    "h2h": null,
+    "sira_puan": 0.3305,
+    "fixture_id": "1575574",
+    "saat": "21:45",
+    "ts": 1797965100,
+    "mac": "SC Braga - Academico Viseu",
+    "ev": "SC Braga",
+    "dep": "Academico Viseu",
+    "lig": "Portugal - Primeira Liga",
+    "etiket": "Korner 8.5 Üst",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": null
  }
 ]
