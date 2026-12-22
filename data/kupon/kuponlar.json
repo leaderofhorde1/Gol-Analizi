@@ -18826,11 +18826,14 @@
     "dep": "Academico Viseu",
     "lig": "Portugal - Primeira Liga",
     "etiket": "Korner 8.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "3-2, 15 korner"
    }
   ],
-  "sonuc": "bekliyor",
-  "tg": 3764
+  "sonuc": "isabet",
+  "tg": 3764,
+  "oran_gercek": 2.57,
+  "kar": 157
  },
  {
   "tarih": "2026-12-22",
