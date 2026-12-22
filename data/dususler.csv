@@ -1410,9 +1410,10 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-12-22,1598786,18:00,Portugal - Liga Revelação U23,Felgueiras U23 - Sporting CP U23,1x2:dep,Deplasman,2.88,2.38,0.174,0.313,0.374,ıska,4-3,-100
 2026-12-22,1607492,16:00,Tunisia - Ligue 1,ES Tunis - ES Zarzis,1x2:dep,Deplasman,9.5,8.0,0.158,0.094,0.111,ıska,3-0,-100
 2026-12-22,1654395,18:00,Turkey - Türkiye Kupası,Adana 01 FK - Amed,kg:yok,KG Yok,1.8,1.57,0.128,0.515,0.589,ıska,1-3,-100
-2026-12-22,1654477,18:30,Oman - Professional League,Al Musannah - Al Seeb,1x2:ev,Ev sahibi,6.5,5.0,0.231,0.138,0.179,bekliyor,,
+2026-12-22,1654477,18:30,Oman - Professional League,Al Musannah - Al Seeb,1x2:ev,Ev sahibi,6.5,5.0,0.231,0.138,0.179,ıska,0-2,-100
 2026-12-22,1654395,18:00,Turkey - Türkiye Kupası,Adana 01 FK - Amed,ou:ust,Üst 2.5,1.67,1.44,0.138,0.563,0.652,isabet,1-3,44
 2026-12-22,1654401,20:30,Turkey - Türkiye Kupası,Fenerbahçe - 24 Erzincanspor,kg:yok,KG Yok,1.73,1.28,0.26,0.536,0.732,bekliyor,,
 2026-12-22,1575574,21:45,Portugal - Primeira Liga,SC Braga - Academico Viseu,1x2:dep,Deplasman,7.5,6.25,0.167,0.126,0.149,bekliyor,,
 2026-12-22,1652069,22:00,England - EFL Trophy,Barnet - Leicester,kg:yok,KG Yok,2.62,2.2,0.16,0.355,0.424,bekliyor,,
 2026-12-22,1652077,22:00,England - EFL Trophy,Notts County - Blackpool,ou:alt,Alt 2.5,2.3,2.0,0.13,0.41,0.474,bekliyor,,
+2026-12-22,1643514,23:00,Italy - Super Cup,Inter - Lazio,1x2:dep,Deplasman,4.5,3.8,0.156,0.207,0.248,bekliyor,,

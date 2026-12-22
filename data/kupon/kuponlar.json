@@ -18535,11 +18535,14 @@
     "dep": "Al Anwar",
     "lig": "Saudi-Arabia - Division 1",
     "etiket": "3.5 Alt",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "2-1"
    }
   ],
-  "sonuc": "bekliyor",
-  "tg": 3761
+  "sonuc": "isabet",
+  "tg": 3761,
+  "oran_gercek": 1.92,
+  "kar": 92
  },
  {
   "tarih": "2026-12-22",
@@ -18628,11 +18631,14 @@
     "dep": "Bursaspor",
     "lig": "Turkey - Türkiye Kupası",
     "etiket": "1.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "2-0"
    }
   ],
-  "sonuc": "bekliyor",
-  "tg": 3762
+  "sonuc": "isabet",
+  "tg": 3762,
+  "oran_gercek": 3.53,
+  "kar": 253
  },
  {
   "tarih": "2026-12-22",
