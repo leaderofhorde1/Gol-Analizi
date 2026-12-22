@@ -1408,7 +1408,7 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-12-22,1635378,16:00,Uganda - Premier League,Mbarara City - BUL,1x2:ev,Ev sahibi,4.75,3.4,0.284,0.188,0.261,isabet,1-0,240
 2026-12-22,1635379,16:00,Uganda - Premier League,Police - URA,1x2:dep,Deplasman,3.0,2.35,0.217,0.3,0.385,isabet,0-1,135
 2026-12-22,1598786,18:00,Portugal - Liga Revelação U23,Felgueiras U23 - Sporting CP U23,1x2:dep,Deplasman,2.88,2.38,0.174,0.313,0.374,bekliyor,,
-2026-12-22,1607492,16:00,Tunisia - Ligue 1,ES Tunis - ES Zarzis,1x2:dep,Deplasman,9.5,8.0,0.158,0.094,0.111,bekliyor,,
+2026-12-22,1607492,16:00,Tunisia - Ligue 1,ES Tunis - ES Zarzis,1x2:dep,Deplasman,9.5,8.0,0.158,0.094,0.111,ıska,3-0,-100
 2026-12-22,1654395,18:00,Turkey - Türkiye Kupası,Adana 01 FK - Amed,kg:yok,KG Yok,1.8,1.57,0.128,0.515,0.589,bekliyor,,
 2026-12-22,1654477,18:30,Oman - Professional League,Al Musannah - Al Seeb,1x2:ev,Ev sahibi,6.5,5.0,0.231,0.138,0.179,bekliyor,,
 2026-12-22,1654395,18:00,Turkey - Türkiye Kupası,Adana 01 FK - Amed,ou:ust,Üst 2.5,1.67,1.44,0.138,0.563,0.652,bekliyor,,

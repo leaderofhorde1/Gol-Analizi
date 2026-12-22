@@ -18822,5 +18822,73 @@
   ],
   "sonuc": "bekliyor",
   "tg": 3764
+ },
+ {
+  "tarih": "2026-12-22",
+  "id": "2026-12-22-gol-18",
+  "parti": 18,
+  "tur": "gol",
+  "baslik": "🎯 Gol kuponu (akşam)",
+  "oran": 2.04,
+  "p_piyasa": 0.427,
+  "bacaklar": [
+   {
+    "tur": "ust15",
+    "oran": 1.22,
+    "p": 0.7662835249042146,
+    "cizgi": 1.5,
+    "form_ev": [
+     8,
+     10
+    ],
+    "form_dep": [
+     10,
+     10
+    ],
+    "oran_form": 0.9,
+    "h2h": [
+     1,
+     2
+    ],
+    "sira_puan": 0.3636,
+    "fixture_id": "1576568",
+    "saat": "21:00",
+    "ts": 1797962400,
+    "mac": "FC Porto B - Sporting CP B",
+    "ev": "FC Porto B",
+    "dep": "Sporting CP B",
+    "lig": "Portugal - Segunda Liga",
+    "etiket": "1.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "kg",
+    "oran": 1.67,
+    "p": 0.557029177718833,
+    "cizgi": null,
+    "form_ev": [
+     6,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.7,
+    "h2h": null,
+    "sira_puan": 0.3101,
+    "fixture_id": "1652075",
+    "saat": "22:00",
+    "ts": 1797966000,
+    "mac": "Luton - Crystal Palace U21",
+    "ev": "Luton",
+    "dep": "Crystal Palace U21",
+    "lig": "England - EFL Trophy",
+    "etiket": "KG Var",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": 3773
  }
 ]
