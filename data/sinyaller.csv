@@ -2593,3 +2593,5 @@ tarih,fixture_id,lig,mac,dakika,skor,taraf,baski,baski_rakip,guven,ai_onay,ai_yo
 2026-12-21,1575576,Portugal - Primeira Liga,Famalicao - FC Porto,51,1-3,,FC Porto,,düşük,,,evet,isabet,51,0.498,0.413,baski,0.03554,,2.3,130,3758,uyarı,66,7/10,,+12%,,,,,,,,,,,,,,,,,10,0.113,,,
 2026-12-22,1642228,India - Indian Super League,Bengaluru - Minerva Punjab,17,0-0,,Bengaluru,,düşük,,,evet,ıska,,0.354,0.339,baski,0.02762,0.02773,2.8,-100,3767,uyarı,32,7/10,nötr,,,,,,,0.02662,0.02872,0.02977,,,,,,,,,4,-0.042,,,
 2026-12-22,1598117,Thailand - Thai League 1,Bangkok United - Chiangrai United,70,0-0,,,,düşük,,değer filtresi: fark 0.072 < 0.09,gölge,ıska,89,0.496,0.423,alt,0.03582,0.04049,2.2,-100,,,0.5,9/19,aleyhte,+0%,,,,2.2,0.09,0.03707,0.04446,0.04572,,,,,,,,,13,-0.374,evet,-0.0,
+2026-12-22,1642229,India - Indian Super League,Goa - ATK Mohun Bagan,13,1-0,,1,,yüksek,,,evet,bekliyor,,0.674,0.5,iy_korner,,,,,3769,,4.5,,,,,,,1.9,0.28,,,,Güçlü,2.0,2500,acik,,25,,,4,-0.042,,,
+2026-12-22,1642229,India - Indian Super League,Goa - ATK Mohun Bagan,13,1-0,,Goa,,düşük,,,evet,bekliyor,,0.474,0.382,baski,0.03213,0.03425,,,3770,,28,7/10,lehte,+1%,,,,,,0.03295,,,,,,,,,,,4,-0.042,,,
