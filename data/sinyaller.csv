@@ -2601,5 +2601,5 @@ tarih,fixture_id,lig,mac,dakika,skor,taraf,baski,baski_rakip,guven,ai_onay,ai_yo
 2026-12-22,1564324,England - League One,Mansfield Town - Leyton Orient,10,0-0,,Mansfield Town,,düşük,,,evet,ıska,,0.414,,baski,,,,,3780,uyarı,25,5/10,,,,,,,,,,,,,,,,,,,42,-0.058,,,
 2026-12-22,1564324,England - League One,Mansfield Town - Leyton Orient,12,0-0,,3,,düşük,,,evet,isabet,7,0.642,0.539,iy_korner,,,1.75,75,3781,evet,6.5,,,,,,,1.75,0.123,,,,Güçlü,1.5,1000,kapandi,1750,10,,,42,-0.058,,,
 2026-12-22,1652083,England - EFL Trophy,Wycombe - Arsenal U21,51,3-0,,Wycombe,,orta,,,evet,isabet,57,0.624,0.49,baski,0.04495,0.04427,1.94,94,3782,uyarı,66,7/10,nötr,+7%,,,,,,0.04325,,,,,,,,,,,6,0.13,,,
-2026-12-22,1643514,Italy - Super Cup,Inter - Lazio,15,0-0,,4,,çok yüksek,,,evet,bekliyor,,0.9,0.487,iy_korner,,,,,3783,,7.5,,,,,,,1.95,0.755,,,,Güçlü,2.0,1950,acik,,30,,,0,,,,
+2026-12-22,1643514,Italy - Super Cup,Inter - Lazio,15,0-0,,4,,çok yüksek,,,evet,ıska,4,0.9,0.487,iy_korner,,,1.95,-100,3783,evet,7.5,,,,,,,1.95,0.755,,,,Güçlü,2.0,1950,kapandi,0,30,,,0,,,,
 2026-12-22,1652083,England - EFL Trophy,Wycombe - Arsenal U21,66,3-1,,8,,düşük,,,evet,isabet,11,0.686,0.577,korner,0.10712,,1.61,62,3785,evet,10.5,6/11,,,,,,1.615,0.108,0.11536,,,Güçlü,2.0,1000,kapandi,1615,10,,,6,0.13,,0.0,

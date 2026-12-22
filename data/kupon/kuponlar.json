@@ -18733,11 +18733,15 @@
     "dep": "Millwall U21",
     "lig": "England - Premier League Cup",
     "etiket": "2.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "1-0",
+    "neden": "3 gol gerekiyordu, maçta 1 gol oldu (1-0). Şutlar 0-0, isabetli 0-0."
    }
   ],
-  "sonuc": "bekliyor",
-  "tg": 3763
+  "sonuc": "ıska",
+  "tg": 3763,
+  "oran_gercek": 3.92,
+  "kar": -100
  },
  {
   "tarih": "2026-12-22",
@@ -18898,10 +18902,13 @@
     "dep": "Crystal Palace U21",
     "lig": "England - EFL Trophy",
     "etiket": "KG Var",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "5-1"
    }
   ],
-  "sonuc": "bekliyor",
-  "tg": 3773
+  "sonuc": "isabet",
+  "tg": 3773,
+  "oran_gercek": 2.04,
+  "kar": 104
  }
 ]
