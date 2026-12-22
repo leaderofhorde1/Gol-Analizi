@@ -2596,4 +2596,5 @@ tarih,fixture_id,lig,mac,dakika,skor,taraf,baski,baski_rakip,guven,ai_onay,ai_yo
 2026-12-22,1642229,India - Indian Super League,Goa - ATK Mohun Bagan,13,1-0,,1,,yüksek,,,evet,ıska,4,0.674,0.5,iy_korner,,,1.9,-100,3769,evet,4.5,,,,,,,1.9,0.28,,,,Güçlü,2.0,2500,kapandi,0,25,,,4,-0.042,,,
 2026-12-22,1642229,India - Indian Super League,Goa - ATK Mohun Bagan,13,1-0,,Goa,,düşük,,,evet,ıska,,0.474,0.382,baski,0.03213,0.03425,2.49,-100,3770,uyarı,28,7/10,lehte,+1%,,,,,,0.03295,0.03437,0.03396,,,,,,,,,4,-0.042,,,
 2026-12-22,1612311,Egypt - Premier League,Ghazl El Mehalla - El Mokawloon,46,0-0,,Ghazl El Mehalla,,düşük,,,evet,isabet,48,0.283,0.254,baski,0.0195,,3.74,274,3778,uyarı,61,3/10,,-5%,,,,,,0.01932,,,,,,,,,,,9,0.153,,,
-2026-12-22,1652069,England - EFL Trophy,Barnet - Leicester,25,0-1,,Leicester,,düşük,,,evet,bekliyor,,0.446,0.389,baski,0.03286,0.0345,,,3779,,40,5/10,lehte,+3%,,,,,,0.03384,0.03407,,,,,,,,,,6,0.13,,,
+2026-12-22,1652069,England - EFL Trophy,Barnet - Leicester,25,0-1,,Leicester,,düşük,,,evet,isabet,38,0.446,0.389,baski,0.03286,0.0345,2.44,144,3779,uyarı,40,5/10,lehte,+3%,,,,,,0.03384,0.03407,,,,,,,,,,6,0.13,,,
+2026-12-22,1612311,Egypt - Premier League,Ghazl El Mehalla - El Mokawloon,73,0-1,,,,düşük,,değer filtresi: fark 0.06 < 0.09,gölge,ıska,75,0.618,0.558,alt,0.02781,,1.67,-100,,,1.5,6/19,,+9%,,,,1.666,0.029,,,,,,,,,,,,9,0.153,,-0.025,
