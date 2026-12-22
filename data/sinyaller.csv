@@ -2598,3 +2598,5 @@ tarih,fixture_id,lig,mac,dakika,skor,taraf,baski,baski_rakip,guven,ai_onay,ai_yo
 2026-12-22,1612311,Egypt - Premier League,Ghazl El Mehalla - El Mokawloon,46,0-0,,Ghazl El Mehalla,,düşük,,,evet,isabet,48,0.283,0.254,baski,0.0195,,3.74,274,3778,uyarı,61,3/10,,-5%,,,,,,0.01932,,,,,,,,,,,9,0.153,,,
 2026-12-22,1652069,England - EFL Trophy,Barnet - Leicester,25,0-1,,Leicester,,düşük,,,evet,isabet,38,0.446,0.389,baski,0.03286,0.0345,2.44,144,3779,uyarı,40,5/10,lehte,+3%,,,,,,0.03384,0.03407,,,,,,,,,,6,0.13,,,
 2026-12-22,1612311,Egypt - Premier League,Ghazl El Mehalla - El Mokawloon,73,0-1,,,,düşük,,değer filtresi: fark 0.06 < 0.09,gölge,ıska,75,0.618,0.558,alt,0.02781,,1.67,-100,,,1.5,6/19,,+9%,,,,1.666,0.029,,,,,,,,,,,,9,0.153,,-0.025,
+2026-12-22,1564324,England - League One,Mansfield Town - Leyton Orient,10,0-0,,Mansfield Town,,düşük,,,evet,bekliyor,,0.414,,baski,,,,,3780,,25,5/10,,,,,,,,,,,,,,,,,,,42,-0.058,,,
+2026-12-22,1564324,England - League One,Mansfield Town - Leyton Orient,12,0-0,,3,,düşük,,,evet,bekliyor,,0.642,0.539,iy_korner,,,,,3781,,6.5,,,,,,,1.75,0.123,,,,Güçlü,1.5,1000,acik,,10,,,42,-0.058,,,
