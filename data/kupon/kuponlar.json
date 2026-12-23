@@ -19109,12 +19109,16 @@
     "dep": "East Fife",
     "lig": "Scotland - League One",
     "etiket": "1.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "0-1",
+    "neden": "2 gol gerekiyordu, maçta 1 gol oldu (0-1)."
    }
   ],
-  "sonuc": "bekliyor",
+  "sonuc": "ıska",
   "tg": 3796,
-  "yatti": true
+  "yatti": true,
+  "oran_gercek": 2.81,
+  "kar": -100
  },
  {
   "tarih": "2026-12-23",
@@ -19211,12 +19215,15 @@
     "dep": "Forfar Athletic",
     "lig": "Scotland - League Two",
     "etiket": "2.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "0-4"
    }
   ],
-  "sonuc": "bekliyor",
+  "sonuc": "ıska",
   "tg": 3797,
-  "yatti": true
+  "yatti": true,
+  "oran_gercek": 4.2,
+  "kar": -100
  },
  {
   "tarih": "2026-12-23",
