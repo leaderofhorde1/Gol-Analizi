@@ -19044,7 +19044,8 @@
     "dep": "Kashima",
     "lig": "Japan - Emperor Cup",
     "etiket": "1.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "0-2"
    },
    {
     "tur": "kg",
@@ -19138,7 +19139,9 @@
     "dep": "Gençlerbirliği S.K.",
     "lig": "Turkey - Türkiye Kupası",
     "etiket": "2.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "0-2",
+    "neden": "3 gol gerekiyordu, maçta 2 gol oldu (0-2)."
    },
    {
     "tur": "ust25",
@@ -19200,7 +19203,8 @@
    }
   ],
   "sonuc": "bekliyor",
-  "tg": 3797
+  "tg": 3797,
+  "yatti": true
  },
  {
   "tarih": "2026-12-23",
