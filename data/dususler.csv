@@ -1417,3 +1417,6 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-12-22,1652069,22:00,England - EFL Trophy,Barnet - Leicester,kg:yok,KG Yok,2.62,2.2,0.16,0.355,0.424,ıska,1-5,-100
 2026-12-22,1652077,22:00,England - EFL Trophy,Notts County - Blackpool,ou:alt,Alt 2.5,2.3,2.0,0.13,0.41,0.474,ıska,2-2,-100
 2026-12-22,1643514,23:00,Italy - Super Cup,Inter - Lazio,1x2:dep,Deplasman,4.5,3.8,0.156,0.207,0.248,isabet,1-2,280
+2026-12-23,1654409,15:00,Turkey - Türkiye Kupası,Sivasspor - Samsunspor,1x2:ev,Ev sahibi,34.0,23.0,0.324,0.028,0.041,bekliyor,,
+2026-12-23,1654409,15:00,Turkey - Türkiye Kupası,Sivasspor - Samsunspor,1x2:x,Beraberlik,13.0,11.0,0.154,0.072,0.085,bekliyor,,
+2026-12-23,1654409,15:00,Turkey - Türkiye Kupası,Sivasspor - Samsunspor,kg:var,KG Var,2.62,2.2,0.16,0.355,0.424,bekliyor,,
