@@ -2605,4 +2605,4 @@ tarih,fixture_id,lig,mac,dakika,skor,taraf,baski,baski_rakip,guven,ai_onay,ai_yo
 2026-12-22,1652083,England - EFL Trophy,Wycombe - Arsenal U21,66,3-1,,8,,düşük,,,evet,isabet,11,0.686,0.577,korner,0.10712,,1.61,62,3785,evet,10.5,6/11,,,,,,1.615,0.108,0.11536,,,Güçlü,2.0,1000,kapandi,1615,10,,,6,0.13,,0.0,
 2026-12-22,1643514,Italy - Super Cup,Inter - Lazio,65,0-2,,Lazio,,düşük,,,evet,isabet,76,0.523,0.491,baski,0.04504,0.04823,1.93,93,3791,uyarı,80,8/10,lehte,+7%,,,,,,0.04693,0.04847,,,,,,,,,,0,,,,
 2026-12-22,1575580,Portugal - Primeira Liga,Sporting CP - Estoril,52,1-1,,Sporting CP,,yüksek,,,evet,isabet,62,0.618,0.467,baski,0.04192,0.04245,2.03,103,3793,uyarı,67,8/10,nötr,+109%,,,,,,0.04402,,,,,,,,,,,10,0.113,,,
-2026-12-23,1622896,Indonesia - Liga 1,Persepam Madura Utd - Persita,46,0-1,,9,,orta,,,evet,bekliyor,,0.675,0.537,korner,0.12272,,,,3800,,14.5,,,,,,,1.727,0.166,,,,Güçlü,2.0,2000,acik,,20,,,0,,,-0.013,
+2026-12-23,1622896,Indonesia - Liga 1,Persepam Madura Utd - Persita,46,0-1,,9,,orta,,,evet,bekliyor,,0.675,0.537,korner,0.12272,0.14335,,,3800,,14.5,,lehte,,,,,1.727,0.166,0.14335,veri yok,,Güçlü,2.0,2000,acik,,20,,,0,,,-0.013,
