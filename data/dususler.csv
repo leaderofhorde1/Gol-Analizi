@@ -1420,3 +1420,7 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-12-23,1654409,15:00,Turkey - Türkiye Kupası,Sivasspor - Samsunspor,1x2:ev,Ev sahibi,34.0,23.0,0.324,0.028,0.041,bekliyor,,
 2026-12-23,1654409,15:00,Turkey - Türkiye Kupası,Sivasspor - Samsunspor,1x2:x,Beraberlik,13.0,11.0,0.154,0.072,0.085,bekliyor,,
 2026-12-23,1654409,15:00,Turkey - Türkiye Kupası,Sivasspor - Samsunspor,kg:var,KG Var,2.62,2.2,0.16,0.355,0.424,bekliyor,,
+2026-12-23,1601157,15:15,Malaysia - Super League,Johor Darul Takzim FC - Selangor,ou:alt,Alt 2.5,3.25,2.75,0.154,0.29,0.337,bekliyor,,
+2026-12-23,1630698,16:00,Zambia - Super League,Nkana - Konkola Blades,1x2:dep,Deplasman,6.25,5.0,0.2,0.143,0.18,bekliyor,,
+2026-12-23,1654400,16:00,Turkey - Türkiye Kupası,Erzurumspor FK - Antalyaspor,ou:ust,Üst 2.5,1.95,1.33,0.318,0.487,0.719,bekliyor,,
+2026-12-23,1654400,16:00,Turkey - Türkiye Kupası,Erzurumspor FK - Antalyaspor,kg:var,KG Var,2.1,1.67,0.205,0.443,0.557,bekliyor,,
