@@ -18947,7 +18947,9 @@
     "dep": "El Gouna FC",
     "lig": "Egypt - Premier League",
     "etiket": "3.5 Alt",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "5-2",
+    "neden": "En fazla 3 gol olmalıydı, maçta 7 gol oldu (5-2). Gol dakikaları: 26' AL Masry, 34' AL Masry, 51' AL Masry, 58' El Gouna FC, 64' El Gouna FC, 69' AL Masry, 82' AL Masry. Bahsi kaybettiren 4. gol 58. dakikada geldi."
    },
    {
     "tur": "alt35",
@@ -19006,7 +19008,8 @@
    }
   ],
   "sonuc": "bekliyor",
-  "tg": 3795
+  "tg": 3795,
+  "yatti": true
  },
  {
   "tarih": "2026-12-23",
