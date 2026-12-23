@@ -19071,7 +19071,9 @@
     "dep": "Antalyaspor",
     "lig": "Turkey - Türkiye Kupası",
     "etiket": "KG Var",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "6-0",
+    "neden": "Antalyaspor gol atamadı (6-0). Şutlar 0-0, isabetli 0-0."
    },
    {
     "tur": "ust15",
@@ -19104,7 +19106,8 @@
    }
   ],
   "sonuc": "bekliyor",
-  "tg": 3796
+  "tg": 3796,
+  "yatti": true
  },
  {
   "tarih": "2026-12-23",
@@ -19274,7 +19277,9 @@
     "dep": "Dubai United",
     "lig": "United-Arab-Emirates - Pro League",
     "etiket": "KG Var",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "1-0",
+    "neden": "Dubai United gol atamadı (1-0). Şutlar 24-11, isabetli 11-4, xG 3.4-1.0."
    },
    {
     "tur": "korner",
@@ -19307,6 +19312,7 @@
    }
   ],
   "sonuc": "bekliyor",
-  "tg": 3798
+  "tg": 3798,
+  "yatti": true
  }
 ]
