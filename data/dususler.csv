@@ -1427,7 +1427,7 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-12-23,1654400,16:00,Turkey - Türkiye Kupası,Erzurumspor FK - Antalyaspor,1x2:ev,Ev sahibi,1.38,1.18,0.145,0.642,0.761,isabet,6-0,18
 2026-12-23,1645890,17:30,Cameroon - Elite One,Colombe - Canon,1x2:x,Beraberlik,3.5,2.9,0.171,0.254,0.306,ıska,5-0,-100
 2026-12-23,1645890,17:30,Cameroon - Elite One,Colombe - Canon,1x2:dep,Deplasman,4.5,2.62,0.418,0.197,0.339,ıska,5-0,-100
-2026-12-23,1660710,19:00,Saudi-Arabia - Super Cup,Al-Ahli Jeddah - Al-Nassr,1x2:x,Beraberlik,3.75,3.25,0.133,0.246,0.28,bekliyor,,
+2026-12-23,1660710,19:00,Saudi-Arabia - Super Cup,Al-Ahli Jeddah - Al-Nassr,1x2:x,Beraberlik,3.75,3.25,0.133,0.246,0.28,ıska,1-3,-100
 2026-12-23,1648562,18:30,Burkina-Faso - Ligue 1,ASFB - Maya,1x2:ev,Ev sahibi,2.45,2.15,0.122,0.364,0.417,ıska,2-2,-100
 2026-12-23,1590129,20:30,Albania - Superliga,Vllaznia Shkodër - Vora,1x2:dep,Deplasman,4.33,3.5,0.192,0.205,0.259,bekliyor,,
 2026-12-23,1654402,20:30,Turkey - Türkiye Kupası,Galatasaray - Muş Sport Klübü,ou:ust,Üst 2.5,1.4,1.2,0.143,0.673,0.783,bekliyor,,
