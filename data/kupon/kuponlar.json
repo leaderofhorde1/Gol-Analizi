@@ -18978,7 +18978,8 @@
     "dep": "Pyramids FC",
     "lig": "Egypt - Premier League",
     "etiket": "3.5 Alt",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "0-0"
    },
    {
     "tur": "alt25",
@@ -19004,12 +19005,15 @@
     "dep": "Moghreb Tetouan",
     "lig": "Morocco - Botola Pro",
     "etiket": "2.5 Alt",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "1-0"
    }
   ],
-  "sonuc": "bekliyor",
+  "sonuc": "ıska",
   "tg": 3795,
-  "yatti": true
+  "yatti": true,
+  "oran_gercek": 2.49,
+  "kar": -100
  },
  {
   "tarih": "2026-12-23",
@@ -19311,12 +19315,15 @@
     "dep": "Kalamata",
     "lig": "Greece - Cup",
     "etiket": "Korner 8.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "bilinmiyor",
+    "skor": "0-1"
    }
   ],
-  "sonuc": "bekliyor",
+  "sonuc": "ıska",
   "tg": 3798,
-  "yatti": true
+  "yatti": true,
+  "oran_gercek": 2.43,
+  "kar": -100
  },
  {
   "tarih": "2026-12-23",
