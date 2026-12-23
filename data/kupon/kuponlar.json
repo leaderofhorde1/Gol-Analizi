@@ -19314,5 +19314,14 @@
   "sonuc": "bekliyor",
   "tg": 3798,
   "yatti": true
+ },
+ {
+  "tarih": "2026-12-23",
+  "id": "2026-12-23-yok-18",
+  "parti": 18,
+  "tur": "yok",
+  "bacaklar": [],
+  "sonuc": "yok",
+  "tg": null
  }
 ]
