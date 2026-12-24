@@ -97,7 +97,7 @@ FORM_MIN_RATIO = float(os.environ.get("FORM_TAKIM_ORAN", "0.5"))  # her takımı
 FORM_H2H_TERS = float(os.environ.get("FORM_H2H_TERS", "0.2"))      # aralarındaki maçlarda bu orana kadar = ters (en az 3 maç)
 VALUE_MIN = float(os.environ.get("VALUE_MIN", "0.09"))  # değer filtresi: model − piyasa en az bu kadar olmalı
 VALUE_MIN_TUR = {"kart": 0.06, "iy": 0.05}  # iy: geçmişte 0.05–0.09 aralığı kârlıydı  # kartta 0.06–0.09 aralığı da geçmişte kârlıydı (+%5, 66 bahis)
-GOLGE = {t.strip() for t in os.environ.get("GOLGE", "kg").split(",") if t.strip()}  # gruba gitmez, ölçülür
+GOLGE = {t.strip() for t in os.environ.get("GOLGE", "kg,iy_korner").split(",") if t.strip()}  # gruba gitmez, ölçülür
 STEAM_MIN = 5            # dk: oran akışı bu kadar öncesiyle karşılaştırılır
 STEAM_UP, STEAM_DOWN = 1.15, 0.87  # gol hızında %15 artış / %13 düşüş "akış" sayılır
 STEAM_EXTRA = float(os.environ.get("STEAM_EXTRA", "0.03"))
@@ -2082,15 +2082,17 @@ class ProEngine:
                     else:
                         r["sonuc"], r["gol_dakikasi"] = ("isabet" if ht > line else "ıska"), ht
             elif tur == "kart":
+                # Olay listesinde mükerrer/kulübe kartı olabiliyor: resmî istatistik esas alınır, olay listesi yalnız teyit.
                 st_y, st_r = self.current_count(m, "yellow"), self.current_count(m, "red")
-                now = max(len(card_events(m)), (st_y or 0) + (st_r or 0))
+                n_ev = len(card_events(m))
+                now = n_ev if st_y is None and st_r is None else (st_y or 0) + (st_r or 0)
                 if line is None:
                     if done:
                         r["sonuc"] = "bilinmiyor"
-                elif now > line:
+                elif min(now, n_ev) > line:  # iki kaynak da çizgiyi geçti
                     r["sonuc"], r["gol_dakikasi"] = "isabet", now
                 elif done and settled:
-                    r["sonuc"], r["gol_dakikasi"] = "ıska", now
+                    r["sonuc"], r["gol_dakikasi"] = ("isabet" if now > line else "ıska"), now
             elif tur == "iy":
                 hits = [g["minute"] for g in confirmed if smin < g["minute"] <= 45]
                 if hits:
