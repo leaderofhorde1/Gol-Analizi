@@ -384,8 +384,8 @@ Düşen oran o sonucun gerçekleşmesi demek; piyasa = uyarı anındaki adil iht
 
 | Uyarı | Sonuç | İsabet | Piyasa | Sanal kâr |
 |---|---|---|---|---|
-| Hepsi | 186 | %37 | %34 | -384 TL |
-| Ev sahibi | 55 | %42 | %34 | +132 TL |
+| Hepsi | 187 | %37 | %34 | -484 TL |
+| Ev sahibi | 56 | %41 | %34 | +32 TL |
 | Deplasman | 69 | %39 | %27 | +1735 TL |
 | Alt 2.5 | 17 | %35 | %43 | -270 TL |
 | Beraberlik | 18 | %11 | %22 | -1060 TL |
@@ -399,10 +399,10 @@ Düşen oran o sonucun gerçekleşmesi demek; piyasa = uyarı anındaki adil iht
 
 | Uyarı | Sonuç | İsabet | Piyasa | Sanal kâr |
 |---|---|---|---|---|
-| Hepsi | 1437 | %33 | %34 | -19529 TL |
+| Hepsi | 1438 | %33 | %34 | -19629 TL |
 | Deplasman | 550 | %28 | %28 | -8570 TL |
 | Alt 2.5 | 197 | %39 | %43 | -2822 TL |
-| Ev sahibi | 414 | %36 | %34 | -1134 TL |
+| Ev sahibi | 415 | %36 | %34 | -1234 TL |
 | Beraberlik | 126 | %14 | %20 | -4502 TL |
 | KG Var | 21 | %33 | %45 | -539 TL |
 | Üst 2.5 | 66 | %56 | %57 | -541 TL |
