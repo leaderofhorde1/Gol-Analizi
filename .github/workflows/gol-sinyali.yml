@@ -14,4 +14,4 @@ jobs:
         with: {python-version: "3.12"}
       - run: pip install -q requests
       - env: {API_FOOTBALL_KEY: "${{ secrets.API_FOOTBALL_KEY }}"}
-        run: python src/gecmis_test.py
+        run: python src/api_test.py
