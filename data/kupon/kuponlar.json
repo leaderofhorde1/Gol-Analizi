@@ -19437,11 +19437,14 @@
     "dep": "Tirana",
     "lig": "Albania - Superliga",
     "etiket": "2.5 Alt",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "1-0"
    }
   ],
-  "sonuc": "bekliyor",
-  "tg": 3827
+  "sonuc": "isabet",
+  "tg": 3827,
+  "oran_gercek": 4.01,
+  "kar": 301
  },
  {
   "tarih": "2026-12-24",
