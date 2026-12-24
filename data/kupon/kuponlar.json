@@ -19340,5 +19340,105 @@
   "bacaklar": [],
   "sonuc": "yok",
   "tg": null
+ },
+ {
+  "tarih": "2026-12-24",
+  "id": "2026-12-24-alt",
+  "parti": 10,
+  "tur": "alt",
+  "baslik": "🧊 Alt kuponu",
+  "oran": 4.01,
+  "p_piyasa": 0.205,
+  "bacaklar": [
+   {
+    "tur": "alt25",
+    "oran": 1.57,
+    "p": 0.5994897959183673,
+    "cizgi": 2.5,
+    "form_ev": [
+     8,
+     10
+    ],
+    "form_dep": [
+     7,
+     10
+    ],
+    "oran_form": 0.75,
+    "h2h": [
+     1,
+     2
+    ],
+    "sira_puan": 0.3304,
+    "fixture_id": "1628079",
+    "saat": "16:00",
+    "ts": 1798117200,
+    "mac": "Al Kahrabaa - Mosul",
+    "ev": "Al Kahrabaa",
+    "dep": "Mosul",
+    "lig": "Iraq - Iraqi League",
+    "etiket": "2.5 Alt",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "alt25",
+    "oran": 1.53,
+    "p": 0.6086956521739131,
+    "cizgi": 2.5,
+    "form_ev": [
+     9,
+     10
+    ],
+    "form_dep": [
+     6,
+     10
+    ],
+    "oran_form": 0.75,
+    "h2h": [
+     1,
+     2
+    ],
+    "sira_puan": 0.3239,
+    "fixture_id": "1648567",
+    "saat": "18:30",
+    "ts": 1798126200,
+    "mac": "Vitesse - Salitas",
+    "ev": "Vitesse",
+    "dep": "Salitas",
+    "lig": "Burkina-Faso - Ligue 1",
+    "etiket": "2.5 Alt",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "alt25",
+    "oran": 1.67,
+    "p": 0.5628272251308901,
+    "cizgi": 2.5,
+    "form_ev": [
+     6,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.7,
+    "h2h": [
+     5,
+     7
+    ],
+    "sira_puan": 0.306,
+    "fixture_id": "1590125",
+    "saat": "20:30",
+    "ts": 1798133400,
+    "mac": "Dinamo Tirana - Tirana",
+    "ev": "Dinamo Tirana",
+    "dep": "Tirana",
+    "lig": "Albania - Superliga",
+    "etiket": "2.5 Alt",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": null
  }
 ]
