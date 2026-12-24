@@ -506,6 +506,13 @@ def build(days=7):
     if kr:
         L += ["## 🗓 Haftalık karar önerisi (gönderilen sinyaller, 100 TL sabit)", "", *kr, ""]
     L += denemeler(rows, today)
+    try:
+        import deger
+        do = deger.ozet(deger.oku())
+        if do:
+            L += ["## 🔍 Hatalı oran avı (sanal, başından beri)", "", *[f"- {x}" for x in do], ""]
+    except Exception:
+        pass
     text = "\n".join(L)
     RAPOR.mkdir(parents=True, exist_ok=True)
     (RAPOR / "karne.md").write_text(text, encoding="utf-8")

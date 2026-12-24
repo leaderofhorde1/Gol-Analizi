@@ -845,6 +845,11 @@ class ProEngine:
         import kupon, dusus
         self.report_tick()
         try:
+            import deger
+            deger.tick()
+        except Exception as e:
+            log("Hatalı oran avı hatası:", e)
+        try:
             if not getattr(self, "_dusus_backfill", False):
                 self._dusus_backfill = True
                 dusus.backfill()
