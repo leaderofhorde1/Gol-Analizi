@@ -1453,3 +1453,5 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-12-24,1612317,21:00,Egypt - Premier League,Ceramica Cleopatra - Al Ahly,1x2:ev,Ev sahibi,4.5,3.9,0.133,0.197,0.231,ıska,2-2,-100
 2026-12-24,1648068,20:00,Israel - State Cup,Ironi Nesher - Maccabi Bnei Raina,1x2:dep,Deplasman,1.8,1.55,0.139,0.501,0.574,isabet,2-5,55
 2026-12-25,1647261,10:00,Hong-Kong - Senior Shield,Wofoo Tai Po - Eastern,1x2:dep,Deplasman,2.4,2.1,0.125,0.375,0.429,bekliyor,,
+2026-12-25,1630489,13:00,Azerbaijan - Birinci Dasta,Zaqatala - Şahdağ,1x2:ev,Ev sahibi,15.0,12.0,0.2,0.06,0.076,bekliyor,,
+2026-12-25,1630489,13:00,Azerbaijan - Birinci Dasta,Zaqatala - Şahdağ,1x2:x,Beraberlik,7.0,6.0,0.143,0.13,0.152,bekliyor,,
