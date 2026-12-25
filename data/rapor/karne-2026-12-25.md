@@ -382,8 +382,8 @@ Düşen oran o sonucun gerçekleşmesi demek; piyasa = uyarı anındaki adil iht
 
 | Uyarı | Sonuç | İsabet | Piyasa | Sanal kâr |
 |---|---|---|---|---|
-| Hepsi | 155 | %40 | %35 | +380 TL |
-| Deplasman | 57 | %40 | %28 | +1555 TL |
+| Hepsi | 156 | %40 | %35 | +280 TL |
+| Deplasman | 58 | %40 | %28 | +1455 TL |
 | Ev sahibi | 45 | %47 | %35 | +367 TL |
 | Beraberlik | 15 | %13 | %22 | -760 TL |
 | Alt 2.5 | 14 | %43 | %43 | +30 TL |
@@ -397,8 +397,8 @@ Düşen oran o sonucun gerçekleşmesi demek; piyasa = uyarı anındaki adil iht
 
 | Uyarı | Sonuç | İsabet | Piyasa | Sanal kâr |
 |---|---|---|---|---|
-| Hepsi | 1438 | %33 | %34 | -19629 TL |
-| Deplasman | 550 | %28 | %28 | -8570 TL |
+| Hepsi | 1439 | %33 | %34 | -19729 TL |
+| Deplasman | 551 | %28 | %28 | -8670 TL |
 | Alt 2.5 | 197 | %39 | %43 | -2822 TL |
 | Ev sahibi | 415 | %36 | %34 | -1234 TL |
 | Beraberlik | 126 | %14 | %20 | -4502 TL |
@@ -425,3 +425,9 @@ Claude yanıt vermediğinde taklidin onaylayacağı 8 aday → 4/8 tuttu, -138 T
 **İlk yarı korner (deneme)**: 130 aday, 65 tuttu (piyasa ~65.5 bekliyordu), 100 TL ile -1072 TL.
 
 Bir deneme 2–3 hafta boyunca kârlı kalırsa gerçek sinyallere eklenmesi önerilir.
+
+## 🔍 Hatalı oran avı (sanal, başından beri)
+
+- 1 bahis: ✅ 0 tuttu • ❌ 1 yattı
+- 💰 Her birine 100 TL ile: -100 TL (100 TL'de -100.0 TL)
+- 🎯 Maç başlarken kalan avantaj: ortalama %+4.4 (1 bahiste ölçüldü)
