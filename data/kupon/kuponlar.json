@@ -19518,7 +19518,9 @@
     "dep": "WA Mostaganem",
     "lig": "Algeria - Ligue 2",
     "etiket": "2.5 Alt",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "2-1",
+    "neden": "En fazla 2 gol olmalıydı, maçta 3 gol oldu (2-1). Gol dakikaları: 37' WA Tlemcen, 64' WA Tlemcen, 71' WA Mostaganem. Bahsi kaybettiren 3. gol 71. dakikada geldi."
    },
    {
     "tur": "alt25",
@@ -19548,7 +19550,8 @@
    }
   ],
   "sonuc": "bekliyor",
-  "tg": 3848
+  "tg": 3848,
+  "yatti": true
  },
  {
   "tarih": "2026-12-25",
