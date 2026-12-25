@@ -19454,5 +19454,241 @@
   "bacaklar": [],
   "sonuc": "yok",
   "tg": null
+ },
+ {
+  "tarih": "2026-12-25",
+  "id": "2026-12-25-alt",
+  "parti": 10,
+  "tur": "alt",
+  "baslik": "🧊 Alt kuponu",
+  "oran": 3.83,
+  "p_piyasa": 0.214,
+  "bacaklar": [
+   {
+    "tur": "alt25",
+    "oran": 1.67,
+    "p": 0.5628272251308901,
+    "cizgi": 2.5,
+    "form_ev": [
+     8,
+     10
+    ],
+    "form_dep": [
+     6,
+     10
+    ],
+    "oran_form": 0.7,
+    "h2h": null,
+    "sira_puan": 0.306,
+    "fixture_id": "1634515",
+    "saat": "14:55",
+    "ts": 1798199700,
+    "mac": "Al Sahel - Al Qalah",
+    "ev": "Al Sahel",
+    "dep": "Al Qalah",
+    "lig": "Saudi-Arabia - Division 2",
+    "etiket": "2.5 Alt",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "alt25",
+    "oran": 1.53,
+    "p": 0.6086956521739131,
+    "cizgi": 2.5,
+    "form_ev": [
+     8,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.8,
+    "h2h": [
+     1,
+     2
+    ],
+    "sira_puan": 0.3739,
+    "fixture_id": "1659799",
+    "saat": "17:00",
+    "ts": 1798207200,
+    "mac": "WA Tlemcen - WA Mostaganem",
+    "ev": "WA Tlemcen",
+    "dep": "WA Mostaganem",
+    "lig": "Algeria - Ligue 2",
+    "etiket": "2.5 Alt",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "alt25",
+    "oran": 1.5,
+    "p": 0.625,
+    "cizgi": 2.5,
+    "form_ev": [
+     7,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.75,
+    "h2h": null,
+    "sira_puan": 0.3125,
+    "fixture_id": "1602244",
+    "saat": "18:00",
+    "ts": 1798210800,
+    "mac": "Port City - Swedru All Blacks",
+    "ev": "Port City",
+    "dep": "Swedru All Blacks",
+    "lig": "Ghana - Premier League",
+    "etiket": "2.5 Alt",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": 3848
+ },
+ {
+  "tarih": "2026-12-25",
+  "id": "2026-12-25-gol",
+  "parti": 10,
+  "tur": "gol",
+  "baslik": "🎯 Gol kuponu",
+  "oran": 2.5,
+  "p_piyasa": 0.348,
+  "bacaklar": [
+   {
+    "tur": "kg",
+    "oran": 1.67,
+    "p": 0.557029177718833,
+    "cizgi": null,
+    "form_ev": [
+     8,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.8,
+    "h2h": [
+     1,
+     2
+    ],
+    "sira_puan": 0.4101,
+    "fixture_id": "1648073",
+    "saat": "15:00",
+    "ts": 1798200000,
+    "mac": "Kafr Qasim - Maccabi Petah Tikva",
+    "ev": "Kafr Qasim",
+    "dep": "Maccabi Petah Tikva",
+    "lig": "Israel - State Cup",
+    "etiket": "KG Var",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "kg",
+    "oran": 1.5,
+    "p": 0.625,
+    "cizgi": null,
+    "form_ev": [
+     8,
+     10
+    ],
+    "form_dep": [
+     7,
+     10
+    ],
+    "oran_form": 0.75,
+    "h2h": [
+     1,
+     1
+    ],
+    "sira_puan": 0.3125,
+    "fixture_id": "1651274",
+    "saat": "18:00",
+    "ts": 1798210800,
+    "mac": "Manama - Al Najma",
+    "ev": "Manama",
+    "dep": "Al Najma",
+    "lig": "Bahrain - Premier League",
+    "etiket": "KG Var",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": 3849
+ },
+ {
+  "tarih": "2026-12-25",
+  "id": "2026-12-25-ust",
+  "parti": 10,
+  "tur": "ust",
+  "baslik": "⚽ Üst kuponu",
+  "oran": 2.72,
+  "p_piyasa": 0.326,
+  "bacaklar": [
+   {
+    "tur": "ust25",
+    "oran": 1.7,
+    "p": 0.5526315789473685,
+    "cizgi": 2.5,
+    "form_ev": [
+     8,
+     10
+    ],
+    "form_dep": [
+     7,
+     10
+    ],
+    "oran_form": 0.75,
+    "h2h": [
+     2,
+     2
+    ],
+    "sira_puan": 0.3632,
+    "fixture_id": "1644319",
+    "saat": "15:45",
+    "ts": 1798202700,
+    "mac": "Emirates Club - Dibba Al Hisn",
+    "ev": "Emirates Club",
+    "dep": "Dibba Al Hisn",
+    "lig": "United-Arab-Emirates - Division 1",
+    "etiket": "2.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust25",
+    "oran": 1.6,
+    "p": 0.5897435897435896,
+    "cizgi": 2.5,
+    "form_ev": [
+     9,
+     10
+    ],
+    "form_dep": [
+     6,
+     10
+    ],
+    "oran_form": 0.75,
+    "h2h": [
+     1,
+     1
+    ],
+    "sira_puan": 0.3372,
+    "fixture_id": "1654617",
+    "saat": "15:45",
+    "ts": 1798202700,
+    "mac": "Al-Shabab - Mjees",
+    "ev": "Al-Shabab",
+    "dep": "Mjees",
+    "lig": "Oman - Sultan Cup",
+    "etiket": "2.5 Üst",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": 3850
  }
 ]
