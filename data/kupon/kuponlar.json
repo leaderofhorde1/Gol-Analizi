@@ -19658,7 +19658,8 @@
     "dep": "Dibba Al Hisn",
     "lig": "United-Arab-Emirates - Division 1",
     "etiket": "2.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "2-2"
    },
    {
     "tur": "ust25",
@@ -19687,10 +19688,14 @@
     "dep": "Mjees",
     "lig": "Oman - Sultan Cup",
     "etiket": "2.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "2-0",
+    "neden": "3 gol gerekiyordu, maçta 2 gol oldu (2-0)."
    }
   ],
-  "sonuc": "bekliyor",
-  "tg": 3850
+  "sonuc": "ıska",
+  "tg": 3850,
+  "oran_gercek": 2.72,
+  "kar": -100
  }
 ]
