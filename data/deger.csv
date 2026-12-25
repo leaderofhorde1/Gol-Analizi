@@ -1,7 +1,7 @@
 id,tarih,fixture_id,mac,lig,baslama,pazar,secim,oran,adil,deger,site,site_say,alindi,kapanis_adil,kapanis_deger,sonuc,skor,kar
 1607505-kg-1,2026-12-25,1607505,Stade Tunisien - Jeunesse Sportive Omrane,Tunisia - Ligue 1,1798203600,kg,1,1.57,1.52,0.0329,William Hill,5,2026-12-25T04:22+03:00,,,bekliyor,,
 1621434-ms-2,2026-12-25,1621434,Hapoel Bnei Musmus - Tzeirey Tamra,Israel - Liga Alef,1798200000,ms,2,3.45,3.144,0.0973,Dafabet,5,2026-12-25T04:22+03:00,3.095,0.1148,bekliyor,,
-1621726-au-0,2026-12-25,1621726,Nordia Jerusalem - Hapoel Sderot,Israel - Liga Alef,1798192800,au,0,1.7,1.549,0.0971,Bet365,5,2026-12-25T04:22+03:00,1.526,0.1137,bekliyor,,
+1621726-au-0,2026-12-25,1621726,Nordia Jerusalem - Hapoel Sderot,Israel - Liga Alef,1798192800,au,0,1.7,1.549,0.0971,Bet365,5,2026-12-25T04:22+03:00,1.526,0.1137,isabet,1-4,70
 1621906-au-0,2026-12-25,1621906,Hapoel Ihud Bnei Jatt - Ironi Baka El Garbiya,Israel - Liga Alef,1798196400,au,0,1.85,1.752,0.0559,Bet365,5,2026-12-25T04:22+03:00,1.752,0.0559,bekliyor,,
 1628081-au-0,2026-12-25,1628081,Al Shorta - Al Quwa Al Jawiya,Iraq - Iraqi League,1798196400,au,0,2.25,2.045,0.1005,Bet365,5,2026-12-25T04:22+03:00,2.064,0.0902,bekliyor,,
 1647261-au-0,2026-12-25,1647261,Wofoo Tai Po - Eastern,Hong-Kong - Senior Shield,1798182000,au,0,1.6,1.517,0.0547,Betano,6,2026-12-25T04:22+03:00,1.533,0.0437,ıska,1-1,-100
@@ -12,5 +12,5 @@ id,tarih,fixture_id,mac,lig,baslama,pazar,secim,oran,adil,deger,site,site_say,al
 1648074-kg-0,2026-12-25,1648074,Maccabi Netanya - Hapoel Kfar Saba,Israel - State Cup,1798200000,kg,0,1.83,1.641,0.1149,Bet365,5,2026-12-25T10:53+03:00,1.61,0.1368,bekliyor,,
 1657502-kg-0,2026-12-25,1657502,Kawkab Marrakech - FUS Rabat,Morocco - Botola Pro,1798214400,kg,0,2.25,1.889,0.1908,Bet365,6,2026-12-25T10:53+03:00,,,bekliyor,,
 1659786-au-1,2026-12-25,1659786,USM Annaba - MSP Batna,Algeria - Ligue 2,1798207200,au,1,1.44,1.391,0.0356,Bet365,5,2026-12-25T10:53+03:00,,,bekliyor,,
-1630489-au-0,2026-12-25,1630489,Zaqatala - Şahdağ,Azerbaijan - Birinci Dasta,1798192800,au,0,1.5,1.421,0.0556,Bet365,5,2026-12-25T12:24+03:00,1.519,-0.0127,bekliyor,,
+1630489-au-0,2026-12-25,1630489,Zaqatala - Şahdağ,Azerbaijan - Birinci Dasta,1798192800,au,0,1.5,1.421,0.0556,Bet365,5,2026-12-25T12:24+03:00,1.519,-0.0127,isabet,0-3,50
 1648064-kg-0,2026-12-25,1648064,Hapoel Kfar Shalem - Hapoel Afula,Israel - State Cup,1798200000,kg,0,1.62,1.57,0.0316,Bet365,5,2026-12-25T14:09+03:00,1.57,0.0316,bekliyor,,
