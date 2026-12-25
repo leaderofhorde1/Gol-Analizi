@@ -1452,7 +1452,13 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-12-24,1648072,20:00,Israel - State Cup,Maccabi Kiryat Malachi - Ironi Tiberias,1x2:x,Beraberlik,4.33,3.3,0.238,0.205,0.269,isabet,2-2,230
 2026-12-24,1612317,21:00,Egypt - Premier League,Ceramica Cleopatra - Al Ahly,1x2:ev,Ev sahibi,4.5,3.9,0.133,0.197,0.231,ıska,2-2,-100
 2026-12-24,1648068,20:00,Israel - State Cup,Ironi Nesher - Maccabi Bnei Raina,1x2:dep,Deplasman,1.8,1.55,0.139,0.501,0.574,isabet,2-5,55
-2026-12-25,1647261,10:00,Hong-Kong - Senior Shield,Wofoo Tai Po - Eastern,1x2:dep,Deplasman,2.4,2.1,0.125,0.375,0.429,bekliyor,,
+2026-12-25,1647261,10:00,Hong-Kong - Senior Shield,Wofoo Tai Po - Eastern,1x2:dep,Deplasman,2.4,2.1,0.125,0.375,0.429,ıska,1-1,-100
 2026-12-25,1630489,13:00,Azerbaijan - Birinci Dasta,Zaqatala - Şahdağ,1x2:ev,Ev sahibi,15.0,12.0,0.2,0.06,0.076,bekliyor,,
 2026-12-25,1630489,13:00,Azerbaijan - Birinci Dasta,Zaqatala - Şahdağ,1x2:x,Beraberlik,7.0,6.0,0.143,0.13,0.152,bekliyor,,
 2026-12-25,1621906,14:00,Israel - Liga Alef,Hapoel Ihud Bnei Jatt - Ironi Baka El Garbiya,1x2:dep,Deplasman,2.4,2.1,0.125,0.375,0.428,bekliyor,,
+2026-12-25,1621434,15:00,Israel - Liga Alef,Hapoel Bnei Musmus - Tzeirey Tamra,1x2:dep,Deplasman,3.25,2.8,0.138,0.273,0.318,bekliyor,,
+2026-12-25,1621436,13:30,Israel - Liga Alef,Hapoel Migdal HaEmek - Tira,1x2:dep,Deplasman,2.45,2.1,0.143,0.365,0.426,bekliyor,,
+2026-12-25,1634521,15:35,Saudi-Arabia - Division 2,Hetten FC - Al Qwarah,1x2:ev,Ev sahibi,3.6,3.0,0.167,0.248,0.297,bekliyor,,
+2026-12-25,1648074,15:00,Israel - State Cup,Maccabi Netanya - Hapoel Kfar Saba,ou:alt,Alt 2.5,3.0,2.62,0.127,0.312,0.355,bekliyor,,
+2026-12-25,1648074,15:00,Israel - State Cup,Maccabi Netanya - Hapoel Kfar Saba,1x2:x,Beraberlik,5.25,4.5,0.143,0.171,0.202,bekliyor,,
+2026-12-25,1648074,15:00,Israel - State Cup,Maccabi Netanya - Hapoel Kfar Saba,1x2:dep,Deplasman,9.5,5.5,0.421,0.094,0.166,bekliyor,,
