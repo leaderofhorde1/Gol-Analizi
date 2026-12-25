@@ -19697,5 +19697,14 @@
   "tg": 3850,
   "oran_gercek": 2.72,
   "kar": -100
+ },
+ {
+  "tarih": "2026-12-25",
+  "id": "2026-12-25-yok-18",
+  "parti": 18,
+  "tur": "yok",
+  "bacaklar": [],
+  "sonuc": "yok",
+  "tg": null
  }
 ]
