@@ -1,71 +1,71 @@
 {
- "olusturma": "2026-12-24T08:49+03:00",
+ "olusturma": "2026-12-25T08:40+03:00",
  "gol": {
-  "orneklem": 91291,
+  "orneklem": 91911,
   "kullan": true,
-  "logloss_piyasa_durum": 0.56611,
+  "logloss_piyasa_durum": 0.56484,
   "brier": {
-   "piyasa": 0.19026,
-   "piyasa_durum": 0.18948,
-   "tam": 0.18849
+   "piyasa": 0.18972,
+   "piyasa_durum": 0.1889,
+   "tam": 0.18787
   },
-  "test": 27388,
-  "oran": 0.259,
-  "logloss_piyasa": 0.5683,
-  "logloss_eski_model": 0.59487,
-  "logloss_yeni_model": 0.56302,
+  "test": 27574,
+  "oran": 0.258,
+  "logloss_piyasa": 0.56712,
+  "logloss_eski_model": 0.59338,
+  "logloss_yeni_model": 0.56167,
   "agirliklar": [
-   0.8681,
-   1.2139,
+   0.8655,
+   1.2107,
    0.8579,
-   -0.2571,
-   0.0115,
-   -0.2761,
-   0.1911,
-   0.0484,
-   -0.0742
+   -0.2572,
+   0.0119,
+   -0.275,
+   0.1899,
+   0.0463,
+   -0.0733
   ],
   "sinyal_sim": {
-   "adet": 1001,
-   "isabet": 0.29,
-   "piyasa_ort": 0.206
+   "adet": 990,
+   "isabet": 0.284,
+   "piyasa_ort": 0.205
   }
  },
  "korner": {
-  "orneklem": 32964,
+  "orneklem": 33184,
   "kullan": false,
-  "logloss_piyasa_durum": 0.52314,
+  "logloss_piyasa_durum": 0.52044,
   "brier": {
-   "piyasa": 0.2485,
-   "piyasa_durum": 0.17257,
-   "tam": 0.1653
+   "piyasa": 0.24903,
+   "piyasa_durum": 0.17146,
+   "tam": 0.16398
   },
-  "test": 9889,
-  "oran": 0.224,
-  "logloss_piyasa": 0.77499,
-  "logloss_eski_model": 0.50704,
-  "logloss_yeni_model": 0.49554,
+  "test": 9956,
+  "oran": 0.223,
+  "logloss_piyasa": 0.77656,
+  "logloss_eski_model": 0.50349,
+  "logloss_yeni_model": 0.49205,
   "agirliklar": [
-   -1.3011,
-   0.4915,
-   0.6349,
-   0.8229,
-   -0.077,
-   0.4604,
-   0.1385,
-   0.0263,
-   0.1761,
-   -0.3576,
-   -0.8463
+   -1.3025,
+   0.4873,
+   0.6323,
+   0.8263,
+   -0.0822,
+   0.4575,
+   0.1333,
+   0.0187,
+   0.169,
+   -0.3567,
+   -0.8418
   ],
   "sinyal_sim": {
-   "adet": 1316,
-   "isabet": 0.255,
-   "piyasa_ort": 0.284
+   "adet": 1306,
+   "isabet": 0.259,
+   "piyasa_ort": 0.283
   },
   "not": "sinyal anlarında piyasayı geçmiyor",
   "ek": true,
-  "tempo_orneklem": 126196
+  "tempo_orneklem": 127093
  },
  "kart": {
   "orneklem": 9412,

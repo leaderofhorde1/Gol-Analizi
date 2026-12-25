@@ -1,5 +1,5 @@
 {
- "olusturma": "2026-12-24T08:49+03:00",
+ "olusturma": "2026-12-25T08:40+03:00",
  "gol": {
   "orneklem": 436,
   "kullan": true,
@@ -13,7 +13,7 @@
   ]
  },
  "alt": {
-  "orneklem": 223,
+  "orneklem": 224,
   "kullan": false,
   "not": "en az 300 sonuç gerekli"
  },
