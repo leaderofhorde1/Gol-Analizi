@@ -19546,12 +19546,15 @@
     "dep": "Swedru All Blacks",
     "lig": "Ghana - Premier League",
     "etiket": "2.5 Alt",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "1-0"
    }
   ],
-  "sonuc": "bekliyor",
+  "sonuc": "ıska",
   "tg": 3848,
-  "yatti": true
+  "yatti": true,
+  "oran_gercek": 3.83,
+  "kar": -100
  },
  {
   "tarih": "2026-12-25",
@@ -19619,11 +19622,14 @@
     "dep": "Al Najma",
     "lig": "Bahrain - Premier League",
     "etiket": "KG Var",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "6-2"
    }
   ],
-  "sonuc": "bekliyor",
-  "tg": 3849
+  "sonuc": "isabet",
+  "tg": 3849,
+  "oran_gercek": 2.5,
+  "kar": 150
  },
  {
   "tarih": "2026-12-25",
