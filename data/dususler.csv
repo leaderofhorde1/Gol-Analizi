@@ -1456,12 +1456,12 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-12-25,1630489,13:00,Azerbaijan - Birinci Dasta,Zaqatala - Şahdağ,1x2:ev,Ev sahibi,15.0,12.0,0.2,0.06,0.076,ıska,0-3,-100
 2026-12-25,1630489,13:00,Azerbaijan - Birinci Dasta,Zaqatala - Şahdağ,1x2:x,Beraberlik,7.0,6.0,0.143,0.13,0.152,ıska,0-3,-100
 2026-12-25,1621906,14:00,Israel - Liga Alef,Hapoel Ihud Bnei Jatt - Ironi Baka El Garbiya,1x2:dep,Deplasman,2.4,2.1,0.125,0.375,0.428,ıska,2-1,-100
-2026-12-25,1621434,15:00,Israel - Liga Alef,Hapoel Bnei Musmus - Tzeirey Tamra,1x2:dep,Deplasman,3.25,2.8,0.138,0.273,0.318,bekliyor,,
+2026-12-25,1621434,15:00,Israel - Liga Alef,Hapoel Bnei Musmus - Tzeirey Tamra,1x2:dep,Deplasman,3.25,2.8,0.138,0.273,0.318,isabet,0-1,180
 2026-12-25,1621436,13:30,Israel - Liga Alef,Hapoel Migdal HaEmek - Tira,1x2:dep,Deplasman,2.45,2.1,0.143,0.365,0.426,ıska,1-1,-100
 2026-12-25,1634521,15:35,Saudi-Arabia - Division 2,Hetten FC - Al Qwarah,1x2:ev,Ev sahibi,3.6,3.0,0.167,0.248,0.297,bekliyor,,
-2026-12-25,1648074,15:00,Israel - State Cup,Maccabi Netanya - Hapoel Kfar Saba,ou:alt,Alt 2.5,3.0,2.62,0.127,0.312,0.355,bekliyor,,
-2026-12-25,1648074,15:00,Israel - State Cup,Maccabi Netanya - Hapoel Kfar Saba,1x2:x,Beraberlik,5.25,4.5,0.143,0.171,0.202,bekliyor,,
-2026-12-25,1648074,15:00,Israel - State Cup,Maccabi Netanya - Hapoel Kfar Saba,1x2:dep,Deplasman,9.5,5.5,0.421,0.094,0.166,bekliyor,,
+2026-12-25,1648074,15:00,Israel - State Cup,Maccabi Netanya - Hapoel Kfar Saba,ou:alt,Alt 2.5,3.0,2.62,0.127,0.312,0.355,ıska,3-1,-100
+2026-12-25,1648074,15:00,Israel - State Cup,Maccabi Netanya - Hapoel Kfar Saba,1x2:x,Beraberlik,5.25,4.5,0.143,0.171,0.202,ıska,3-1,-100
+2026-12-25,1648074,15:00,Israel - State Cup,Maccabi Netanya - Hapoel Kfar Saba,1x2:dep,Deplasman,9.5,5.5,0.421,0.094,0.166,ıska,3-1,-100
 2026-12-25,1659786,17:00,Algeria - Ligue 2,USM Annaba - MSP Batna,1x2:dep,Deplasman,4.75,4.0,0.158,0.188,0.222,bekliyor,,
 2026-12-25,1659787,17:00,Algeria - Ligue 2,CA Batna - CR Béni Thour,1x2:dep,Deplasman,11.0,8.5,0.227,0.082,0.106,bekliyor,,
 2026-12-25,1659788,17:00,Algeria - Ligue 2,JS Jijel - MO Bejaia,1x2:dep,Deplasman,3.0,2.62,0.127,0.299,0.341,bekliyor,,
