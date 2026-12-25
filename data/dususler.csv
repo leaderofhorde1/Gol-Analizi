@@ -1467,3 +1467,7 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-12-25,1659788,17:00,Algeria - Ligue 2,JS Jijel - MO Bejaia,1x2:dep,Deplasman,3.0,2.62,0.127,0.299,0.341,bekliyor,,
 2026-12-25,1659797,17:00,Algeria - Ligue 2,JSM Skikda - MO Constantine,1x2:dep,Deplasman,7.5,5.25,0.3,0.12,0.172,bekliyor,,
 2026-12-25,1659798,17:00,Algeria - Ligue 2,Teleghma - IRB Nezla,1x2:dep,Deplasman,7.0,5.75,0.179,0.128,0.156,bekliyor,,
+2026-12-25,1607500,16:00,Tunisia - Ligue 1,CA Bizertin - Progrès Sakiet Eddaïer,1x2:ev,Ev sahibi,2.62,2.3,0.122,0.342,0.391,bekliyor,,
+2026-12-25,1643153,15:50,United-Arab-Emirates - Pro League U23,Khorfakkan U23 - Al Nasr U23,1x2:dep,Deplasman,1.7,1.33,0.218,0.527,0.67,bekliyor,,
+2026-12-25,1643157,15:50,United-Arab-Emirates - Pro League U23,Al Ain U23 - Al Sharjah U23,1x2:ev,Ev sahibi,1.45,1.25,0.138,0.615,0.712,bekliyor,,
+2026-12-25,1651273,18:00,Bahrain - Premier League,Al Ittifaq Maqaba - A'Ali,1x2:dep,Deplasman,4.5,3.5,0.222,0.199,0.257,bekliyor,,
