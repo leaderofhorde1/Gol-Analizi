@@ -1471,3 +1471,5 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-12-25,1643153,15:50,United-Arab-Emirates - Pro League U23,Khorfakkan U23 - Al Nasr U23,1x2:dep,Deplasman,1.7,1.33,0.218,0.527,0.67,bekliyor,,
 2026-12-25,1643157,15:50,United-Arab-Emirates - Pro League U23,Al Ain U23 - Al Sharjah U23,1x2:ev,Ev sahibi,1.45,1.25,0.138,0.615,0.712,bekliyor,,
 2026-12-25,1651273,18:00,Bahrain - Premier League,Al Ittifaq Maqaba - A'Ali,1x2:dep,Deplasman,4.5,3.5,0.222,0.199,0.257,bekliyor,,
+2026-12-25,1657502,19:00,Morocco - Botola Pro,Kawkab Marrakech - FUS Rabat,ou:ust,Üst 2.5,3.1,2.35,0.242,0.305,0.401,bekliyor,,
+2026-12-25,1657502,19:00,Morocco - Botola Pro,Kawkab Marrakech - FUS Rabat,kg:var,KG Var,2.25,1.91,0.151,0.411,0.485,bekliyor,,
