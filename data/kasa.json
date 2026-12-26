@@ -301,15 +301,16 @@
   "atlanan": 0
  },
  "2026-12-26": {
-  "baslangic": 20000.0,
-  "nakit": 4120.0,
-  "acik": 12630.0,
-  "bahis": 13,
-  "kazanan": 0,
+  "baslangic": 30000.0,
+  "nakit": 11685.0,
+  "acik": 17640.0,
+  "bahis": 20,
+  "kazanan": 2,
   "kaybeden": 2,
   "atlanan": 0,
   "ekler": [
-   "otomatik-1"
+   "otomatik-1",
+   "otomatik-2"
   ]
  }
 }
