@@ -19715,5 +19715,299 @@
   "bacaklar": [],
   "sonuc": "yok",
   "tg": null
+ },
+ {
+  "tarih": "2026-12-26",
+  "id": "2026-12-26-gol",
+  "parti": 10,
+  "tur": "gol",
+  "baslik": "🎯 Gol kuponu",
+  "oran": 1.83,
+  "p_piyasa": 0.45,
+  "bacaklar": [
+   {
+    "tur": "ust15",
+    "oran": 1.22,
+    "p": 0.7662835249042146,
+    "cizgi": 1.5,
+    "form_ev": [
+     10,
+     10
+    ],
+    "form_dep": [
+     10,
+     10
+    ],
+    "oran_form": 1.0,
+    "h2h": [
+     4,
+     5
+    ],
+    "sira_puan": 0.4636,
+    "fixture_id": "1576044",
+    "saat": "15:00",
+    "ts": 1798286400,
+    "mac": "Barry Town - Penybont",
+    "ev": "Barry Town",
+    "dep": "Penybont",
+    "lig": "Wales - Premier League",
+    "etiket": "1.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust15",
+    "oran": 1.25,
+    "p": 0.75,
+    "cizgi": 1.5,
+    "form_ev": [
+     9,
+     10
+    ],
+    "form_dep": [
+     9,
+     10
+    ],
+    "oran_form": 0.9,
+    "h2h": [
+     2,
+     2
+    ],
+    "sira_puan": 0.375,
+    "fixture_id": "1622901",
+    "saat": "15:00",
+    "ts": 1798286400,
+    "mac": "Persijap - PSM Makassar",
+    "ev": "Persijap",
+    "dep": "PSM Makassar",
+    "lig": "Indonesia - Liga 1",
+    "etiket": "1.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust15",
+    "oran": 1.2,
+    "p": 0.783001808318264,
+    "cizgi": 1.5,
+    "form_ev": [
+     10,
+     10
+    ],
+    "form_dep": [
+     9,
+     10
+    ],
+    "oran_form": 0.95,
+    "h2h": [
+     4,
+     6
+    ],
+    "sira_puan": 0.4019,
+    "fixture_id": "1557842",
+    "saat": "18:00",
+    "ts": 1798297200,
+    "mac": "Spartans - Edinburgh City",
+    "ev": "Spartans",
+    "dep": "Edinburgh City",
+    "lig": "Scotland - League Two",
+    "etiket": "1.5 Üst",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": 3877
+ },
+ {
+  "tarih": "2026-12-26",
+  "id": "2026-12-26-ust",
+  "parti": 10,
+  "tur": "ust",
+  "baslik": "⚽ Üst kuponu",
+  "oran": 4.02,
+  "p_piyasa": 0.206,
+  "bacaklar": [
+   {
+    "tur": "ust25",
+    "oran": 1.62,
+    "p": 0.5813953488372093,
+    "cizgi": 2.5,
+    "form_ev": [
+     9,
+     9
+    ],
+    "form_dep": [
+     6,
+     8
+    ],
+    "oran_form": 0.8823529411764706,
+    "h2h": null,
+    "sira_puan": 0.4754,
+    "fixture_id": "1640151",
+    "saat": "11:30",
+    "ts": 1798273800,
+    "mac": "City Club - Abahani",
+    "ev": "City Club",
+    "dep": "Abahani",
+    "lig": "Bangladesh - Premier League",
+    "etiket": "2.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust25",
+    "oran": 1.62,
+    "p": 0.5813953488372093,
+    "cizgi": 2.5,
+    "form_ev": [
+     7,
+     10
+    ],
+    "form_dep": [
+     9,
+     10
+    ],
+    "oran_form": 0.8,
+    "h2h": [
+     2,
+     2
+    ],
+    "sira_puan": 0.393,
+    "fixture_id": "1585413",
+    "saat": "15:30",
+    "ts": 1798288200,
+    "mac": "Aldershot Town - Woking",
+    "ev": "Aldershot Town",
+    "dep": "Woking",
+    "lig": "England - National League",
+    "etiket": "2.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust25",
+    "oran": 1.53,
+    "p": 0.6086956521739131,
+    "cizgi": 2.5,
+    "form_ev": [
+     8,
+     10
+    ],
+    "form_dep": [
+     9,
+     10
+    ],
+    "oran_form": 0.85,
+    "h2h": [
+     1,
+     2
+    ],
+    "sira_puan": 0.4239,
+    "fixture_id": "1596614",
+    "saat": "16:00",
+    "ts": 1798290000,
+    "mac": "Stockton Town - Workington",
+    "ev": "Stockton Town",
+    "dep": "Workington",
+    "lig": "England - Non League Premier - Northern",
+    "etiket": "2.5 Üst",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": null
+ },
+ {
+  "tarih": "2026-12-26",
+  "id": "2026-12-26-karisik",
+  "parti": 10,
+  "tur": "karisik",
+  "baslik": "🎲 Karışık kupon",
+  "oran": 5.09,
+  "p_piyasa": 0.166,
+  "bacaklar": [
+   {
+    "tur": "ust25",
+    "oran": 1.57,
+    "p": 0.5994897959183673,
+    "cizgi": 2.5,
+    "form_ev": [
+     8,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.8,
+    "h2h": [
+     0,
+     1
+    ],
+    "sira_puan": 0.3804,
+    "fixture_id": "1576051",
+    "saat": "15:45",
+    "ts": 1798289100,
+    "mac": "Trefelin - Briton Ferry",
+    "ev": "Trefelin",
+    "dep": "Briton Ferry",
+    "lig": "Wales - Premier League",
+    "etiket": "2.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "alt25",
+    "oran": 1.8,
+    "p": 0.5263157894736842,
+    "cizgi": 2.5,
+    "form_ev": [
+     6,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.7,
+    "h2h": [
+     2,
+     4
+    ],
+    "sira_puan": 0.3316,
+    "fixture_id": "1654619",
+    "saat": "15:45",
+    "ts": 1798289100,
+    "mac": "Oman Club - Al Seeb",
+    "ev": "Oman Club",
+    "dep": "Al Seeb",
+    "lig": "Oman - Sultan Cup",
+    "etiket": "2.5 Alt",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust25",
+    "oran": 1.8,
+    "p": 0.5263157894736842,
+    "cizgi": 2.5,
+    "form_ev": [
+     8,
+     10
+    ],
+    "form_dep": [
+     7,
+     10
+    ],
+    "oran_form": 0.75,
+    "h2h": null,
+    "sira_puan": 0.3816,
+    "fixture_id": "1558723",
+    "saat": "22:45",
+    "ts": 1798314300,
+    "mac": "RAAL La Louvière - SK Beveren",
+    "ev": "RAAL La Louvière",
+    "dep": "SK Beveren",
+    "lig": "Belgium - Jupiler Pro League",
+    "etiket": "2.5 Üst",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": null
  }
 ]
