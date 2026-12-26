@@ -2632,3 +2632,5 @@ tarih,fixture_id,lig,mac,dakika,skor,taraf,baski,baski_rakip,guven,ai_onay,ai_yo
 2026-12-26,1558717,Belgium - Jupiler Pro League,Club Brugge KV - Charleroi,48,1-0,,Club Brugge KV,,orta,,,evet,isabet,51,0.594,0.452,baski,0.04013,,2.1,110,3891,uyarı,63,5/10,,,,,,,,0.04195,,,,,,,,,,,19,0.24,,,
 2026-12-26,1598127,Thailand - Thai League 1,Chiangrai United - Rayong FC,53,0-0,,Chiangrai United,,düşük,,,evet,isabet,62,0.444,0.375,baski,0.03135,0.03002,2.53,153,3892,uyarı,68,6/10,aleyhte,+10%,,,,,,0.02971,,,,,,,,,,,16,-0.315,evet,,
 2026-12-26,1563348,England - Championship,Bolton - Burnley,82,2-1,,4,,düşük,,,evet,bekliyor,,0.719,0.625,kart,,,,,3895,,4.5,7/20,,,,,,1.5,0.079,,,,Güçlü,1.5,1000,acik,,10,,,69,0.012,,,
+2026-12-26,1563355,England - Championship,Sheffield Utd - Middlesbrough,84,1-0,,,,düşük,,değer filtresi: fark 0.06 < 0.09,gölge,bekliyor,,0.707,0.647,alt,,,,,,,1.5,17/20,,+14%,,,,1.475,0.043,,,,,,,,,,,,69,0.012,,-0.0,
+2026-12-26,1557527,England - Premier League,Aston Villa - Leeds,84,2-0,,5,,yüksek,,,evet,bekliyor,,0.624,0.463,kart,,,,,3896,,5.5,5/20,,,,,,2.0,0.247,,,,Güçlü,2.0,2250,acik,,25,,,44,0.214,,,
