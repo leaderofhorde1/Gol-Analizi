@@ -2694,4 +2694,4 @@ tarih,fixture_id,lig,mac,dakika,skor,taraf,baski,baski_rakip,guven,ai_onay,ai_yo
 2026-12-26,1563358,England - Championship,Wolves - Swansea,87,2-1,,5,,düşük,,,evet,ıska,5,0.554,0.442,kart,,,2.1,-100,3943,evet,5.5,4/20,,,,,,2.1,0.162,,,,Güçlü,1.5,1010,kapandi,0,10,,,71,0.004,,,
 2026-12-26,1601674,Italy - Serie B,Avellino - Juve Stabia,34,1-0,,3,,düşük,,,gölge,ıska,3,0.525,0.419,iy_korner,,,2.25,-100,,,4.5,,,,,,,2.25,0.18,,,,,,,,,,,,34,-0.115,evet,,
 2026-12-26,1563929,England - League Two,Fleetwood Town - Crewe,73,1-1,,,,düşük,,değer filtresi: fark 0.06 < 0.09,gölge,isabet,,0.545,0.485,alt,0.03443,0.0389,1.91,91,,,2.5,1/20,aleyhte,+4%,,,,1.909,0.041,0.03648,0.04528,0.05212,,,,,,,,,30,-0.086,,0.013,
-2026-12-26,1557532,England - Premier League,Hull City - Liverpool,11,0-0,,Liverpool,,düşük,,,evet,bekliyor,,0.441,0.375,baski,0.03136,,,,3963,,26,7/10,,,,,,,,0.03213,,,,,,,,,,,47,0.183,,,
+2026-12-26,1557532,England - Premier League,Hull City - Liverpool,11,0-0,,Liverpool,,düşük,,,evet,bekliyor,,0.441,0.375,baski,0.03136,0.03337,,,3963,,26,7/10,lehte,,,,,,,0.03213,0.03343,,,,,,,,,,47,0.183,,,
