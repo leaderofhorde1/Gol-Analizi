@@ -19812,11 +19812,14 @@
     "dep": "Edinburgh City",
     "lig": "Scotland - League Two",
     "etiket": "1.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "2-1"
    }
   ],
-  "sonuc": "bekliyor",
-  "tg": 3877
+  "sonuc": "isabet",
+  "tg": 3877,
+  "oran_gercek": 1.83,
+  "kar": 83
  },
  {
   "tarih": "2026-12-26",

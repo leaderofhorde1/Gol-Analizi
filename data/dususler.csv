@@ -1488,18 +1488,18 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-12-26,1632590,16:00,Rwanda - National Soccer League,Mukura - APR,1x2:ev,Ev sahibi,5.5,4.2,0.236,0.164,0.214,ıska,1-2,-100
 2026-12-26,1576050,17:30,Wales - Premier League,Llandudno - Colwyn Bay,1x2:x,Beraberlik,3.9,3.4,0.128,0.23,0.264,ıska,0-2,-100
 2026-12-26,1580833,17:00,Wales - FAW Championship,Carmarthen Town - Pontardawe Town,1x2:ev,Ev sahibi,2.15,1.85,0.14,0.418,0.488,isabet,3-2,85
-2026-12-26,1563358,18:00,England - Championship,Wolves - Swansea,1x2:dep,Deplasman,6.5,5.5,0.154,0.145,0.17,bekliyor,,
-2026-12-26,1588522,18:00,England - National League - South,Dorking Wanderers - Horsham,1x2:dep,Deplasman,3.7,3.0,0.189,0.242,0.296,bekliyor,,
-2026-12-26,1596613,18:00,England - Non League Premier - Northern,Leek Town - Quorn,ou:alt,Alt 2.5,3.4,2.62,0.229,0.277,0.355,bekliyor,,
-2026-12-26,1596615,18:00,England - Non League Premier - Northern,Rylands - Warrington Town,1x2:dep,Deplasman,4.33,3.8,0.122,0.207,0.235,bekliyor,,
-2026-12-26,1597231,18:00,England - Non League Premier - Southern Central,Stamford - Anstey Nomads,ou:alt,Alt 2.5,2.62,2.3,0.122,0.355,0.41,bekliyor,,
-2026-12-26,1597530,18:00,England - Non League Premier - Southern South,Basingstoke Town - Wimborne Town,1x2:dep,Deplasman,2.7,2.3,0.148,0.333,0.388,bekliyor,,
+2026-12-26,1563358,18:00,England - Championship,Wolves - Swansea,1x2:dep,Deplasman,6.5,5.5,0.154,0.145,0.17,ıska,2-2,-100
+2026-12-26,1588522,18:00,England - National League - South,Dorking Wanderers - Horsham,1x2:dep,Deplasman,3.7,3.0,0.189,0.242,0.296,ıska,2-1,-100
+2026-12-26,1596613,18:00,England - Non League Premier - Northern,Leek Town - Quorn,ou:alt,Alt 2.5,3.4,2.62,0.229,0.277,0.355,ıska,1-2,-100
+2026-12-26,1596615,18:00,England - Non League Premier - Northern,Rylands - Warrington Town,1x2:dep,Deplasman,4.33,3.8,0.122,0.207,0.235,isabet,0-2,280
+2026-12-26,1597231,18:00,England - Non League Premier - Southern Central,Stamford - Anstey Nomads,ou:alt,Alt 2.5,2.62,2.3,0.122,0.355,0.41,isabet,1-1,130
+2026-12-26,1597530,18:00,England - Non League Premier - Southern South,Basingstoke Town - Wimborne Town,1x2:dep,Deplasman,2.7,2.3,0.148,0.333,0.388,ıska,0-0,-100
 2026-12-26,1639165,18:30,Qatar - QSL Cup,Al Shamal - Al Wakrah,1x2:dep,Deplasman,1.85,1.62,0.124,0.486,0.552,bekliyor,,
 2026-12-26,1648070,18:30,Israel - State Cup,Maccabi Haifa - Hapoel Ra'anana,1x2:dep,Deplasman,7.0,6.0,0.143,0.128,0.15,bekliyor,,
 2026-12-26,1576050,17:30,Wales - Premier League,Llandudno - Colwyn Bay,ou:alt,Alt 2.5,2.0,1.57,0.215,0.474,0.599,isabet,0-2,57
 2026-12-26,1580593,17:00,Wales - FAW Championship,Brickfield Rangers - Gresford Athletic,ou:alt,Alt 2.5,3.0,2.5,0.167,0.312,0.375,ıska,3-0,-100
 2026-12-26,1654620,18:45,Oman - Sultan Cup,Sohar - Al-Nahda,1x2:ev,Ev sahibi,6.5,5.5,0.154,0.138,0.163,bekliyor,,
 2026-12-26,1661420,17:30,Morocco - Botola 2,USM Oujda - Chabab Atl. Khenifra,1x2:dep,Deplasman,5.0,4.33,0.134,0.18,0.207,ıska,0-0,-100
-2026-12-26,1588528,18:00,England - National League - South,Salisbury - Weston-super-Mare,1x2:dep,Deplasman,4.33,3.8,0.122,0.209,0.237,bekliyor,,
-2026-12-26,1597071,18:00,England - Non League Premier - Southern Central,Kettering Town - Banbury United,1x2:dep,Deplasman,4.33,3.8,0.122,0.205,0.235,bekliyor,,
+2026-12-26,1588528,18:00,England - National League - South,Salisbury - Weston-super-Mare,1x2:dep,Deplasman,4.33,3.8,0.122,0.209,0.237,ıska,3-1,-100
+2026-12-26,1597071,18:00,England - Non League Premier - Southern Central,Kettering Town - Banbury United,1x2:dep,Deplasman,4.33,3.8,0.122,0.205,0.235,ıska,2-0,-100
 2026-12-26,1556746,20:45,Scotland - Premiership,Kilmarnock - Rangers,1x2:ev,Ev sahibi,8.5,7.0,0.176,0.11,0.134,bekliyor,,
