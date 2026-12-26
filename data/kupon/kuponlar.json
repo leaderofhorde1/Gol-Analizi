@@ -20085,10 +20085,13 @@
     "dep": "FAR Rabat",
     "lig": "Morocco - Botola Pro",
     "etiket": "2.5 Alt",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "0-2"
    }
   ],
-  "sonuc": "bekliyor",
-  "tg": 3905
+  "sonuc": "isabet",
+  "tg": 3905,
+  "oran_gercek": 2.43,
+  "kar": 143
  }
 ]
