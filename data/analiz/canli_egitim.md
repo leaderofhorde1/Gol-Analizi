@@ -1,6 +1,6 @@
-# Canlı model eğitimi – 2026-12-25T08:40+03:00
+# Canlı model eğitimi – 2026-12-26T08:36+03:00
 
-Toplam örnek: 150954
+Toplam örnek: 152124
 
 Log kayıp: düşük = daha iyi. Yeni model ancak testte piyasadan iyiyse kullanılır.
 
@@ -8,33 +8,33 @@ Log kayıp: düşük = daha iyi. Yeni model ancak testte piyasadan iyiyse kullan
 
 | | Değer |
 |---|---|
-| Örneklem / test | 91911 / 27574 |
+| Örneklem / test | 92821 / 27847 |
 | Olay oranı | 0.258 |
-| Log kayıp: piyasa | 0.56712 |
-| Log kayıp: eski model | 0.59338 |
-| Log kayıp: piyasa + maç durumu (B) | 0.56484 |
-| Log kayıp: tam model (C) | 0.56167 |
-| Brier (piyasa / B / C) | 0.18972 / 0.1889 / 0.18787 |
-| Simüle sinyal (yeni − piyasa ≥ 5 puan) | 990 adet, isabet 0.284, piyasa ort. 0.205 |
+| Log kayıp: piyasa | 0.56647 |
+| Log kayıp: eski model | 0.59301 |
+| Log kayıp: piyasa + maç durumu (B) | 0.56427 |
+| Log kayıp: tam model (C) | 0.56115 |
+| Brier (piyasa / B / C) | 0.18947 / 0.18867 / 0.18766 |
+| Simüle sinyal (yeni − piyasa ≥ 5 puan) | 985 adet, isabet 0.284, piyasa ort. 0.205 |
 | Kullanımda | evet |
 
-Ağırlıklar: sabit 0.8655, logit(piyasa) 1.2107, model-piyasa farkı 0.8579, log toplam baskı -0.2572, log en yüksek baskı 0.0119, dakika -0.275, skor eşit 0.1899, 1 gol fark 0.0463, kırmızı kart farkı -0.0733
+Ağırlıklar: sabit 0.8663, logit(piyasa) 1.211, model-piyasa farkı 0.8545, log toplam baskı -0.2531, log en yüksek baskı 0.0089, dakika -0.2793, skor eşit 0.1858, 1 gol fark 0.0458, kırmızı kart farkı -0.0728
 
 ## korner
 
 | | Değer |
 |---|---|
-| Örneklem / test | 33184 / 9956 |
-| Olay oranı | 0.223 |
-| Log kayıp: piyasa | 0.77656 |
-| Log kayıp: eski model | 0.50349 |
-| Log kayıp: piyasa + maç durumu (B) | 0.52044 |
-| Log kayıp: tam model (C) | 0.49205 |
-| Brier (piyasa / B / C) | 0.24903 / 0.17146 / 0.16398 |
-| Simüle sinyal (yeni − piyasa ≥ 5 puan) | 1306 adet, isabet 0.259, piyasa ort. 0.283 |
+| Örneklem / test | 33296 / 9989 |
+| Olay oranı | 0.222 |
+| Log kayıp: piyasa | 0.77885 |
+| Log kayıp: eski model | 0.50194 |
+| Log kayıp: piyasa + maç durumu (B) | 0.51897 |
+| Log kayıp: tam model (C) | 0.49048 |
+| Brier (piyasa / B / C) | 0.24988 / 0.17089 / 0.16342 |
+| Simüle sinyal (yeni − piyasa ≥ 5 puan) | 1310 adet, isabet 0.259, piyasa ort. 0.283 |
 | Kullanımda | hayır (sinyal anlarında piyasayı geçmiyor) |
 
-Ağırlıklar: sabit -1.3025, logit(piyasa) 0.4873, model-piyasa farkı 0.6323, log toplam baskı 0.8263, log en yüksek baskı -0.0822, dakika 0.4575, skor eşit 0.1333, 1 gol fark 0.0187, kırmızı kart farkı 0.169, log faul temposu -0.3567
+Ağırlıklar: sabit -1.3069, logit(piyasa) 0.4862, model-piyasa farkı 0.63, log toplam baskı 0.815, log en yüksek baskı -0.07, dakika 0.4603, skor eşit 0.1309, 1 gol fark 0.0169, kırmızı kart farkı 0.1666, log faul temposu -0.3544
 
 ## kart
 
