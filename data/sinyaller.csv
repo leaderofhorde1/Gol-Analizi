@@ -2634,3 +2634,5 @@ tarih,fixture_id,lig,mac,dakika,skor,taraf,baski,baski_rakip,guven,ai_onay,ai_yo
 2026-12-26,1563348,England - Championship,Bolton - Burnley,82,2-1,,4,,düşük,,,evet,ıska,4,0.719,0.625,kart,,,1.5,-100,3895,evet,4.5,7/20,,,,,,1.5,0.079,,,,Güçlü,1.5,1000,kapandi,0,10,,,69,0.012,,,
 2026-12-26,1563355,England - Championship,Sheffield Utd - Middlesbrough,84,1-0,,,,düşük,,değer filtresi: fark 0.06 < 0.09,gölge,isabet,,0.707,0.647,alt,,,1.48,48,,,1.5,17/20,,+14%,,,,1.475,0.043,,,,,,,,,,,,69,0.012,,-0.0,
 2026-12-26,1557527,England - Premier League,Aston Villa - Leeds,84,2-0,,5,,yüksek,,,evet,ıska,5,0.624,0.463,kart,,,2.0,-100,3896,evet,5.5,5/20,,,,,,2.0,0.247,,,,Güçlü,2.0,2250,kapandi,0,25,,,44,0.214,,,
+2026-12-26,1556744,Scotland - Premiership,Falkirk - Dundee Utd,10,0-0,,Falkirk,,düşük,,,evet,bekliyor,,0.446,0.372,baski,0.03098,,,,3901,,25,5/10,,,,,,,,,,,,,,,,,,,33,0.017,,,
+2026-12-26,1563924,England - League Two,Bristol Rovers - Walsall,12,0-1,,2,,orta,,,gölge,bekliyor,,0.649,0.526,iy_korner,,,,,,,5.5,,,,,,,1.8,0.168,,,,,,,,,,,,30,-0.086,,,
