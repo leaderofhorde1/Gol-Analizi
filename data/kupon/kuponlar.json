@@ -19911,11 +19911,14 @@
     "dep": "Workington",
     "lig": "England - Non League Premier - Northern",
     "etiket": "2.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "1-3"
    }
   ],
-  "sonuc": "bekliyor",
-  "tg": 3878
+  "sonuc": "isabet",
+  "tg": 3878,
+  "oran_gercek": 4.02,
+  "kar": 302
  },
  {
   "tarih": "2026-12-26",
@@ -19983,7 +19986,8 @@
     "dep": "Al Seeb",
     "lig": "Oman - Sultan Cup",
     "etiket": "2.5 Alt",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "0-2"
    },
    {
     "tur": "ust25",

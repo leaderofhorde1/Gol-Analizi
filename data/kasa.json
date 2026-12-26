@@ -303,10 +303,10 @@
  "2026-12-26": {
   "baslangic": 10000.0,
   "nakit": 6750.0,
-  "acik": 3250.0,
+  "acik": 0.0,
   "bahis": 2,
   "kazanan": 0,
-  "kaybeden": 0,
+  "kaybeden": 2,
   "atlanan": 0
  }
 }
