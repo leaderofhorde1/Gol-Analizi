@@ -20018,5 +20018,73 @@
   ],
   "sonuc": "bekliyor",
   "tg": 3879
+ },
+ {
+  "tarih": "2026-12-26",
+  "id": "2026-12-26-alt-18",
+  "parti": 18,
+  "tur": "alt",
+  "baslik": "🧊 Alt kuponu (akşam)",
+  "oran": 2.43,
+  "p_piyasa": 0.363,
+  "bacaklar": [
+   {
+    "tur": "alt25",
+    "oran": 1.5,
+    "p": 0.625,
+    "cizgi": 2.5,
+    "form_ev": [
+     8,
+     10
+    ],
+    "form_dep": [
+     7,
+     10
+    ],
+    "oran_form": 0.75,
+    "h2h": [
+     1,
+     2
+    ],
+    "sira_puan": 0.3125,
+    "fixture_id": "1660718",
+    "saat": "20:00",
+    "ts": 1798304400,
+    "mac": "Chemal - Pompiers",
+    "ev": "Chemal",
+    "dep": "Pompiers",
+    "lig": "Mauritania - Premier League",
+    "etiket": "2.5 Alt",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "alt25",
+    "oran": 1.62,
+    "p": 0.5813953488372093,
+    "cizgi": 2.5,
+    "form_ev": [
+     8,
+     10
+    ],
+    "form_dep": [
+     7,
+     10
+    ],
+    "oran_form": 0.75,
+    "h2h": null,
+    "sira_puan": 0.343,
+    "fixture_id": "1657504",
+    "saat": "21:00",
+    "ts": 1798308000,
+    "mac": "Moghreb Tetouan - FAR Rabat",
+    "ev": "Moghreb Tetouan",
+    "dep": "FAR Rabat",
+    "lig": "Morocco - Botola Pro",
+    "etiket": "2.5 Alt",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": 3905
  }
 ]
