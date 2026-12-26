@@ -299,5 +299,14 @@
   "kazanan": 1,
   "kaybeden": 0,
   "atlanan": 0
+ },
+ "2026-12-26": {
+  "baslangic": 10000.0,
+  "nakit": 9000.0,
+  "acik": 1000.0,
+  "bahis": 1,
+  "kazanan": 0,
+  "kaybeden": 0,
+  "atlanan": 0
  }
 }
