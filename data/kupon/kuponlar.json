@@ -20016,11 +20016,15 @@
     "dep": "SK Beveren",
     "lig": "Belgium - Jupiler Pro League",
     "etiket": "2.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "0-1",
+    "neden": "3 gol gerekiyordu, maçta 1 gol oldu (0-1). Şutlar 17-10, isabetli 2-3, xG 1.0-0.4."
    }
   ],
-  "sonuc": "bekliyor",
-  "tg": 3879
+  "sonuc": "ıska",
+  "tg": 3879,
+  "oran_gercek": 5.09,
+  "kar": -100
  },
  {
   "tarih": "2026-12-26",
