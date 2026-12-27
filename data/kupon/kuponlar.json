@@ -20394,12 +20394,15 @@
     "dep": "Al-Wasl FC",
     "lig": "World - AFC Champions League Elite",
     "etiket": "2.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "1-2"
    }
   ],
-  "sonuc": "bekliyor",
+  "sonuc": "ıska",
   "tg": 3977,
-  "yatti": true
+  "yatti": true,
+  "oran_gercek": 2.82,
+  "kar": -100
  },
  {
   "tarih": "2026-12-27",
@@ -20465,7 +20468,8 @@
     "dep": "Raja Casablanca",
     "lig": "Morocco - Botola Pro",
     "etiket": "1.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "2-1"
    },
    {
     "tur": "korner",
