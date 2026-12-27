@@ -2713,4 +2713,4 @@ tarih,fixture_id,lig,mac,dakika,skor,taraf,baski,baski_rakip,guven,ai_onay,ai_yo
 2026-12-27,1601673,Italy - Serie B,Arezzo - Vicenza Virtus,13,0-0,,2,,orta,,,gölge,isabet,6,0.596,0.447,iy_korner,,,2.1,110,,,5.5,,,,,,,2.1,0.252,,,,,,,,,,,,34,-0.115,evet,,
 2026-12-27,1601677,Italy - Serie B,Cremonese - Ascoli,22,0-0,,4,,çok yüksek,,,gölge,isabet,7,0.77,0.461,iy_korner,,,2.05,105,,,6.5,,,,,,,2.05,0.579,,,,,,,,,,,,34,-0.115,evet,,
 2026-12-27,1601682,Italy - Serie B,Sudtirol - Carrarese,31,0-2,,4,,çok yüksek,,kötü lig: son 45 günde 34 adayda %-12,hayır,bekliyor,,0.721,0.515,kart,0.0434,veri yok,,,,,6.5,4/20,veri yok,,,,,1.8,0.297,veri yok,veri yok,veri yok,,,,,,,,,34,-0.115,evet,,
-2026-12-27,1601675,Italy - Serie B,Catanzaro - Empoli,46,0-0,,Catanzaro,,düşük,,,evet,bekliyor,,0.49,0.38,baski,0.03184,,,,4000,,61,6/10,,-4%,,,,,,0.03323,,,,,,,,,,,34,-0.115,evet,,
+2026-12-27,1601675,Italy - Serie B,Catanzaro - Empoli,46,0-0,,Catanzaro,,düşük,,,evet,bekliyor,,0.49,0.38,baski,0.03184,0.03378,,,4000,,61,6/10,lehte,-4%,,,,,,0.03323,0.0346,,,,,,,,,,34,-0.115,evet,,
