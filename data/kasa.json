@@ -312,5 +312,14 @@
    "otomatik-1",
    "otomatik-2"
   ]
+ },
+ "2026-12-27": {
+  "baslangic": 10000.0,
+  "nakit": 8000.0,
+  "acik": 2000.0,
+  "bahis": 1,
+  "kazanan": 0,
+  "kaybeden": 0,
+  "atlanan": 0
  }
 }
