@@ -20294,12 +20294,15 @@
     "dep": "Arsenal",
     "lig": "England - Premier League",
     "etiket": "KG Var",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "1-1"
    }
   ],
-  "sonuc": "bekliyor",
+  "sonuc": "ıska",
   "tg": 3976,
-  "yatti": true
+  "yatti": true,
+  "oran_gercek": 2.87,
+  "kar": -100
  },
  {
   "tarih": "2026-12-27",
