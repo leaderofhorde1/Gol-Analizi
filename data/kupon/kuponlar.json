@@ -20498,12 +20498,16 @@
     "dep": "Pisa",
     "lig": "Italy - Serie B",
     "etiket": "Korner 9.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "2-0, 8 korner",
+    "neden": "En az 10 korner gerekiyordu, 8 korner oldu (Cesena 4, Pisa 4)."
    }
   ],
-  "sonuc": "bekliyor",
+  "sonuc": "ıska",
   "tg": 3978,
-  "yatti": true
+  "yatti": true,
+  "oran_gercek": 2.72,
+  "kar": -100
  },
  {
   "tarih": "2026-12-27",
