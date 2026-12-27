@@ -2701,5 +2701,5 @@ tarih,fixture_id,lig,mac,dakika,skor,taraf,baski,baski_rakip,guven,ai_onay,ai_yo
 2026-12-26,1558723,Belgium - Jupiler Pro League,RAAL La Louvière - SK Beveren,23,0-0,,2,,orta,,,gölge,isabet,5,0.59,0.454,iy_korner,,,2.08,108,,,4.5,,,,,,,2.075,0.224,,,,,,,,,,,,19,0.24,,,
 2026-12-27,1593727,Australia - A-League,Melbourne City - Auckland,14,1-0,,2,,orta,,,gölge,ıska,5,0.608,0.467,iy_korner,,,2.02,-100,,,5.5,,,,,,,2.025,0.231,,,,,,,,,,,,15,-0.064,,,
 2026-12-27,1593727,Australia - A-League,Melbourne City - Auckland,74,2-0,,4,,orta,,,evet,isabet,5,0.722,0.589,kart,0.04444,0.0482,1.57,57,3979,evet,4.5,3/20,nötr,,,,,1.571,0.134,0.04776,0.047,,Güçlü,2.0,2000,kapandi,3142,20,,,15,-0.064,,,
-2026-12-27,1593728,Australia - A-League,Adelaide United - Central Coast Mariners,26,1-0,,10,,çok yüksek,,,gölge,bekliyor,,0.982,0.48,iy_korner,,,,,,,11.5,,,,,,,1.975,0.94,,,,,,,,,,,,15,-0.064,,,
-2026-12-27,1593728,Australia - A-League,Adelaide United - Central Coast Mariners,29,1-0,,Adelaide United,,orta,,,evet,bekliyor,,0.544,0.418,baski,0.03605,,,,3982,,44,4/10,,+3%,,,,,,,,,,,,,,,,,15,-0.064,,,
+2026-12-27,1593728,Australia - A-League,Adelaide United - Central Coast Mariners,26,1-0,,10,,çok yüksek,,,gölge,isabet,12,0.982,0.48,iy_korner,,,1.98,98,,,11.5,,,,,,,1.975,0.94,,,,,,,,,,,,15,-0.064,,,
+2026-12-27,1593728,Australia - A-League,Adelaide United - Central Coast Mariners,29,1-0,,Adelaide United,,orta,,,evet,bekliyor,,0.544,0.418,baski,0.03605,0.03605,,,3982,uyarı,44,4/10,nötr,+3%,,,,,,0.03557,0.03867,,,,,,,,,,15,-0.064,,,
