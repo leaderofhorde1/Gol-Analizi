@@ -49,7 +49,7 @@ id,tarih,fixture_id,mac,lig,baslama,pazar,secim,oran,adil,deger,site,site_say,al
 1601682-ms-0,2026-12-27,1601682,Sudtirol - Carrarese,Italy - Serie B,1798380000,ms,0,3.11,3.013,0.0321,Pinnacle,9,2026-12-27T05:39+03:00,3.065,0.0147,bekliyor,,
 1610690-au-1,2026-12-27,1610690,Life Sihanoukville - NagaWorld,Cambodia - C-League,1798369200,au,1,2.35,2.182,0.0768,Bet365,5,2026-12-27T05:39+03:00,2.132,0.1021,isabet,1-1,135
 1634529-ms-2,2026-12-27,1634529,Al Hada - Al Najoom,Saudi-Arabia - Division 2,1798372500,ms,2,3.4,3.137,0.0838,Dafabet,5,2026-12-27T05:39+03:00,3.081,0.1037,bekliyor,,
-1639158-ms-2,2026-12-27,1639158,Al-Gharafa - Al Ahli Doha,Qatar - QSL Cup,1798376400,ms,2,1.75,1.537,0.1384,William Hill,8,2026-12-27T05:39+03:00,1.456,0.2017,bekliyor,,
+1639158-ms-2,2026-12-27,1639158,Al-Gharafa - Al Ahli Doha,Qatar - QSL Cup,1798376400,ms,2,1.75,1.537,0.1384,William Hill,8,2026-12-27T05:39+03:00,1.456,0.2017,isabet,1-3,75
 1665542-ms-0,2026-12-27,1665542,Kashiwa Reysol - Gamba Osaka,Japan - Emperor Cup,1798344600,ms,0,2.03,1.965,0.0332,SBO,9,2026-12-27T05:39+03:00,1.965,0.0332,ıska,1-3,-100
 1639161-kg-1,2026-12-27,1639161,Al-Sailiya - Muaither SC,Qatar - QSL Cup,1798385400,kg,1,3.0,2.589,0.1588,William Hill,5,2026-12-27T07:11+03:00,,,bekliyor,,
 1630696-ms-2,2026-12-27,1630696,Kansanshi Dynamos - Zanaco,Zambia - Super League,1798376400,ms,2,2.8,2.714,0.0315,Bet365,8,2026-12-27T08:43+03:00,2.727,0.0267,bekliyor,,
@@ -60,3 +60,5 @@ id,tarih,fixture_id,mac,lig,baslama,pazar,secim,oran,adil,deger,site,site_say,al
 1612320-ms-2,2026-12-27,1612320,Enppi - National Bank of Egypt,Egypt - Premier League,1798383600,ms,2,2.68,2.592,0.0339,Pinnacle,9,2026-12-27T14:55+03:00,2.579,0.0392,bekliyor,,
 1602240-au-0,2026-12-27,1602240,Dreams - Young Apostles,Ghana - Premier League,1798383600,au,0,2.3,1.934,0.1894,Bet365,5,2026-12-27T16:26+03:00,1.934,0.1894,bekliyor,,
 1602243-au-0,2026-12-27,1602243,Karela - Heart of Lions,Ghana - Premier League,1798383600,au,0,1.67,1.536,0.0875,Bet365,5,2026-12-27T16:26+03:00,1.792,-0.0681,bekliyor,,
+1629946-ms-1,2026-12-27,1629946,Al-Nassr - Al-Wasl FC,World - AFC Champions League Elite,1798387200,ms,1,4.81,4.623,0.0404,Pinnacle,9,2026-12-27T17:57+03:00,,,bekliyor,,
+1657506-au-1,2026-12-27,1657506,Amal Tiznit - Raja Casablanca,Morocco - Botola Pro,1798387200,au,1,1.68,1.616,0.0397,SBO,7,2026-12-27T17:57+03:00,,,bekliyor,,
