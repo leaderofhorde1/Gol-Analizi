@@ -2718,5 +2718,5 @@ tarih,fixture_id,lig,mac,dakika,skor,taraf,baski,baski_rakip,guven,ai_onay,ai_yo
 2026-12-27,1601679,Italy - Serie B,Mantova - Padova,71,1-0,,3,,düşük,,kötü lig: son 45 günde 34 adayda %-12,hayır,isabet,5,0.536,0.463,kart,0.068,0.07524,2.0,100,,,4.5,8/20,nötr,,,,,2.0,0.072,0.06877,veri yok,,,,,,,,,,34,-0.115,evet,,
 2026-12-27,1558718,Belgium - Jupiler Pro League,Genk - Lommel United,46,0-0,,Genk,,düşük,,,evet,ıska,,0.503,0.423,baski,0.03668,0.03873,2.25,-100,4004,uyarı,61,3/10,lehte,+1%,,,,,,0.03827,0.04022,0.04201,,,,,,,,,19,0.24,,,
 2026-12-27,1557534,England - Premier League,Manchester United - Nottingham Forest,15,0-0,,3,,çok yüksek,,,gölge,ıska,5,0.789,0.474,iy_korner,,,2.0,-100,,,6.5,,,,,,,2.0,0.579,,,,,,,,,,,,48,0.197,,,
-2026-12-27,1601676,Italy - Serie B,Cesena - Pisa,63,2-0,,Pisa,,düşük,,,evet,bekliyor,,0.401,0.378,baski,0.03164,,,,4005,,78,4/10,,,,,,,,0.03065,,,,,,,,,,,34,-0.115,evet,,
-2026-12-27,1601676,Italy - Serie B,Cesena - Pisa,63,2-0,,6,,düşük,,kötü lig: son 45 günde 34 adayda %-12,hayır,bekliyor,,0.559,0.442,korner,0.10979,,,,,,9.5,14/20,,,,,,2.15,0.202,olay,,,,,,,,,,,34,-0.115,evet,0.0,
+2026-12-27,1601676,Italy - Serie B,Cesena - Pisa,63,2-0,,Pisa,,düşük,,,evet,bekliyor,,0.401,0.378,baski,0.03164,0.03306,,,4005,,78,4/10,nötr,,,,,,,0.03065,0.03443,0.04151,,,,,,,,,34,-0.115,evet,,
+2026-12-27,1601676,Italy - Serie B,Cesena - Pisa,63,2-0,,6,,düşük,,kötü lig: son 45 günde 34 adayda %-12,hayır,bekliyor,,0.559,0.442,korner,0.10979,olay,,,,,9.5,14/20,olay,,,,,2.15,0.202,olay,olay,,,,,,,,,,34,-0.115,evet,0.0,
