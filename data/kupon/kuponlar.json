@@ -20231,7 +20231,9 @@
     "dep": "Hibernian",
     "lig": "Scotland - Premiership",
     "etiket": "1.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "1-0",
+    "neden": "2 gol gerekiyordu, maçta 1 gol oldu (1-0). Şutlar 17-10, isabetli 6-2, xG 2.8-0.6. Takımlar pozisyona girdi ama golü bulamadı."
    },
    {
     "tur": "ust15",
@@ -20290,7 +20292,8 @@
    }
   ],
   "sonuc": "bekliyor",
-  "tg": 3976
+  "tg": 3976,
+  "yatti": true
  },
  {
   "tarih": "2026-12-27",
