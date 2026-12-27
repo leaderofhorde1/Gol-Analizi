@@ -1510,9 +1510,9 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-12-27,1607502,16:00,Tunisia - Ligue 1,CS Sfaxien - ES Metlaoui,1x2:x,Beraberlik,4.2,3.5,0.167,0.213,0.256,bekliyor,,
 2026-12-27,1607502,16:00,Tunisia - Ligue 1,CS Sfaxien - ES Metlaoui,1x2:dep,Deplasman,9.0,6.5,0.278,0.099,0.138,bekliyor,,
 2026-12-27,1607504,16:00,Tunisia - Ligue 1,US Monastirienne - Olympique Béja,1x2:dep,Deplasman,7.5,6.25,0.167,0.12,0.144,bekliyor,,
-2026-12-27,1610690,14:00,Cambodia - C-League,Life Sihanoukville - NagaWorld,ou:alt,Alt 2.5,2.35,2.05,0.128,0.401,0.461,bekliyor,,
-2026-12-27,1610690,14:00,Cambodia - C-League,Life Sihanoukville - NagaWorld,1x2:ev,Ev sahibi,3.75,3.2,0.147,0.24,0.282,bekliyor,,
-2026-12-27,1610691,14:00,Cambodia - C-League,Visakha - Kompong Dewa,1x2:dep,Deplasman,5.75,5.0,0.13,0.155,0.178,bekliyor,,
+2026-12-27,1610690,14:00,Cambodia - C-League,Life Sihanoukville - NagaWorld,ou:alt,Alt 2.5,2.35,2.05,0.128,0.401,0.461,isabet,1-1,105
+2026-12-27,1610690,14:00,Cambodia - C-League,Life Sihanoukville - NagaWorld,1x2:ev,Ev sahibi,3.75,3.2,0.147,0.24,0.282,ıska,1-1,-100
+2026-12-27,1610691,14:00,Cambodia - C-League,Visakha - Kompong Dewa,1x2:dep,Deplasman,5.75,5.0,0.13,0.155,0.178,ıska,0-0,-100
 2026-12-27,1630696,16:00,Zambia - Super League,Kansanshi Dynamos - Zanaco,1x2:ev,Ev sahibi,3.5,2.75,0.214,0.255,0.326,bekliyor,,
 2026-12-27,1645915,17:30,Cameroon - Elite One,Aigle Royal - Unisport Bafang,1x2:dep,Deplasman,2.38,2.05,0.139,0.377,0.436,bekliyor,,
 2026-12-27,1564976,18:00,Northern-Ireland - Championship,Dundela - H&W Welders,1x2:ev,Ev sahibi,2.55,2.0,0.216,0.352,0.446,bekliyor,,
