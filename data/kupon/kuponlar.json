@@ -20262,7 +20262,9 @@
     "dep": "Benevento",
     "lig": "Italy - Serie B",
     "etiket": "1.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "1-0",
+    "neden": "2 gol gerekiyordu, maçta 1 gol oldu (1-0). Şutlar 10-11, isabetli 3-3, xG 1.5-1.0."
    },
    {
     "tur": "kg",
@@ -20361,7 +20363,9 @@
     "dep": "Trethomas Bluebirds",
     "lig": "Wales - FAW Championship",
     "etiket": "2.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "1-0",
+    "neden": "3 gol gerekiyordu, maçta 1 gol oldu (1-0). Şutlar 0-0, isabetli 0-0."
    },
    {
     "tur": "ust25",
@@ -20394,7 +20398,8 @@
    }
   ],
   "sonuc": "bekliyor",
-  "tg": 3977
+  "tg": 3977,
+  "yatti": true
  },
  {
   "tarih": "2026-12-27",
@@ -20432,7 +20437,9 @@
     "dep": "Padova",
     "lig": "Italy - Serie B",
     "etiket": "1.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "1-0",
+    "neden": "2 gol gerekiyordu, maçta 1 gol oldu (1-0). Şutlar 13-7, isabetli 4-2, xG 1.3-1.1."
    },
    {
     "tur": "ust15",
@@ -20491,7 +20498,8 @@
    }
   ],
   "sonuc": "bekliyor",
-  "tg": 3978
+  "tg": 3978,
+  "yatti": true
  },
  {
   "tarih": "2026-12-27",
