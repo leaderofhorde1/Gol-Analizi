@@ -2699,4 +2699,4 @@ tarih,fixture_id,lig,mac,dakika,skor,taraf,baski,baski_rakip,guven,ai_onay,ai_yo
 2026-12-26,1556746,Scotland - Premiership,Kilmarnock - Rangers,46,0-2,,Kilmarnock,,çok yüksek,,,evet,isabet,56,0.619,0.423,baski,0.03668,0.03873,2.25,125,3964,uyarı,61,5/10,lehte,-3%,home:küme hattında;away:şampiyonluk yarışında,,,,,0.03827,0.041,,,,,,,,,,36,0.071,,,
 2026-12-26,1557532,England - Premier League,Hull City - Liverpool,78,1-1,,2,,yüksek,,,evet,isabet,3,0.654,0.5,kart,0.04332,,1.83,83,3965,evet,2.5,16/20,,,,,,1.833,0.199,,,,Güçlü,2.0,6470,kapandi,11860,25,,,47,0.183,,,
 2026-12-26,1558723,Belgium - Jupiler Pro League,RAAL La Louvière - SK Beveren,23,0-0,,2,,orta,,,gölge,isabet,5,0.59,0.454,iy_korner,,,2.08,108,,,4.5,,,,,,,2.075,0.224,,,,,,,,,,,,19,0.24,,,
-2026-12-27,1593727,Australia - A-League,Melbourne City - Auckland,14,1-0,,2,,orta,,,gölge,bekliyor,,0.608,0.467,iy_korner,,,,,,,5.5,,,,,,,2.025,0.231,,,,,,,,,,,,15,-0.064,,,
+2026-12-27,1593727,Australia - A-League,Melbourne City - Auckland,14,1-0,,2,,orta,,,gölge,ıska,5,0.608,0.467,iy_korner,,,2.02,-100,,,5.5,,,,,,,2.025,0.231,,,,,,,,,,,,15,-0.064,,,
