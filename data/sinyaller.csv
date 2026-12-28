@@ -2728,3 +2728,4 @@ tarih,fixture_id,lig,mac,dakika,skor,taraf,baski,baski_rakip,guven,ai_onay,ai_yo
 2026-12-28,1593729,Australia - A-League,Sydney - Macarthur,17,0-0,,3,,çok yüksek,,,gölge,isabet,8,0.712,0.461,iy_korner,,,2.05,105,,,6.5,,,,,,,2.05,0.459,,,,,,,,,,,,16,-0.024,,,
 2026-12-28,1622903,Indonesia - Liga 1,Arema FC - Persita,33,0-0,,3,,orta,,,gölge,ıska,3,0.602,0.474,iy_korner,,,2.0,-100,,,4.5,,,,,,,2.0,0.204,,,,,,,,,,,,1,-1.0,,,
 2026-12-28,1593729,Australia - A-League,Sydney - Macarthur,85,1-1,,,,düşük,,değer filtresi: fark 0.061 < 0.09,gölge,isabet,,0.724,0.663,alt,,,1.4,40,,,2.5,12/18,,+10%,,,,1.4,0.013,,,,,,,,,,,,16,-0.024,,-0.013,
+2026-12-28,1575586,Portugal - Primeira Liga,Maritimo - SC Braga,28,0-0,,3,,çok yüksek,,,gölge,bekliyor,,0.734,0.546,iy_korner,,,,,,,4.5,,,,,,,1.725,0.267,,,,,,,,,,,,10,0.113,,,
