@@ -2725,3 +2725,4 @@ tarih,fixture_id,lig,mac,dakika,skor,taraf,baski,baski_rakip,guven,ai_onay,ai_yo
 2026-12-27,1557529,England - Premier League,Crystal Palace - Arsenal,65,0-0,,,,düşük,,değer filtresi: fark 0.069 < 0.09,gölge,ıska,71,0.413,0.344,alt,0.03677,0.0403,2.75,-100,,,0.5,5/20,aleyhte,-1%,,,,2.75,0.136,0.03747,,,,,,,,,,,48,0.197,,-0.0,
 2026-12-27,1557529,England - Premier League,Crystal Palace - Arsenal,77,0-1,,Arsenal,,düşük,,,evet,isabet,80,0.435,0.458,baski,0.04077,,2.07,107,4011,uyarı,90,6/10,,+218%,,,,,,0.04279,,,,,,,,,,,48,0.197,,,
 2026-12-27,1557529,England - Premier League,Crystal Palace - Arsenal,86,1-1,,9,,çok yüksek,,,evet,isabet,10,0.583,0.392,korner,,,2.38,138,4012,evet,9.5,12/20,,,,,,2.375,0.384,,,,Güçlü,2.0,3790,kapandi,9001,30,,,48,0.197,,0.002,
+2026-12-28,1593729,Australia - A-League,Sydney - Macarthur,17,0-0,,3,,çok yüksek,,,gölge,bekliyor,,0.712,0.461,iy_korner,,,,,,,6.5,,,,,,,2.05,0.459,,,,,,,,,,,,16,-0.024,,,
