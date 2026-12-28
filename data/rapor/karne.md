@@ -18,7 +18,7 @@ Sonuç şansa çok bağlıdır; piyasanın sinyalden sonraki hareketi çok daha 
 
 | Tür | Ölçülen | Lehte | Hız değişimi | Gösterge |
 |---|---|---|---|---|
-| 🧊 Alt (gölge) | 6 | %17 | -4.2% | veri az |
+| 🧊 Alt (gölge) | 6 | %17 | -4.1% | veri az |
 | 🚩 Korner | 4 | %100 | +19.6% | veri az |
 | 🚩 Korner (gölge) | 2 | %100 | +19.0% | veri az |
 | 🟨 Kart | 2 | %100 | +8.0% | veri az |
@@ -140,7 +140,7 @@ Sonuç şansa çok bağlıdır; piyasanın sinyalden sonraki hareketi çok daha 
 | ⚽ Üst (gol) (gölge) | 50 | %86 | +7.0% | ✅ piyasadan önce |
 | 🧊 Alt | 19 | %42 | +1.3% | ➖ belirsiz |
 | 🧊 Alt (gölge) | 87 | %26 | -4.3% | ❌ piyasanın gerisinde |
-| 🚩 Korner | 77 | %94 | +21.0% | ✅ piyasadan önce |
+| 🚩 Korner | 77 | %94 | +20.9% | ✅ piyasadan önce |
 | 🚩 Korner (gölge) | 37 | %100 | +14.0% | ✅ piyasadan önce |
 | 🟨 Kart | 41 | %73 | +10.8% | ✅ piyasadan önce |
 | 🟨 Kart (gölge) | 4 | %100 | +2.1% | veri az |
@@ -148,7 +148,7 @@ Sonuç şansa çok bağlıdır; piyasanın sinyalden sonraki hareketi çok daha 
 | ⏱ İlk yarı (gölge) | 5 | %100 | +7.1% | veri az |
 | 🤝 KG | 100 | %77 | +9.3% | ✅ piyasadan önce |
 | 🤝 KG (gölge) | 111 | %83 | +3.6% | ✅ piyasadan önce |
-| 🔥 Baskı alarmı | 403 | %80 | +2.9% | ✅ piyasadan önce |
+| 🔥 Baskı alarmı | 401 | %80 | +2.8% | ✅ piyasadan önce |
 
 ### Tür bazında
 
@@ -299,9 +299,9 @@ Sinyalden 5 dk sonra aynı çizgide piyasa bizim yönümüze döndüyse **lehte*
 
 | Piyasa | Sonuç | İsabet | Sanal kâr |
 |---|---|---|---|
-| lehte | 611 | %36 | -16825 TL |
-| nötr | 306 | %37 | -8349 TL |
-| aleyhte | 151 | %41 | -2383 TL |
+| lehte | 611 | %36 | -17025 TL |
+| nötr | 308 | %37 | -8349 TL |
+| aleyhte | 149 | %42 | -2183 TL |
 
 ### 🎚 Oran aralığına göre
 
@@ -370,13 +370,13 @@ Düşen oran o sonucun gerçekleşmesi demek; piyasa = uyarı anındaki adil iht
 
 | Uyarı | Sonuç | İsabet | Piyasa | Sanal kâr |
 |---|---|---|---|---|
-| Hepsi | 127 | %31 | %35 | -2640 TL |
+| Hepsi | 131 | %31 | %35 | -2922 TL |
 | Beraberlik | 12 | %17 | %23 | -520 TL |
-| Deplasman | 51 | %31 | %29 | -195 TL |
-| Ev sahibi | 34 | %32 | %32 | -787 TL |
+| Deplasman | 53 | %30 | %29 | -395 TL |
+| Ev sahibi | 35 | %34 | %33 | -769 TL |
 | KG Yok | 5 | %0 | %55 | -500 TL |
 | Üst 2.5 | 8 | %62 | %64 | -100 TL |
-| Alt 2.5 | 13 | %46 | %46 | -138 TL |
+| Alt 2.5 | 14 | %43 | %46 | -238 TL |
 | KG Var | 4 | %0 | %47 | -400 TL |
 
 ## 📉 Oran düşüşü uyarıları (tüm zamanlar)
@@ -385,10 +385,10 @@ Düşen oran o sonucun gerçekleşmesi demek; piyasa = uyarı anındaki adil iht
 
 | Uyarı | Sonuç | İsabet | Piyasa | Sanal kâr |
 |---|---|---|---|---|
-| Hepsi | 1517 | %33 | %34 | -20931 TL |
-| Deplasman | 588 | %28 | %28 | -9005 TL |
-| Alt 2.5 | 205 | %39 | %43 | -2835 TL |
-| Ev sahibi | 437 | %36 | %34 | -1474 TL |
+| Hepsi | 1521 | %33 | %34 | -21213 TL |
+| Deplasman | 590 | %28 | %28 | -9205 TL |
+| Alt 2.5 | 206 | %39 | %43 | -2935 TL |
+| Ev sahibi | 438 | %37 | %34 | -1456 TL |
 | Beraberlik | 132 | %14 | %20 | -4752 TL |
 | KG Var | 22 | %32 | %45 | -639 TL |
 | Üst 2.5 | 70 | %54 | %57 | -805 TL |
@@ -414,6 +414,6 @@ Bir deneme 2–3 hafta boyunca kârlı kalırsa gerçek sinyallere eklenmesi ön
 
 ## 🔍 Hatalı oran avı (sanal, başından beri)
 
-- 65 bahis: ✅ 31 tuttu • ❌ 34 yattı
-- 💰 Her birine 100 TL ile: +393 TL (100 TL'de +6.0 TL)
-- 🎯 Maç başlarken kalan avantaj: ortalama %+4.7 (65 bahiste ölçüldü)
+- 67 bahis: ✅ 33 tuttu • ❌ 34 yattı
+- 💰 Her birine 100 TL ile: +599 TL (100 TL'de +8.9 TL)
+- 🎯 Maç başlarken kalan avantaj: ortalama %+5.2 (67 bahiste ölçüldü)
