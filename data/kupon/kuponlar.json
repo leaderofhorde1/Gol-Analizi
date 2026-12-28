@@ -20757,7 +20757,9 @@
     "dep": "Halesowen Town",
     "lig": "England - Non League Premier - Southern Central",
     "etiket": "2.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "1-1",
+    "neden": "3 gol gerekiyordu, maçta 2 gol oldu (1-1)."
    },
    {
     "tur": "ust25",
@@ -20818,9 +20820,11 @@
     "neden": "3 gol gerekiyordu, maçta 2 gol oldu (2-0)."
    }
   ],
-  "sonuc": "bekliyor",
+  "sonuc": "ıska",
   "tg": 4023,
-  "yatti": true
+  "yatti": true,
+  "oran_gercek": 4.16,
+  "kar": -100
  },
  {
   "tarih": "2026-12-28",
