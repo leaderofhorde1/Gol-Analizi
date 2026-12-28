@@ -106,9 +106,9 @@ EV = model olasılığı × gerçek oran − 1. Negatif EV'li sinyal, model piya
 
 | Tür | Sonuç | İsabet | Piyasa | Fark | Sanal kâr | Durum |
 |---|---|---|---|---|---|---|
-| 🧊 Alt | 11 | %45 | %48 | -3 puan | -108 TL | ⏳ veri az (11/30) |
+| 🧊 Alt | 12 | %50 | %50 | +0 puan | -68 TL | ⏳ veri az (12/30) |
 | 🚩 Korner | 5 | %0 | %46 | -46 puan | -500 TL | ⏳ veri az (5/30) |
-| 🚩 İY korner | 27 | %48 | %48 | +0 puan | -122 TL | ⏳ veri az (27/30) |
+| 🚩 İY korner | 29 | %48 | %48 | +0 puan | -117 TL | ⏳ veri az (29/30) |
 | 🤝 KG | 1 | %100 | %62 | +38 puan | +50 TL | ⏳ veri az (1/30) |
 
 ### 📶 Güven seviyesine göre
@@ -340,12 +340,12 @@ EV = model olasılığı × gerçek oran − 1. Negatif EV'li sinyal, model piya
 | Tür | Sonuç | İsabet | Piyasa | Fark | Sanal kâr | Durum |
 |---|---|---|---|---|---|---|
 | 🚩 Korner | 106 | %42 | %52 | -10 puan ✱ | -2628 TL | ⛔ kapatılmalı |
-| 🧊 Alt | 141 | %50 | %48 | +1 puan | -220 TL | 🟡 piyasa kadar |
+| 🧊 Alt | 142 | %50 | %48 | +2 puan | -180 TL | 🟡 piyasa kadar |
 | 🤝 KG | 189 | %52 | %51 | +1 puan | -1096 TL | 🟡 piyasa kadar |
 | ⏱ İlk yarı | 6 | %67 | %49 | +18 puan | +100 TL | ⏳ veri az (6/30) |
 | 🟨 Kart | 41 | %59 | %50 | +9 puan | +422 TL | 🟢 umut verici |
 | ⚽ Üst (gol) | 107 | %55 | %56 | -1 puan | -1418 TL | 🟡 piyasa kadar |
-| 🚩 İY korner | 44 | %48 | %48 | -1 puan | -356 TL | 🟡 piyasa kadar |
+| 🚩 İY korner | 46 | %48 | %48 | -1 puan | -351 TL | 🟡 piyasa kadar |
 
 ### 📶 Güven seviyesine göre
 
@@ -408,7 +408,7 @@ Düşen oran o sonucun gerçekleşmesi demek; piyasa = uyarı anındaki adil iht
 **Maç öncesi oran hareketi**: piyasa sabahtan bizim yöne kaymış → 3/6 tuttu, -99 TL (%-16); ters yöne → 1/3 tuttu, -75 TL (%-25); belirgin hareket yok → 32/65 tuttu, -586 TL (%-9).
 **Claude taklidi**: Claude'un yanıt verdiği 18 gol adayında taklit model 10 kez aynı kararı verdi (%56).
 Claude yanıt vermediğinde taklidin onaylayacağı 8 aday → 4/8 tuttu, -138 TL (%-17).
-**İlk yarı korner (deneme)**: 157 aday, 78 tuttu (piyasa ~78.5 bekliyordu), 100 TL ile -1195 TL.
+**İlk yarı korner (deneme)**: 159 aday, 79 tuttu (piyasa ~79.4 bekliyordu), 100 TL ile -1190 TL.
 
 Bir deneme 2–3 hafta boyunca kârlı kalırsa gerçek sinyallere eklenmesi önerilir.
 
