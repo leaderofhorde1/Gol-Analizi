@@ -1532,3 +1532,5 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-12-27,1666671,19:30,Senegal - Ligue 1,Ouakam - La Linguère,1x2:ev,Ev sahibi,2.25,1.95,0.133,0.4,0.46,isabet,1-0,95
 2026-12-27,1648308,20:30,Albania - Super Cup,Egnatia Rrogozhinë - Dinamo Tirana,1x2:dep,Deplasman,4.0,3.3,0.175,0.224,0.273,isabet,2-3,230
 2026-12-28,1650671,13:45,Hong-Kong - Premier League U22,Shatin U22 - Eastern AA U22,1x2:dep,Deplasman,3.2,2.7,0.156,0.28,0.335,bekliyor,,
+2026-12-28,1604109,15:30,Saudi-Arabia - Division 1,Al Taee - Al Jeel,ou:alt,Alt 2.5,2.05,1.8,0.122,0.461,0.526,bekliyor,,
+2026-12-28,1650673,15:45,Hong-Kong - Premier League U22,North District U22 - Tai Po U22,1x2:ev,Ev sahibi,1.45,1.18,0.186,0.614,0.776,bekliyor,,

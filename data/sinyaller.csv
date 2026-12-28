@@ -2727,3 +2727,4 @@ tarih,fixture_id,lig,mac,dakika,skor,taraf,baski,baski_rakip,guven,ai_onay,ai_yo
 2026-12-27,1557529,England - Premier League,Crystal Palace - Arsenal,86,1-1,,9,,çok yüksek,,,evet,isabet,10,0.583,0.392,korner,,,2.38,138,4012,evet,9.5,12/20,,,,,,2.375,0.384,,,,Güçlü,2.0,3790,kapandi,9001,30,,,48,0.197,,0.002,
 2026-12-28,1593729,Australia - A-League,Sydney - Macarthur,17,0-0,,3,,çok yüksek,,,gölge,isabet,8,0.712,0.461,iy_korner,,,2.05,105,,,6.5,,,,,,,2.05,0.459,,,,,,,,,,,,16,-0.024,,,
 2026-12-28,1622903,Indonesia - Liga 1,Arema FC - Persita,33,0-0,,3,,orta,,,gölge,ıska,3,0.602,0.474,iy_korner,,,2.0,-100,,,4.5,,,,,,,2.0,0.204,,,,,,,,,,,,1,-1.0,,,
+2026-12-28,1593729,Australia - A-League,Sydney - Macarthur,85,1-1,,,,düşük,,değer filtresi: fark 0.061 < 0.09,gölge,isabet,,0.724,0.663,alt,,,1.4,40,,,2.5,12/18,,+10%,,,,1.4,0.013,,,,,,,,,,,,16,-0.024,,-0.013,
