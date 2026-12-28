@@ -358,11 +358,11 @@ EV = model olasılığı × gerçek oran − 1. Negatif EV'li sinyal, model piya
 
 ## 🧪 Deneme kuponları (son 7 gün)
 
-Kupon: 9/21 tuttu (piyasanın beklediği ~6.1), kupon başına 100 TL ile sanal kâr: +385 TL. Tek tek maçlar: 41/57 (piyasa beklentisi ~36.3).
+Kupon: 9/23 tuttu (piyasanın beklediği ~6.5), kupon başına 100 TL ile sanal kâr: +185 TL. Tek tek maçlar: 44/63 (piyasa beklentisi ~39.9).
 
 ## 🧪 Deneme kuponları (tüm zamanlar)
 
-Kupon: 78/208 tuttu (piyasanın beklediği ~54.7), kupon başına 100 TL ile sanal kâr: +3251 TL. Tek tek maçlar: 398/580 (piyasa beklentisi ~361.0).
+Kupon: 78/210 tuttu (piyasanın beklediği ~55.1), kupon başına 100 TL ile sanal kâr: +3051 TL. Tek tek maçlar: 401/586 (piyasa beklentisi ~364.6).
 
 ## 📉 Oran düşüşü uyarıları (son 7 gün)
 
@@ -370,12 +370,12 @@ Düşen oran o sonucun gerçekleşmesi demek; piyasa = uyarı anındaki adil iht
 
 | Uyarı | Sonuç | İsabet | Piyasa | Sanal kâr |
 |---|---|---|---|---|
-| Hepsi | 131 | %31 | %35 | -2922 TL |
+| Hepsi | 135 | %32 | %35 | -2535 TL |
 | Beraberlik | 12 | %17 | %23 | -520 TL |
-| Deplasman | 53 | %30 | %29 | -395 TL |
-| Ev sahibi | 35 | %34 | %33 | -769 TL |
+| Deplasman | 55 | %31 | %29 | +30 TL |
+| Ev sahibi | 36 | %33 | %34 | -869 TL |
 | KG Yok | 5 | %0 | %55 | -500 TL |
-| Üst 2.5 | 8 | %62 | %64 | -100 TL |
+| Üst 2.5 | 9 | %67 | %63 | -38 TL |
 | Alt 2.5 | 14 | %43 | %46 | -238 TL |
 | KG Var | 4 | %0 | %47 | -400 TL |
 
@@ -385,13 +385,13 @@ Düşen oran o sonucun gerçekleşmesi demek; piyasa = uyarı anındaki adil iht
 
 | Uyarı | Sonuç | İsabet | Piyasa | Sanal kâr |
 |---|---|---|---|---|
-| Hepsi | 1521 | %33 | %34 | -21213 TL |
-| Deplasman | 590 | %28 | %28 | -9205 TL |
+| Hepsi | 1525 | %33 | %34 | -20826 TL |
+| Deplasman | 592 | %28 | %28 | -8780 TL |
 | Alt 2.5 | 206 | %39 | %43 | -2935 TL |
-| Ev sahibi | 438 | %37 | %34 | -1456 TL |
+| Ev sahibi | 439 | %36 | %34 | -1556 TL |
 | Beraberlik | 132 | %14 | %20 | -4752 TL |
 | KG Var | 22 | %32 | %45 | -639 TL |
-| Üst 2.5 | 70 | %54 | %57 | -805 TL |
+| Üst 2.5 | 71 | %55 | %57 | -743 TL |
 | KG Yok | 63 | %40 | %49 | -1421 TL |
 
 ## 🗓 Haftalık karar önerisi (gönderilen sinyaller, 100 TL sabit)
@@ -414,6 +414,6 @@ Bir deneme 2–3 hafta boyunca kârlı kalırsa gerçek sinyallere eklenmesi ön
 
 ## 🔍 Hatalı oran avı (sanal, başından beri)
 
-- 67 bahis: ✅ 33 tuttu • ❌ 34 yattı
-- 💰 Her birine 100 TL ile: +599 TL (100 TL'de +8.9 TL)
-- 🎯 Maç başlarken kalan avantaj: ortalama %+5.2 (67 bahiste ölçüldü)
+- 73 bahis: ✅ 35 tuttu • ❌ 38 yattı
+- 💰 Her birine 100 TL ile: +389 TL (100 TL'de +5.3 TL)
+- 🎯 Maç başlarken kalan avantaj: ortalama %+5.1 (72 bahiste ölçüldü)
