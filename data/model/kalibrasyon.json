@@ -1,5 +1,5 @@
 {
- "olusturma": "2026-12-27T08:27+03:00",
+ "olusturma": "2026-12-28T08:55+03:00",
  "gol": {
   "orneklem": 436,
   "kullan": true,
@@ -13,24 +13,24 @@
   ]
  },
  "alt": {
-  "orneklem": 229,
+  "orneklem": 230,
   "kullan": false,
   "not": "en az 300 sonuç gerekli"
  },
  "korner": {
-  "orneklem": 380,
+  "orneklem": 382,
   "kullan": true,
-  "logloss_kalibre": 0.7003,
-  "logloss_ham": 0.7088,
-  "logloss_piyasa": 0.6794,
+  "logloss_kalibre": 0.698,
+  "logloss_ham": 0.7081,
+  "logloss_piyasa": 0.6817,
   "agirliklar": [
-   -0.1095,
-   0.2763,
-   0.4136
+   -0.1168,
+   0.2664,
+   0.4287
   ]
  },
  "kart": {
-  "orneklem": 197,
+  "orneklem": 201,
   "kullan": false,
   "not": "en az 300 sonuç gerekli"
  },
