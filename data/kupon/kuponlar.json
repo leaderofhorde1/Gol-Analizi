@@ -20618,11 +20618,14 @@
     "dep": "AS Kayes",
     "lig": "Mali - Première Division",
     "etiket": "2.5 Alt",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "0-1"
    }
   ],
-  "sonuc": "bekliyor",
-  "tg": 4021
+  "sonuc": "isabet",
+  "tg": 4021,
+  "oran_gercek": 3.84,
+  "kar": 284
  },
  {
   "tarih": "2026-12-28",
