@@ -20920,12 +20920,16 @@
     "dep": "SC Braga",
     "lig": "Portugal - Primeira Liga",
     "etiket": "Korner 8.0 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "0-2, 7 korner",
+    "neden": "En az 8 korner gerekiyordu, 7 korner oldu (Maritimo 4, SC Braga 3)."
    }
   ],
-  "sonuc": "bekliyor",
+  "sonuc": "ıska",
   "tg": 4024,
-  "yatti": true
+  "yatti": true,
+  "oran_gercek": 5.03,
+  "kar": -100
  },
  {
   "tarih": "2026-12-28",
