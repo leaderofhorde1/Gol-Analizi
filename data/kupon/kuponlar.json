@@ -20591,7 +20591,8 @@
     "dep": "Kwara United",
     "lig": "Nigeria - NPFL",
     "etiket": "2.5 Alt",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "0-1"
    },
    {
     "tur": "alt25",
@@ -20656,7 +20657,8 @@
     "dep": "Kidderminster Harriers",
     "lig": "England - National League",
     "etiket": "1.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "2-6"
    },
    {
     "tur": "kg",
@@ -20682,7 +20684,9 @@
     "dep": "Walton & Hersham",
     "lig": "England - National League - South",
     "etiket": "KG Var",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "0-2",
+    "neden": "Maidenhead gol atamadı (0-2)."
    },
    {
     "tur": "kg",
@@ -20708,11 +20712,14 @@
     "dep": "Gateshead",
     "lig": "England - National League",
     "etiket": "KG Var",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "2-1"
    }
   ],
-  "sonuc": "bekliyor",
-  "tg": 4022
+  "sonuc": "ıska",
+  "tg": 4022,
+  "oran_gercek": 3.3,
+  "kar": -100
  },
  {
   "tarih": "2026-12-28",
@@ -20776,7 +20783,8 @@
     "dep": "Boreham Wood",
     "lig": "England - National League",
     "etiket": "2.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "0-3"
    },
    {
     "tur": "ust25",
@@ -20805,11 +20813,14 @@
     "dep": "Farnborough",
     "lig": "England - National League - South",
     "etiket": "2.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "2-0",
+    "neden": "3 gol gerekiyordu, maçta 2 gol oldu (2-0)."
    }
   ],
   "sonuc": "bekliyor",
-  "tg": 4023
+  "tg": 4023,
+  "yatti": true
  },
  {
   "tarih": "2026-12-28",
@@ -20844,7 +20855,9 @@
     "dep": "Chelmsford City",
     "lig": "England - National League - South",
     "etiket": "KG Var",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "3-0",
+    "neden": "Chelmsford City gol atamadı (3-0)."
    },
    {
     "tur": "kg",
@@ -20873,7 +20886,8 @@
     "dep": "Hartlepool",
     "lig": "England - National League",
     "etiket": "KG Var",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "1-2"
    },
    {
     "tur": "korner",
@@ -20903,7 +20917,8 @@
    }
   ],
   "sonuc": "bekliyor",
-  "tg": 4024
+  "tg": 4024,
+  "yatti": true
  },
  {
   "tarih": "2026-12-28",
