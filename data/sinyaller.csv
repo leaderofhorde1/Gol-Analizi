@@ -2738,4 +2738,4 @@ tarih,fixture_id,lig,mac,dakika,skor,taraf,baski,baski_rakip,guven,ai_onay,ai_yo
 2026-12-29,1612321,Egypt - Premier League,Future FC - AL Masry,14,0-0,,1,,çok yüksek,,,gölge,ıska,3,0.798,0.539,iy_korner,,,1.75,-100,,,3.5,,,,,,,1.75,0.396,,,,,,,,,,,,12,-0.01,,,
 2026-12-29,1612323,Egypt - Premier League,Masr - Smouha SC,14,0-0,,3,,çok yüksek,,,gölge,isabet,6,0.789,0.553,iy_korner,,,1.7,70,,,5.5,,,,,,,1.7,0.341,,,,,,,,,,,,12,-0.01,,,
 2026-12-29,1563370,England - Championship,Wrexham - Blackburn,30,0-0,,1,,orta,,,evet,bekliyor,,0.572,0.442,kart,0.03823,0.05266,,,4065,,3.5,10/20,lehte,,,,,2.1,0.202,0.05266,0.05399,0.0558,Güçlü,2.0,2000,acik,,20,,,84,-0.042,,,
-2026-12-29,1555589,Israel - Ligat Ha'al,Ironi Kiryat Shmona - Hapoel Katamon,82,0-0,,,,düşük,,değer filtresi: fark 0.071 < 0.09,gölge,bekliyor,,0.716,0.645,alt,,,,,,,0.5,15/19,,+13%,,,,1.444,0.034,,,,,,,,,,,,19,-0.215,evet,-0.013,
+2026-12-29,1555589,Israel - Ligat Ha'al,Ironi Kiryat Shmona - Hapoel Katamon,82,0-0,,,,düşük,,değer filtresi: fark 0.071 < 0.09,gölge,ıska,90,0.716,0.645,alt,,,1.44,-100,,,0.5,15/19,,+13%,,,,1.444,0.034,,,,,,,,,,,,19,-0.215,evet,-0.013,
