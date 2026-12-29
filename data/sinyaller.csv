@@ -2736,5 +2736,5 @@ tarih,fixture_id,lig,mac,dakika,skor,taraf,baski,baski_rakip,guven,ai_onay,ai_yo
 2026-12-29,1555586,Israel - Ligat Ha'al,Hapoel Petah Tikva - Maccabi Haifa,14,1-0,,0,,yüksek,,,gölge,isabet,4,0.622,0.467,iy_korner,,,2.02,102,,,3.5,,,,,,,2.025,0.259,,,,,,,,,,,,19,-0.215,evet,,
 2026-12-29,1555588,Israel - Ligat Ha'al,Ironi Tiberias - Maccabi Petah Tikva,34,0-0,,5,,çok yüksek,,,gölge,ıska,6,0.75,0.447,iy_korner,,,2.1,-100,,,6.5,,,,,,,2.1,0.575,,,,,,,,,,,,19,-0.215,evet,,
 2026-12-29,1612321,Egypt - Premier League,Future FC - AL Masry,14,0-0,,1,,çok yüksek,,,gölge,bekliyor,,0.798,0.539,iy_korner,,,,,,,3.5,,,,,,,1.75,0.396,,,,,,,,,,,,12,-0.01,,,
-2026-12-29,1612323,Egypt - Premier League,Masr - Smouha SC,14,0-0,,3,,çok yüksek,,,gölge,bekliyor,,0.789,0.553,iy_korner,,,,,,,5.5,,,,,,,1.7,0.341,,,,,,,,,,,,12,-0.01,,,
-2026-12-29,1563370,England - Championship,Wrexham - Blackburn,30,0-0,,1,,orta,,,evet,bekliyor,,0.572,0.442,kart,0.03823,,,,4065,,3.5,10/20,,,,,,2.1,0.202,,,,Güçlü,2.0,2000,acik,,20,,,84,-0.042,,,
+2026-12-29,1612323,Egypt - Premier League,Masr - Smouha SC,14,0-0,,3,,çok yüksek,,,gölge,isabet,6,0.789,0.553,iy_korner,,,1.7,70,,,5.5,,,,,,,1.7,0.341,,,,,,,,,,,,12,-0.01,,,
+2026-12-29,1563370,England - Championship,Wrexham - Blackburn,30,0-0,,1,,orta,,,evet,bekliyor,,0.572,0.442,kart,0.03823,0.05266,,,4065,,3.5,10/20,lehte,,,,,2.1,0.202,0.05266,0.05399,0.0558,Güçlü,2.0,2000,acik,,20,,,84,-0.042,,,
