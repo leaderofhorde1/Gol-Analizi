@@ -21036,11 +21036,15 @@
     "dep": "JS Saoura",
     "lig": "Algeria - Ligue 1",
     "etiket": "2.5 Alt",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "3-3",
+    "neden": "En fazla 2 gol olmalıydı, maçta 6 gol oldu (3-3). Gol dakikaları: 42' JS Saoura, 62' MC Alger, 67' MC Alger, 74' JS Saoura, 84' JS Saoura, 89' MC Alger. Bahsi kaybettiren 3. gol 67. dakikada geldi."
    }
   ],
-  "sonuc": "bekliyor",
-  "tg": 4048
+  "sonuc": "ıska",
+  "tg": 4048,
+  "oran_gercek": 2.55,
+  "kar": -100
  },
  {
   "tarih": "2026-12-29",
