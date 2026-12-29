@@ -2781,3 +2781,4 @@ tarih,fixture_id,lig,mac,dakika,skor,taraf,baski,baski_rakip,guven,ai_onay,ai_yo
 2026-12-29,1564491,England - League One,Cambridge United - Doncaster,86,1-0,,7,,çok yüksek,,,evet,isabet,8,0.583,0.355,korner,,,2.62,162,4097,evet,7.5,17/19,,,,,,2.625,0.529,,,,Güçlü,2.0,2760,kapandi,7245,30,,,45,-0.031,,0.0,
 2026-12-29,1563359,England - Championship,Birmingham - Cardiff,75,2-4,,Cardiff,,düşük,,,evet,isabet,90,0.593,0.522,baski,0.04346,0.04951,1.82,82,4101,uyarı,90,5/10,lehte,-0%,,,,,,0.04676,0.06361,0.08332,,,,,,,,,85,-0.029,,,
 2026-12-29,1563366,England - Championship,Southampton - West Ham,65,0-1,,West Ham,,orta,,,evet,ıska,,0.537,0.389,baski,0.03282,0.03621,2.44,-100,4102,uyarı,80,7/10,lehte,+10%,,,,,,0.03441,0.03648,0.03975,,,,,,,,,85,-0.029,,,
+2026-12-29,1575581,Portugal - Primeira Liga,Benfica - Sporting CP,84,2-1,,7,,düşük,,değer filtresi: fark 0.088 < 0.09,gölge,bekliyor,,0.443,0.355,korner,,,,,,,8.5,12/19,,,,,,2.625,0.162,,,,,,,,,,,,11,0.012,,0.0,
