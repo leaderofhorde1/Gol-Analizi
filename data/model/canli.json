@@ -1,102 +1,102 @@
 {
- "olusturma": "2026-12-28T08:55+03:00",
+ "olusturma": "2026-12-29T09:54+03:00",
  "gol": {
-  "orneklem": 96229,
+  "orneklem": 96775,
   "kullan": true,
-  "logloss_piyasa_durum": 0.56107,
+  "logloss_piyasa_durum": 0.56057,
   "brier": {
-   "piyasa": 0.18817,
-   "piyasa_durum": 0.1873,
-   "tam": 0.18625
+   "piyasa": 0.18795,
+   "piyasa_durum": 0.18709,
+   "tam": 0.18602
   },
-  "test": 28869,
+  "test": 29033,
   "oran": 0.255,
-  "logloss_piyasa": 0.56338,
-  "logloss_eski_model": 0.58837,
-  "logloss_yeni_model": 0.55789,
+  "logloss_piyasa": 0.56287,
+  "logloss_eski_model": 0.58797,
+  "logloss_yeni_model": 0.55733,
   "agirliklar": [
-   0.8837,
-   1.2244,
-   0.8568,
-   -0.2469,
-   0.0013,
-   -0.2932,
-   0.187,
-   0.0492,
-   -0.0902
+   0.8893,
+   1.2293,
+   0.8599,
+   -0.2537,
+   0.0072,
+   -0.2938,
+   0.1889,
+   0.0517,
+   -0.0913
   ],
   "sinyal_sim": {
-   "adet": 983,
-   "isabet": 0.289,
+   "adet": 978,
+   "isabet": 0.287,
    "piyasa_ort": 0.206
   }
  },
  "korner": {
-  "orneklem": 34985,
+  "orneklem": 35196,
   "kullan": false,
-  "logloss_piyasa_durum": 0.51608,
+  "logloss_piyasa_durum": 0.51044,
   "brier": {
-   "piyasa": 0.24673,
-   "piyasa_durum": 0.16959,
-   "tam": 0.16246
+   "piyasa": 0.24665,
+   "piyasa_durum": 0.16714,
+   "tam": 0.16016
   },
-  "test": 10496,
-  "oran": 0.22,
-  "logloss_piyasa": 0.76878,
-  "logloss_eski_model": 0.50118,
-  "logloss_yeni_model": 0.48827,
+  "test": 10555,
+  "oran": 0.216,
+  "logloss_piyasa": 0.77003,
+  "logloss_eski_model": 0.49585,
+  "logloss_yeni_model": 0.48264,
   "agirliklar": [
-   -1.2699,
-   0.4933,
-   0.6293,
-   0.7917,
-   -0.0483,
-   0.403,
-   0.1338,
-   0.0271,
-   0.1886,
-   -0.3462,
-   -0.8375
+   -1.2733,
+   0.4896,
+   0.6245,
+   0.7777,
+   -0.0422,
+   0.4011,
+   0.1313,
+   0.023,
+   0.1827,
+   -0.3402,
+   -0.8176
   ],
   "sinyal_sim": {
-   "adet": 1341,
-   "isabet": 0.254,
-   "piyasa_ort": 0.288
+   "adet": 1361,
+   "isabet": 0.251,
+   "piyasa_ort": 0.289
   },
   "not": "sinyal anlarında piyasayı geçmiyor",
   "ek": true,
-  "tempo_orneklem": 133675
+  "tempo_orneklem": 135161
  },
  "kart": {
-  "orneklem": 10047,
+  "orneklem": 10063,
   "kullan": true,
-  "logloss_piyasa_durum": 0.62264,
+  "logloss_piyasa_durum": 0.6228,
   "brier": {
-   "piyasa": 0.23514,
-   "piyasa_durum": 0.21636,
-   "tam": 0.21569
+   "piyasa": 0.23517,
+   "piyasa_durum": 0.21643,
+   "tam": 0.21575
   },
-  "test": 3010,
-  "oran": 0.356,
-  "logloss_piyasa": 0.66991,
-  "logloss_eski_model": 0.63229,
-  "logloss_yeni_model": 0.62097,
+  "test": 3019,
+  "oran": 0.357,
+  "logloss_piyasa": 0.66995,
+  "logloss_eski_model": 0.63258,
+  "logloss_yeni_model": 0.62111,
   "agirliklar": [
-   -1.0472,
-   0.6556,
-   0.1117,
-   0.0069,
-   0.0118,
-   0.8088,
-   -0.0063,
-   0.0264,
-   -0.6789,
-   0.1003
+   -1.0527,
+   0.6552,
+   0.1109,
+   0.0114,
+   0.0068,
+   0.8139,
+   -0.006,
+   0.0261,
+   -0.6793,
+   0.1018
   ],
   "sinyal_sim": {
-   "adet": 6,
-   "isabet": 0.167,
-   "piyasa_ort": 0.247
+   "adet": 7,
+   "isabet": 0.143,
+   "piyasa_ort": 0.253
   }
  }
 }
