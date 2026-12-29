@@ -20939,5 +20939,296 @@
   "bacaklar": [],
   "sonuc": "yok",
   "tg": null
+ },
+ {
+  "tarih": "2026-12-29",
+  "id": "2026-12-29-alt",
+  "parti": 10,
+  "tur": "alt",
+  "baslik": "🧊 Alt kuponu",
+  "oran": 2.55,
+  "p_piyasa": 0.322,
+  "bacaklar": [
+   {
+    "tur": "alt35",
+    "oran": 1.3,
+    "p": 0.7234042553191489,
+    "cizgi": 3.5,
+    "form_ev": [
+     10,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.9,
+    "h2h": [
+     3,
+     4
+    ],
+    "sira_puan": 0.3936,
+    "fixture_id": "1667371",
+    "saat": "16:15",
+    "ts": 1798550100,
+    "mac": "Al Nasr - Smail",
+    "ev": "Al Nasr",
+    "dep": "Smail",
+    "lig": "Oman - Professional League",
+    "etiket": "3.5 Alt",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "alt35",
+    "oran": 1.28,
+    "p": 0.7322175732217574,
+    "cizgi": 3.5,
+    "form_ev": [
+     9,
+     10
+    ],
+    "form_dep": [
+     9,
+     10
+    ],
+    "oran_form": 0.9,
+    "h2h": [
+     2,
+     4
+    ],
+    "sira_puan": 0.3874,
+    "fixture_id": "1555589",
+    "saat": "20:30",
+    "ts": 1798565400,
+    "mac": "Ironi Kiryat Shmona - Hapoel Katamon",
+    "ev": "Ironi Kiryat Shmona",
+    "dep": "Hapoel Katamon",
+    "lig": "Israel - Ligat Ha'al",
+    "etiket": "3.5 Alt",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "alt25",
+    "oran": 1.53,
+    "p": 0.6086956521739131,
+    "cizgi": 2.5,
+    "form_ev": [
+     10,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.9,
+    "h2h": [
+     1,
+     2
+    ],
+    "sira_puan": 0.4739,
+    "fixture_id": "1611471",
+    "saat": "22:00",
+    "ts": 1798570800,
+    "mac": "MC Alger - JS Saoura",
+    "ev": "MC Alger",
+    "dep": "JS Saoura",
+    "lig": "Algeria - Ligue 1",
+    "etiket": "2.5 Alt",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": 4045
+ },
+ {
+  "tarih": "2026-12-29",
+  "id": "2026-12-29-gol",
+  "parti": 10,
+  "tur": "gol",
+  "baslik": "🎯 Gol kuponu",
+  "oran": 2.61,
+  "p_piyasa": 0.313,
+  "bacaklar": [
+   {
+    "tur": "ust15",
+    "oran": 1.33,
+    "p": 0.7096069868995633,
+    "cizgi": 1.5,
+    "form_ev": [
+     10,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.9,
+    "h2h": [
+     0,
+     1
+    ],
+    "sira_puan": 0.4033,
+    "fixture_id": "1563942",
+    "saat": "22:45",
+    "ts": 1798573500,
+    "mac": "Port Vale - Bristol Rovers",
+    "ev": "Port Vale",
+    "dep": "Bristol Rovers",
+    "lig": "England - League Two",
+    "etiket": "1.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "kg",
+    "oran": 1.57,
+    "p": 0.5890052356020942,
+    "cizgi": null,
+    "form_ev": [
+     8,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.8,
+    "h2h": null,
+    "sira_puan": 0.3877,
+    "fixture_id": "1563943",
+    "saat": "22:45",
+    "ts": 1798573500,
+    "mac": "Rochdale - Salford City",
+    "ev": "Rochdale",
+    "dep": "Salford City",
+    "lig": "England - League Two",
+    "etiket": "KG Var",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust15",
+    "oran": 1.25,
+    "p": 0.75,
+    "cizgi": 1.5,
+    "form_ev": [
+     10,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.9,
+    "h2h": [
+     1,
+     1
+    ],
+    "sira_puan": 0.375,
+    "fixture_id": "1563935",
+    "saat": "22:45",
+    "ts": 1798573500,
+    "mac": "Accrington ST - Rotherham",
+    "ev": "Accrington ST",
+    "dep": "Rotherham",
+    "lig": "England - League Two",
+    "etiket": "1.5 Üst",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": null
+ },
+ {
+  "tarih": "2026-12-29",
+  "id": "2026-12-29-karisik",
+  "parti": 10,
+  "tur": "karisik",
+  "baslik": "🎲 Karışık kupon",
+  "oran": 3.27,
+  "p_piyasa": 0.251,
+  "bacaklar": [
+   {
+    "tur": "kg",
+    "oran": 1.53,
+    "p": 0.6086956521739131,
+    "cizgi": null,
+    "form_ev": [
+     7,
+     10
+    ],
+    "form_dep": [
+     9,
+     10
+    ],
+    "oran_form": 0.8,
+    "h2h": null,
+    "sira_puan": 0.3739,
+    "fixture_id": "1643050",
+    "saat": "15:55",
+    "ts": 1798548900,
+    "mac": "Dubai United - Khorfakkan",
+    "ev": "Dubai United",
+    "dep": "Khorfakkan",
+    "lig": "United-Arab-Emirates - Pro League",
+    "etiket": "KG Var",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "alt25",
+    "oran": 1.57,
+    "p": 0.5994897959183673,
+    "cizgi": 2.5,
+    "form_ev": [
+     8,
+     10
+    ],
+    "form_dep": [
+     7,
+     10
+    ],
+    "oran_form": 0.75,
+    "h2h": null,
+    "sira_puan": 0.3304,
+    "fixture_id": "1612326",
+    "saat": "18:00",
+    "ts": 1798556400,
+    "mac": "Wadi Degla - Asyut Petrol",
+    "ev": "Wadi Degla",
+    "dep": "Asyut Petrol",
+    "lig": "Egypt - Premier League",
+    "etiket": "2.5 Alt",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust15",
+    "oran": 1.36,
+    "p": 0.6880733944954128,
+    "cizgi": 1.5,
+    "form_ev": [
+     8,
+     10
+    ],
+    "form_dep": [
+     9,
+     10
+    ],
+    "oran_form": 0.85,
+    "h2h": [
+     6,
+     6
+    ],
+    "sira_puan": 0.3683,
+    "fixture_id": "1562162",
+    "saat": "22:45",
+    "ts": 1798573500,
+    "mac": "Linfield - Coleraine FC",
+    "ev": "Linfield",
+    "dep": "Coleraine FC",
+    "lig": "Northern-Ireland - Premiership",
+    "etiket": "1.5 Üst",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": null
  }
 ]
