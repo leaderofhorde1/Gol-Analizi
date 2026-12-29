@@ -21170,7 +21170,9 @@
     "dep": "Khorfakkan",
     "lig": "United-Arab-Emirates - Pro League",
     "etiket": "KG Var",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "0-1",
+    "neden": "Dubai United gol atamadı (0-1). Şutlar 16-4, isabetli 4-1, xG 1.5-0.6."
    },
    {
     "tur": "alt25",
@@ -21229,6 +21231,175 @@
    }
   ],
   "sonuc": "bekliyor",
-  "tg": 4050
+  "tg": 4050,
+  "yatti": true
+ },
+ {
+  "tarih": "2026-12-29",
+  "id": "2026-12-29-gol-18",
+  "parti": 18,
+  "tur": "gol",
+  "baslik": "🎯 Gol kuponu (akşam)",
+  "oran": 2.92,
+  "p_piyasa": 0.284,
+  "bacaklar": [
+   {
+    "tur": "kg",
+    "oran": 1.8,
+    "p": 0.5148247978436657,
+    "cizgi": null,
+    "form_ev": [
+     7,
+     10
+    ],
+    "form_dep": [
+     7,
+     10
+    ],
+    "oran_form": 0.7,
+    "h2h": null,
+    "sira_puan": 0.3396,
+    "fixture_id": "1576581",
+    "saat": "21:00",
+    "ts": 1798567200,
+    "mac": "Penafiel - Amarante",
+    "ev": "Penafiel",
+    "dep": "Amarante",
+    "lig": "Portugal - Segunda Liga",
+    "etiket": "KG Var",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust15",
+    "oran": 1.22,
+    "p": 0.7662835249042146,
+    "cizgi": 1.5,
+    "form_ev": [
+     10,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.9,
+    "h2h": [
+     2,
+     2
+    ],
+    "sira_puan": 0.3636,
+    "fixture_id": "1563937",
+    "saat": "22:45",
+    "ts": 1798573500,
+    "mac": "Crewe - Tranmere",
+    "ev": "Crewe",
+    "dep": "Tranmere",
+    "lig": "England - League Two",
+    "etiket": "1.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust15",
+    "oran": 1.33,
+    "p": 0.7188160676532769,
+    "cizgi": 1.5,
+    "form_ev": [
+     8,
+     10
+    ],
+    "form_dep": [
+     9,
+     10
+    ],
+    "oran_form": 0.85,
+    "h2h": [
+     3,
+     3
+    ],
+    "sira_puan": 0.3468,
+    "fixture_id": "1563362",
+    "saat": "22:45",
+    "ts": 1798573500,
+    "mac": "Derby - Sheffield Utd",
+    "ev": "Derby",
+    "dep": "Sheffield Utd",
+    "lig": "England - Championship",
+    "etiket": "1.5 Üst",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": 4060
+ },
+ {
+  "tarih": "2026-12-29",
+  "id": "2026-12-29-ust-18",
+  "parti": 18,
+  "tur": "ust",
+  "baslik": "⚽ Üst kuponu (akşam)",
+  "oran": 2.56,
+  "p_piyasa": 0.344,
+  "bacaklar": [
+   {
+    "tur": "ust25",
+    "oran": 1.67,
+    "p": 0.5628272251308901,
+    "cizgi": 2.5,
+    "form_ev": [
+     8,
+     10
+    ],
+    "form_dep": [
+     6,
+     10
+    ],
+    "oran_form": 0.7,
+    "h2h": [
+     2,
+     3
+    ],
+    "sira_puan": 0.306,
+    "fixture_id": "1562161",
+    "saat": "22:45",
+    "ts": 1798573500,
+    "mac": "Limavady United - Crusaders FC",
+    "ev": "Limavady United",
+    "dep": "Crusaders FC",
+    "lig": "Northern-Ireland - Premiership",
+    "etiket": "2.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust25",
+    "oran": 1.53,
+    "p": 0.6106870229007634,
+    "cizgi": 2.5,
+    "form_ev": [
+     9,
+     10
+    ],
+    "form_dep": [
+     6,
+     10
+    ],
+    "oran_form": 0.75,
+    "h2h": [
+     2,
+     3
+    ],
+    "sira_puan": 0.3225,
+    "fixture_id": "1564498",
+    "saat": "23:00",
+    "ts": 1798574400,
+    "mac": "Reading - Peterborough",
+    "ev": "Reading",
+    "dep": "Peterborough",
+    "lig": "England - League One",
+    "etiket": "2.5 Üst",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": 4061
  }
 ]
