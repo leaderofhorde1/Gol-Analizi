@@ -1550,7 +1550,7 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-12-29,1604113,18:25,Saudi-Arabia - Division 1,Al Wehda Club - Jeddah Club,1x2:dep,Deplasman,8.0,7.0,0.125,0.112,0.127,ıska,2-0,-100
 2026-12-29,1628094,18:00,Iraq - Iraqi League,Al Talaba - Mosul,1x2:dep,Deplasman,3.3,1.83,0.445,0.272,0.486,ıska,1-1,-100
 2026-12-29,1611474,19:45,Algeria - Ligue 1,Témouchent - USM Alger,1x2:ev,Ev sahibi,4.2,3.4,0.19,0.214,0.265,bekliyor,,
-2026-12-29,1649648,19:00,Jordan - League,Al Wihdat - Al Jazeera,ou:ust,Üst 2.5,2.3,1.73,0.248,0.41,0.546,bekliyor,,
+2026-12-29,1649648,19:00,Jordan - League,Al Wihdat - Al Jazeera,ou:ust,Üst 2.5,2.3,1.73,0.248,0.41,0.546,isabet,3-2,73
 2026-12-29,1563359,23:00,England - Championship,Birmingham - Cardiff,1x2:dep,Deplasman,3.9,3.3,0.154,0.241,0.284,bekliyor,,
 2026-12-29,1563363,22:45,England - Championship,Middlesbrough - Bolton,1x2:dep,Deplasman,7.5,6.5,0.133,0.125,0.144,bekliyor,,
 2026-12-29,1563937,22:45,England - League Two,Crewe - Tranmere,1x2:dep,Deplasman,2.7,2.3,0.148,0.345,0.406,bekliyor,,
