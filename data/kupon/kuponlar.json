@@ -21082,7 +21082,9 @@
     "dep": "Bristol Rovers",
     "lig": "England - League Two",
     "etiket": "1.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "1-0",
+    "neden": "2 gol gerekiyordu, maçta 1 gol oldu (1-0). Şutlar 9-5, isabetli 2-1, xG 0.4-0.2."
    },
    {
     "tur": "kg",
@@ -21108,7 +21110,9 @@
     "dep": "Salford City",
     "lig": "England - League Two",
     "etiket": "KG Var",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "0-0",
+    "neden": "İki takım da gol atamadı (0-0). Şutlar 6-17, isabetli 1-4, xG 0.5-2.1."
    },
    {
     "tur": "ust15",
@@ -21137,11 +21141,14 @@
     "dep": "Rotherham",
     "lig": "England - League Two",
     "etiket": "1.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "3-3"
    }
   ],
-  "sonuc": "bekliyor",
-  "tg": 4049
+  "sonuc": "ıska",
+  "tg": 4049,
+  "oran_gercek": 2.61,
+  "kar": -100
  },
  {
   "tarih": "2026-12-29",
@@ -21234,12 +21241,16 @@
     "dep": "Coleraine FC",
     "lig": "Northern-Ireland - Premiership",
     "etiket": "1.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "0-0",
+    "neden": "2 gol gerekiyordu, maçta 0 gol oldu (0-0). Şutlar 0-0, isabetli 0-0."
    }
   ],
-  "sonuc": "bekliyor",
+  "sonuc": "ıska",
   "tg": 4050,
-  "yatti": true
+  "yatti": true,
+  "oran_gercek": 3.27,
+  "kar": -100
  },
  {
   "tarih": "2026-12-29",
@@ -21304,7 +21315,9 @@
     "dep": "Tranmere",
     "lig": "England - League Two",
     "etiket": "1.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "1-0",
+    "neden": "2 gol gerekiyordu, maçta 1 gol oldu (1-0). Şutlar 13-15, isabetli 2-3, xG 1.6-0.9."
    },
    {
     "tur": "ust15",
@@ -21333,11 +21346,14 @@
     "dep": "Sheffield Utd",
     "lig": "England - Championship",
     "etiket": "1.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "2-2"
    }
   ],
-  "sonuc": "bekliyor",
-  "tg": 4060
+  "sonuc": "ıska",
+  "tg": 4060,
+  "oran_gercek": 2.92,
+  "kar": -100
  },
  {
   "tarih": "2026-12-29",
@@ -21375,7 +21391,9 @@
     "dep": "Crusaders FC",
     "lig": "Northern-Ireland - Premiership",
     "etiket": "2.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "0-2",
+    "neden": "3 gol gerekiyordu, maçta 2 gol oldu (0-2). Şutlar 0-0, isabetli 0-0."
    },
    {
     "tur": "ust25",
@@ -21408,6 +21426,7 @@
    }
   ],
   "sonuc": "bekliyor",
-  "tg": 4061
+  "tg": 4061,
+  "yatti": true
  }
 ]

@@ -1552,8 +1552,8 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-12-29,1611474,19:45,Algeria - Ligue 1,Témouchent - USM Alger,1x2:ev,Ev sahibi,4.2,3.4,0.19,0.214,0.265,isabet,2-0,240
 2026-12-29,1649648,19:00,Jordan - League,Al Wihdat - Al Jazeera,ou:ust,Üst 2.5,2.3,1.73,0.248,0.41,0.546,isabet,3-2,73
 2026-12-29,1563359,23:00,England - Championship,Birmingham - Cardiff,1x2:dep,Deplasman,3.9,3.3,0.154,0.241,0.284,bekliyor,,
-2026-12-29,1563363,22:45,England - Championship,Middlesbrough - Bolton,1x2:dep,Deplasman,7.5,6.5,0.133,0.125,0.144,bekliyor,,
-2026-12-29,1563937,22:45,England - League Two,Crewe - Tranmere,1x2:dep,Deplasman,2.7,2.3,0.148,0.345,0.406,bekliyor,,
-2026-12-29,1563946,22:45,England - League Two,York - Fleetwood Town,ou:ust,Üst 2.5,1.8,1.57,0.128,0.526,0.599,bekliyor,,
-2026-12-29,1564494,22:45,England - League One,Sheffield Wednesday - Mansfield Town,1x2:dep,Deplasman,3.2,2.8,0.125,0.291,0.331,bekliyor,,
-2026-12-29,1563368,22:45,England - Championship,Watford - Wolves,1x2:ev,Ev sahibi,5.5,4.75,0.136,0.171,0.198,bekliyor,,
+2026-12-29,1563363,22:45,England - Championship,Middlesbrough - Bolton,1x2:dep,Deplasman,7.5,6.5,0.133,0.125,0.144,ıska,3-2,-100
+2026-12-29,1563937,22:45,England - League Two,Crewe - Tranmere,1x2:dep,Deplasman,2.7,2.3,0.148,0.345,0.406,ıska,1-0,-100
+2026-12-29,1563946,22:45,England - League Two,York - Fleetwood Town,ou:ust,Üst 2.5,1.8,1.57,0.128,0.526,0.599,isabet,2-2,57
+2026-12-29,1564494,22:45,England - League One,Sheffield Wednesday - Mansfield Town,1x2:dep,Deplasman,3.2,2.8,0.125,0.291,0.331,ıska,5-0,-100
+2026-12-29,1563368,22:45,England - Championship,Watford - Wolves,1x2:ev,Ev sahibi,5.5,4.75,0.136,0.171,0.198,ıska,0-0,-100
