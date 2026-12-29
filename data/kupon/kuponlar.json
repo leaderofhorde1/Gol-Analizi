@@ -21422,11 +21422,14 @@
     "dep": "Peterborough",
     "lig": "England - League One",
     "etiket": "2.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "1-2"
    }
   ],
-  "sonuc": "bekliyor",
+  "sonuc": "ıska",
   "tg": 4061,
-  "yatti": true
+  "yatti": true,
+  "oran_gercek": 2.56,
+  "kar": -100
  }
 ]
