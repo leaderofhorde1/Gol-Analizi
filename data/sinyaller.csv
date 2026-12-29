@@ -2730,3 +2730,4 @@ tarih,fixture_id,lig,mac,dakika,skor,taraf,baski,baski_rakip,guven,ai_onay,ai_yo
 2026-12-28,1593729,Australia - A-League,Sydney - Macarthur,85,1-1,,,,düşük,,değer filtresi: fark 0.061 < 0.09,gölge,isabet,,0.724,0.663,alt,,,1.4,40,,,2.5,12/18,,+10%,,,,1.4,0.013,,,,,,,,,,,,16,-0.024,,-0.013,
 2026-12-28,1575586,Portugal - Primeira Liga,Maritimo - SC Braga,28,0-0,,3,,çok yüksek,,,gölge,bilinmiyor,,0.734,0.546,iy_korner,,,,,,,4.5,,,,,,,1.725,0.267,,,,,,,,,,,,10,0.113,,,
 2026-12-28,1575586,Portugal - Primeira Liga,Maritimo - SC Braga,57,0-1,,6,,düşük,,,evet,ıska,7,0.65,0.537,korner,0.07637,olay,1.73,-100,4038,evet,8.5,12/15,olay,,,,,1.727,0.122,olay,olay,olay,Güçlü,1.5,1000,kapandi,0,10,,,10,0.113,,0.036,
+2026-12-29,1593730,Australia - A-League,Melbourne Victory - Wellington Phoenix,34,0-2,,Melbourne Victory,,düşük,,,evet,bekliyor,,0.449,0.341,baski,0.03207,0.03356,,,4051,,45,4/10,lehte,+4%,,,,,,0.03318,0.03692,,,,,,,,,,17,0.001,,,
