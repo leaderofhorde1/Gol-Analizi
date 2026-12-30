@@ -21431,5 +21431,276 @@
   "yatti": true,
   "oran_gercek": 2.56,
   "kar": -100
+ },
+ {
+  "tarih": "2026-12-30",
+  "id": "2026-12-30-alt",
+  "parti": 10,
+  "tur": "alt",
+  "baslik": "🧊 Alt kuponu",
+  "oran": 3.85,
+  "p_piyasa": 0.214,
+  "bacaklar": [
+   {
+    "tur": "alt35",
+    "oran": 1.44,
+    "p": 0.645320197044335,
+    "cizgi": 3.5,
+    "form_ev": [
+     9,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.85,
+    "h2h": [
+     2,
+     4
+    ],
+    "sira_puan": 0.3983,
+    "fixture_id": "1643053",
+    "saat": "18:45",
+    "ts": 1798645500,
+    "mac": "Al-Jazira - Baniyas SC",
+    "ev": "Al-Jazira",
+    "dep": "Baniyas SC",
+    "lig": "United-Arab-Emirates - Pro League",
+    "etiket": "3.5 Alt",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "alt25",
+    "oran": 1.65,
+    "p": 0.5714285714285715,
+    "cizgi": 2.5,
+    "form_ev": [
+     8,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.8,
+    "h2h": [
+     2,
+     2
+    ],
+    "sira_puan": 0.4,
+    "fixture_id": "1628098",
+    "saat": "19:00",
+    "ts": 1798646400,
+    "mac": "Newroz - Erbil",
+    "ev": "Newroz",
+    "dep": "Erbil",
+    "lig": "Iraq - Iraqi League",
+    "etiket": "2.5 Alt",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "alt25",
+    "oran": 1.62,
+    "p": 0.5813953488372093,
+    "cizgi": 2.5,
+    "form_ev": [
+     7,
+     10
+    ],
+    "form_dep": [
+     9,
+     10
+    ],
+    "oran_form": 0.8,
+    "h2h": [
+     1,
+     2
+    ],
+    "sira_puan": 0.393,
+    "fixture_id": "1657492",
+    "saat": "23:00",
+    "ts": 1798660800,
+    "mac": "Renaissance Berkane - FUS Rabat",
+    "ev": "Renaissance Berkane",
+    "dep": "FUS Rabat",
+    "lig": "Morocco - Botola Pro",
+    "etiket": "2.5 Alt",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": 4116
+ },
+ {
+  "tarih": "2026-12-30",
+  "id": "2026-12-30-gol",
+  "parti": 10,
+  "tur": "gol",
+  "baslik": "🎯 Gol kuponu",
+  "oran": 2.43,
+  "p_piyasa": 0.344,
+  "bacaklar": [
+   {
+    "tur": "ust15",
+    "oran": 1.2,
+    "p": 0.783001808318264,
+    "cizgi": 1.5,
+    "form_ev": [
+     9,
+     10
+    ],
+    "form_dep": [
+     10,
+     10
+    ],
+    "oran_form": 0.95,
+    "h2h": [
+     2,
+     3
+    ],
+    "sira_puan": 0.4019,
+    "fixture_id": "1643051",
+    "saat": "15:55",
+    "ts": 1798635300,
+    "mac": "Shabab Al Ahli Dubai - Al-Ittihad Kalba",
+    "ev": "Shabab Al Ahli Dubai",
+    "dep": "Al-Ittihad Kalba",
+    "lig": "United-Arab-Emirates - Pro League",
+    "etiket": "1.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust15",
+    "oran": 1.25,
+    "p": 0.7619047619047619,
+    "cizgi": 1.5,
+    "form_ev": [
+     9,
+     10
+    ],
+    "form_dep": [
+     9,
+     10
+    ],
+    "oran_form": 0.9,
+    "h2h": [
+     1,
+     2
+    ],
+    "sira_puan": 0.3667,
+    "fixture_id": "1557541",
+    "saat": "22:30",
+    "ts": 1798659000,
+    "mac": "Fulham - Arsenal",
+    "ev": "Fulham",
+    "dep": "Arsenal",
+    "lig": "England - Premier League",
+    "etiket": "1.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "kg",
+    "oran": 1.62,
+    "p": 0.5759162303664922,
+    "cizgi": null,
+    "form_ev": [
+     9,
+     10
+    ],
+    "form_dep": [
+     6,
+     10
+    ],
+    "oran_form": 0.75,
+    "h2h": [
+     1,
+     2
+    ],
+    "sira_puan": 0.3469,
+    "fixture_id": "1557539",
+    "saat": "22:30",
+    "ts": 1798659000,
+    "mac": "Crystal Palace - Bournemouth",
+    "ev": "Crystal Palace",
+    "dep": "Bournemouth",
+    "lig": "England - Premier League",
+    "etiket": "KG Var",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": 4117
+ },
+ {
+  "tarih": "2026-12-30",
+  "id": "2026-12-30-karisik",
+  "parti": 10,
+  "tur": "karisik",
+  "baslik": "🎲 Karışık kupon",
+  "oran": 2.1,
+  "p_piyasa": 0.421,
+  "bacaklar": [
+   {
+    "tur": "alt35",
+    "oran": 1.4,
+    "p": 0.6626506024096386,
+    "cizgi": 3.5,
+    "form_ev": [
+     8,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.8,
+    "h2h": [
+     4,
+     4
+    ],
+    "sira_puan": 0.3361,
+    "fixture_id": "1593731",
+    "saat": "11:40",
+    "ts": 1798620000,
+    "mac": "Brisbane Roar - Perth Glory",
+    "ev": "Brisbane Roar",
+    "dep": "Perth Glory",
+    "lig": "Australia - A-League",
+    "etiket": "3.5 Alt",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust25",
+    "oran": 1.5,
+    "p": 0.6359223300970874,
+    "cizgi": 2.5,
+    "form_ev": [
+     10,
+     10
+    ],
+    "form_dep": [
+     7,
+     10
+    ],
+    "oran_form": 0.85,
+    "h2h": [
+     1,
+     1
+    ],
+    "sira_puan": 0.4049,
+    "fixture_id": "1556753",
+    "saat": "22:45",
+    "ts": 1798659900,
+    "mac": "ST Johnstone - Heart Of Midlothian",
+    "ev": "ST Johnstone",
+    "dep": "Heart Of Midlothian",
+    "lig": "Scotland - Premiership",
+    "etiket": "2.5 Üst",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": 4118
  }
 ]
