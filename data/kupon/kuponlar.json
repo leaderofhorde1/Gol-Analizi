@@ -21748,7 +21748,9 @@
     "dep": "Maccabi Netanya",
     "lig": "Israel - Ligat Ha'al",
     "etiket": "1.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "0-1",
+    "neden": "2 gol gerekiyordu, maçta 1 gol oldu (0-1). Şutlar 17-7, isabetli 5-3, xG 0.9-1.3. Takımlar pozisyona girdi ama golü bulamadı."
    },
    {
     "tur": "ust15",
@@ -21778,6 +21780,7 @@
    }
   ],
   "sonuc": "bekliyor",
-  "tg": 4128
+  "tg": 4128,
+  "yatti": true
  }
 ]
