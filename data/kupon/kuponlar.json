@@ -21568,7 +21568,8 @@
     "dep": "Al-Ittihad Kalba",
     "lig": "United-Arab-Emirates - Pro League",
     "etiket": "1.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "2-3"
    },
    {
     "tur": "ust15",
@@ -21705,5 +21706,73 @@
   "sonuc": "bekliyor",
   "tg": 4118,
   "yatti": true
+ },
+ {
+  "tarih": "2026-12-30",
+  "id": "2026-12-30-gol-18",
+  "parti": 18,
+  "tur": "gol",
+  "baslik": "🎯 Gol kuponu (akşam)",
+  "oran": 1.52,
+  "p_piyasa": 0.584,
+  "bacaklar": [
+   {
+    "tur": "ust15",
+    "oran": 1.22,
+    "p": 0.7662835249042146,
+    "cizgi": 1.5,
+    "form_ev": [
+     10,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.9,
+    "h2h": [
+     3,
+     4
+    ],
+    "sira_puan": 0.3636,
+    "fixture_id": "1555585",
+    "saat": "20:45",
+    "ts": 1798652700,
+    "mac": "Hapoel Haifa - Maccabi Netanya",
+    "ev": "Hapoel Haifa",
+    "dep": "Maccabi Netanya",
+    "lig": "Israel - Ligat Ha'al",
+    "etiket": "1.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust15",
+    "oran": 1.25,
+    "p": 0.7619047619047619,
+    "cizgi": 1.5,
+    "form_ev": [
+     9,
+     10
+    ],
+    "form_dep": [
+     9,
+     10
+    ],
+    "oran_form": 0.9,
+    "h2h": null,
+    "sira_puan": 0.3667,
+    "fixture_id": "1557543",
+    "saat": "23:15",
+    "ts": 1798661700,
+    "mac": "Ipswich - Chelsea",
+    "ev": "Ipswich",
+    "dep": "Chelsea",
+    "lig": "England - Premier League",
+    "etiket": "1.5 Üst",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": 4128
  }
 ]
