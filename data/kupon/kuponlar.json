@@ -21668,7 +21668,9 @@
     "dep": "Perth Glory",
     "lig": "Australia - A-League",
     "etiket": "3.5 Alt",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "1-3",
+    "neden": "En fazla 3 gol olmalıydı, maçta 4 gol oldu (1-3). Gol dakikaları: 4' Perth Glory, 22' Brisbane Roar, 45' Perth Glory, 56' Perth Glory. Bahsi kaybettiren 4. gol 56. dakikada geldi."
    },
    {
     "tur": "ust25",
@@ -21701,6 +21703,7 @@
    }
   ],
   "sonuc": "bekliyor",
-  "tg": 4118
+  "tg": 4118,
+  "yatti": true
  }
 ]
