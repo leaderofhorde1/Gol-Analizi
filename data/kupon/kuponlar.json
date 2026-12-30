@@ -21603,7 +21603,8 @@
     "dep": "Arsenal",
     "lig": "England - Premier League",
     "etiket": "1.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "1-2"
    },
    {
     "tur": "kg",
@@ -21632,11 +21633,15 @@
     "dep": "Bournemouth",
     "lig": "England - Premier League",
     "etiket": "KG Var",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "0-2",
+    "neden": "Crystal Palace gol atamadı (0-2). Şutlar 8-20, isabetli 1-6, xG 0.7-3.0."
    }
   ],
-  "sonuc": "bekliyor",
-  "tg": 4117
+  "sonuc": "ıska",
+  "tg": 4117,
+  "oran_gercek": 2.43,
+  "kar": -100
  },
  {
   "tarih": "2026-12-30",
