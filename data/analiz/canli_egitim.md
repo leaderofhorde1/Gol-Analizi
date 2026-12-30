@@ -1,6 +1,6 @@
-# Canlı model eğitimi – 2026-12-29T09:54+03:00
+# Canlı model eğitimi – 2026-12-30T08:57+03:00
 
-Toplam örnek: 159022
+Toplam örnek: 160613
 
 Log kayıp: düşük = daha iyi. Yeni model ancak testte piyasadan iyiyse kullanılır.
 
@@ -8,47 +8,47 @@ Log kayıp: düşük = daha iyi. Yeni model ancak testte piyasadan iyiyse kullan
 
 | | Değer |
 |---|---|
-| Örneklem / test | 96775 / 29033 |
-| Olay oranı | 0.255 |
-| Log kayıp: piyasa | 0.56287 |
-| Log kayıp: eski model | 0.58797 |
-| Log kayıp: piyasa + maç durumu (B) | 0.56057 |
-| Log kayıp: tam model (C) | 0.55733 |
-| Brier (piyasa / B / C) | 0.18795 / 0.18709 / 0.18602 |
-| Simüle sinyal (yeni − piyasa ≥ 5 puan) | 978 adet, isabet 0.287, piyasa ort. 0.206 |
+| Örneklem / test | 98073 / 29422 |
+| Olay oranı | 0.254 |
+| Log kayıp: piyasa | 0.56227 |
+| Log kayıp: eski model | 0.58687 |
+| Log kayıp: piyasa + maç durumu (B) | 0.56003 |
+| Log kayıp: tam model (C) | 0.55693 |
+| Brier (piyasa / B / C) | 0.18766 / 0.18683 / 0.1858 |
+| Simüle sinyal (yeni − piyasa ≥ 5 puan) | 963 adet, isabet 0.294, piyasa ort. 0.205 |
 | Kullanımda | evet |
 
-Ağırlıklar: sabit 0.8893, logit(piyasa) 1.2293, model-piyasa farkı 0.8599, log toplam baskı -0.2537, log en yüksek baskı 0.0072, dakika -0.2938, skor eşit 0.1889, 1 gol fark 0.0517, kırmızı kart farkı -0.0913
+Ağırlıklar: sabit 0.8719, logit(piyasa) 1.2215, model-piyasa farkı 0.8569, log toplam baskı -0.241, log en yüksek baskı -0.0056, dakika -0.2821, skor eşit 0.1902, 1 gol fark 0.0557, kırmızı kart farkı -0.091
 
 ## korner
 
 | | Değer |
 |---|---|
-| Örneklem / test | 35196 / 10555 |
-| Olay oranı | 0.216 |
-| Log kayıp: piyasa | 0.77003 |
-| Log kayıp: eski model | 0.49585 |
-| Log kayıp: piyasa + maç durumu (B) | 0.51044 |
-| Log kayıp: tam model (C) | 0.48264 |
-| Brier (piyasa / B / C) | 0.24665 / 0.16714 / 0.16016 |
-| Simüle sinyal (yeni − piyasa ≥ 5 puan) | 1361 adet, isabet 0.251, piyasa ort. 0.289 |
+| Örneklem / test | 36059 / 10818 |
+| Olay oranı | 0.223 |
+| Log kayıp: piyasa | 0.77235 |
+| Log kayıp: eski model | 0.50676 |
+| Log kayıp: piyasa + maç durumu (B) | 0.52026 |
+| Log kayıp: tam model (C) | 0.493 |
+| Brier (piyasa / B / C) | 0.24766 / 0.17136 / 0.16432 |
+| Simüle sinyal (yeni − piyasa ≥ 5 puan) | 1421 adet, isabet 0.256, piyasa ort. 0.289 |
 | Kullanımda | hayır (sinyal anlarında piyasayı geçmiyor) |
 
-Ağırlıklar: sabit -1.2733, logit(piyasa) 0.4896, model-piyasa farkı 0.6245, log toplam baskı 0.7777, log en yüksek baskı -0.0422, dakika 0.4011, skor eşit 0.1313, 1 gol fark 0.023, kırmızı kart farkı 0.1827, log faul temposu -0.3402
+Ağırlıklar: sabit -1.2843, logit(piyasa) 0.4907, model-piyasa farkı 0.6308, log toplam baskı 0.7692, log en yüksek baskı -0.0473, dakika 0.4379, skor eşit 0.1368, 1 gol fark 0.0355, kırmızı kart farkı 0.1804, log faul temposu -0.3481
 
 ## kart
 
 | | Değer |
 |---|---|
-| Örneklem / test | 10063 / 3019 |
-| Olay oranı | 0.357 |
-| Log kayıp: piyasa | 0.66995 |
-| Log kayıp: eski model | 0.63258 |
-| Log kayıp: piyasa + maç durumu (B) | 0.6228 |
-| Log kayıp: tam model (C) | 0.62111 |
-| Brier (piyasa / B / C) | 0.23517 / 0.21643 / 0.21575 |
-| Simüle sinyal (yeni − piyasa ≥ 5 puan) | 7 adet, isabet 0.143, piyasa ort. 0.253 |
+| Örneklem / test | 10315 / 3095 |
+| Olay oranı | 0.365 |
+| Log kayıp: piyasa | 0.67914 |
+| Log kayıp: eski model | 0.64655 |
+| Log kayıp: piyasa + maç durumu (B) | 0.63232 |
+| Log kayıp: tam model (C) | 0.63077 |
+| Brier (piyasa / B / C) | 0.23911 / 0.22084 / 0.22022 |
+| Simüle sinyal (yeni − piyasa ≥ 5 puan) | 8 adet, isabet 0.125, piyasa ort. 0.251 |
 | Kullanımda | evet |
 
-Ağırlıklar: sabit -1.0527, logit(piyasa) 0.6552, model-piyasa farkı 0.1109, log toplam baskı 0.0114, log en yüksek baskı 0.0068, dakika 0.8139, skor eşit -0.006, 1 gol fark 0.0261, kırmızı kart farkı -0.6793, log faul temposu 0.1018
+Ağırlıklar: sabit -0.9966, logit(piyasa) 0.647, model-piyasa farkı 0.1021, log toplam baskı 0.004, log en yüksek baskı -0.0028, dakika 0.8056, skor eşit -0.0079, 1 gol fark 0.0192, kırmızı kart farkı -0.7368, log faul temposu 0.0942
 
