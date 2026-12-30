@@ -21530,12 +21530,15 @@
     "dep": "FUS Rabat",
     "lig": "Morocco - Botola Pro",
     "etiket": "2.5 Alt",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "1-0"
    }
   ],
-  "sonuc": "bekliyor",
+  "sonuc": "ıska",
   "tg": 4116,
-  "yatti": true
+  "yatti": true,
+  "oran_gercek": 3.85,
+  "kar": -100
  },
  {
   "tarih": "2026-12-30",
@@ -21710,12 +21713,16 @@
     "dep": "Heart Of Midlothian",
     "lig": "Scotland - Premiership",
     "etiket": "2.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "0-0",
+    "neden": "3 gol gerekiyordu, maçta 0 gol oldu (0-0). Şutlar 10-14, isabetli 5-5, xG 1.4-1.6. Takımlar pozisyona girdi ama golü bulamadı."
    }
   ],
-  "sonuc": "bekliyor",
+  "sonuc": "ıska",
   "tg": 4118,
-  "yatti": true
+  "yatti": true,
+  "oran_gercek": 2.1,
+  "kar": -100
  },
  {
   "tarih": "2026-12-30",
