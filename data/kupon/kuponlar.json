@@ -21468,7 +21468,9 @@
     "dep": "Baniyas SC",
     "lig": "United-Arab-Emirates - Pro League",
     "etiket": "3.5 Alt",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "4-1",
+    "neden": "En fazla 3 gol olmalıydı, maçta 5 gol oldu (4-1). Gol dakikaları: 33' Al-Jazira, 42' Al-Jazira, 47' Al-Jazira, 72' Baniyas SC, 86' Al-Jazira. Bahsi kaybettiren 4. gol 72. dakikada geldi."
    },
    {
     "tur": "alt25",
@@ -21530,7 +21532,8 @@
    }
   ],
   "sonuc": "bekliyor",
-  "tg": 4116
+  "tg": 4116,
+  "yatti": true
  },
  {
   "tarih": "2026-12-30",
