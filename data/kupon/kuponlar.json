@@ -21968,7 +21968,8 @@
     "dep": "Al-Fayha",
     "lig": "Saudi-Arabia - Pro League",
     "etiket": "KG Var",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "2-1"
    },
    {
     "tur": "kg",
@@ -22002,5 +22003,14 @@
   ],
   "sonuc": "bekliyor",
   "tg": 4166
+ },
+ {
+  "tarih": "2026-12-31",
+  "id": "2026-12-31-yok-18",
+  "parti": 18,
+  "tur": "yok",
+  "bacaklar": [],
+  "sonuc": "yok",
+  "tg": null
  }
 ]
