@@ -22001,11 +22001,14 @@
     "dep": "Al-Hazm",
     "lig": "Saudi-Arabia - Pro League",
     "etiket": "KG Var",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "1-3"
    }
   ],
-  "sonuc": "bekliyor",
-  "tg": 4166
+  "sonuc": "isabet",
+  "tg": 4166,
+  "oran_gercek": 3.28,
+  "kar": 228
  },
  {
   "tarih": "2026-12-31",
