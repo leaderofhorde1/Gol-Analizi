@@ -2807,5 +2807,5 @@ tarih,fixture_id,lig,mac,dakika,skor,taraf,baski,baski_rakip,guven,ai_onay,ai_yo
 2026-12-30,1556750,Scotland - Premiership,Hibernian - ST Mirren,85,1-0,,1,,düşük,,,evet,isabet,2,0.628,0.558,kart,,,1.67,67,4149,evet,1.5,17/20,,,home:küme hattında;away:küme hattında,,,1.666,0.046,,,,Hafif,0.5,1000,kapandi,1666,10,,,37,0.088,,,
 2026-12-30,1556748,Scotland - Premiership,Aberdeen - Motherwell,84,1-1,,,,düşük,,değer filtresi: fark 0.06 < 0.09,gölge,isabet,,0.68,0.62,alt,,,1.53,53,,,2.5,13/20,,+3%,home:küme hattında;away:küme hattında,,,1.533,0.042,,,,,,,,,,,,37,0.088,,0.022,
 2026-12-30,1575583,Portugal - Primeira Liga,Estoril - Alverca,79,1-1,,9,,düşük,,,evet,isabet,10,0.677,0.577,korner,0.05731,,1.61,62,4156,evet,9.5,10/17,,,,,,1.615,0.094,,,,Güçlü,1.5,1990,kapandi,3214,10,,,12,0.146,,0.039,
-2026-12-31,1603118,Saudi-Arabia - Pro League,Al-Ettifaq - Al-Fayha,31,1-0,,4,,yüksek,,,gölge,bekliyor,,0.718,0.562,iy_korner,,,,,,,5.5,,,,,,,1.675,0.202,,,,,,,,,,,,18,0.181,,,
-2026-12-31,1603118,Saudi-Arabia - Pro League,Al-Ettifaq - Al-Fayha,32,1-0,,Al-Fayha,,düşük,,,evet,bekliyor,,0.437,0.402,baski,0.0343,,,,4173,,45,6/10,,+3%,,,,,,,,,,,,,,,,,18,0.181,,,
+2026-12-31,1603118,Saudi-Arabia - Pro League,Al-Ettifaq - Al-Fayha,31,1-0,,4,,yüksek,,,gölge,isabet,6,0.718,0.562,iy_korner,,,1.68,68,,,5.5,,,,,,,1.675,0.202,,,,,,,,,,,,18,0.181,,,
+2026-12-31,1603118,Saudi-Arabia - Pro League,Al-Ettifaq - Al-Fayha,32,1-0,,Al-Fayha,,düşük,,,evet,bekliyor,,0.437,0.402,baski,0.0343,0.03503,,,4173,,45,6/10,nötr,+3%,,,,,,0.03328,0.0355,,,,,,,,,,18,0.181,,,
