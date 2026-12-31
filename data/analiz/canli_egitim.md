@@ -1,6 +1,6 @@
-# Canlı model eğitimi – 2026-12-30T08:57+03:00
+# Canlı model eğitimi – 2026-12-31T08:58+03:00
 
-Toplam örnek: 160613
+Toplam örnek: 161910
 
 Log kayıp: düşük = daha iyi. Yeni model ancak testte piyasadan iyiyse kullanılır.
 
@@ -8,47 +8,47 @@ Log kayıp: düşük = daha iyi. Yeni model ancak testte piyasadan iyiyse kullan
 
 | | Değer |
 |---|---|
-| Örneklem / test | 98073 / 29422 |
-| Olay oranı | 0.254 |
-| Log kayıp: piyasa | 0.56227 |
-| Log kayıp: eski model | 0.58687 |
-| Log kayıp: piyasa + maç durumu (B) | 0.56003 |
-| Log kayıp: tam model (C) | 0.55693 |
-| Brier (piyasa / B / C) | 0.18766 / 0.18683 / 0.1858 |
-| Simüle sinyal (yeni − piyasa ≥ 5 puan) | 963 adet, isabet 0.294, piyasa ort. 0.205 |
+| Örneklem / test | 99085 / 29725 |
+| Olay oranı | 0.253 |
+| Log kayıp: piyasa | 0.56129 |
+| Log kayıp: eski model | 0.58571 |
+| Log kayıp: piyasa + maç durumu (B) | 0.55919 |
+| Log kayıp: tam model (C) | 0.55599 |
+| Brier (piyasa / B / C) | 0.18723 / 0.18647 / 0.1854 |
+| Simüle sinyal (yeni − piyasa ≥ 5 puan) | 955 adet, isabet 0.293, piyasa ort. 0.204 |
 | Kullanımda | evet |
 
-Ağırlıklar: sabit 0.8719, logit(piyasa) 1.2215, model-piyasa farkı 0.8569, log toplam baskı -0.241, log en yüksek baskı -0.0056, dakika -0.2821, skor eşit 0.1902, 1 gol fark 0.0557, kırmızı kart farkı -0.091
+Ağırlıklar: sabit 0.878, logit(piyasa) 1.225, model-piyasa farkı 0.8595, log toplam baskı -0.2384, log en yüksek baskı -0.0091, dakika -0.2859, skor eşit 0.1906, 1 gol fark 0.0587, kırmızı kart farkı -0.0922
 
 ## korner
 
 | | Değer |
 |---|---|
-| Örneklem / test | 36059 / 10818 |
-| Olay oranı | 0.223 |
-| Log kayıp: piyasa | 0.77235 |
-| Log kayıp: eski model | 0.50676 |
-| Log kayıp: piyasa + maç durumu (B) | 0.52026 |
-| Log kayıp: tam model (C) | 0.493 |
-| Brier (piyasa / B / C) | 0.24766 / 0.17136 / 0.16432 |
-| Simüle sinyal (yeni − piyasa ≥ 5 puan) | 1421 adet, isabet 0.256, piyasa ort. 0.289 |
+| Örneklem / test | 36607 / 10983 |
+| Olay oranı | 0.224 |
+| Log kayıp: piyasa | 0.77565 |
+| Log kayıp: eski model | 0.50734 |
+| Log kayıp: piyasa + maç durumu (B) | 0.52196 |
+| Log kayıp: tam model (C) | 0.49321 |
+| Brier (piyasa / B / C) | 0.24878 / 0.17214 / 0.1646 |
+| Simüle sinyal (yeni − piyasa ≥ 5 puan) | 1398 adet, isabet 0.258, piyasa ort. 0.288 |
 | Kullanımda | hayır (sinyal anlarında piyasayı geçmiyor) |
 
-Ağırlıklar: sabit -1.2843, logit(piyasa) 0.4907, model-piyasa farkı 0.6308, log toplam baskı 0.7692, log en yüksek baskı -0.0473, dakika 0.4379, skor eşit 0.1368, 1 gol fark 0.0355, kırmızı kart farkı 0.1804, log faul temposu -0.3481
+Ağırlıklar: sabit -1.2898, logit(piyasa) 0.4877, model-piyasa farkı 0.6269, log toplam baskı 0.7515, log en yüksek baskı -0.0344, dakika 0.4418, skor eşit 0.1303, 1 gol fark 0.0296, kırmızı kart farkı 0.1717, log faul temposu -0.3385
 
 ## kart
 
 | | Değer |
 |---|---|
-| Örneklem / test | 10315 / 3095 |
-| Olay oranı | 0.365 |
-| Log kayıp: piyasa | 0.67914 |
-| Log kayıp: eski model | 0.64655 |
-| Log kayıp: piyasa + maç durumu (B) | 0.63232 |
-| Log kayıp: tam model (C) | 0.63077 |
-| Brier (piyasa / B / C) | 0.23911 / 0.22084 / 0.22022 |
-| Simüle sinyal (yeni − piyasa ≥ 5 puan) | 8 adet, isabet 0.125, piyasa ort. 0.251 |
+| Örneklem / test | 10535 / 3161 |
+| Olay oranı | 0.366 |
+| Log kayıp: piyasa | 0.67817 |
+| Log kayıp: eski model | 0.64693 |
+| Log kayıp: piyasa + maç durumu (B) | 0.63322 |
+| Log kayıp: tam model (C) | 0.63185 |
+| Brier (piyasa / B / C) | 0.23857 / 0.22125 / 0.22071 |
+| Simüle sinyal (yeni − piyasa ≥ 5 puan) | 9 adet, isabet 0.111, piyasa ort. 0.253 |
 | Kullanımda | evet |
 
-Ağırlıklar: sabit -0.9966, logit(piyasa) 0.647, model-piyasa farkı 0.1021, log toplam baskı 0.004, log en yüksek baskı -0.0028, dakika 0.8056, skor eşit -0.0079, 1 gol fark 0.0192, kırmızı kart farkı -0.7368, log faul temposu 0.0942
+Ağırlıklar: sabit -0.9406, logit(piyasa) 0.6423, model-piyasa farkı 0.1181, log toplam baskı 0.0251, log en yüksek baskı -0.0284, dakika 0.7857, skor eşit -0.0165, 1 gol fark 0.0189, kırmızı kart farkı -0.6757, log faul temposu 0.0713
 
