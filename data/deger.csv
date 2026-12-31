@@ -95,7 +95,7 @@ id,tarih,fixture_id,mac,lig,baslama,pazar,secim,oran,adil,deger,site,site_say,al
 1657491-au-1,2026-12-30,1657491,Wydad AC - FAR Rabat,Morocco - Botola Pro,1798653600,au,1,1.7,1.536,0.107,SBO,7,2026-12-30T18:46+03:00,1.498,0.1347,isabet,1-0,70
 1660720-ms-0,2026-12-30,1660720,Chemal - Armée,Mauritania - Premier League,1798650000,ms,0,1.85,1.755,0.0541,William Hill,6,2026-12-30T18:46+03:00,1.755,0.0541,isabet,2-0,85
 1611461-kg-1,2026-12-30,1611461,CR Belouizdad - CS Constantine,Algeria - Ligue 1,1798657200,kg,1,1.66,1.61,0.0312,1xBet,5,2026-12-30T21:49+03:00,,,ıska,1-1,-100
-1667379-ms-2,2026-12-30,1667379,CS Cartagines - Deportivo Saprissa,Costa-Rica - Primera División,1798682400,ms,2,2.62,2.521,0.0391,Bet365,9,2026-12-30T23:20+03:00,2.515,0.0416,bekliyor,,
+1667379-ms-2,2026-12-30,1667379,CS Cartagines - Deportivo Saprissa,Costa-Rica - Primera División,1798682400,ms,2,2.62,2.521,0.0391,Bet365,9,2026-12-30T23:20+03:00,2.515,0.0416,ıska,1-1,-100
 1576059-kg-1,2026-12-31,1576059,The New Saints - Holywell,Wales - Premier League,1798720200,kg,1,1.3,1.243,0.0462,William Hill,5,2026-12-31T03:56+03:00,,,bekliyor,,
 1628090-ms-2,2026-12-31,1628090,Al Karkh - Zakho,Iraq - Iraqi League,1798715700,ms,2,2.45,2.14,0.145,William Hill,7,2026-12-31T05:44+03:00,,,bekliyor,,
 1628095-ms-2,2026-12-31,1628095,Duhok - Al Kahrabaa,Iraq - Iraqi League,1798725600,ms,2,4.5,4.221,0.0662,William Hill,7,2026-12-31T05:44+03:00,,,bekliyor,,
@@ -103,3 +103,5 @@ id,tarih,fixture_id,mac,lig,baslama,pazar,secim,oran,adil,deger,site,site_say,al
 1621732-ms-0,2026-12-31,1621732,Dimona - Maccabi Ashdod,Israel - Liga Alef,1798732800,ms,0,1.84,1.78,0.0337,Dafabet,7,2026-12-31T09:01+03:00,,,bekliyor,,
 1649992-kg-1,2026-12-31,1649992,Pyramids FC - National Bank of Egypt,Egypt - Cup,1798722000,kg,1,1.8,1.739,0.0353,William Hill,5,2026-12-31T09:01+03:00,,,bekliyor,,
 1576054-au-0,2026-12-31,1576054,Airbus UK - GAP Connah S Quay FC,Wales - Premier League,1798720200,au,0,1.9,1.835,0.0354,Bet365,7,2026-12-31T10:40+03:00,,,bekliyor,,
+1594964-au-0,2026-12-31,1594964,Team - Dayrout,Egypt - Second League,1798720200,au,0,2.63,2.453,0.072,Betfair,6,2026-12-31T12:17+03:00,,,bekliyor,,
+1621446-ms-0,2026-12-31,1621446,Beitar Nahariya - Maccabi Nujeidat Ahmed,Israel - Liga Alef,1798736400,ms,0,1.55,1.473,0.0524,Bet365,7,2026-12-31T12:17+03:00,,,bekliyor,,
