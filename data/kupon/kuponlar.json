@@ -21797,5 +21797,205 @@
   "yatti": true,
   "oran_gercek": 1.52,
   "kar": -100
+ },
+ {
+  "tarih": "2026-12-31",
+  "id": "2026-12-31-alt",
+  "parti": 10,
+  "tur": "alt",
+  "baslik": "🧊 Alt kuponu",
+  "oran": 3.23,
+  "p_piyasa": 0.258,
+  "bacaklar": [
+   {
+    "tur": "alt25",
+    "oran": 1.5,
+    "p": 0.625,
+    "cizgi": 2.5,
+    "form_ev": [
+     8,
+     10
+    ],
+    "form_dep": [
+     7,
+     10
+    ],
+    "oran_form": 0.75,
+    "h2h": [
+     1,
+     2
+    ],
+    "sira_puan": 0.3125,
+    "fixture_id": "1628090",
+    "saat": "14:15",
+    "ts": 1798715700,
+    "mac": "Al Karkh - Zakho",
+    "ev": "Al Karkh",
+    "dep": "Zakho",
+    "lig": "Iraq - Iraqi League",
+    "etiket": "2.5 Alt",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "alt35",
+    "oran": 1.33,
+    "p": 0.7096069868995633,
+    "cizgi": 3.5,
+    "form_ev": [
+     9,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.85,
+    "h2h": [
+     2,
+     3
+    ],
+    "sira_puan": 0.3533,
+    "fixture_id": "1649992",
+    "saat": "16:00",
+    "ts": 1798722000,
+    "mac": "Pyramids FC - National Bank of Egypt",
+    "ev": "Pyramids FC",
+    "dep": "National Bank of Egypt",
+    "lig": "Egypt - Cup",
+    "etiket": "3.5 Alt",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "alt25",
+    "oran": 1.62,
+    "p": 0.5813953488372093,
+    "cizgi": 2.5,
+    "form_ev": [
+     7,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.75,
+    "h2h": [
+     1,
+     2
+    ],
+    "sira_puan": 0.343,
+    "fixture_id": "1628095",
+    "saat": "17:00",
+    "ts": 1798725600,
+    "mac": "Duhok - Al Kahrabaa",
+    "ev": "Duhok",
+    "dep": "Al Kahrabaa",
+    "lig": "Iraq - Iraqi League",
+    "etiket": "2.5 Alt",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": 4165
+ },
+ {
+  "tarih": "2026-12-31",
+  "id": "2026-12-31-gol",
+  "parti": 10,
+  "tur": "gol",
+  "baslik": "🎯 Gol kuponu",
+  "oran": 3.28,
+  "p_piyasa": 0.249,
+  "bacaklar": [
+   {
+    "tur": "ust15",
+    "oran": 1.25,
+    "p": 0.75,
+    "cizgi": 1.5,
+    "form_ev": [
+     10,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.9,
+    "h2h": [
+     1,
+     1
+    ],
+    "sira_puan": 0.375,
+    "fixture_id": "1576054",
+    "saat": "15:30",
+    "ts": 1798720200,
+    "mac": "Airbus UK - GAP Connah S Quay FC",
+    "ev": "Airbus UK",
+    "dep": "GAP Connah S Quay FC",
+    "lig": "Wales - Premier League",
+    "etiket": "1.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "kg",
+    "oran": 1.62,
+    "p": 0.5759162303664922,
+    "cizgi": null,
+    "form_ev": [
+     7,
+     10
+    ],
+    "form_dep": [
+     7,
+     10
+    ],
+    "oran_form": 0.7,
+    "h2h": [
+     1,
+     2
+    ],
+    "sira_puan": 0.2969,
+    "fixture_id": "1603118",
+    "saat": "16:10",
+    "ts": 1798722600,
+    "mac": "Al-Ettifaq - Al-Fayha",
+    "ev": "Al-Ettifaq",
+    "dep": "Al-Fayha",
+    "lig": "Saudi-Arabia - Pro League",
+    "etiket": "KG Var",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "kg",
+    "oran": 1.62,
+    "p": 0.5759162303664922,
+    "cizgi": null,
+    "form_ev": [
+     7,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.75,
+    "h2h": [
+     2,
+     2
+    ],
+    "sira_puan": 0.3469,
+    "fixture_id": "1603121",
+    "saat": "18:10",
+    "ts": 1798729800,
+    "mac": "Al Kholood - Al-Hazm",
+    "ev": "Al Kholood",
+    "dep": "Al-Hazm",
+    "lig": "Saudi-Arabia - Pro League",
+    "etiket": "KG Var",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": 4166
  }
 ]
