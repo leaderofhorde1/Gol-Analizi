@@ -413,6 +413,6 @@ Bir deneme 2–3 hafta boyunca kârlı kalırsa gerçek sinyallere eklenmesi ön
 
 ## 🔍 Hatalı oran avı (sanal, başından beri)
 
-- 96 bahis: ✅ 47 tuttu • ❌ 49 yattı
-- 💰 Her birine 100 TL ile: +642 TL (100 TL'de +6.7 TL)
-- 🎯 Maç başlarken kalan avantaj: ortalama %+5.4 (94 bahiste ölçüldü)
+- 97 bahis: ✅ 47 tuttu • ❌ 50 yattı
+- 💰 Her birine 100 TL ile: +542 TL (100 TL'de +5.6 TL)
+- 🎯 Maç başlarken kalan avantaj: ortalama %+5.4 (95 bahiste ölçüldü)
