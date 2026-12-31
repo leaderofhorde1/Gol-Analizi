@@ -21834,7 +21834,9 @@
     "dep": "Zakho",
     "lig": "Iraq - Iraqi League",
     "etiket": "2.5 Alt",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "1-2",
+    "neden": "En fazla 2 gol olmalıydı, maçta 3 gol oldu (1-2). Gol dakikaları: 10' Zakho, 26' Al Karkh, 90'+2 Zakho. Bahsi kaybettiren 3. gol 90'+2. dakikada geldi."
    },
    {
     "tur": "alt35",
@@ -21892,11 +21894,13 @@
     "dep": "Al Kahrabaa",
     "lig": "Iraq - Iraqi League",
     "etiket": "2.5 Alt",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "1-1"
    }
   ],
   "sonuc": "bekliyor",
-  "tg": 4165
+  "tg": 4165,
+  "yatti": true
  },
  {
   "tarih": "2026-12-31",
