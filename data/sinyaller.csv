@@ -2815,3 +2815,8 @@ tarih,fixture_id,lig,mac,dakika,skor,taraf,baski,baski_rakip,guven,ai_onay,ai_yo
 2027-01-01,1593734,Australia - A-League,Western Sydney Wanderers - Macarthur,46,2-1,,Western Sydney Wanderers,,orta,,,evet,ıska,,0.554,0.406,baski,0.0347,0.03378,2.34,-100,4190,uyarı,61,6/10,aleyhte,-8%,,,,,,0.03621,0.03648,0.03895,,,,,,,,,17,0.001,,,
 2027-01-01,1593734,Australia - A-League,Western Sydney Wanderers - Macarthur,46,2-1,,2,,düşük,,,evet,ıska,4,0.586,0.5,kart,0.05571,0.05879,1.83,-100,4191,evet,4.5,5/20,nötr,,,,,1.833,0.074,0.05685,olay,olay,Orta,1.0,1000,kapandi,0,10,,,17,0.001,,,
 2027-01-01,1603116,Saudi-Arabia - Pro League,Abha - Al-Fateh,81,2-0,,3,,düşük,,,evet,isabet,5,0.67,0.558,kart,,,1.67,67,4200,evet,3.5,14/20,,,,,,1.666,0.116,,,,Güçlü,1.5,1000,kapandi,1666,10,,,19,0.118,,,
+2027-01-01,1563379,England - Championship,Swansea - Charlton,14,1-0,,Swansea,,düşük,,,evet,bekliyor,,0.412,0.367,baski,0.0305,0.03254,,,4205,,29,6/10,lehte,+6%,,,,,,0.03129,,,,,,,,,,,91,-0.028,,,
+2027-01-01,1563951,England - League Two,Grimsby - Tranmere,16,0-1,,3,,çok yüksek,,,gölge,bekliyor,,0.74,0.526,iy_korner,,,,,,,6.5,,,,,,,1.8,0.332,,,,,,,,,,,,38,-0.08,,,
+2027-01-01,1563954,England - League Two,Port Vale - Fleetwood Town,20,0-1,,Port Vale,,düşük,,,evet,bekliyor,,0.382,0.333,baski,0.02698,,,,4207,,35,5/10,,+0%,,,,,,0.02773,,,,,,,,,,,38,-0.08,,,
+2027-01-01,1563382,England - Championship,Wrexham - Bolton,22,0-1,,Bolton,,düşük,,,evet,bekliyor,,0.366,0.33,baski,0.02673,,,,4208,,37,8/10,,+7%,,,,,,0.02637,,,,,,,,,,,91,-0.028,,,
+2027-01-01,1563380,England - Championship,Watford - QPR,22,0-1,,2,,çok yüksek,,,gölge,bekliyor,,0.674,0.487,iy_korner,,,,,,,4.5,,,,,,,1.95,0.315,,,,,,,,,,,,91,-0.028,,,
