@@ -22404,12 +22404,15 @@
     "dep": "Everton",
     "lig": "England - Premier League",
     "etiket": "1.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "3-1"
    }
   ],
-  "sonuc": "bekliyor",
+  "sonuc": "ıska",
   "tg": 4189,
-  "yatti": true
+  "yatti": true,
+  "oran_gercek": 3.01,
+  "kar": -100
  },
  {
   "tarih": "2027-01-01",
