@@ -1,6 +1,6 @@
-# Canlı model eğitimi – 2026-12-31T08:58+03:00
+# Canlı model eğitimi – 2027-01-01T09:28+03:00
 
-Toplam örnek: 161910
+Toplam örnek: 162536
 
 Log kayıp: düşük = daha iyi. Yeni model ancak testte piyasadan iyiyse kullanılır.
 
@@ -8,47 +8,47 @@ Log kayıp: düşük = daha iyi. Yeni model ancak testte piyasadan iyiyse kullan
 
 | | Değer |
 |---|---|
-| Örneklem / test | 99085 / 29725 |
-| Olay oranı | 0.253 |
-| Log kayıp: piyasa | 0.56129 |
-| Log kayıp: eski model | 0.58571 |
-| Log kayıp: piyasa + maç durumu (B) | 0.55919 |
-| Log kayıp: tam model (C) | 0.55599 |
-| Brier (piyasa / B / C) | 0.18723 / 0.18647 / 0.1854 |
-| Simüle sinyal (yeni − piyasa ≥ 5 puan) | 955 adet, isabet 0.293, piyasa ort. 0.204 |
+| Örneklem / test | 99611 / 29884 |
+| Olay oranı | 0.254 |
+| Log kayıp: piyasa | 0.56206 |
+| Log kayıp: eski model | 0.58704 |
+| Log kayıp: piyasa + maç durumu (B) | 0.56004 |
+| Log kayıp: tam model (C) | 0.55687 |
+| Brier (piyasa / B / C) | 0.1876 / 0.18686 / 0.1858 |
+| Simüle sinyal (yeni − piyasa ≥ 5 puan) | 951 adet, isabet 0.292, piyasa ort. 0.204 |
 | Kullanımda | evet |
 
-Ağırlıklar: sabit 0.878, logit(piyasa) 1.225, model-piyasa farkı 0.8595, log toplam baskı -0.2384, log en yüksek baskı -0.0091, dakika -0.2859, skor eşit 0.1906, 1 gol fark 0.0587, kırmızı kart farkı -0.0922
+Ağırlıklar: sabit 0.8772, logit(piyasa) 1.2235, model-piyasa farkı 0.8607, log toplam baskı -0.235, log en yüksek baskı -0.0131, dakika -0.2816, skor eşit 0.1893, 1 gol fark 0.0574, kırmızı kart farkı -0.0905
 
 ## korner
 
 | | Değer |
 |---|---|
-| Örneklem / test | 36607 / 10983 |
-| Olay oranı | 0.224 |
-| Log kayıp: piyasa | 0.77565 |
-| Log kayıp: eski model | 0.50734 |
-| Log kayıp: piyasa + maç durumu (B) | 0.52196 |
-| Log kayıp: tam model (C) | 0.49321 |
-| Brier (piyasa / B / C) | 0.24878 / 0.17214 / 0.1646 |
-| Simüle sinyal (yeni − piyasa ≥ 5 puan) | 1398 adet, isabet 0.258, piyasa ort. 0.288 |
+| Örneklem / test | 36724 / 11018 |
+| Olay oranı | 0.223 |
+| Log kayıp: piyasa | 0.77395 |
+| Log kayıp: eski model | 0.50484 |
+| Log kayıp: piyasa + maç durumu (B) | 0.5197 |
+| Log kayıp: tam model (C) | 0.49099 |
+| Brier (piyasa / B / C) | 0.24814 / 0.17113 / 0.16371 |
+| Simüle sinyal (yeni − piyasa ≥ 5 puan) | 1407 adet, isabet 0.257, piyasa ort. 0.289 |
 | Kullanımda | hayır (sinyal anlarında piyasayı geçmiyor) |
 
-Ağırlıklar: sabit -1.2898, logit(piyasa) 0.4877, model-piyasa farkı 0.6269, log toplam baskı 0.7515, log en yüksek baskı -0.0344, dakika 0.4418, skor eşit 0.1303, 1 gol fark 0.0296, kırmızı kart farkı 0.1717, log faul temposu -0.3385
+Ağırlıklar: sabit -1.2899, logit(piyasa) 0.4888, model-piyasa farkı 0.6277, log toplam baskı 0.7443, log en yüksek baskı -0.0264, dakika 0.4425, skor eşit 0.1305, 1 gol fark 0.031, kırmızı kart farkı 0.1718, log faul temposu -0.3437
 
 ## kart
 
 | | Değer |
 |---|---|
-| Örneklem / test | 10535 / 3161 |
-| Olay oranı | 0.366 |
-| Log kayıp: piyasa | 0.67817 |
-| Log kayıp: eski model | 0.64693 |
-| Log kayıp: piyasa + maç durumu (B) | 0.63322 |
-| Log kayıp: tam model (C) | 0.63185 |
-| Brier (piyasa / B / C) | 0.23857 / 0.22125 / 0.22071 |
-| Simüle sinyal (yeni − piyasa ≥ 5 puan) | 9 adet, isabet 0.111, piyasa ort. 0.253 |
+| Örneklem / test | 10609 / 3183 |
+| Olay oranı | 0.364 |
+| Log kayıp: piyasa | 0.67734 |
+| Log kayıp: eski model | 0.64644 |
+| Log kayıp: piyasa + maç durumu (B) | 0.63218 |
+| Log kayıp: tam model (C) | 0.63089 |
+| Brier (piyasa / B / C) | 0.23818 / 0.22077 / 0.22026 |
+| Simüle sinyal (yeni − piyasa ≥ 5 puan) | 10 adet, isabet 0.1, piyasa ort. 0.253 |
 | Kullanımda | evet |
 
-Ağırlıklar: sabit -0.9406, logit(piyasa) 0.6423, model-piyasa farkı 0.1181, log toplam baskı 0.0251, log en yüksek baskı -0.0284, dakika 0.7857, skor eşit -0.0165, 1 gol fark 0.0189, kırmızı kart farkı -0.6757, log faul temposu 0.0713
+Ağırlıklar: sabit -0.9496, logit(piyasa) 0.6418, model-piyasa farkı 0.1144, log toplam baskı 0.0487, log en yüksek baskı -0.0525, dakika 0.7938, skor eşit -0.0164, 1 gol fark 0.0139, kırmızı kart farkı -0.6683, log faul temposu 0.0699
 
