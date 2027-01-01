@@ -22055,7 +22055,9 @@
     "dep": "Cardiff",
     "lig": "England - Championship",
     "etiket": "Korner 10.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "2-1, 8 korner",
+    "neden": "En az 11 korner gerekiyordu, 8 korner oldu (Southampton 4, Cardiff 4)."
    },
    {
     "tur": "korner",
@@ -22084,7 +22086,8 @@
     "dep": "Charlton",
     "lig": "England - Championship",
     "etiket": "Korner 9.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "3-1, 12 korner"
    },
    {
     "tur": "korner",
@@ -22110,11 +22113,14 @@
     "dep": "Salford City",
     "lig": "England - League Two",
     "etiket": "Korner 9.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "1-2, 15 korner"
    }
   ],
-  "sonuc": "bekliyor",
-  "tg": 4186
+  "sonuc": "ıska",
+  "tg": 4186,
+  "oran_gercek": 5.47,
+  "kar": -100
  },
  {
   "tarih": "2027-01-01",
@@ -22152,7 +22158,8 @@
     "dep": "Bradford",
     "lig": "England - League One",
     "etiket": "1.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "1-1"
    },
    {
     "tur": "ust15",
@@ -22181,7 +22188,9 @@
     "dep": "Shrewsbury",
     "lig": "England - League Two",
     "etiket": "1.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "1-0",
+    "neden": "2 gol gerekiyordu, maçta 1 gol oldu (1-0). Şutlar 9-6, isabetli 2-1, xG 0.7-0.4."
    },
    {
     "tur": "kg",
@@ -22210,11 +22219,15 @@
     "dep": "Milton Keynes Dons",
     "lig": "England - League One",
     "etiket": "KG Var",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "0-1",
+    "neden": "Reading gol atamadı (0-1). Şutlar 26-10, isabetli 5-3, xG 1.7-1.4."
    }
   ],
-  "sonuc": "bekliyor",
-  "tg": 4187
+  "sonuc": "ıska",
+  "tg": 4187,
+  "oran_gercek": 2.86,
+  "kar": -100
  },
  {
   "tarih": "2027-01-01",
@@ -22358,7 +22371,9 @@
     "dep": "Peterborough",
     "lig": "England - League One",
     "etiket": "KG Var",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "0-3",
+    "neden": "AFC Wimbledon gol atamadı (0-3). Şutlar 11-13, isabetli 2-5, xG 0.8-2.1."
    },
    {
     "tur": "ust15",
@@ -22391,7 +22406,8 @@
    }
   ],
   "sonuc": "bekliyor",
-  "tg": 4189
+  "tg": 4189,
+  "yatti": true
  },
  {
   "tarih": "2027-01-01",
