@@ -1582,7 +1582,7 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2026-12-31,1660723,20:00,Mauritania - Premier League,Nouakchott Academie - AC Douane,1x2:ev,Ev sahibi,2.88,2.5,0.132,0.311,0.359,isabet,3-1,150
 2027-01-01,1634533,15:30,Saudi-Arabia - Division 2,Al Gottah - Al Nairyah,1x2:dep,Deplasman,2.75,2.35,0.145,0.327,0.383,ıska,4-1,-100
 2027-01-01,1634534,15:30,Saudi-Arabia - Division 2,Al Rayan - Al-Ain,1x2:ev,Ev sahibi,5.25,4.0,0.238,0.17,0.224,ıska,1-1,-100
-2027-01-01,1634538,15:50,Saudi-Arabia - Division 2,Al-Wajj - Hetten FC,1x2:dep,Deplasman,5.25,4.5,0.143,0.171,0.201,bekliyor,,
+2027-01-01,1634538,15:50,Saudi-Arabia - Division 2,Al-Wajj - Hetten FC,1x2:dep,Deplasman,5.25,4.5,0.143,0.171,0.201,ıska,2-2,-100
 2027-01-01,1628096,16:30,Iraq - Iraqi League,Ghaz Al Shamal - Diyala,1x2:dep,Deplasman,4.0,3.5,0.125,0.225,0.255,bekliyor,,
 2027-01-01,1555248,16:00,Israel - Liga Leumit,Maccabi Ahi Nazareth - Maccabi Kabilio Jaffa,1x2:dep,Deplasman,3.1,2.6,0.161,0.292,0.344,bekliyor,,
 2027-01-01,1563948,18:00,England - League Two,Colchester - Rotherham,1x2:dep,Deplasman,3.0,2.62,0.127,0.311,0.357,iptal,,0
@@ -1590,3 +1590,6 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2027-01-01,1564510,18:00,England - League One,Wycombe - Leicester,1x2:ev,Ev sahibi,3.1,2.7,0.129,0.301,0.345,bekliyor,,
 2027-01-01,1564988,19:00,Northern-Ireland - Championship,Newry City AFC - Rathfriland,1x2:dep,Deplasman,6.5,5.5,0.154,0.139,0.162,bekliyor,,
 2027-01-01,1660725,19:00,Mauritania - Premier League,Pompiers - Kaédi,1x2:dep,Deplasman,6.5,5.0,0.231,0.138,0.18,bekliyor,,
+2027-01-01,1564987,18:00,Northern-Ireland - Championship,Newington Youth - Armagh City,1x2:x,Beraberlik,6.0,5.25,0.125,0.151,0.174,bekliyor,,
+2027-01-01,1564987,18:00,Northern-Ireland - Championship,Newington Youth - Armagh City,1x2:dep,Deplasman,8.5,6.5,0.235,0.107,0.14,bekliyor,,
+2027-01-01,1564988,19:00,Northern-Ireland - Championship,Newry City AFC - Rathfriland,1x2:x,Beraberlik,4.33,3.7,0.145,0.208,0.242,bekliyor,,
