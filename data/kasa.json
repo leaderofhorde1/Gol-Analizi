@@ -348,5 +348,14 @@
   "kazanan": 6,
   "kaybeden": 0,
   "atlanan": 0
+ },
+ "2027-01-01": {
+  "baslangic": 10000.0,
+  "nakit": 9000.0,
+  "acik": 1000.0,
+  "bahis": 1,
+  "kazanan": 0,
+  "kaybeden": 0,
+  "atlanan": 0
  }
 }
