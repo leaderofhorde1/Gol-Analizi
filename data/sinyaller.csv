@@ -2811,3 +2811,4 @@ tarih,fixture_id,lig,mac,dakika,skor,taraf,baski,baski_rakip,guven,ai_onay,ai_yo
 2026-12-31,1603118,Saudi-Arabia - Pro League,Al-Ettifaq - Al-Fayha,32,1-0,,Al-Fayha,,düşük,,,evet,ıska,,0.437,0.402,baski,0.0343,0.03503,2.36,-100,4173,uyarı,45,6/10,nötr,+3%,,,,,,0.03328,0.0355,,,,,,,,,,18,0.181,,,
 2026-12-31,1603121,Saudi-Arabia - Pro League,Al Kholood - Al-Hazm,66,0-2,,Al-Hazm,,düşük,,,evet,isabet,70,0.456,0.42,baski,0.03629,,2.26,126,4177,uyarı,81,4/10,,+0%,,,,,,0.03772,,,,,,,,,,,18,0.181,,,
 2026-12-31,1603120,Saudi-Arabia - Pro League,Al-Ittihad FC - Al Taawon,76,1-1,,,,düşük,,değer filtresi: fark 0.065 < 0.09,gölge,ıska,89,0.528,0.463,alt,0.04273,0.04493,2.0,-100,,,2.5,10/20,nötr,+11%,,,,2.0,0.057,0.04808,0.05875,,,,,,,,,,18,0.181,,-0.011,
+2027-01-01,1593733,Australia - A-League,Auckland - Adelaide United,81,1-2,,Auckland,,düşük,,,evet,bekliyor,,0.391,0.401,baski,,,,,4184,,90,5/10,,+16%,,,,,,,,,,,,,,,,,17,0.001,,,
