@@ -351,9 +351,9 @@
  },
  "2027-01-01": {
   "baslangic": 10000.0,
-  "nakit": 9000.0,
-  "acik": 0.0,
-  "bahis": 1,
+  "nakit": 8000.0,
+  "acik": 1000.0,
+  "bahis": 2,
   "kazanan": 0,
   "kaybeden": 1,
   "atlanan": 0
