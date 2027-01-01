@@ -22478,11 +22478,14 @@
     "dep": "Sheffield Utd",
     "lig": "England - Championship",
     "etiket": "1.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "4-2"
    }
   ],
-  "sonuc": "bekliyor",
+  "sonuc": "ıska",
   "tg": 4204,
-  "yatti": true
+  "yatti": true,
+  "oran_gercek": 2.17,
+  "kar": -100
  }
 ]
