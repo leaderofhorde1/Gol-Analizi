@@ -22447,7 +22447,9 @@
     "dep": "Al Waab",
     "lig": "Qatar - Emir Cup",
     "etiket": "2.5 Alt",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "2-1",
+    "neden": "En fazla 2 gol olmalıydı, maçta 3 gol oldu (2-1). Gol dakikaları: 32' Al Waab, 53' Al Kharaitiyat, 55' Al Kharaitiyat. Bahsi kaybettiren 3. gol 55. dakikada geldi."
    },
    {
     "tur": "ust15",
@@ -22480,6 +22482,7 @@
    }
   ],
   "sonuc": "bekliyor",
-  "tg": 4204
+  "tg": 4204,
+  "yatti": true
  }
 ]
