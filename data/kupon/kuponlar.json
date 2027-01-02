@@ -22649,7 +22649,8 @@
     "dep": "Livorno",
     "lig": "Italy - Serie C - Girone B",
     "etiket": "3.5 Alt",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "2-0"
    },
    {
     "tur": "alt25",
@@ -22922,7 +22923,9 @@
     "dep": "Salernitana",
     "lig": "Italy - Serie C - Girone C",
     "etiket": "1.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "0-1",
+    "neden": "2 gol gerekiyordu, maçta 1 gol oldu (0-1). Şutlar 0-0, isabetli 0-0."
    },
    {
     "tur": "ust15",
@@ -22984,7 +22987,8 @@
    }
   ],
   "sonuc": "bekliyor",
-  "tg": 4259
+  "tg": 4259,
+  "yatti": true
  },
  {
   "tarih": "2027-01-02",
