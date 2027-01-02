@@ -1618,8 +1618,8 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2027-01-02,1580601,17:00,Wales - FAW Championship,Caersws - Penrhyncoch,1x2:dep,Deplasman,34.0,19.0,0.441,0.028,0.05,ıska,3-0,-100
 2027-01-02,1603123,19:30,Saudi-Arabia - Pro League,Al-Qadisiyah FC - Al Khaleej Saihat,1x2:x,Beraberlik,5.5,4.75,0.136,0.163,0.19,iptal,,0
 2027-01-02,1603123,19:30,Saudi-Arabia - Pro League,Al-Qadisiyah FC - Al Khaleej Saihat,1x2:dep,Deplasman,7.0,5.25,0.25,0.128,0.172,iptal,,0
-2027-01-02,1603654,19:00,Cyprus - 1. Division,Pafos - AEK Larnaca,1x2:ev,Ev sahibi,2.45,2.1,0.143,0.376,0.438,bekliyor,,
-2027-01-02,1660323,19:00,Qatar - Emir Cup,Al-Markhiya - Al-Khor,1x2:dep,Deplasman,3.4,2.75,0.191,0.264,0.328,bekliyor,,
+2027-01-02,1603654,19:00,Cyprus - 1. Division,Pafos - AEK Larnaca,1x2:ev,Ev sahibi,2.45,2.1,0.143,0.376,0.438,ıska,2-2,-100
+2027-01-02,1660323,19:00,Qatar - Emir Cup,Al-Markhiya - Al-Khor,1x2:dep,Deplasman,3.4,2.75,0.191,0.264,0.328,ıska,2-2,-100
 2027-01-02,1556755,18:00,Scotland - Premiership,Falkirk - Hibernian,1x2:ev,Ev sahibi,3.1,2.7,0.129,0.304,0.351,ıska,0-2,-100
 2027-01-02,1556756,18:00,Scotland - Premiership,Heart Of Midlothian - Kilmarnock,ou:alt,Alt 2.5,3.0,2.62,0.127,0.318,0.364,ıska,1-2,-100
 2027-01-02,1557108,18:00,Scotland - League One,Montrose - Cove Rangers,ou:alt,Alt 2.5,2.3,2.0,0.13,0.41,0.474,ıska,3-3,-100
