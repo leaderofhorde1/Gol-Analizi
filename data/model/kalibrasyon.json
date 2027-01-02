@@ -1,5 +1,5 @@
 {
- "olusturma": "2027-01-01T09:28+03:00",
+ "olusturma": "2027-01-02T08:50+03:00",
  "gol": {
   "orneklem": 436,
   "kullan": true,
@@ -13,24 +13,24 @@
   ]
  },
  "alt": {
-  "orneklem": 241,
+  "orneklem": 245,
   "kullan": false,
   "not": "en az 300 sonuç gerekli"
  },
  "korner": {
-  "orneklem": 396,
+  "orneklem": 403,
   "kullan": true,
-  "logloss_kalibre": 0.6899,
-  "logloss_ham": 0.7001,
-  "logloss_piyasa": 0.694,
+  "logloss_kalibre": 0.6917,
+  "logloss_ham": 0.6972,
+  "logloss_piyasa": 0.6896,
   "agirliklar": [
-   -0.0965,
-   0.16,
-   0.4709
+   -0.1063,
+   0.2055,
+   0.4768
   ]
  },
  "kart": {
-  "orneklem": 207,
+  "orneklem": 213,
   "kullan": false,
   "not": "en az 300 sonuç gerekli"
  },
@@ -40,15 +40,15 @@
   "not": "en az 300 sonuç gerekli"
  },
  "kg": {
-  "orneklem": 380,
-  "kullan": true,
-  "logloss_kalibre": 0.6736,
-  "logloss_ham": 0.6761,
-  "logloss_piyasa": 0.647,
+  "orneklem": 381,
+  "kullan": false,
+  "logloss_kalibre": 0.6791,
+  "logloss_ham": 0.6795,
+  "logloss_piyasa": 0.6525,
   "agirliklar": [
-   0.1235,
-   1.0311,
-   -0.1593
+   0.136,
+   1.0119,
+   -0.1796
   ]
  }
 }
