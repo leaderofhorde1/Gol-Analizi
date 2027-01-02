@@ -114,8 +114,8 @@ id,tarih,fixture_id,mac,lig,baslama,pazar,secim,oran,adil,deger,site,site_say,al
 1563955-ms-0,2027-01-01,1563955,Rochdale - Chesterfield,England - League Two,1798815600,ms,0,5.2,5.001,0.0397,Dafabet,9,2027-01-01T15:14+03:00,5.001,0.0397,ıska,0-2,-100
 1563373-kg-1,2027-01-01,1563373,Burnley - Sheffield Utd,England - Championship,1798824600,kg,1,2.4,2.308,0.0397,Betfair,6,2027-01-01T18:16+03:00,2.333,0.0286,ıska,4-2,-100
 1645120-au-1,2027-01-02,1645120,Bắc Ninh - Văn Hiến,Vietnam - Cup,1798887600,au,1,2.35,2.145,0.0955,Bet365,5,2027-01-02T02:05+03:00,2.13,0.103,ıska,7-0,-100
-1585439-ms-1,2027-01-02,1585439,Boston United - Eastleigh,England - National League,1798902000,ms,1,4.11,3.958,0.0383,Pinnacle,9,2027-01-02T06:56+03:00,3.979,0.0329,bekliyor,,
-1588003-kg-0,2027-01-02,1588003,Spalding United - Hereford,England - National League - North,1798902000,kg,0,1.73,1.662,0.0409,Bet365,6,2027-01-02T06:56+03:00,1.662,0.0412,bekliyor,,
+1585439-ms-1,2027-01-02,1585439,Boston United - Eastleigh,England - National League,1798902000,ms,1,4.11,3.958,0.0383,Pinnacle,9,2027-01-02T06:56+03:00,3.979,0.0329,isabet,1-1,311
+1588003-kg-0,2027-01-02,1588003,Spalding United - Hereford,England - National League - North,1798902000,kg,0,1.73,1.662,0.0409,Bet365,6,2027-01-02T06:56+03:00,1.662,0.0412,isabet,1-2,73
 1609593-ms-2,2027-01-02,1609593,Spartakos Kitiou - Ethnikos Achna,Cyprus - 2. Division,1798893000,ms,2,1.86,1.802,0.0324,1xBet,5,2027-01-02T06:56+03:00,1.972,-0.0569,ıska,1-0,-100
 1610693-au-1,2027-01-02,1610693,Life Sihanoukville - Kompong Dewa,Cambodia - C-League,1798887600,au,1,2.08,1.957,0.0627,Bet365,5,2027-01-02T06:56+03:00,2.058,0.0108,ıska,0-3,-100
 1644326-ms-2,2027-01-02,1644326,Al Thaid - Al Urooba,United-Arab-Emirates - Division 1,1798894200,ms,2,1.62,1.545,0.0483,William Hill,8,2027-01-02T06:56+03:00,1.542,0.0503,ıska,1-1,-100
@@ -127,16 +127,16 @@ id,tarih,fixture_id,mac,lig,baslama,pazar,secim,oran,adil,deger,site,site_say,al
 1564982-kg-0,2027-01-02,1564982,Annagh United - Dundela,Northern-Ireland - Championship,1798902000,kg,0,1.57,1.488,0.0549,Bet365,5,2027-01-02T11:35+03:00,1.471,0.0674,bekliyor,,
 1571270-ms-2,2027-01-02,1571270,Hércules - Alcorcon,Spain - Primera División RFEF - Group 2,1798920000,ms,2,2.06,1.96,0.0509,SBO,7,2027-01-02T11:35+03:00,,,bekliyor,,
 1575598-au-0,2027-01-02,1575598,Sporting CP - Santa Clara,Portugal - Primeira Liga,1798921800,au,0,1.67,1.617,0.0331,Bet365,7,2027-01-02T11:35+03:00,,,bekliyor,,
-1563950-au-0,2027-01-02,1563950,Gillingham - Exeter City,England - League Two,1798902000,au,0,2.15,2.075,0.036,Bet365,7,2027-01-02T13:06+03:00,2.072,0.0378,bekliyor,,
-1596149-ms-0,2027-01-02,1596149,Eastbourne Borough - Lewes,England - Non League Premier - Isthmian,1798902000,ms,0,1.65,1.597,0.0334,Bet365,6,2027-01-02T13:06+03:00,1.597,0.0334,bekliyor,,
-1596625-ms-0,2027-01-02,1596625,Redcar Athletic - Stockton Town,England - Non League Premier - Northern,1798902000,ms,0,1.62,1.548,0.0464,Bet365,7,2027-01-02T13:06+03:00,1.66,-0.0239,bekliyor,,
-1597082-ms-0,2027-01-02,1597082,Halesowen Town - Redditch United,England - Non League Premier - Southern Central,1798902000,ms,0,1.85,1.763,0.0494,Bet365,5,2027-01-02T13:06+03:00,1.907,-0.0298,bekliyor,,
-1597551-au-1,2027-01-02,1597551,Wimborne Town - Uxbridge,England - Non League Premier - Southern South,1798902000,au,1,1.95,1.883,0.0355,Bet365,5,2027-01-02T13:06+03:00,1.885,0.0347,bekliyor,,
+1563950-au-0,2027-01-02,1563950,Gillingham - Exeter City,England - League Two,1798902000,au,0,2.15,2.075,0.036,Bet365,7,2027-01-02T13:06+03:00,2.072,0.0378,ıska,0-1,-100
+1596149-ms-0,2027-01-02,1596149,Eastbourne Borough - Lewes,England - Non League Premier - Isthmian,1798902000,ms,0,1.65,1.597,0.0334,Bet365,6,2027-01-02T13:06+03:00,1.597,0.0334,isabet,3-1,65
+1596625-ms-0,2027-01-02,1596625,Redcar Athletic - Stockton Town,England - Non League Premier - Northern,1798902000,ms,0,1.62,1.548,0.0464,Bet365,7,2027-01-02T13:06+03:00,1.66,-0.0239,isabet,2-0,62
+1597082-ms-0,2027-01-02,1597082,Halesowen Town - Redditch United,England - Non League Premier - Southern Central,1798902000,ms,0,1.85,1.763,0.0494,Bet365,5,2027-01-02T13:06+03:00,1.907,-0.0298,ıska,1-1,-100
+1597551-au-1,2027-01-02,1597551,Wimborne Town - Uxbridge,England - Non League Premier - Southern South,1798902000,au,1,1.95,1.883,0.0355,Bet365,5,2027-01-02T13:06+03:00,1.885,0.0347,isabet,0-1,95
 1603648-kg-1,2027-01-02,1603648,Apoel Nicosia - Anorthosis,Cyprus - 1. Division,1798902000,kg,1,2.0,1.913,0.0455,William Hill,6,2027-01-02T13:06+03:00,1.84,0.0868,bekliyor,,
 1607507-ms-0,2027-01-02,1607507,AS Marsa - Stade Tunisien,Tunisia - Ligue 1,1798894800,ms,0,3.3,3.164,0.043,Dafabet,9,2027-01-02T13:06+03:00,3.164,0.043,ıska,0-2,-100
 1643093-ms-2,2027-01-02,1643093,Al-Dhafra - Ajman,United-Arab-Emirates - Pro League,1798894500,ms,2,1.8,1.659,0.0848,Dafabet,9,2027-01-02T13:06+03:00,1.651,0.0903,isabet,1-4,80
 1661428-ms-2,2027-01-02,1661428,Stade Marocain - Yacoub El Mansour,Morocco - Botola 2,1798900200,ms,2,2.5,2.415,0.0352,Bet365,8,2027-01-02T13:06+03:00,2.42,0.0329,ıska,2-0,-100
-1557108-au-1,2027-01-02,1557108,Montrose - Cove Rangers,Scotland - League One,1798902000,au,1,2.3,2.147,0.0714,Bet365,6,2027-01-02T14:37+03:00,2.084,0.1034,bekliyor,,
+1557108-au-1,2027-01-02,1557108,Montrose - Cove Rangers,Scotland - League One,1798902000,au,1,2.3,2.147,0.0714,Bet365,6,2027-01-02T14:37+03:00,2.084,0.1034,ıska,3-3,-100
 1657025-ms-2,2027-01-02,1657025,Sport Recife - Decisão,Brazil - Pernambucano - 1,1798918200,ms,2,4.0,3.677,0.0877,Bet365,7,2027-01-02T16:08+03:00,,,bekliyor,,
 1658936-ms-0,2027-01-02,1658936,Grêmio U20 - Araucaria U20,Brazil - São Paulo Youth Cup,1798912800,ms,0,1.38,1.287,0.0719,Bet365,6,2027-01-02T16:08+03:00,,,bekliyor,,
 1658937-au-0,2027-01-02,1658937,Atlético Mineiro U20 - Ponte Preta U20,Brazil - São Paulo Youth Cup,1798927200,au,0,1.75,1.679,0.0424,Bet365,5,2027-01-02T16:08+03:00,,,bekliyor,,

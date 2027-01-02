@@ -22524,7 +22524,9 @@
     "dep": "Exeter City",
     "lig": "England - League Two",
     "etiket": "Korner 9.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "0-1, 9 korner",
+    "neden": "En az 10 korner gerekiyordu, 9 korner oldu (Gillingham 5, Exeter City 4)."
    },
    {
     "tur": "korner",
@@ -22583,7 +22585,8 @@
    }
   ],
   "sonuc": "bekliyor",
-  "tg": 4255
+  "tg": 4255,
+  "yatti": true
  },
  {
   "tarih": "2027-01-02",
@@ -22722,7 +22725,8 @@
     "dep": "Spartans",
     "lig": "Scotland - League Two",
     "etiket": "1.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "1-2"
    },
    {
     "tur": "ust15",
@@ -22751,7 +22755,9 @@
     "dep": "Hull City",
     "lig": "England - Premier League",
     "etiket": "1.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "0-1",
+    "neden": "2 gol gerekiyordu, maçta 1 gol oldu (0-1). Şutlar 17-6, isabetli 3-3, xG 1.4-0.5."
    },
    {
     "tur": "ust15",
@@ -22784,7 +22790,8 @@
    }
   ],
   "sonuc": "bekliyor",
-  "tg": 4257
+  "tg": 4257,
+  "yatti": true
  },
  {
   "tarih": "2027-01-02",
@@ -22882,11 +22889,14 @@
     "dep": "Carrick Rangers",
     "lig": "Northern-Ireland - Premiership",
     "etiket": "2.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "3-1"
    }
   ],
-  "sonuc": "bekliyor",
-  "tg": 4258
+  "sonuc": "isabet",
+  "tg": 4258,
+  "oran_gercek": 3.73,
+  "kar": 273
  },
  {
   "tarih": "2027-01-02",
@@ -22955,7 +22965,8 @@
     "dep": "Partick",
     "lig": "Scotland - Championship",
     "etiket": "1.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "1-2"
    },
    {
     "tur": "alt35",
