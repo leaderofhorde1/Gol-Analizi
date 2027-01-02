@@ -22618,7 +22618,9 @@
     "dep": "Al Arabi SC",
     "lig": "Saudi-Arabia - Division 2",
     "etiket": "2.5 Alt",
-    "sonuc": "bekliyor"
+    "sonuc": "ıska",
+    "skor": "1-2",
+    "neden": "En fazla 2 gol olmalıydı, maçta 3 gol oldu (1-2)."
    },
    {
     "tur": "alt35",
@@ -22680,7 +22682,8 @@
    }
   ],
   "sonuc": "bekliyor",
-  "tg": 4256
+  "tg": 4256,
+  "yatti": true
  },
  {
   "tarih": "2027-01-02",
@@ -22818,7 +22821,8 @@
     "dep": "Terengganu",
     "lig": "Malaysia - Super League",
     "etiket": "2.5 Üst",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "2-2"
    },
    {
     "tur": "ust25",
