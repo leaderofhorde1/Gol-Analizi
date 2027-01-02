@@ -2857,4 +2857,4 @@ tarih,fixture_id,lig,mac,dakika,skor,taraf,baski,baski_rakip,guven,ai_onay,ai_yo
 2027-01-01,1563373,England - Championship,Burnley - Sheffield Utd,81,3-2,,Burnley,,düşük,,,evet,isabet,90,0.419,0.349,baski,,,2.72,172,4243,uyarı,90,7/10,,+10%,,,,,,,,,,,,,,,,,97,-0.088,,,
 2027-01-01,1557552,England - Premier League,Leeds - Everton,51,3-0,,Leeds,,düşük,,,evet,ıska,,0.405,0.357,baski,0.02947,0.03046,2.66,-100,4245,uyarı,66,6/10,lehte,+12%,,,,,,0.03091,0.03065,0.03261,,,,,,,,,53,0.168,,,
 2027-01-02,1593735,Australia - A-League,Wellington Phoenix - Newcastle Jets,14,0-0,,2,,orta,,,gölge,ıska,4,0.642,0.52,iy_korner,,,1.82,-100,,,5.5,,,,,,,1.825,0.172,,,,,,,,,,,,18,-0.055,,,
-2027-01-02,1593735,Australia - A-League,Wellington Phoenix - Newcastle Jets,62,1-2,,Wellington Phoenix,,düşük,,,evet,bekliyor,,0.621,,baski,,,,,4251,,77,6/9,,+6%,,,,,,,,,,,,,,,,,18,-0.055,,,
+2027-01-02,1593735,Australia - A-League,Wellington Phoenix - Newcastle Jets,62,1-2,,Wellington Phoenix,,düşük,,,evet,ıska,,0.621,,baski,,,,,4251,uyarı,77,6/9,,+6%,,,,,,,,,,,,,,,,,18,-0.055,,,
