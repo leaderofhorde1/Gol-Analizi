@@ -22995,12 +22995,15 @@
     "dep": "Marseille",
     "lig": "France - Ligue 1",
     "etiket": "3.5 Alt",
-    "sonuc": "bekliyor"
+    "sonuc": "isabet",
+    "skor": "2-1"
    }
   ],
-  "sonuc": "bekliyor",
+  "sonuc": "ıska",
   "tg": 4259,
-  "yatti": true
+  "yatti": true,
+  "oran_gercek": 2.34,
+  "kar": -100
  },
  {
   "tarih": "2027-01-02",
