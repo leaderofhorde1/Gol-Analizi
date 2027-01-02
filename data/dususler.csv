@@ -1593,7 +1593,7 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2027-01-01,1564987,18:00,Northern-Ireland - Championship,Newington Youth - Armagh City,1x2:x,Beraberlik,6.0,5.25,0.125,0.151,0.174,ıska,3-1,-100
 2027-01-01,1564987,18:00,Northern-Ireland - Championship,Newington Youth - Armagh City,1x2:dep,Deplasman,8.5,6.5,0.235,0.107,0.14,ıska,3-1,-100
 2027-01-01,1564988,19:00,Northern-Ireland - Championship,Newry City AFC - Rathfriland,1x2:x,Beraberlik,4.33,3.7,0.145,0.208,0.242,ıska,3-1,-100
-2027-01-02,1569500,13:00,Italy - Campionato Primavera - 1,Juventus U20 - Bologna U20,1x2:dep,Deplasman,2.7,2.3,0.148,0.333,0.391,bekliyor,,
+2027-01-02,1569500,13:00,Italy - Campionato Primavera - 1,Juventus U20 - Bologna U20,1x2:dep,Deplasman,2.7,2.3,0.148,0.333,0.391,ıska,0-0,-100
 2027-01-02,1609587,15:30,Cyprus - 2. Division,ASIL Lysi - APEA,1x2:dep,Deplasman,3.4,2.9,0.147,0.263,0.309,bekliyor,,
 2027-01-02,1601183,16:00,Malaysia - Super League,Selangor - Kelantan Red Warrior FC,1x2:dep,Deplasman,34.0,26.0,0.235,0.028,0.036,bekliyor,,
 2027-01-02,1607509,16:00,Tunisia - Ligue 1,ES Tunis - CA Bizertin,1x2:dep,Deplasman,10.0,7.0,0.3,0.089,0.127,bekliyor,,
@@ -1603,6 +1603,6 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2027-01-02,1580839,17:00,Wales - FAW Championship,Baglan Dragons - Llantwit Major,1x2:dep,Deplasman,3.7,3.0,0.189,0.242,0.3,bekliyor,,
 2027-01-02,1580843,17:00,Wales - FAW Championship,Swansea University - Afan Lido,1x2:dep,Deplasman,5.75,4.2,0.27,0.156,0.213,bekliyor,,
 2027-01-02,1580845,17:00,Wales - FAW Championship,Ynyshir Albions - Caerau (Ely),1x2:dep,Deplasman,2.25,1.85,0.178,0.401,0.487,bekliyor,,
-2027-01-02,1580846,17:30,Wales - FAW Championship,Aberystwyth Town - Carmarthen Town,ou:alt,Alt 2.5,3.25,2.62,0.194,0.29,0.355,bekliyor,,
+2027-01-02,1580846,17:30,Wales - FAW Championship,Aberystwyth Town - Carmarthen Town,ou:alt,Alt 2.5,3.25,2.62,0.194,0.29,0.355,iptal,,0
 2027-01-02,1661426,17:30,Morocco - Botola 2,Chabab Mohammédia - Olympique Dcheïra,1x2:ev,Ev sahibi,3.9,3.25,0.167,0.232,0.278,bekliyor,,
 2027-01-02,1661428,17:30,Morocco - Botola 2,Stade Marocain - Yacoub El Mansour,1x2:dep,Deplasman,3.0,2.5,0.167,0.299,0.359,bekliyor,,
