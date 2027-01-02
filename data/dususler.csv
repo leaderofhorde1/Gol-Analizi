@@ -1596,8 +1596,8 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2027-01-02,1569500,13:00,Italy - Campionato Primavera - 1,Juventus U20 - Bologna U20,1x2:dep,Deplasman,2.7,2.3,0.148,0.333,0.391,ıska,0-0,-100
 2027-01-02,1609587,15:30,Cyprus - 2. Division,ASIL Lysi - APEA,1x2:dep,Deplasman,3.4,2.9,0.147,0.263,0.309,ıska,2-0,-100
 2027-01-02,1601183,16:00,Malaysia - Super League,Selangor - Kelantan Red Warrior FC,1x2:dep,Deplasman,34.0,26.0,0.235,0.028,0.036,ıska,10-0,-100
-2027-01-02,1607509,16:00,Tunisia - Ligue 1,ES Tunis - CA Bizertin,1x2:dep,Deplasman,10.0,7.0,0.3,0.089,0.127,bekliyor,,
-2027-01-02,1630710,16:00,Zambia - Super League,Nkana - Power Dynamos,1x2:ev,Ev sahibi,3.4,2.6,0.235,0.263,0.345,bekliyor,,
+2027-01-02,1607509,16:00,Tunisia - Ligue 1,ES Tunis - CA Bizertin,1x2:dep,Deplasman,10.0,7.0,0.3,0.089,0.127,ıska,1-0,-100
+2027-01-02,1630710,16:00,Zambia - Super League,Nkana - Power Dynamos,1x2:ev,Ev sahibi,3.4,2.6,0.235,0.263,0.345,ıska,1-1,-100
 2027-01-02,1641410,16:00,Ethiopia - Premier League,Welwalo Adigrat Uni - Ethiopia Bunna,1x2:dep,Deplasman,2.6,2.2,0.154,0.344,0.409,isabet,0-1,120
 2027-01-02,1661427,16:30,Morocco - Botola 2,Olympique Khouribga - USM Oujda,1x2:dep,Deplasman,5.25,4.5,0.143,0.171,0.2,bekliyor,,
 2027-01-02,1580839,17:00,Wales - FAW Championship,Baglan Dragons - Llantwit Major,1x2:dep,Deplasman,3.7,3.0,0.189,0.242,0.3,bekliyor,,
@@ -1606,11 +1606,11 @@ tarih,fixture_id,saat,lig,mac,secim,etiket,ilk_oran,oran,dusus,p_ilk,p_piyasa,so
 2027-01-02,1580846,17:30,Wales - FAW Championship,Aberystwyth Town - Carmarthen Town,ou:alt,Alt 2.5,3.25,2.62,0.194,0.29,0.355,iptal,,0
 2027-01-02,1661426,17:30,Morocco - Botola 2,Chabab Mohammédia - Olympique Dcheïra,1x2:ev,Ev sahibi,3.9,3.25,0.167,0.232,0.278,bekliyor,,
 2027-01-02,1661428,17:30,Morocco - Botola 2,Stade Marocain - Yacoub El Mansour,1x2:dep,Deplasman,3.0,2.5,0.167,0.299,0.359,bekliyor,,
-2027-01-02,1557110,18:00,Scotland - League One,Queen of the South - Alloa Athletic,1x2:ev,Ev sahibi,2.55,2.2,0.137,0.355,0.409,bekliyor,,
+2027-01-02,1557110,18:00,Scotland - League One,Queen of the South - Alloa Athletic,1x2:ev,Ev sahibi,2.55,2.2,0.137,0.355,0.409,iptal,,0
 2027-01-02,1588003,18:00,England - National League - North,Spalding United - Hereford,1x2:dep,Deplasman,2.38,2.0,0.16,0.377,0.447,bekliyor,,
 2027-01-02,1603119,16:30,Saudi-Arabia - Pro League,Al-Faisaly FC - Al Riyadh,1x2:dep,Deplasman,3.1,2.7,0.129,0.289,0.334,bekliyor,,
-2027-01-02,1641409,16:00,Ethiopia - Premier League,Welayta Dicha - Sidama Bunna,1x2:ev,Ev sahibi,2.9,2.5,0.138,0.309,0.355,bekliyor,,
-2027-01-02,1643093,15:55,United-Arab-Emirates - Pro League,Al-Dhafra - Ajman,1x2:dep,Deplasman,1.8,1.55,0.139,0.501,0.581,bekliyor,,
+2027-01-02,1641409,16:00,Ethiopia - Premier League,Welayta Dicha - Sidama Bunna,1x2:ev,Ev sahibi,2.9,2.5,0.138,0.309,0.355,ıska,1-1,-100
+2027-01-02,1643093,15:55,United-Arab-Emirates - Pro League,Al-Dhafra - Ajman,1x2:dep,Deplasman,1.8,1.55,0.139,0.501,0.581,isabet,1-4,55
 2027-01-02,1643094,15:55,United-Arab-Emirates - Pro League,Dubai United - Al Ain,1x2:ev,Ev sahibi,7.5,6.25,0.167,0.12,0.146,isabet,3-2,525
 2027-01-02,1564508,18:00,England - League One,Stockport County - Burton Albion,ou:alt,Alt 2.5,2.6,2.25,0.135,0.363,0.419,bekliyor,,
 2027-01-02,1564508,18:00,England - League One,Stockport County - Burton Albion,kg:yok,KG Yok,1.91,1.62,0.152,0.5,0.576,bekliyor,,

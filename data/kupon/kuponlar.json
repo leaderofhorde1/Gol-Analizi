@@ -22985,5 +22985,105 @@
   ],
   "sonuc": "bekliyor",
   "tg": 4259
+ },
+ {
+  "tarih": "2027-01-02",
+  "id": "2027-01-02-gol-18",
+  "parti": 18,
+  "tur": "gol",
+  "baslik": "🎯 Gol kuponu (akşam)",
+  "oran": 1.93,
+  "p_piyasa": 0.425,
+  "bacaklar": [
+   {
+    "tur": "ust15",
+    "oran": 1.22,
+    "p": 0.7662835249042146,
+    "cizgi": 1.5,
+    "form_ev": [
+     10,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.9,
+    "h2h": [
+     1,
+     1
+    ],
+    "sira_puan": 0.3636,
+    "fixture_id": "1609188",
+    "saat": "19:30",
+    "ts": 1798907400,
+    "mac": "Savoia - AZ Picerno",
+    "ev": "Savoia",
+    "dep": "AZ Picerno",
+    "lig": "Italy - Serie C - Girone C",
+    "etiket": "1.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust15",
+    "oran": 1.3,
+    "p": 0.7234042553191489,
+    "cizgi": 1.5,
+    "form_ev": [
+     9,
+     10
+    ],
+    "form_dep": [
+     9,
+     10
+    ],
+    "oran_form": 0.9,
+    "h2h": [
+     1,
+     2
+    ],
+    "sira_puan": 0.3936,
+    "fixture_id": "1552559",
+    "saat": "21:00",
+    "ts": 1798912800,
+    "mac": "Clermont Foot - PAU",
+    "ev": "Clermont Foot",
+    "dep": "PAU",
+    "lig": "France - Ligue 2",
+    "etiket": "1.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust15",
+    "oran": 1.22,
+    "p": 0.7662835249042146,
+    "cizgi": 1.5,
+    "form_ev": [
+     9,
+     10
+    ],
+    "form_dep": [
+     9,
+     10
+    ],
+    "oran_form": 0.9,
+    "h2h": [
+     6,
+     7
+    ],
+    "sira_puan": 0.3636,
+    "fixture_id": "1562168",
+    "saat": "21:00",
+    "ts": 1798912800,
+    "mac": "Glentoran - Cliftonville FC",
+    "ev": "Glentoran",
+    "dep": "Cliftonville FC",
+    "lig": "Northern-Ireland - Premiership",
+    "etiket": "1.5 Üst",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": 4279
  }
 ]

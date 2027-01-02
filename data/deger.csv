@@ -133,8 +133,8 @@ id,tarih,fixture_id,mac,lig,baslama,pazar,secim,oran,adil,deger,site,site_say,al
 1597082-ms-0,2027-01-02,1597082,Halesowen Town - Redditch United,England - Non League Premier - Southern Central,1798902000,ms,0,1.85,1.763,0.0494,Bet365,5,2027-01-02T13:06+03:00,1.907,-0.0298,bekliyor,,
 1597551-au-1,2027-01-02,1597551,Wimborne Town - Uxbridge,England - Non League Premier - Southern South,1798902000,au,1,1.95,1.883,0.0355,Bet365,5,2027-01-02T13:06+03:00,1.885,0.0347,bekliyor,,
 1603648-kg-1,2027-01-02,1603648,Apoel Nicosia - Anorthosis,Cyprus - 1. Division,1798902000,kg,1,2.0,1.913,0.0455,William Hill,6,2027-01-02T13:06+03:00,1.84,0.0868,bekliyor,,
-1607507-ms-0,2027-01-02,1607507,AS Marsa - Stade Tunisien,Tunisia - Ligue 1,1798894800,ms,0,3.3,3.164,0.043,Dafabet,9,2027-01-02T13:06+03:00,3.164,0.043,bekliyor,,
-1643093-ms-2,2027-01-02,1643093,Al-Dhafra - Ajman,United-Arab-Emirates - Pro League,1798894500,ms,2,1.8,1.659,0.0848,Dafabet,9,2027-01-02T13:06+03:00,1.651,0.0903,bekliyor,,
+1607507-ms-0,2027-01-02,1607507,AS Marsa - Stade Tunisien,Tunisia - Ligue 1,1798894800,ms,0,3.3,3.164,0.043,Dafabet,9,2027-01-02T13:06+03:00,3.164,0.043,ıska,0-2,-100
+1643093-ms-2,2027-01-02,1643093,Al-Dhafra - Ajman,United-Arab-Emirates - Pro League,1798894500,ms,2,1.8,1.659,0.0848,Dafabet,9,2027-01-02T13:06+03:00,1.651,0.0903,isabet,1-4,80
 1661428-ms-2,2027-01-02,1661428,Stade Marocain - Yacoub El Mansour,Morocco - Botola 2,1798900200,ms,2,2.5,2.415,0.0352,Bet365,8,2027-01-02T13:06+03:00,2.42,0.0329,bekliyor,,
 1557108-au-1,2027-01-02,1557108,Montrose - Cove Rangers,Scotland - League One,1798902000,au,1,2.3,2.147,0.0714,Bet365,6,2027-01-02T14:37+03:00,2.084,0.1034,bekliyor,,
 1657025-ms-2,2027-01-02,1657025,Sport Recife - Decisão,Brazil - Pernambucano - 1,1798918200,ms,2,4.0,3.677,0.0877,Bet365,7,2027-01-02T16:08+03:00,,,bekliyor,,
