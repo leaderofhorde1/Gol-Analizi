@@ -2904,3 +2904,4 @@ tarih,fixture_id,lig,mac,dakika,skor,taraf,baski,baski_rakip,guven,ai_onay,ai_yo
 2027-01-02,1570084,Spain - Segunda División,Girona - Sabadell,71,2-1,,Sabadell,,düşük,,,evet,isabet,73,0.457,0.391,baski,0.0331,,2.43,143,4297,uyarı,86,4/10,,+1%,,,,,,0.03364,,,,,,,,,,,44,-0.146,evet,,
 2027-01-02,1570506,Spain - La Liga,Levante - Valencia,78,0-0,,,,düşük,,değer filtresi: fark 0.069 < 0.09,gölge,isabet,,0.689,0.62,alt,0.02989,0.03482,1.53,53,,,0.5,13/20,aleyhte,+5%,,,,1.533,0.056,0.03228,0.03663,,,,,,,,,,38,0.119,,-0.0,
 2027-01-02,1570506,Spain - La Liga,Levante - Valencia,79,0-0,,4,,düşük,,,evet,bekliyor,,0.614,0.537,kart,0.11988,0.15006,,,4299,,5.5,5/20,lehte,,,,,1.727,0.061,0.12553,olay,,Orta,1.0,1000,acik,,10,,,38,0.119,,,
+2027-01-02,1550247,Italy - Serie A,AS Roma - Frosinone,33,0-1,,1,,düşük,,kötü lig: son 45 günde 28 adayda %-33,hayır,bekliyor,,0.551,0.485,iy,0.04581,,,,,,1.5,14/20,,,,,,1.909,0.052,0.0498,,,,,,,,,,,28,-0.327,evet,-0.021,
