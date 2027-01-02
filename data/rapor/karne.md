@@ -4,7 +4,7 @@ Sadece gruba gönderilen sinyaller sayılır (Claude bölümü hariç). Sanal k�
 
 ## Son 7 gün
 
-**93 sinyal sonuçlandı (79 farklı maç): ✅ 41 tuttu, ❌ 52 tutmadı (%44)**
+**94 sinyal sonuçlandı (80 farklı maç): ✅ 41 tuttu, ❌ 53 tutmadı (%44)**
 
 _Aynı maçtaki sinyaller birbirinden bağımsız değildir; gerçek kanıt gücü maç sayısına yakındır._
 
@@ -32,7 +32,7 @@ Sonuç şansa çok bağlıdır; piyasanın sinyalden sonraki hareketi çok daha 
 | 🧊 Alt | 1 | %0 | %54 | -54 puan | -100 TL | %0 (1) | ⏳ veri az (1/30) |
 | 🚩 Korner | 13 | %77 | %47 | +30 puan ✱ | +722 TL | %100 (3) | ⏳ veri az (13/30) |
 | 🟨 Kart | 14 | %57 | %48 | +10 puan | +58 TL | %50 (8) | ⏳ veri az (14/30) |
-| 🔥 Baskı alarmı | 65 | %35 | %40 | -4 puan | -951 TL | %57 (47) | 🔴 zayıf |
+| 🔥 Baskı alarmı | 66 | %35 | %40 | -5 puan | -951 TL | %57 (47) | 🔴 zayıf |
 
 ### Lig bazında (en az 5 sonuç)
 
@@ -42,7 +42,7 @@ Sonuç şansa çok bağlıdır; piyasanın sinyalden sonraki hareketi çok daha 
 | Scotland - Premiership | 6 | %67 | %47 | +167 TL |
 | England - League One | 18 | %44 | %41 | +132 TL |
 | England - Championship | 22 | %45 | %41 | +95 TL |
-| Australia - A-League | 7 | %29 | %43 | -295 TL |
+| Australia - A-League | 8 | %25 | %43 | -295 TL |
 | England - League Two | 12 | %25 | %41 | -553 TL |
 
 ### 📋 Form ölçütü – 🧊 Alt (dakikadan sonra gol olmadı mı) (sadece kayıt, sinyali etkilemiyor)
@@ -55,7 +55,7 @@ Sonuç şansa çok bağlıdır; piyasanın sinyalden sonraki hareketi çok daha 
 
 | Form | Sonuç | İsabet | Piyasa | Sanal kâr |
 |---|---|---|---|---|
-| ✅ destekliyor | 56 | %45 | %42 | +20 TL |
+| ✅ destekliyor | 57 | %44 | %42 | +20 TL |
 | nötr | 35 | %40 | %42 | -415 TL |
 | ⚠️ ters | 2 | %100 | %57 | +124 TL |
 
@@ -64,7 +64,7 @@ Sonuç şansa çok bağlıdır; piyasanın sinyalden sonraki hareketi çok daha 
 | Akış | Sonuç | İsabet | Piyasa | Sanal kâr |
 |---|---|---|---|---|
 | aynı yönde | 6 | %50 | %41 | +30 TL |
-| nötr | 55 | %35 | %40 | -876 TL |
+| nötr | 56 | %34 | %40 | -876 TL |
 
 ### 🏆 Maç bağlamı
 
@@ -114,7 +114,7 @@ EV = model olasılığı × gerçek oran − 1. Negatif EV'li sinyal, model piya
 
 | Tür | Sonuç | İsabet | Piyasa | Fark | Sanal kâr | Durum |
 |---|---|---|---|---|---|---|
-| 🚩 İY korner | 35 | %54 | %50 | +4 puan | +82 TL | 🟢 umut verici |
+| 🚩 İY korner | 36 | %53 | %50 | +3 puan | -18 TL | 🟡 piyasa kadar |
 | 🧊 Alt | 15 | %27 | %48 | -21 puan | -807 TL | ⏳ veri az (15/30) |
 | 🚩 Korner | 8 | %50 | %47 | +3 puan | +35 TL | ⏳ veri az (8/30) |
 | 🤝 KG | 1 | %100 | %28 | +72 puan | +240 TL | ⏳ veri az (1/30) |
@@ -126,11 +126,11 @@ EV = model olasılığı × gerçek oran − 1. Negatif EV'li sinyal, model piya
 | çok yüksek | 5 | %80 | %41 | +395 TL |
 | yüksek | 3 | %33 | %46 | -115 TL |
 | orta | 13 | %54 | %44 | +37 TL |
-| düşük | 72 | %40 | %42 | -588 TL |
+| düşük | 73 | %40 | %42 | -588 TL |
 
 ## Tüm zamanlar
 
-**1996 sinyal sonuçlandı (1450 farklı maç): ✅ 944 tuttu, ❌ 1052 tutmadı (%47)**
+**1997 sinyal sonuçlandı (1451 farklı maç): ✅ 944 tuttu, ❌ 1053 tutmadı (%47)**
 
 _Aynı maçtaki sinyaller birbirinden bağımsız değildir; gerçek kanıt gücü maç sayısına yakındır._
 
@@ -168,7 +168,7 @@ Sonuç şansa çok bağlıdır; piyasanın sinyalden sonraki hareketi çok daha 
 | 🟨 Kart | 162 | %61 | %49 | +12 puan ✱ | +2635 TL | %54 (63) | ✅ güçlü |
 | ⏱ İlk yarı | 27 | %48 | %51 | -3 puan | -373 TL | %91 (11) | ⏳ veri az (27/30) |
 | 🤝 KG | 190 | %42 | %40 | +1 puan | -868 TL | %54 (142) | 🟡 piyasa kadar |
-| 🔥 Baskı alarmı | 943 | %39 | %41 | -1 puan | -10039 TL | %55 (624) | 🟡 piyasa kadar |
+| 🔥 Baskı alarmı | 944 | %39 | %41 | -1 puan | -10039 TL | %55 (624) | 🟡 piyasa kadar |
 | 🚩 İY korner | 90 | %51 | %51 | +0 puan | -630 TL | - | 🟡 piyasa kadar |
 
 ### Lig bazında (en az 5 sonuç)
@@ -251,7 +251,7 @@ Sonuç şansa çok bağlıdır; piyasanın sinyalden sonraki hareketi çok daha 
 | Italy - Serie A | 31 | %39 | %48 | -973 TL |
 | Japan - J1 League | 45 | %42 | %47 | -1088 TL |
 | Bolivia - Primera División | 27 | %33 | %49 | -1181 TL |
-| Australia - A-League | 25 | %28 | %47 | -1192 TL |
+| Australia - A-League | 26 | %27 | %47 | -1192 TL |
 | World - UEFA Europa Conference League | 40 | %35 | %44 | -1252 TL |
 
 ### 🤖 Claude filtresi (gol sinyalleri)
@@ -282,7 +282,7 @@ Sonuç şansa çok bağlıdır; piyasanın sinyalden sonraki hareketi çok daha 
 
 | Form | Sonuç | İsabet | Piyasa | Sanal kâr |
 |---|---|---|---|---|
-| ✅ destekliyor | 1020 | %48 | %46 | -4154 TL |
+| ✅ destekliyor | 1021 | %48 | %46 | -4154 TL |
 | nötr | 712 | %45 | %45 | -4028 TL |
 | ⚠️ ters | 41 | %59 | %48 | +426 TL |
 
@@ -291,7 +291,7 @@ Sonuç şansa çok bağlıdır; piyasanın sinyalden sonraki hareketi çok daha 
 | Akış | Sonuç | İsabet | Piyasa | Sanal kâr |
 |---|---|---|---|---|
 | aynı yönde | 121 | %46 | %45 | -649 TL |
-| nötr | 1008 | %42 | %45 | -11100 TL |
+| nötr | 1009 | %42 | %45 | -11100 TL |
 | ters yönde | 10 | %70 | %48 | +234 TL |
 
 ### 🏆 Maç bağlamı
@@ -353,7 +353,7 @@ EV = model olasılığı × gerçek oran − 1. Negatif EV'li sinyal, model piya
 | ⏱ İlk yarı | 6 | %67 | %49 | +18 puan | +100 TL | ⏳ veri az (6/30) |
 | 🟨 Kart | 41 | %59 | %50 | +9 puan | +422 TL | 🟢 umut verici |
 | ⚽ Üst (gol) | 107 | %55 | %56 | -1 puan | -1418 TL | 🟡 piyasa kadar |
-| 🚩 İY korner | 72 | %51 | %49 | +2 puan | -187 TL | 🟡 piyasa kadar |
+| 🚩 İY korner | 73 | %51 | %49 | +1 puan | -287 TL | 🟡 piyasa kadar |
 
 ### 📶 Güven seviyesine göre
 
@@ -362,7 +362,7 @@ EV = model olasılığı × gerçek oran − 1. Negatif EV'li sinyal, model piya
 | çok yüksek | 59 | %47 | %49 | -403 TL |
 | yüksek | 483 | %52 | %45 | +3038 TL |
 | orta | 641 | %50 | %51 | -5294 TL |
-| düşük | 813 | %43 | %42 | -5856 TL |
+| düşük | 814 | %43 | %42 | -5856 TL |
 
 ## 🧪 Deneme kuponları (son 7 gün)
 
@@ -415,7 +415,7 @@ Düşen oran o sonucun gerçekleşmesi demek; piyasa = uyarı anındaki adil iht
 **Maç öncesi oran hareketi**: piyasa sabahtan bizim yöne kaymış → 6/10 tuttu, +58 TL (%+6); ters yöne → 1/3 tuttu, -75 TL (%-25); belirgin hareket yok → 38/74 tuttu, -259 TL (%-4).
 **Claude taklidi**: Claude'un yanıt verdiği 18 gol adayında taklit model 10 kez aynı kararı verdi (%56).
 Claude yanıt vermediğinde taklidin onaylayacağı 8 aday → 4/8 tuttu, -138 TL (%-17).
-**İlk yarı korner (deneme)**: 185 aday, 94 tuttu (piyasa ~92.7 bekliyordu), 100 TL ile -1025 TL.
+**İlk yarı korner (deneme)**: 186 aday, 94 tuttu (piyasa ~93.2 bekliyordu), 100 TL ile -1125 TL.
 
 Bir deneme 2–3 hafta boyunca kârlı kalırsa gerçek sinyallere eklenmesi önerilir.
 
