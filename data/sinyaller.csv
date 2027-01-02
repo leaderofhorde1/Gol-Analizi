@@ -2859,4 +2859,4 @@ tarih,fixture_id,lig,mac,dakika,skor,taraf,baski,baski_rakip,guven,ai_onay,ai_yo
 2027-01-02,1593735,Australia - A-League,Wellington Phoenix - Newcastle Jets,14,0-0,,2,,orta,,,gölge,ıska,4,0.642,0.52,iy_korner,,,1.82,-100,,,5.5,,,,,,,1.825,0.172,,,,,,,,,,,,18,-0.055,,,
 2027-01-02,1593735,Australia - A-League,Wellington Phoenix - Newcastle Jets,62,1-2,,Wellington Phoenix,,düşük,,,evet,ıska,,0.621,,baski,,,,,4251,uyarı,77,6/9,,+6%,,,,,,,,,,,,,,,,,18,-0.055,,,
 2027-01-02,1593736,Australia - A-League,Sydney - Brisbane Roar,59,0-1,,Sydney,,düşük,,,evet,isabet,61,0.419,0.424,baski,0.03672,,2.24,124,4263,uyarı,74,6/10,,+1%,,,,,,0.03742,,,,,,,,,,,18,-0.055,,,
-2027-01-02,1593736,Australia - A-League,Sydney - Brisbane Roar,84,1-1,,,,düşük,,değer filtresi: fark 0.087 < 0.09,gölge,bekliyor,,0.712,0.625,alt,,,,,,,2.5,13/19,,+8%,,,,1.5,0.068,,,,,,,,,,,,18,-0.055,,0.013,
+2027-01-02,1593736,Australia - A-League,Sydney - Brisbane Roar,84,1-1,,,,düşük,,değer filtresi: fark 0.087 < 0.09,gölge,isabet,,0.712,0.625,alt,,,1.5,50,,,2.5,13/19,,+8%,,,,1.5,0.068,,,,,,,,,,,,18,-0.055,,0.013,
