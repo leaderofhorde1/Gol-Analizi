@@ -22490,5 +22490,496 @@
   "yatti": true,
   "oran_gercek": 2.17,
   "kar": -100
+ },
+ {
+  "tarih": "2027-01-02",
+  "id": "2027-01-02-korner",
+  "parti": 10,
+  "tur": "korner",
+  "baslik": "🚩 Korner kuponu",
+  "oran": 5.54,
+  "p_piyasa": 0.148,
+  "bacaklar": [
+   {
+    "tur": "korner",
+    "oran": 1.85,
+    "p": 0.513157894736842,
+    "cizgi": 9.5,
+    "form_ev": [
+     7,
+     10
+    ],
+    "form_dep": [
+     7,
+     10
+    ],
+    "oran_form": 0.7,
+    "h2h": null,
+    "sira_puan": 0.3408,
+    "fixture_id": "1563950",
+    "saat": "18:00",
+    "ts": 1798902000,
+    "mac": "Gillingham - Exeter City",
+    "ev": "Gillingham",
+    "dep": "Exeter City",
+    "lig": "England - League Two",
+    "etiket": "Korner 9.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "korner",
+    "oran": 1.73,
+    "p": 0.5361930294906166,
+    "cizgi": 10.5,
+    "form_ev": [
+     6,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.7,
+    "h2h": null,
+    "sira_puan": 0.3247,
+    "fixture_id": "1550247",
+    "saat": "20:00",
+    "ts": 1798909200,
+    "mac": "AS Roma - Frosinone",
+    "ev": "AS Roma",
+    "dep": "Frosinone",
+    "lig": "Italy - Serie A",
+    "etiket": "Korner 10.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "korner",
+    "oran": 1.73,
+    "p": 0.5361930294906166,
+    "cizgi": 9.5,
+    "form_ev": [
+     9,
+     10
+    ],
+    "form_dep": [
+     6,
+     10
+    ],
+    "oran_form": 0.75,
+    "h2h": [
+     2,
+     2
+    ],
+    "sira_puan": 0.3747,
+    "fixture_id": "1570505",
+    "saat": "23:00",
+    "ts": 1798920000,
+    "mac": "Espanyol - Barcelona",
+    "ev": "Espanyol",
+    "dep": "Barcelona",
+    "lig": "Spain - La Liga",
+    "etiket": "Korner 9.5 Üst",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": 4255
+ },
+ {
+  "tarih": "2027-01-02",
+  "id": "2027-01-02-alt",
+  "parti": 10,
+  "tur": "alt",
+  "baslik": "🧊 Alt kuponu",
+  "oran": 3.95,
+  "p_piyasa": 0.213,
+  "bacaklar": [
+   {
+    "tur": "alt25",
+    "oran": 1.65,
+    "p": 0.5714285714285715,
+    "cizgi": 2.5,
+    "form_ev": [
+     8,
+     10
+    ],
+    "form_dep": [
+     7,
+     10
+    ],
+    "oran_form": 0.75,
+    "h2h": null,
+    "sira_puan": 0.35,
+    "fixture_id": "1634539",
+    "saat": "15:05",
+    "ts": 1798891500,
+    "mac": "Al Najoom - Al Arabi SC",
+    "ev": "Al Najoom",
+    "dep": "Al Arabi SC",
+    "lig": "Saudi-Arabia - Division 2",
+    "etiket": "2.5 Alt",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "alt35",
+    "oran": 1.33,
+    "p": 0.7096069868995633,
+    "cizgi": 3.5,
+    "form_ev": [
+     9,
+     10
+    ],
+    "form_dep": [
+     10,
+     10
+    ],
+    "oran_form": 0.95,
+    "h2h": [
+     2,
+     4
+    ],
+    "sira_puan": 0.4533,
+    "fixture_id": "1608809",
+    "saat": "16:30",
+    "ts": 1798896600,
+    "mac": "Torres - Livorno",
+    "ev": "Torres",
+    "dep": "Livorno",
+    "lig": "Italy - Serie C - Girone B",
+    "etiket": "3.5 Alt",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "alt25",
+    "oran": 1.8,
+    "p": 0.5263157894736842,
+    "cizgi": 2.5,
+    "form_ev": [
+     9,
+     10
+    ],
+    "form_dep": [
+     7,
+     10
+    ],
+    "oran_form": 0.8,
+    "h2h": [
+     1,
+     2
+    ],
+    "sira_puan": 0.4316,
+    "fixture_id": "1552858",
+    "saat": "23:00",
+    "ts": 1798920000,
+    "mac": "Lorient - Auxerre",
+    "ev": "Lorient",
+    "dep": "Auxerre",
+    "lig": "France - Ligue 1",
+    "etiket": "2.5 Alt",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": 4256
+ },
+ {
+  "tarih": "2027-01-02",
+  "id": "2027-01-02-gol",
+  "parti": 10,
+  "tur": "gol",
+  "baslik": "🎯 Gol kuponu",
+  "oran": 2.16,
+  "p_piyasa": 0.389,
+  "bacaklar": [
+   {
+    "tur": "ust15",
+    "oran": 1.25,
+    "p": 0.75,
+    "cizgi": 1.5,
+    "form_ev": [
+     9,
+     10
+    ],
+    "form_dep": [
+     10,
+     10
+    ],
+    "oran_form": 0.95,
+    "h2h": [
+     5,
+     6
+    ],
+    "sira_puan": 0.425,
+    "fixture_id": "1557844",
+    "saat": "18:00",
+    "ts": 1798902000,
+    "mac": "Annan Athletic - Spartans",
+    "ev": "Annan Athletic",
+    "dep": "Spartans",
+    "lig": "Scotland - League Two",
+    "etiket": "1.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust15",
+    "oran": 1.44,
+    "p": 0.6563245823389022,
+    "cizgi": 1.5,
+    "form_ev": [
+     8,
+     10
+    ],
+    "form_dep": [
+     9,
+     10
+    ],
+    "oran_form": 0.85,
+    "h2h": [
+     0,
+     1
+    ],
+    "sira_puan": 0.3906,
+    "fixture_id": "1557556",
+    "saat": "18:00",
+    "ts": 1798902000,
+    "mac": "Sunderland - Hull City",
+    "ev": "Sunderland",
+    "dep": "Hull City",
+    "lig": "England - Premier League",
+    "etiket": "1.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust15",
+    "oran": 1.2,
+    "p": 0.7894736842105263,
+    "cizgi": 1.5,
+    "form_ev": [
+     10,
+     10
+    ],
+    "form_dep": [
+     9,
+     10
+    ],
+    "oran_form": 0.95,
+    "h2h": [
+     1,
+     2
+    ],
+    "sira_puan": 0.3974,
+    "fixture_id": "1552859",
+    "saat": "23:00",
+    "ts": 1798920000,
+    "mac": "Monaco - Nice",
+    "ev": "Monaco",
+    "dep": "Nice",
+    "lig": "France - Ligue 1",
+    "etiket": "1.5 Üst",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": 4257
+ },
+ {
+  "tarih": "2027-01-02",
+  "id": "2027-01-02-ust",
+  "parti": 10,
+  "tur": "ust",
+  "baslik": "⚽ Üst kuponu",
+  "oran": 3.73,
+  "p_piyasa": 0.223,
+  "bacaklar": [
+   {
+    "tur": "ust25",
+    "oran": 1.6,
+    "p": 0.5897435897435896,
+    "cizgi": 2.5,
+    "form_ev": [
+     9,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.85,
+    "h2h": [
+     3,
+     3
+    ],
+    "sira_puan": 0.4372,
+    "fixture_id": "1601182",
+    "saat": "15:15",
+    "ts": 1798892100,
+    "mac": "Melaka - Terengganu",
+    "ev": "Melaka",
+    "dep": "Terengganu",
+    "lig": "Malaysia - Super League",
+    "etiket": "2.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust25",
+    "oran": 1.62,
+    "p": 0.586734693877551,
+    "cizgi": 2.5,
+    "form_ev": [
+     7,
+     10
+    ],
+    "form_dep": [
+     9,
+     10
+    ],
+    "oran_form": 0.8,
+    "h2h": [
+     1,
+     2
+    ],
+    "sira_puan": 0.3893,
+    "fixture_id": "1550251",
+    "saat": "17:00",
+    "ts": 1798898400,
+    "mac": "Fiorentina - Lazio",
+    "ev": "Fiorentina",
+    "dep": "Lazio",
+    "lig": "Italy - Serie A",
+    "etiket": "2.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust25",
+    "oran": 1.44,
+    "p": 0.645320197044335,
+    "cizgi": 2.5,
+    "form_ev": [
+     8,
+     10
+    ],
+    "form_dep": [
+     9,
+     10
+    ],
+    "oran_form": 0.85,
+    "h2h": [
+     5,
+     7
+    ],
+    "sira_puan": 0.3983,
+    "fixture_id": "1562165",
+    "saat": "18:00",
+    "ts": 1798902000,
+    "mac": "Coleraine FC - Carrick Rangers",
+    "ev": "Coleraine FC",
+    "dep": "Carrick Rangers",
+    "lig": "Northern-Ireland - Premiership",
+    "etiket": "2.5 Üst",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": 4258
+ },
+ {
+  "tarih": "2027-01-02",
+  "id": "2027-01-02-karisik",
+  "parti": 10,
+  "tur": "karisik",
+  "baslik": "🎲 Karışık kupon",
+  "oran": 2.34,
+  "p_piyasa": 0.357,
+  "bacaklar": [
+   {
+    "tur": "ust15",
+    "oran": 1.33,
+    "p": 0.7096069868995633,
+    "cizgi": 1.5,
+    "form_ev": [
+     9,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.85,
+    "h2h": [
+     4,
+     4
+    ],
+    "sira_puan": 0.3533,
+    "fixture_id": "1609190",
+    "saat": "16:30",
+    "ts": 1798896600,
+    "mac": "Sorrento - Salernitana",
+    "ev": "Sorrento",
+    "dep": "Salernitana",
+    "lig": "Italy - Serie C - Girone C",
+    "etiket": "1.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "ust15",
+    "oran": 1.22,
+    "p": 0.7662835249042146,
+    "cizgi": 1.5,
+    "form_ev": [
+     9,
+     10
+    ],
+    "form_dep": [
+     9,
+     10
+    ],
+    "oran_form": 0.9,
+    "h2h": [
+     2,
+     3
+    ],
+    "sira_puan": 0.3636,
+    "fixture_id": "1556930",
+    "saat": "18:00",
+    "ts": 1798902000,
+    "mac": "Stenhousemuir - Partick",
+    "ev": "Stenhousemuir",
+    "dep": "Partick",
+    "lig": "Scotland - Championship",
+    "etiket": "1.5 Üst",
+    "sonuc": "bekliyor"
+   },
+   {
+    "tur": "alt35",
+    "oran": 1.44,
+    "p": 0.6563245823389022,
+    "cizgi": 3.5,
+    "form_ev": [
+     8,
+     10
+    ],
+    "form_dep": [
+     8,
+     10
+    ],
+    "oran_form": 0.8,
+    "h2h": [
+     2,
+     2
+    ],
+    "sira_puan": 0.3406,
+    "fixture_id": "1552855",
+    "saat": "19:00",
+    "ts": 1798905600,
+    "mac": "Stade Brestois 29 - Marseille",
+    "ev": "Stade Brestois 29",
+    "dep": "Marseille",
+    "lig": "France - Ligue 1",
+    "etiket": "3.5 Alt",
+    "sonuc": "bekliyor"
+   }
+  ],
+  "sonuc": "bekliyor",
+  "tg": 4259
  }
 ]
