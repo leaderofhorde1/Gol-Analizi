@@ -2861,3 +2861,4 @@ tarih,fixture_id,lig,mac,dakika,skor,taraf,baski,baski_rakip,guven,ai_onay,ai_yo
 2027-01-02,1593736,Australia - A-League,Sydney - Brisbane Roar,59,0-1,,Sydney,,düşük,,,evet,isabet,61,0.419,0.424,baski,0.03672,,2.24,124,4263,uyarı,74,6/10,,+1%,,,,,,0.03742,,,,,,,,,,,18,-0.055,,,
 2027-01-02,1593736,Australia - A-League,Sydney - Brisbane Roar,84,1-1,,,,düşük,,değer filtresi: fark 0.087 < 0.09,gölge,isabet,,0.712,0.625,alt,,,1.5,50,,,2.5,13/19,,+8%,,,,1.5,0.068,,,,,,,,,,,,18,-0.055,,0.013,
 2027-01-02,1550249,Italy - Serie A,Cagliari - Genoa,13,0-0,,0,,düşük,,kötü lig: son 45 günde 27 adayda %-36,hayır,bekliyor,,0.649,0.577,kart,0.03703,0.03836,,,,,2.5,13/20,nötr,,,,,1.615,0.049,0.03691,0.0398,0.04143,,,,,,,,,27,-0.36,evet,,
+2027-01-02,1550249,Italy - Serie A,Cagliari - Genoa,80,2-1,,,,düşük,,değer filtresi: fark 0.063 < 0.09,gölge,bekliyor,,0.665,0.602,alt,,,,,,,3.5,14/20,,+15%,,,,1.571,0.044,,,,,,,,,,,,27,-0.36,evet,-0.0,
